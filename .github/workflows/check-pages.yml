@@ -1,0 +1,20 @@
+name: check-pages
+# 手動檢查備援網站（Cloudflare Pages）每個重要頁面能不能打開。只讀，不改任何東西。
+on:
+  workflow_dispatch:
+    inputs:
+      base:
+        description: 要檢查的網址
+        default: https://eaglish-store.pages.dev
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: curl pages
+        run: |
+          base="${{ github.event.inputs.base }}"
+          for p in / /blog/ /trip/ /trip/taiwan/ /trip/guides/dubai-with-kids/ /blog/laomei/ /blog/pusin-ranch/ /blog/caesar-kenting/ /blog/leofoo/ /guides/ /sw.js /product-content.js /assets/fonts/ /media/parakito/CtgreniIxqM-web-faststart-v1.mp4 /trip/assets/ae24-x-228-640.webp /does-not-exist/; do
+            out=$(curl -s -o /tmp/b -w "%{http_code} %{size_download} %{content_type}" "$base$p")
+            title=$(grep -o '<title>[^<]*' /tmp/b | head -1 | sed 's/<title>//')
+            echo "$p | $out | $title"
+          done
