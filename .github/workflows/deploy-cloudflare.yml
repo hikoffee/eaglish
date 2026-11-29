@@ -1,0 +1,32 @@
+name: deploy-cloudflare
+# eaglish.store 部署到 Cloudflare Pages（專案 eaglish-store）。
+# 需要 repo secret：CLOUDFLARE_API_TOKEN（Hiram 在 Settings → Secrets and variables → Actions 加）。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: build dist（網站檔案，不含開發用資料夾）
+        run: |
+          mkdir -p /tmp/dist
+          git archive HEAD -- . ':!tests' ':!scripts' ':!docs' ':!.github' ':!reports' | tar -x -C /tmp/dist
+          rm -f /tmp/dist/AGENTS.md /tmp/dist/package.json /tmp/dist/package-lock.json /tmp/dist/_config.yml /tmp/dist/CNAME
+          find /tmp/dist -type f | wc -l
+      - name: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 3b02207ca39d1c03b16fd501065ad526
+        run: npx --yes wrangler@3.114.0 pages deploy /tmp/dist --project-name eaglish-store --branch main --commit-hash "$GITHUB_SHA" --commit-dirty=true
+      - name: check pages
+        run: |
+          sleep 20
+          for p in / /blog/ /trip/ /trip/taiwan/ /trip/guides/dubai-with-kids/ /blog/pusin-ranch/ /product-content.js /trip/assets/ae24-x-228-640.webp; do
+            echo "$p | $(curl -s -o /dev/null -w '%{http_code} %{size_download}' https://eaglish-store.pages.dev$p)"
+          done
