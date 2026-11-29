@@ -35,10 +35,11 @@ export const guidePins={
  'north-island':[174.76,-36.85],wellington:[174.78,-41.29],'christchurch-akaroa':[172.64,-43.53],
  'mid-canterbury':[171.75,-43.90],kaikoura:[173.68,-42.40],otago:[170.97,-45.10],
  'queenstown-arrowtown':[168.66,-45.03],'wanaka-tekapo':[169.13,-44.70],
+ dubai:[55.27,25.20],
 };
-// A single-destination package without discovery data (Singapore) still needs a
+// A single-destination package without discovery data (Singapore, the UAE) still needs a
 // continent and an ISO code for the map; both are geography, not new content.
-const singleDestinationGeography={singapore:{region:'asia',isoNumeric:'702'}};
+const singleDestinationGeography={singapore:{region:'asia',isoNumeric:'702'},uae:{region:'asia',isoNumeric:'784'}};
 // A portrait cover keeps its people inside the 3:2 card frame.
 const coverPosition={singapore:'50% 30%'};
 const taiwanHome={isoNumeric:'158',point:[121,23.7],label:'家在這裡'};

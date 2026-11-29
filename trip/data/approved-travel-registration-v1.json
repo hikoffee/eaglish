@@ -88,6 +88,17 @@
         "wanaka-tekapo"
       ],
       "publication": true
+    },
+    {
+      "dataPath": "trip/data/uae-approved-travel-v1.json",
+      "expectedSha256": "61f0287af9963937e5733081e8c0c16a8dcfa691a4efd06e5e435812b92b8e47",
+      "countryIds": [
+        "uae"
+      ],
+      "cityIds": [
+        "dubai"
+      ],
+      "publication": true
     }
   ]
 }
