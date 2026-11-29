@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "observedAt": "2026-11-21T13:15:46.577Z",
+  "source": "https://docs.google.com/spreadsheets/d/1-RuyD9eCkrDpgFFXGHRWaTF-LYKaDK-MxAw3uNMozeU/",
+  "items": [
+    {
+      "id": "kids-active-toys",
+      "brand": "兒童放電神器",
+      "description": "平衡車、扭扭車、Vespa 電動車、滑板車和彈跳床，先看孩子年齡和常去的場地：公園玩哪幾樣、下雨天在家玩哪幾樣，用鷹家實拍整理五樣怎麼挑。",
+      "category": "母嬰",
+      "article": "/blog/kids-active-toys/",
+      "image": "/assets/kids-active-toys/product-card.webp"
+    },
+    {
+      "id": "momax-locator",
+      "brand": "Momax 定位器 X 鷹式一家",
+      "description": "家裡手機有 iPhone 也有 Android？Momax Metro Poppies 聯名雙系統定位器兩種都能設定，但使用時只能擇一系統。整理它怎麼找東西、掛在哪裡最有用，以及團購價與免運門檻。",
+      "category": "旅遊",
+      "article": "/blog/momax-locator/",
+      "image": "/assets/momax-locator/product-card.webp"
+    },
+    {
+      "id": "b74237ef0456b135",
+      "brand": "加拿大 Jan & Jul 秋冬保暖系列",
+      "description": "兒童／大人秋冬外套、刷毛長褲、帽子手套、防水靴與雪靴",
+      "category": "旅遊",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "playzu",
+      "brand": "Playzu",
+      "description": "濛霧之影、鹽梅之寄：一組 6 片、鋪好 124×183 公分，先量空間再挑深淺。",
+      "category": "母嬰, 居家",
+      "article": "/blog/playzu/",
+      "image": "/assets/playzu/cover.webp"
+    },
+    {
+      "id": "610079c1ba98400d",
+      "brand": "Yookido 水玩具＋trixie 背包",
+      "description": "以色列水玩具夏日必備，搭配 trixi 多功能兒童背包，玩水踏青樣樣都行",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "42c4c3885664d0bb",
+      "brand": "Maylily旅行小睡床&Copper Pearl",
+      "description": "讓舟夏跟著到處旅行的折疊小睡床",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "zoofamily-kids-camera",
+      "brand": "比利時 ZooFamily 兒童相機",
+      "description": "ZooFamily 兒童相機怎麼選？比較 ZooFriends、UrbanZoo、ZooPrint、ZooVideo 的適用年齡、觸控操作、黑白列印與自拍錄影，也說清楚實際感光畫素與軟體插值，依孩子的玩法縮小選擇。",
+      "category": "母嬰, 3C 家電",
+      "article": "/blog/zoofamily-kids-camera/",
+      "image": "/assets/zoofamily-kids-camera/product-card.webp"
+    },
+    {
+      "id": "737d1cbf9e45656f",
+      "brand": "紐登斯優格",
+      "description": "先確認品項、使用需求與適用限制，再核對廠商最新說明。",
+      "category": "食品",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "shoumaji",
+      "brand": "收麻吉手捲收納袋",
+      "description": "用天數、人數與衣物厚度先算 XS、S、M 袋數，再看真實影片的收納前後與手捲步驟。",
+      "category": "居家",
+      "article": "/blog/shoumaji/",
+      "image": "/assets/shoumaji/cover.webp"
+    },
+    {
+      "id": "kietla-kids-sunglasses",
+      "brand": "法國 Ki ET LA 兒童太陽眼鏡｜墨鏡",
+      "description": "從 0–1 歲到大童，配戴照片、框型圖鑑與護眼圖解，找到孩子願意戴的那一副。",
+      "category": "母嬰",
+      "article": "/blog/kietla-kids-sunglasses/",
+      "image": "/assets/kietla/cover-style-v2.webp"
+    },
+    {
+      "id": "e69103aacd3feb90",
+      "brand": "酪梨油品、紐西蘭食品",
+      "description": "先確認品項、使用需求與適用限制，再核對廠商最新說明。",
+      "category": "食品",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "96dcfa52e4e8d0b0",
+      "brand": "Happymoon",
+      "description": "鄰居友善放電神器～從一歲玩到11歲，釋放無限活力，安全陪伴每個探索瞬間",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "chulu-aomori-drinks",
+      "brand": "台東初鹿&青森蘋果汁",
+      "description": "原味、可可、伯爵、黑豆芝麻與蘋果香，從家人的飲用習慣慢慢挑。",
+      "category": "食品",
+      "article": "/blog/chulu-aomori-drinks/",
+      "image": "/assets/chulu-aomori-drinks/flavored.webp"
+    },
+    {
+      "id": "wave-hummus",
+      "brand": "Wave 鷹嘴豆泥",
+      "description": "Wave 鷹嘴豆泥怎麼吃？解凍拌勻就能直接吃，也能沾蔬菜、配烤肉、加進沙拉與捲餅；認識經典款與香料烤蔬菜即食盒，整理份量與保存重點。",
+      "category": "食品",
+      "article": "/blog/wave-hummus/",
+      "image": "/assets/wave/product-card.webp"
+    },
+    {
+      "id": "miamily",
+      "brand": "瑞士 Miamily",
+      "description": "六張旅行實拍，看看孩子乘坐、載大包的日常，以及前開與對開兩代的收納取捨。",
+      "category": "母嬰",
+      "article": "/blog/miamily/",
+      "image": "/assets/miamily/cover.webp"
+    },
+    {
+      "id": "8cc51da726d4a16f",
+      "brand": "Rieti 太陽眼鏡",
+      "description": "秀秀外出必備護眼時尚單品",
+      "category": "服飾",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "meroware-parenting",
+      "brand": "Meroware 美學育兒用品",
+      "description": "在恩、在熙到舟夏，幾件陪我們家走過不同用餐階段的餐桌小物。",
+      "category": "母嬰",
+      "article": "/blog/meroware/",
+      "image": "/assets/meroware/blog-cover-v1.webp"
+    },
+    {
+      "id": "mitoy-rice-blocks",
+      "brand": "MiToy米積木",
+      "description": "從在恩、在熙的遊戲時光，看看 25 顆、50 顆與主題組怎麼選。",
+      "category": "母嬰",
+      "article": "/blog/mitoy-rice-blocks/",
+      "image": "/assets/mitoy-rice-blocks/play.webp"
+    },
+    {
+      "id": "8c578ff118c1d1e5",
+      "brand": "Kamee",
+      "description": "客製化保健食品",
+      "category": "食品",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "84ea43dcce0460b9",
+      "brand": "斜面式氣動升降伴讀桌",
+      "description": "先確認品項、使用需求與適用限制，再核對廠商最新說明。",
+      "category": "居家",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "f9bff54df54c59af",
+      "brand": "PLAFARM",
+      "description": "玩具收納盒",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "592c8244d448ea41",
+      "brand": "PLAFARM",
+      "description": "收納拉拉車｜伸縮衣架",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "shinwa-living",
+      "brand": "心窪生活",
+      "description": "陪孩子做木車，也從積木、桌椅、遊戲桌面與紀念禮物，看看手作怎麼走進每天的生活。",
+      "category": "母嬰",
+      "article": "/blog/shinwa-living/",
+      "image": "/assets/shinwa-living/product-card.webp"
+    },
+    {
+      "id": "fec16029b05f93b8",
+      "brand": "Alzipmat",
+      "description": "舟夏最愛的超厚地墊｜涼感墊｜睡袋",
+      "category": "母嬰",
+      "article": null,
+      "image": null
+    },
+    {
+      "id": "sanfufarm",
+      "brand": "三富休閒農場",
+      "description": "依人數、孩子年齡與是否帶狗，比較森林館、紫屋與欒樹館，並整理早餐、下午茶、DIY 與夜間導覽的份數。",
+      "category": "其他",
+      "article": "/blog/sanfufarm/",
+      "image": "/assets/sanfufarm/cover.webp"
+    },
+    {
+      "id": "ilovekids-rotating-bookcase",
+      "brand": "愛兒館 旋轉書櫃",
+      "description": "孩子房間不到 2 坪，長型書架讓書東倒西歪。我們 2023 年開始用愛兒館旋轉書櫃：佔地小、每格不深孩子好拿放，也整理了 DIY 組裝和退貨前要知道的事。",
+      "category": "母嬰, 居家",
+      "article": "/blog/ilovekids-rotating-bookcase/",
+      "image": "/assets/ilovekids-rotating-bookcase/product-card.webp"
+    },
+    {
+      "id": "brush-baby",
+      "brand": "Brush Baby 兒童電動牙刷",
+      "description": "孩子不愛刷牙？先讓刷牙變好玩。照年齡整理 Brush Baby 潔牙棉巾、嬰兒牙刷到 3 歲以上電動牙刷怎麼挑，附我們家兩兄弟小時候的實際用法。",
+      "category": "母嬰",
+      "article": "/blog/brush-baby/",
+      "image": "/assets/brush-baby/product-card.webp"
+    },
+    {
+      "id": "acer-luggage",
+      "brand": "acer 前開式行李箱",
+      "description": "acer 哥本哈根前開式行李箱 20 吋登機、25／28 吋託運：整理三種尺寸的長寬高、容量、重量和五種顏色，以及親子出國、過年返鄉怎麼搭。",
+      "category": "旅遊",
+      "article": "/blog/acer-luggage/",
+      "image": "/assets/acer-luggage/product-card.webp"
+    },
+    {
+      "id": "bernie",
+      "brand": "伯尼寢具",
+      "description": "伯尼寢具選物指南：用家庭實拍看白底點點和米色床面，比較舒芙水洗被、單件兩用被、無被套床包枕套組與完整床組，再按床墊高度、換洗習慣及現貨預購挑選。",
+      "category": "居家",
+      "article": "/blog/bernie/",
+      "image": "/assets/bernie/product-card.webp"
+    },
+    {
+      "id": "done-by-deer",
+      "brand": "丹麥 Done by deer兒童用品",
+      "description": "依孩子階段和用途比較 Done by deer 餐盤、水壺、便當盒與禮盒。",
+      "category": "母嬰",
+      "article": "/blog/done-by-deer/",
+      "image": "/assets/done-by-deer/product-card.webp"
+    },
+    {
+      "id": "knsh",
+      "brand": "康軒雜誌",
+      "description": "年齡、注音、刊期與年費一次比較，搭配雜誌介紹影片、孩子共讀照片與各版試閱。",
+      "category": "母嬰",
+      "article": "/blog/knsh/",
+      "image": "/assets/knsh/product-card.webp"
+    },
+    {
+      "id": "parakito",
+      "brand": "法國帕洛防蚊液",
+      "description": "噴霧、滾珠、手環怎麼挑？比較四款配方、使用方式與補充片，搭配我們的戶外影片和照片。",
+      "category": "旅遊, 母嬰",
+      "article": "/blog/parakito/",
+      "image": "/assets/parakito/cover.webp"
+    },
+    {
+      "id": "blackmores",
+      "brand": "澳佳寶保健食品",
+      "description": "機伶小子與迷你魚油、兒童與成人葉黃素，以及LC-Plasma乳酸菌；比較五款的吃法、成分標示與適用條件。",
+      "category": "食品",
+      "article": "/blog/blackmores/",
+      "image": "/assets/blackmores/product-card-v2.webp"
+    },
+    {
+      "id": "locknlock",
+      "brand": "樂扣樂扣",
+      "description": "孩子自己帶水、大人外帶飲料、長時間補水，從喝法、容量到每天的拆洗。",
+      "category": "居家",
+      "article": "/blog/locknlock/",
+      "image": "/assets/locknlock/product-card.webp"
+    },
+    {
+      "id": "caesar-kenting",
+      "brand": "墾丁凱撒大飯店",
+      "description": "五種房型實景、我們的旅行影片與家庭費用試算，從選房到一泊二食，把訂房前的問題看清楚。",
+      "category": "旅遊",
+      "article": "/blog/caesar-kenting/",
+      "image": "/assets/caesar-kenting/product-card.webp"
+    },
+    {
+      "id": "leofoo",
+      "brand": "六福莊住宿 B｜經典探險",
+      "description": "先按人數、樓梯與動物景觀選房，再比較一晚或兩晚、動物體驗、晚餐和第四位同行者的安排。",
+      "category": "旅遊",
+      "article": "/blog/leofoo/",
+      "image": "/assets/leofoo/product-card.webp"
+    },
+    {
+      "id": "lange",
+      "brand": "L'Ange 棉之境",
+      "description": "洗臉、拍嗝、擦髮、洗澡和旅行自帶浴巾，先看尺寸，再照家裡的換洗習慣估數量。",
+      "category": "母嬰, 居家",
+      "article": "/blog/lange/",
+      "image": "/assets/lange/cover.webp"
+    },
+    {
+      "id": "branden",
+      "brand": "Branden 壓縮袋",
+      "description": "從真實打包影片看拉鍊式壓縮袋，再按袋身、重量、開口與尺寸挑選。",
+      "category": "旅遊",
+      "article": "/blog/branden/",
+      "image": "/assets/branden/product-card.webp"
+    },
+    {
+      "id": "hereu-tag",
+      "brand": "hereu 智慧定位器",
+      "description": "從 iPhone 設定到鑰匙、行李的找回方法，替常找不到的東西留一個線索。",
+      "category": "旅遊",
+      "article": "/blog/hereu-tag/",
+      "image": "/assets/hereu-tag/cover.webp"
+    },
+    {
+      "id": "atojet-home-shower",
+      "brand": "Atojet 濾芯蓮蓬頭",
+      "description": "一段真實的換芯紀錄，一點關於浴室日常用水的留意。",
+      "category": "居家",
+      "article": "/blog/atojet/",
+      "image": "/assets/atojet/vendor-shower.webp"
+    },
+    {
+      "id": "artisan-cb301",
+      "brand": "ARTISAN浴室清潔＆小腿按摩器",
+      "description": "高處、角落和總要彎下腰的地方，才是讓人一拖再拖的原因。",
+      "category": "居家",
+      "article": "/blog/artisan-cb301/",
+      "image": "/assets/artisan-cb301/blog-cover-v2.webp"
+    },
+    {
+      "id": "eben-kombucha",
+      "brand": "EBEN康普茶",
+      "description": "從茶香與果香挑口味，搭配商品圖、家人試喝、微量酒精與冷藏說明，再選適合的團購組合。",
+      "category": "食品",
+      "article": "/blog/eben-kombucha/",
+      "image": "/assets/eben/cover.webp"
+    },
+    {
+      "id": "fushan-gifts",
+      "brand": "富山私房菜｜常溫品",
+      "description": "原味、香辣牛肉乾、蜜香紅茶與禮盒空盒，先挑口味，再裝一份心意。",
+      "category": "食品",
+      "article": "/blog/fushan-gifts/",
+      "image": "/assets/fushan/product-card.webp"
+    },
+    {
+      "id": "fushan-frozen",
+      "brand": "富山私房菜｜冷凍品",
+      "description": "蒲燒鰻、白燒鰻、一口吃烏魚子與冷凍料理，中秋送禮與家常加菜都方便。",
+      "category": "食品",
+      "article": null,
+      "image": "/assets/fushan-frozen/product-card.webp"
+    }
+  ]
+}

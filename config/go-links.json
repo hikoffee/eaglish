@@ -1,0 +1,75 @@
+{
+  "schema": "eaglish.go-links/v1",
+  "note": "Short redirect links for LINE and other posts: www.eaglish.store/go/<slug>/?c=<where>. The page adds the tracking codes and sends people on. Add a link here, run `npm run build:go`, open a PR. Hand-made pages under /go/ (like sanfu-farm) are not touched. Links with status closed or unknown (a group buy that is not open) do not redirect: the page says so, offers the calendar and the article, and shows notify only when the config has a real notification link. LINE push links (GB-050) go in \"push\": one row per push, only slug (= utm_campaign, <YYYYMMDD>-<topic>-<am|pm>) and destination (a site path), optional anchor; the preview is copied from the destination page. See docs/go-links.md.",
+  "links": [
+    {
+      "slug": "cal",
+      "title": "鷹家買物社團購行事曆｜本週開團、即將截止一次看",
+      "description": "一頁看鷹式一家本週開團、即將截止與即將開團的團購，附商品介紹、選物誌與加入行事曆，加入 LINE 社群不漏團。",
+      "image": "https://www.eaglish.store/assets/calendar/og-calendar-v1.jpg",
+      "imageAlt": "鷹家買物社｜團購行事曆",
+      "destination": "/calendar/",
+      "label": "團購行事曆",
+      "utm": { "source": "line", "medium": "social", "campaign": "calendar-{yyyymm}" }
+    },
+    {
+      "slug": "kids-active-toys",
+      "title": "兒童放電神器團購｜平衡車、扭扭車、電動車、滑板車、彈跳床怎麼選",
+      "description": "依孩子年齡、身高和在家或出門，挑平衡車、扭扭車、Vespa 電動車、滑板車與彈跳床。團購 11/12～11/22，價格以賣場為準。",
+      "image": "https://www.eaglish.store/assets/kids-active-toys/cover.webp",
+      "imageAlt": "兩個孩子坐在 Vespa 兒童電動車旁；兒童放電神器選購筆記",
+      "destination": "/blog/kids-active-toys/",
+      "anchor": "offer",
+      "label": "兒童放電神器選物誌",
+      "utm": { "source": "line", "medium": "social", "campaign": "kids-active-toys" }
+    },
+    {
+      "slug": "leofoo",
+      "title": "六福莊住宿團購｜目前沒有開團，下次開團看這裡",
+      "description": "六福莊住宿團購目前沒有開團。看團購行事曆了解下次開團時間，或回到鷹家選物誌看各房型怎麼選。",
+      "image": "https://www.eaglish.store/assets/leofoo/cover.webp",
+      "imageAlt": "六福莊肯亞客房與一家人在戶外看動物的旅行畫面",
+      "destination": "/calendar/",
+      "label": "六福莊住宿團購",
+      "status": "closed",
+      "article": "/blog/leofoo/",
+      "notify": { "url": "https://line.me/ti/g2/WcewqAFHz9CZ4zQRMCeiMNilA281HRQvfH71yg", "label": "加入 LINE 社群，開團第一時間通知" },
+      "utm": { "source": "line", "medium": "social", "campaign": "calendar-{yyyymm}" }
+    },
+    {
+      "slug": "caesar-kenting",
+      "title": "墾丁凱撒大飯店團購｜目前沒有開團，下次開團看這裡",
+      "description": "墾丁凱撒大飯店團購目前沒有開團。看團購行事曆了解下次開團時間，或回到鷹家選物誌看各房型怎麼選。",
+      "image": "https://www.eaglish.store/assets/caesar-kenting/journal/cover-title-v2.webp",
+      "imageAlt": "墾丁凱撒大飯店親子選房指南，左側飯店名稱大字與右側真實椰林泳池",
+      "destination": "/calendar/",
+      "label": "墾丁凱撒大飯店團購",
+      "status": "closed",
+      "article": "/blog/caesar-kenting/",
+      "notify": { "url": "https://line.me/ti/g2/WcewqAFHz9CZ4zQRMCeiMNilA281HRQvfH71yg", "label": "加入 LINE 社群，開團第一時間通知" },
+      "utm": { "source": "line", "medium": "social", "campaign": "calendar-{yyyymm}" }
+    }
+  ],
+  "push": [
+    {"slug": "20261114-home-am", "destination": "/"},
+    {"slug": "20261114-meroware-am", "destination": "/blog/meroware/"},
+    {"slug": "20261117-kids-active-toys-pm", "destination": "/blog/kids-active-toys/", "anchor": "offer"},
+    {"slug": "20261123-brushbaby-am", "destination": "/blog/brush-baby/"},
+    {"slug": "20261119-ilovekids-am", "destination": "/blog/ilovekids-rotating-bookcase/", "anchor": "offer"},
+    {"slug": "20261119-mitoy-pm", "destination": "/blog/mitoy-rice-blocks/"},
+    {"slug": "20261120-home-am", "destination": "/"},
+    {"slug": "20261120-kids-active-toys-am", "destination": "/blog/kids-active-toys/"},
+    {"slug": "20261120-wave-pm", "destination": "/blog/wave-hummus/"},
+    {"slug": "20261121-playzu-am", "destination": "/blog/playzu/"},
+    {"slug": "20261121-ilovekids-pm", "destination": "/blog/ilovekids-rotating-bookcase/", "anchor": "offer"},
+    {"slug": "20261122-ilovekids-pm", "destination": "/blog/ilovekids-rotating-bookcase/", "anchor": "offer"},
+    {"slug": "20261122-kids-active-toys-pm", "destination": "/blog/kids-active-toys/"},
+    {"slug": "20261123-janjul-am", "destination": "/blog/jan-jul-winter/", "anchor": "offer"},
+    {"slug": "20261123-meroware-pm", "destination": "/blog/meroware/"},
+    {"slug": "20261123-plafarm-pm", "destination": "/"},
+    {"slug": "20261124-ilovekids-pm", "destination": "/blog/ilovekids-rotating-bookcase/", "anchor": "offer"},
+    {"slug": "20261125-shoumaji-am", "destination": "/blog/shoumaji/"},
+    {"slug": "20261125-ilovekids-pm", "destination": "/blog/ilovekids-rotating-bookcase/", "anchor": "offer"},
+    {"slug": "20261231-giaretti-am", "destination": "/blog/giaretti/"}
+  ]
+}

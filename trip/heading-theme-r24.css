@@ -1,0 +1,7 @@
+/* Keep the reviewed travel role/stack; the shared two-phase loader supplies
+   its complete family alias only after fallback content has painted. */
+body.travel-home,body.cb-guide{--serif:"Eaglish Travel Heading Serif","Songti TC","PMingLiU",serif}
+body[data-travel-theme="masthead-blue"]{--travel-heading:#15366a}
+body[data-travel-theme="masthead-blue"] :is(h1,h2,h3,h4){color:var(--travel-heading)!important;border-left-color:var(--travel-heading)}
+body[data-travel-theme="masthead-blue"] :is(h1,h2,h3,h4) :is(a,span,strong,em,small){color:inherit!important}
+body[data-travel-theme="masthead-blue"] :is(.th-map-caption,.th-pin span,.nz-atlas-caption,.nz-atlas-pin span,.nz-region-card strong,.nz-photo-card strong,.th-place strong,.home-country-heading-row>p){color:var(--travel-heading)!important}

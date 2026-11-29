@@ -1,0 +1,825 @@
+.content-nav {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  overflow-x: auto;
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  font-size: 14px;
+}
+.content-nav a {
+  white-space: nowrap;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.content-nav a[href="#calendar"] {
+  color: var(--orange);
+  font-weight: 700;
+}
+.content-nav a[href="/blog/"] {
+  color: var(--orange);
+  font-weight: 700;
+}
+.category-reset {
+  min-height: 44px;
+  padding: 8px 12px;
+}
+.discovery .category-reset {
+  margin-top: 12px;
+}
+.category-links button[aria-pressed="true"] {
+  color: var(--orange);
+  border-left: 3px solid var(--orange);
+  background: #f1ece0;
+}
+.more-row #browse-progress {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.more-row #show-all-products {
+  display: block;
+  min-height: 44px;
+  margin: 12px auto 0;
+}
+.calendar-heading-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+}
+.calendar-page-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--orange);
+}
+.calendar-collapse-row {
+  text-align: center;
+  margin-top: 24px;
+}
+@media (max-width: 700px) {
+  .calendar-section .section-heading {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+  .calendar-heading-actions {
+    width: 100%;
+  }
+  .calendar-heading-actions .button {
+    flex: 1;
+    font-size: 14px;
+    padding: 12px 10px;
+  }
+}
+.calendar-section,
+.resource-section,
+.latest-video,
+.shopping-notice {
+  padding-top: 55px;
+  padding-bottom: 55px;
+  border-bottom: 1px solid var(--line);
+}
+.calendar-intro {
+  color: var(--muted);
+  margin-bottom: 25px;
+}
+.calendar-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 860px;
+  margin-inline: auto;
+  gap: 30px;
+}
+.calendar-day:disabled {
+  color: var(--muted);
+  background: transparent;
+  cursor: default;
+}
+.calendar-board {
+  border: 1px solid var(--line);
+  padding: 22px;
+  background: #f3f1e8;
+  align-self: start;
+}
+.month-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.month-controls h3 {
+  flex: 1;
+  font-size: 23px;
+}
+.month-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+.calendar-legend {
+  display: flex;
+  gap: 20px;
+  font-size: 12px;
+  margin: 12px 0 18px;
+}
+.calendar-legend span:first-child {
+  color: #48633f;
+}
+.calendar-legend span:last-child {
+  color: #994525;
+}
+.month-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+}
+.weekday {
+  text-align: center;
+  padding: 7px 0;
+  font-size: 13px;
+}
+.calendar-day {
+  background: var(--paper);
+  min-height: 67px;
+  min-width: 0;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 0;
+  font-size: 16px;
+}
+.calendar-day.today {
+  border-color: var(--olive);
+}
+.calendar-day[aria-pressed="true"] {
+  background: var(--olive);
+  color: white;
+}
+.calendar-day small {
+  height: 20px;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.calendar-day i {
+  font-style: normal;
+  font-size: 10px;
+  color: #fff;
+  border-radius: 20px;
+  min-width: 15px;
+  height: 15px;
+  line-height: 15px;
+  padding: 0 3px;
+}
+.start-dot {
+  background: #526c45;
+}
+.end-dot {
+  background: #ae532e;
+}
+.calendar-agenda {
+  border: 1px solid var(--line);
+  padding: 22px;
+}
+.calendar-agenda > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.calendar-agenda h3 {
+  font-size: 20px;
+}
+.calendar-agenda .text-link {
+  min-height: 44px;
+}
+.calendar-events {
+  max-height: 470px;
+  overflow: auto;
+}
+#calendar-events {
+  max-height: 470px;
+  overflow-y: auto;
+}
+.calendar-event {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.calendar-event > div:first-child {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+.event-type {
+  color: #994525;
+}
+.event-type.start {
+  color: #48633f;
+}
+.event-product {
+  font-size: 17px;
+  font-weight: 600;
+  text-align: left;
+  padding: 7px 0;
+  min-height: 44px;
+}
+.event-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+}
+.event-actions button,
+.detail-tools button {
+  border: 1px solid #abb19f;
+  min-height: 44px;
+  padding: 7px 14px;
+  border-radius: 3px;
+}
+.event-actions span {
+  color: var(--muted);
+}
+.resource-empty {
+  grid-column: 1/-1;
+  padding: 24px 0;
+  color: var(--muted);
+}
+.retailer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.retailer-link {
+  border: 1px solid #aeb4a3;
+  padding: 9px 12px;
+  text-align: center;
+  min-height: 44px;
+  border-radius: 3px;
+  overflow-wrap: anywhere;
+  font-size: 15px;
+}
+.coupon-inline {
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px dashed #a2ac96;
+  background: #edf0e5;
+  border-radius: 3px;
+}
+.coupon-inline small {
+  display: block;
+  font-size: 12px;
+}
+.coupon-inline code {
+  font-size: 17px;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+}
+.coupon-inline button {
+  display: block;
+  min-height: 44px;
+  padding: 7px 0;
+  text-decoration: underline;
+  font-size: 14px;
+}
+.permanent-offer-disclosure {
+  margin: -2px 0 12px;
+  color: #596052;
+  line-height: 1.6;
+}
+.card-calendar {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 44px;
+  font-size: 14px;
+  margin-top: 6px;
+  text-decoration: none;
+  padding: 8px 0;
+}
+.latest-video iframe {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16/9;
+  border: 0;
+  margin: auto;
+}
+.shopping-notice details p {
+  max-width: 900px;
+}
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.social-links a {
+  border: 1px solid var(--line);
+  min-height: 44px;
+  padding: 9px 15px;
+}
+.reminder-dialog {
+  max-width: 500px;
+}
+.reminder-dialog h2 {
+  font-size: 21px;
+}
+.reminder-options {
+  padding: 24px;
+  display: grid;
+  gap: 14px;
+}
+.reminder-options .button {
+  white-space: normal;
+}
+.detail-tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+.resource-grid .product-picture img {
+  object-fit: cover;
+}
+.resource-grid .product-description {
+  -webkit-line-clamp: 3;
+}
+.content-nav a:hover,
+.card-calendar:hover {
+  color: var(--orange);
+}
+@media (min-width: 701px) and (max-width: 950px) {
+  .site-header nav {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  .content-nav {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+  .site-header nav {
+    gap: 18px;
+  }
+  .calendar-layout {
+    gap: 18px;
+  }
+  .calendar-board,
+  .calendar-agenda {
+    padding: 15px;
+  }
+}
+@media (max-width: 700px) {
+  .content-nav {
+    position: sticky;
+    top: 78px;
+    z-index: 19;
+    gap: 24px;
+    padding: 2px 16px;
+    box-shadow: 0 3px 8px #00000005;
+  }
+  html {
+    scroll-padding-top: 142px;
+  }
+  .calendar-section,
+  .resource-section,
+  .latest-video,
+  .shopping-notice {
+    padding: 35px 14px;
+  }
+  .calendar-section > .section-heading {
+    display: block;
+  }
+  .calendar-section .button {
+    margin-top: 18px;
+    min-height: 44px;
+  }
+  .calendar-intro {
+    font-size: 14px;
+  }
+  .calendar-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .calendar-board {
+    padding: 10px;
+  }
+  .month-controls h3 {
+    font-size: 21px;
+  }
+  .month-controls {
+    gap: 7px;
+  }
+  .month-grid {
+    gap: 3px;
+  }
+  .calendar-day {
+    min-height: 53px;
+    font-size: 15px;
+  }
+  .calendar-agenda {
+    padding: 15px;
+  }
+  #calendar-events {
+    max-height: none;
+  }
+  .calendar-event {
+    padding: 14px 0;
+  }
+  .calendar-day small {
+    height: 17px;
+  }
+  .event-product {
+    font-size: 16px;
+  }
+  .resource-section .product-grid {
+    gap: 0 12px;
+  }
+  .resource-section .resource-empty {
+    grid-row: span 90;
+  }
+  .resource-section .section-heading > p {
+    display: block;
+    font-size: 12px;
+    max-width: 125px;
+  }
+  .resource-section .section-heading h2 {
+    font-size: 25px;
+  }
+  .resource-section .retailer-link {
+    font-size: 14px;
+    padding: 9px 5px;
+  }
+  .coupon-inline {
+    padding: 8px;
+  }
+  .coupon-inline code {
+    font-size: 15px;
+  }
+  .card-calendar {
+    font-size: 13px;
+  }
+  .mobile-nav a,
+  .mobile-nav button {
+    padding: 12px 9px;
+    font-size: 13px;
+  }
+  .latest-video .section-heading {
+    display: block;
+  }
+  .latest-video .text-link {
+    display: inline-block;
+    margin-top: 15px;
+  }
+  .filter-row select {
+    max-width: 115px;
+  }
+  .detail-tools button {
+    font-size: 14px;
+  }
+}
+/* Phones: sideways-scrolling rows fade on whichever edge still has items (see the edge-fade rules below). */
+@media (max-width: 700px) {
+  .category-links button[aria-pressed="true"] {
+    border-left-width: 1px;
+    border-color: var(--orange);
+  }
+  /* Tighter toolbar so the first product cards reach the first screen. */
+  .search {
+    margin: 10px 0 4px;
+  }
+  .filter-row {
+    padding: 6px 0 10px;
+    row-gap: 2px;
+  }
+  /* Cards keep one main action; the calendar button stays in the product dialog
+     (Leofoo's three-plan card keeps its own layout). */
+  .product-card:not(.leofoo-card) .card-calendar {
+    display: none;
+  }
+}
+/* 品牌限時活動 banner（design/campaign-banners.js），沿用折扣碼框的樣式 */
+.campaign-banner {
+  padding: 12px;
+  margin: 0 0 12px;
+  border: 1px dashed #a2ac96;
+  background: #edf0e5;
+  border-radius: 3px;
+  line-height: 1.6;
+}
+.campaign-banner p { margin: 0 0 4px; }
+.campaign-banner .campaign-title { font-weight: 700; font-size: 15px; }
+.campaign-banner .campaign-period { font-size: 13px; color: #596052; }
+.campaign-banner ul { margin: 6px 0; padding-left: 1.2em; font-size: 14px; }
+.campaign-banner .campaign-gift { font-size: 14px; }
+.campaign-banner code { font-size: 17px; font-weight: 700; }
+.campaign-banner button { min-height: 44px; padding: 0 6px; text-decoration: underline; font-size: 14px; }
+.campaign-banner .campaign-link { display: inline-block; min-height: 44px; line-height: 44px; text-decoration: underline; font-size: 14px; }
+.campaign-banner .campaign-note { font-size: 12px; color: #596052; }
+.campaign-banner.compact .campaign-gift { font-size: 13px; }
+
+/* 康先生的作品：書和遊戲各一張橫向大卡，上下兩列；兩張卡的圖區、文字量、按鈕區對齊，份量相當。 */
+.works-list { display: grid; gap: 22px; }
+.works-slot[hidden] { display: none; }
+.works-slot > .resource-empty { margin: 0; }
+.works-card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  min-height: 380px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fffdf8;
+}
+.works-visual { position: relative; display: grid; place-items: center; overflow: hidden; padding: 28px; }
+.works-visual-book { background: var(--cream); }
+.works-cover {
+  width: min(62%, 230px);
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 3px 6px 6px 3px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 18px 34px -16px rgba(52,58,48,.55);
+  transform: rotate(-2deg);
+}
+.works-cover-empty { display: grid; place-items: center; background: #fffdf8; font: 600 20px/1.4 var(--serif); color: var(--olive); }
+.works-visual-game { background: radial-gradient(120% 90% at 50% 0%, #2c3a63 0%, #17203d 70%); }
+.works-shots { display: flex; justify-content: center; align-items: flex-end; gap: 0; margin: 0; width: 100%; }
+.works-shots img {
+  width: 31%;
+  max-width: 132px;
+  height: auto;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,.14);
+  box-shadow: 0 16px 30px -14px rgba(0,0,0,.7);
+}
+.works-shots img:nth-child(1) { transform: translateX(14px) rotate(-6deg); }
+.works-shots img:nth-child(2) { position: relative; z-index: 1; transform: translateY(-10px); }
+.works-shots img:nth-child(3) { transform: translateX(-14px) rotate(6deg); }
+.works-app-icon {
+  position: absolute; z-index: 2; top: 18px; left: 18px;
+  width: 56px; height: 56px; border-radius: 14px;
+  box-shadow: 0 6px 16px -6px rgba(0,0,0,.6);
+}
+.works-body { display: flex; flex-direction: column; gap: 6px; padding: 30px 34px; min-width: 0; }
+.works-kind { margin: 0; font-size: 12px; letter-spacing: .12em; color: var(--orange); font-weight: 600; }
+.works-body h3 { margin: 2px 0 0; font: 600 clamp(26px, 2.6vw, 32px)/1.3 var(--serif); color: var(--ink); }
+.works-subtitle { margin: 0; color: var(--olive); font-weight: 600; }
+.works-desc { margin: 6px 0 0; color: var(--muted); line-height: 1.85; max-width: 38em; }
+.works-facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+.works-facts li { padding: 3px 10px; border-radius: 999px; background: var(--cream); font-size: 13px; color: var(--ink); }
+.works-actions { display: grid; gap: 12px; margin-top: auto; padding-top: 18px; }
+.works-group { display: grid; grid-template-columns: 64px minmax(0, 1fr); align-items: start; gap: 10px; }
+.works-group-label { margin: 0; padding-top: 8px; font-size: 13px; font-weight: 700; color: var(--olive); }
+.works-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.works-chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 15px;
+  border: 1px solid var(--line); border-radius: 999px; background: #fff;
+  color: var(--ink); font-size: 14px; text-decoration: none; white-space: nowrap;
+  transition: border-color .15s ease, background-color .15s ease;
+}
+a.works-chip:hover { border-color: var(--olive); background: #f6f4ec; }
+a.works-chip:focus-visible, .works-link:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.works-chip.is-primary { border-color: var(--ink); background: var(--ink); color: #fffdf8; font-weight: 600; }
+a.works-chip.is-primary:hover { background: #22271f; border-color: #22271f; }
+.works-chip svg { width: 16px; height: 16px; fill: currentColor; }
+.works-chip.is-soon { border-style: dashed; color: var(--muted); background: transparent; cursor: default; }
+.works-chip.is-soon small { font-size: 12px; color: var(--orange); }
+.works-link { justify-self: start; display: inline-flex; gap: 4px; align-items: center; min-height: 40px; color: var(--orange); font-weight: 600; text-decoration: none; }
+.works-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .works-list { gap: 16px; }
+  .works-card { grid-template-columns: 1fr; min-height: 0; border-radius: 16px; }
+  .works-visual { padding: 22px 18px; min-height: 230px; }
+  .works-cover { width: 132px; }
+  .works-shots img { max-width: 104px; }
+  .works-app-icon { width: 46px; height: 46px; border-radius: 12px; top: 14px; left: 14px; }
+  .works-body { padding: 20px 18px 22px; }
+  .works-group { grid-template-columns: 1fr; gap: 6px; }
+  .works-group-label { padding-top: 0; }
+  .works-chip { min-height: 40px; padding: 0 13px; }
+}
+
+/* 商品卡（2026-11 重做）：圖上一個狀態標籤（限時團是倒數），卡片只有一個主按鈕；
+   「看選購筆記」和「詳情・影片」是主按鈕下方的一排小字連結，行事曆、影片收進詳情。 */
+.product-picture { position: relative; }
+.card-badge {
+  position: absolute; z-index: 2; left: 10px; top: 10px;
+  display: inline-flex; align-items: center; min-height: 26px; padding: 3px 10px;
+  border-radius: 999px; background: rgba(255, 253, 248, .9);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  color: var(--olive); font-size: 12px; font-weight: 700; line-height: 1.3; letter-spacing: .02em;
+  box-shadow: 0 2px 8px -3px rgba(52, 58, 48, .35); pointer-events: none;
+}
+.card-badge .closing-countdown { color: inherit; font: inherit; }
+.card-badge.timed:has(.is-urgent), .card-badge.is-urgent { background: var(--orange); color: #fffdf8; }
+.card-badge.upcoming { color: #756245; }
+.card-badge.closed, .card-badge.unknown { color: var(--muted); }
+/* 狀態已經在圖上，卡片內文的狀態膠囊就不重複。 */
+.product-picture:has(.card-badge) + .product-body .product-meta .status { display: none; }
+.card-links { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 10px; min-height: 36px; }
+.card-links .card-reading { margin: 0; min-height: 36px; }
+.card-more {
+  margin-left: auto; min-height: 36px; padding: 0; border: 0; background: none;
+  color: var(--muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer;
+}
+.card-more:hover { color: var(--ink); }
+.card-more:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.product-card .coupon-inline + .card-primary-action { margin-top: 8px; }
+@media (max-width: 700px) {
+  .card-badge { left: 7px; top: 7px; min-height: 24px; padding: 2px 8px; font-size: 11px; }
+  .product-picture:has(.card-badge) + .product-body .product-meta { display: none; }
+  .card-links { margin-top: 6px; gap: 4px; }
+  .card-links .card-reading { height: 36px; font-size: 12.5px; }
+  .card-more { font-size: 12.5px; }
+}
+
+/* 買物社頂部導覽（2026-11 重做）：和選物誌一樣的分頁列。固定在頁首下方、捲動時標出目前段落、
+   開團好物／折扣碼附數量；手機上可左右滑，右側淡出提示還有更多。 */
+.content-nav {
+  position: sticky; top: var(--site-header-h, 88px); z-index: 19;
+  gap: 2px; padding: 0 24px;
+  scrollbar-width: none; overscroll-behavior-x: contain; scroll-behavior: smooth;
+}
+.content-nav::-webkit-scrollbar { display: none; }
+.content-nav a {
+  flex: 0 0 auto; gap: 6px; min-height: 48px; padding: 0 12px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted); font-size: 15px; font-weight: 600; text-decoration: none;
+  transition: color .16s ease, border-color .16s ease;
+}
+.content-nav a:hover { color: var(--ink); }
+.content-nav a:focus-visible { outline: 3px solid var(--orange); outline-offset: -3px; }
+.content-nav a[aria-current] { color: var(--ink); border-bottom-color: var(--orange); }
+.content-nav .nav-everyday, .content-nav a[href="/trip/"] { color: var(--olive); }
+.content-nav b[data-nav-count] {
+  min-width: 20px; padding: 1px 6px; border-radius: 999px;
+  background: var(--cream); color: var(--olive); font-size: 12px; font-weight: 700; line-height: 1.5; text-align: center;
+}
+.content-nav a[aria-current] b[data-nav-count] { background: var(--olive); color: #fffdf8; }
+html { scroll-padding-top: 150px; }
+@media (max-width: 700px) {
+  .content-nav { top: var(--site-header-h, 78px); gap: 0; padding: 0 12px; }
+  .content-nav a { min-height: 46px; padding: 0 10px; font-size: 14px; }
+  html { scroll-padding-top: 136px; }
+}
+
+/* 首頁大圖輪播（2026-11）：Sheet 載入後只放開團中的選物。圖上「開團中・剩 N 天」，標題旁「去團購」。 */
+.hero-caption.has-buy { gap: 14px; align-items: center; justify-content: space-between; }
+.hero-caption.has-buy strong { flex: 1 1 auto; }
+.hero-buy {
+  flex: none; pointer-events: auto;
+  display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 16px;
+  border-radius: 999px; background: var(--ink); color: #fffdf8;
+  font-size: 14px; font-weight: 700; text-decoration: none; white-space: nowrap;
+}
+.hero-buy:hover { background: #22271f; }
+.hero-buy:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+.photo-index.hero-campaign-badge {
+  top: 16px; left: 16px; right: auto;
+  border-radius: 999px; padding: 5px 12px;
+  background: rgba(255, 253, 248, .92); color: var(--olive);
+  font: 700 12px/1.4 -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif; letter-spacing: .02em;
+}
+.photo-index.hero-campaign-badge.is-urgent { background: var(--orange); color: #fffdf8; }
+@media (max-width: 700px) {
+  .photo-index.hero-campaign-badge { display: inline-flex; top: 10px; left: 10px; font-size: 11px; padding: 3px 10px; }
+  .hero-caption.has-buy { gap: 10px; }
+  .hero-buy { min-height: 36px; padding: 0 12px; font-size: 13px; }
+}
+
+/* 2026-11-25 Hiram 選 B：桌機左右並排。兩張卡圖區同一高度、圖片同一個高度規格，
+   文字從同一條線開始，購買按鈕都貼齊卡片底部。 */
+@media (min-width: 901px) {
+  .works-list { grid-template-columns: 1fr 1fr; align-items: stretch; }
+  .works-slot { display: grid; }
+  .works-slot[hidden] { display: none; }
+  .works-card { grid-template-columns: 1fr; grid-template-rows: 320px 1fr; min-height: 0; height: 100%; }
+  .works-visual { height: 320px; padding: 30px 24px; }
+  .works-cover { width: auto; height: 260px; transform: none; }
+  .works-shots { height: 260px; align-items: center; }
+  .works-shots img { width: auto; height: 236px; max-width: none; }
+  .works-body { padding: 28px 32px 30px; }
+}
+@media (max-width: 900px) {
+  .works-visual { height: 250px; min-height: 0; padding: 20px 16px; }
+  .works-cover { width: auto; height: 200px; transform: none; }
+  .works-shots { height: 200px; align-items: center; }
+  .works-shots img { width: auto; height: 190px; max-width: none; }
+}
+
+/* 可以左右滑的列（頂部導覽、團購狀態、情境分類）：左右兩邊用同樣的淡出，而且只有那一側還有內容可滑時才出現
+   （complete-content.js 依捲動位置加上 has-more-start／has-more-end）。取代原本只有右側淡出、左側硬切。
+   頂部導覽浮在內容上，不能用 mask（會把自己的底色一起淡掉、透出後面的照片），改用兩片紙色漸層蓋在邊緣。 */
+.status-tabs, .category-links {
+  --fade-start: 0px; --fade-end: 0px;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0, #000 var(--fade-start), #000 calc(100% - var(--fade-end)), transparent 100%);
+}
+.status-tabs.has-more-start, .category-links.has-more-start { --fade-start: 28px; }
+.status-tabs.has-more-end, .category-links.has-more-end { --fade-end: 28px; }
+.content-nav::before, .content-nav::after {
+  content: ""; position: sticky; z-index: 1; flex: none; width: 32px; align-self: stretch;
+  pointer-events: none; opacity: 0; transition: opacity .2s ease;
+}
+.content-nav::before { left: 0; margin-right: -32px; background: linear-gradient(90deg, var(--paper) 25%, rgba(250, 248, 243, 0)); }
+.content-nav::after { right: 0; margin-left: -32px; background: linear-gradient(270deg, var(--paper) 25%, rgba(250, 248, 243, 0)); }
+.content-nav.has-more-start::before, .content-nav.has-more-end::after { opacity: 1; }
+/* 漸層要貼齊導覽列的左右邊，所以導覽列本身不留左右內距，改由第一個、最後一個項目留白。 */
+.content-nav { padding-inline: 0; }
+.content-nav > a:first-of-type { margin-left: 24px; }
+.content-nav > a:last-of-type { margin-right: 24px; }
+@media (max-width: 700px) {
+  .content-nav { padding-inline: 0; }
+  .content-nav > a:first-of-type { margin-left: 12px; }
+  .content-nav > a:last-of-type { margin-right: 12px; }
+}
+/* 項目間距只由各項目左右內距決定（不用 gap，否則兩端漸層和第一個項目之間會多出空隙）。 */
+.content-nav.content-nav { gap: 0; }
+
+/* 結團／未開團：主按鈕改成 LINE 開團通知。Ophelia 配色檢查（2026-11-25）：LINE 亮綠配白字只有 2.26:1、彩度又搶，
+   改成淡鼠尾草底＋深綠字（8.25:1）＋細邊；LINE 綠只留在小對話框圖示上當辨識點綴。 */
+.button.line-notify { background:#E8EEE3; border:1px solid #C9D6C0; color:#2F4A36; justify-content: center; gap: 7px; }
+.button.line-notify:hover { background:#DDE6D5; border-color:#B8C8AE; color:#2F4A36; }
+.line-notify::before, .shelf-line-btn::before, .card-line::before { content:"";width:18px;height:18px;flex:none;background:#06C755;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat; }
+
+/* 首頁輪播（A）：圖片上方一段一段的細進度條，取代手機上整排的箭頭和「1／8」；
+   手機只留一顆小小的暫停鈕在圖片右上角（自動輪播一定要能暫停）。 */
+.hero-carousel { position: relative; }
+.pick-progress { position: absolute; z-index: 3; left: 12px; right: 12px; top: 8px; display: flex; gap: 4px; pointer-events: none; }
+.pick-progress[hidden] { display: none; }
+.pick-progress span { flex: 1 1 0; height: 3px; border-radius: 2px; overflow: hidden; background: rgba(255, 253, 248, .45); box-shadow: 0 0 3px rgba(0, 0, 0, .18); }
+.pick-progress span::after { content: ""; display: block; width: 0; height: 100%; background: #fffdf8; }
+.pick-progress span.is-done::after { width: 100%; }
+.pick-progress span.is-active::after { animation: pick-fill 6.5s linear forwards; }
+[data-editor-picks].is-paused .pick-progress span.is-active::after { animation-play-state: paused; }
+@keyframes pick-fill { to { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .pick-progress span.is-active::after { animation: none; width: 100%; } }
+.photo-index.hero-campaign-badge { top: 20px; }
+@media (max-width: 700px) {
+  [data-editor-picks] .hero-pick-controls { position: absolute; z-index: 4; top: 18px; right: 10px; display: block; min-height: 0; padding: 0; width: auto; background: transparent; border: 0; }
+  [data-editor-picks] .hero-pick-controls .pick-navigation, [data-editor-picks] .hero-pick-controls .pick-control-spacer { display: none; }
+  [data-editor-picks] .hero-pick-controls .pick-toggle { width: 34px; min-height: 34px; height: 34px; border-radius: 999px; background: rgba(255, 253, 248, .88); font-size: 13px; box-shadow: 0 2px 8px rgba(0, 0, 0, .15); }
+  .photo-index.hero-campaign-badge { top: 20px; }
+}
+
+/* B：團購狀態分頁。選中的那格有一塊底色（手機是膠囊、桌機是底線）滑過去。 */
+.catalog-toolbar .status-tabs { position: relative; }
+.catalog-toolbar .status-tabs.has-indicator::after {
+  content: ""; position: absolute; left: 0; bottom: 0; width: var(--tab-w, 0); height: 2px;
+  transform: translateX(var(--tab-x, 0)); background: var(--olive);
+  transition: transform .3s cubic-bezier(.3,.7,.2,1), width .3s cubic-bezier(.3,.7,.2,1); pointer-events: none;
+}
+.catalog-toolbar .status-tabs.has-indicator button[aria-pressed="true"] { border-bottom-color: transparent; }
+/* 篩選按鈕（手機）與底部面板 */
+.filter-open { display: none; }
+.filter-sheet { width: 100%; max-width: 560px; margin: auto auto 0; padding: 0; border: 0; border-radius: 22px 22px 0 0; background: var(--paper); color: var(--ink); box-shadow: 0 -12px 40px rgba(52,58,48,.25); }
+.filter-sheet::backdrop { background: rgba(30, 32, 28, .35); }
+.filter-sheet[open] { animation: sheet-up .28s cubic-bezier(.3,.7,.2,1); }
+@keyframes sheet-up { from { transform: translateY(40px); opacity: .4; } }
+.filter-sheet-head { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 8px; }
+.filter-sheet-head h2 { margin: 0; font-size: 18px; }
+.filter-sheet-x { width: 44px; height: 44px; border: 0; border-radius: 999px; background: transparent; font-size: 24px; color: var(--muted); cursor: pointer; }
+.filter-sheet-body { display: grid; gap: 12px; padding: 8px 20px 4px; }
+.filter-sheet-body label { display: grid; gap: 6px; font-size: 13px; font-weight: 700; color: var(--olive); }
+.filter-sheet-body select { width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: 16px; color: var(--ink); }
+.filter-sheet-foot { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; padding: 16px 20px calc(16px + env(safe-area-inset-bottom, 0px)); }
+.filter-sheet-foot .button { min-height: 50px; justify-content: center; border-radius: 999px; }
+@media (prefers-reduced-motion: reduce) { .filter-sheet[open] { animation: none; } .catalog-toolbar .status-tabs.has-indicator::after { transition: none; } }
+@media (max-width: 700px) {
+  .catalog-toolbar .status-tabs { gap: 4px; padding: 4px; border-radius: 999px; background: var(--cream); border-bottom: 0; }
+  .catalog-toolbar .status-tabs button { position: relative; z-index: 1; min-height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; font-size: 14px; }
+  .catalog-toolbar .status-tabs button[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+  .catalog-toolbar .status-tabs.has-indicator::after { top: 4px; bottom: 4px; height: auto; border-radius: 999px; background: #fffdf8; box-shadow: 0 1px 6px rgba(52,58,48,.14); z-index: 0; }
+  .filter-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .filter-row > .category-reset { display: none; }
+  .filter-open { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 14px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); font-size: 14px; font-weight: 600; cursor: pointer; }
+  .filter-open svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+  .filter-open b { min-width: 20px; padding: 0 6px; border-radius: 999px; background: var(--olive); color: #fff; font-size: 12px; line-height: 20px; text-align: center; }
+  .filter-open b[hidden] { display: none; }
+}
+
+/* 即將開團卡：LINE 提醒是次要連結（主按鈕＝看開團內容） */
+.card-links .card-line{display:inline-flex;align-items:center;gap:6px;color:#2F4A36}
+.card-links .card-line::before{width:15px;height:15px}
+.card-links .card-more{white-space:nowrap}
+.card-links .card-line [aria-hidden]{display:none}
+.detail-copy .button.primary + .button.line-notify{margin-top:10px}
+
+/* 卡片封面的開團狀態標籤移到右下角：左上角通常已有封面文字，右下角大多是空的（Hiram 2026-11-26）。
+   首頁輪播不動：輪播右下角是標題列和「去團購」按鈕。 */
+.card-badge { left: auto; top: auto; right: 10px; bottom: 10px; }
+@media (max-width: 700px) {
+  .card-badge { left: auto; top: auto; right: 7px; bottom: 7px; }
+}

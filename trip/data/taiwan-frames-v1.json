@@ -1,0 +1,304 @@
+{
+  "note": "台灣地點卡照片，取自鷹式一家自己的 YouTube 影片畫格（Kingdom results/TRIP-TW-002，Hiram 2026-11-27 決定）。每站只用自己的畫格，裁成 4:3、輸出 640×480 WebP；seconds 為實際解碼秒數。",
+  "frames": [
+    {
+      "placeId": "place-tw-houdao",
+      "videoId": "olMHsgcbCMs",
+      "seconds": 395.027967,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-houdao-17ff484331ea.webp",
+      "alt": "厚道飲食店碗裡的炸排骨飯"
+    },
+    {
+      "placeId": "place-tw-dabangen",
+      "videoId": "olMHsgcbCMs",
+      "seconds": 612.0114,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-dabangen-5525572dccc8.webp",
+      "alt": "大板根森林溫泉酒店森林步道旁的恐龍雕像"
+    },
+    {
+      "placeId": "place-tw-hotel-pin",
+      "videoId": "XpqY8O9-x40",
+      "seconds": 632.0314,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-hotel-pin-abd46279b692.webp",
+      "alt": "品文旅礁溪客房的木製上下鋪與洞洞護欄"
+    },
+    {
+      "placeId": "place-tw-qingshui",
+      "videoId": "XpqY8O9-x40",
+      "seconds": 1026.025,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-qingshui-92bd07c6c9d0.webp",
+      "alt": "清水地熱公園冒著蒸氣的煮食區與涼亭"
+    },
+    {
+      "placeId": "place-tw-dalee",
+      "videoId": "eqodWZ11T4g",
+      "seconds": 12,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-dalee-e95d9179456c.webp",
+      "alt": "大立百貨頂樓空中樂園的旋轉飛機遊具與彩色尖塔"
+    },
+    {
+      "placeId": "place-tw-ruifeng",
+      "videoId": "StJL_HC2QFs",
+      "seconds": 3,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-ruifeng-95cf0ad4d83a.webp",
+      "alt": "瑞豐夜市入口的港都瑞豐夜市燈箱招牌"
+    },
+    {
+      "placeId": "place-tw-miaokou",
+      "videoId": "-YT_2yGMs2c",
+      "seconds": 15,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-miaokou-e1bc9e2d3f7b.webp",
+      "alt": "基隆廟口夜市吳記螃蟹羹的招牌與攤位"
+    },
+    {
+      "placeId": "place-tw-qingnian",
+      "videoId": "qGNcRUa9NlI",
+      "seconds": 6,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-qingnian-4f4655c6cadc.webp",
+      "alt": "鳳山青年夜市三兄弟螃蟹攤鐵盤上的酥炸小螃蟹"
+    },
+    {
+      "placeId": "place-tw-houli",
+      "videoId": "APLU1ThpRj0",
+      "seconds": 12,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-houli-b194ae5d7fe5.webp",
+      "alt": "后里馬場馬廄柵欄後探出頭的白馬"
+    },
+    {
+      "placeId": "place-tw-leofoo",
+      "videoId": "i5yGptoSF0M",
+      "seconds": 481.013867,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-leofoo-364d5ea83c06.webp",
+      "alt": "六福村美國大西部街區的聖誕老人遊行"
+    },
+    {
+      "placeId": "place-tw-wusheng",
+      "videoId": "JKHR-bdvDaY",
+      "seconds": 21,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-wusheng-7c17b44190a9.webp",
+      "alt": "武聖夜市的糖葫蘆與小鳥蛋攤位招牌"
+    },
+    {
+      "placeId": "place-tw-taipei-zoo",
+      "videoId": "9XnuZj8eAlw",
+      "seconds": 30,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-taipei-zoo-7279c33bb2cd.webp",
+      "alt": "臺北市立動物園展示箱裡盤著的大蟒蛇"
+    },
+    {
+      "placeId": "place-tw-twtc1",
+      "videoId": "uc8LJJdaQ_A",
+      "seconds": 9,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-twtc1-467bb5ba1d8a.webp",
+      "alt": "台北世貿一館嬰兒與孕媽咪用品展的展場平面圖看板"
+    },
+    {
+      "placeId": "place-tw-qixing",
+      "videoId": "ItnVym3i93Q",
+      "seconds": 12,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-qixing-992bfe0024e9.webp",
+      "alt": "七星山芒草坡上冒出白色硫磺噴氣的山頭"
+    },
+    {
+      "placeId": "place-tw-shida",
+      "videoId": "AWAR3NO4Q_c",
+      "seconds": 6,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-shida-efdbd95ba12d.webp",
+      "alt": "師大商圈的生煎包紅字燈箱招牌"
+    },
+    {
+      "placeId": "place-tw-ntsec",
+      "videoId": "_mcOGmRQwpw",
+      "seconds": 18,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-ntsec-5501b8717387.webp",
+      "alt": "科教館海底投影走廊裡兩個孩子的背影"
+    },
+    {
+      "placeId": "place-tw-fgs",
+      "videoId": "O5UGHBcTb0M",
+      "seconds": 78,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-fgs-252f5c980b6a.webp",
+      "alt": "佛光山藍天下的橘瓦多層寶塔"
+    },
+    {
+      "placeId": "place-tw-fuhang",
+      "videoId": "xrjavMDfL3A",
+      "seconds": 37,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-fuhang-4c4b24651ff7.webp",
+      "alt": "阜杭豆漿店內的價目看板與店名"
+    },
+    {
+      "placeId": "place-tw-lehua",
+      "videoId": "N1r_9CkgK-k",
+      "seconds": 18,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-lehua-85798b2ef6f3.webp",
+      "alt": "樂華夜市紙盒裡的炸臭豆腐"
+    },
+    {
+      "placeId": "place-tw-daqiu",
+      "videoId": "pUoNpHyWl-A",
+      "seconds": 2203.0008,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-daqiu-5f3773451bde.webp",
+      "alt": "大坵島碼頭邊的梅花鹿裝置與大坵字樣"
+    },
+    {
+      "placeId": "place-tw-xindian-ferry",
+      "videoId": "QJRrgdfRe84",
+      "seconds": 15,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-xindian-ferry-fc75d7973d51.webp",
+      "alt": "新店渡口的人力擺渡船與岸邊新店渡字樣"
+    },
+    {
+      "placeId": "place-tw-aeeh",
+      "videoId": "Di3ztLCIU6c",
+      "seconds": 140,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-aeeh-0f5aa05f926c.webp",
+      "alt": "航空教育展示館登上展示飛機的階梯"
+    },
+    {
+      "placeId": "place-tw-airplane-lane",
+      "videoId": "EcrgMNSQy8I",
+      "seconds": 459.025233,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-airplane-lane-989d8a66706f.webp",
+      "alt": "松山飛機巷所見正在降落的客機與跑道"
+    },
+    {
+      "placeId": "place-tw-t2-north-deck",
+      "videoId": "EcrgMNSQy8I",
+      "seconds": 1141.006533,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-t2-north-deck-d0c1b8b08be5.webp",
+      "alt": "桃園機場第二航廈北側觀景台所見跑道上的客機"
+    },
+    {
+      "placeId": "place-tw-shengyang-farm",
+      "videoId": "zOMsrQ6z2xc",
+      "seconds": 103.0029,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-shengyang-farm-77e1a3f39b56.webp",
+      "alt": "勝洋休閒農場水生植物池邊停著的彩色小船"
+    },
+    {
+      "placeId": "place-tw-yehliu-ocean-world",
+      "videoId": "gHPjbPJPZhQ",
+      "seconds": 452.018233,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-yehliu-ocean-world-c7e4d59ef96c.webp",
+      "alt": "野柳海洋世界岩洞造景裡的展示窗與看魚的孩子"
+    },
+    {
+      "placeId": "place-tw-drfoot-footschool",
+      "videoId": "CI8K07bkQuQ",
+      "seconds": 187.020167,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-drfoot-footschool-2837ab7dca84.webp",
+      "alt": "台灣足鞋健康知識館的足部骨骼展示牆與導覽人員"
+    },
+    {
+      "placeId": "place-tw-yongchun-market",
+      "videoId": "9GAK0pb21wM",
+      "seconds": 136.002533,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-yongchun-market-3ba103cffaa1.webp",
+      "alt": "永春市場周邊的攤販街道與遮棚"
+    },
+    {
+      "placeId": "place-tw-modo-cafe",
+      "videoId": "ZFrXruGOuDY",
+      "seconds": 843.008833,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-modo-cafe-a723bb2f4d37.webp",
+      "alt": "Mōdo Café店內的吧台與用餐空間"
+    },
+    {
+      "placeId": "place-tw-fuyuan-jinshan-hotpot",
+      "videoId": "gHPjbPJPZhQ",
+      "seconds": 773.005567,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-fuyuan-jinshan-hotpot-2111f479a7ba.webp",
+      "alt": "福緣火鍋玻璃門上的石頭火鍋店名字樣"
+    },
+    {
+      "placeId": "place-tw-kuan-lai-shun-zuoying",
+      "videoId": "Da-piWnJSRQ",
+      "seconds": 42.008633,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-kuan-lai-shun-zuoying-22adec47db23.webp",
+      "alt": "寬來順早餐店桌上的油條、包子與蔥油餅"
+    },
+    {
+      "placeId": "place-tw-lotus-pond-dragon-tiger",
+      "videoId": "Da-piWnJSRQ",
+      "seconds": 348.014333,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-lotus-pond-dragon-tiger-151969f41c64.webp",
+      "alt": "蓮池潭龍虎塔的龍口、虎口入口與兩座塔樓"
+    },
+    {
+      "placeId": "place-tw-shoushan-zoo",
+      "videoId": "Da-piWnJSRQ",
+      "seconds": 495.027867,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-shoushan-zoo-ca9929c69ae7.webp",
+      "alt": "壽山動物園入口前的林蔭步道與遮棚"
+    },
+    {
+      "placeId": "place-tw-kaohsiung-museum-fine-arts",
+      "videoId": "Da-piWnJSRQ",
+      "seconds": 957.022733,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-kaohsiung-museum-fine-arts-2e50aedc1504.webp",
+      "alt": "高雄市立美術館展廳裡的機械手臂藝術裝置"
+    },
+    {
+      "placeId": "place-tw-yonshin-fudopia",
+      "videoId": "Da-piWnJSRQ",
+      "seconds": 1276.008067,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-yonshin-fudopia-f19387d67968.webp",
+      "alt": "永心浮島的建築外觀、店名招牌與戶外座位"
+    },
+    {
+      "placeId": "place-tw-leofoo-resort-guanshi",
+      "videoId": "i5yGptoSF0M",
+      "seconds": 274.007067,
+      "assetPath": "/trip/assets/taiwan-place-cards-r24/place-tw-leofoo-resort-guanshi-feea714a8ed3.webp",
+      "alt": "關西六福莊動物區岩石上的環尾狐猴"
+    }
+  ],
+  "kept": [
+    {
+      "placeId": "place-tw-sanfu-farm",
+      "result": "kept_text_only",
+      "reason": "877–937 秒畫格都是餐廳內人物談話與孩子吃下午茶，看不到農場本身"
+    },
+    {
+      "placeId": "place-tw-kaohsiung-childrens-museum",
+      "result": "kept_text_only",
+      "reason": "1049–1109 秒是公園木橋、步道與人物對話，沒有館名、館舍或展間"
+    },
+    {
+      "placeId": "place-tw-sanxia",
+      "result": "kept_existing_photo",
+      "reason": "老街畫面每格都以人臉為主體，現有照片已是紅磚拱廊街屋"
+    },
+    {
+      "placeId": "place-tw-caoling",
+      "result": "kept_existing_photo",
+      "reason": "指定時段下雨、撐傘人物談話與咖啡館，沒有拍到隧道；現有照片是隧道出口"
+    },
+    {
+      "placeId": "place-tw-dongshan-market",
+      "result": "kept_existing_photo",
+      "reason": "指定時段是車內與人群畫面，沒有清楚的夜市攤位，現有照片是現做點心攤"
+    },
+    {
+      "placeId": "place-tw-lakeshore-hsinchu-hubin",
+      "result": "kept_existing_photo",
+      "reason": "指定時段多為大廳與人物，入口畫面有大字幕；現有室內泳池照片更能代表"
+    },
+    {
+      "placeId": "place-tw-neiwan-old-street",
+      "result": "kept_existing_photo",
+      "reason": "指定時段只有車上與停車畫面，沒有老街；現有照片是內灣戲院"
+    },
+    {
+      "placeId": "place-tw-lihpao",
+      "result": "kept_old_photo",
+      "reason": "Hiram 2026-11-28 選 C：新畫格（椰子樹間的雲霄飛車軌道）畫面較雜，先換回舊照片"
+    },
+    {
+      "placeId": "place-tw-bitan",
+      "result": "kept_old_photo",
+      "reason": "Hiram 2026-11-28 選 C：新畫格下方三分之一是遊船黃色船頂，先換回舊照片"
+    }
+  ]
+}

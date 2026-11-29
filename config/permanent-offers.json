@@ -1,0 +1,62 @@
+{
+  "schema": "eaglish.permanent-offers/v1",
+  "offers": [
+    {
+      "id": "shinwa-living-eaglish",
+      "brandId": "shinwa-living",
+      "brandName": "心窪生活",
+      "title": "心窪生活手工木作",
+      "code": "eaglish",
+      "discount": {
+        "amount": 200,
+        "currency": "TWD",
+        "display": "現折200元"
+      },
+      "destinationUrl": "https://www.shinwaliving.com/",
+      "articlePath": "/blog/shinwa-living/",
+      "image": {
+        "path": "/assets/shinwa-living/product-card.webp",
+        "sha256": "21e505e929eac0ef9544d323b4184443bd43a171eb878be1aba8a6077611b396",
+        "alt": "森林中的森呼吸積木塔與心窪生活文章標題"
+      },
+      "source": {
+        "kind": "hiram-supplied-poster",
+        "sha256": "085eea7bd61913d52ecd1c260e79c88ec92b4930ae8f679e800fb54b1bc8f2b9",
+        "authority": "Hiram direct request and poster"
+      },
+      "observedAt": "2026-10-14",
+      "terms": {},
+      "disclosure": "使用推薦折扣碼購買，我們可能獲得分潤。",
+      "state": "published",
+      "publicationNotYetAccepted": false
+    },
+    {
+      "id": "jowua-eagle",
+      "brandId": "jowua",
+      "brandName": "Jowua",
+      "title": "Jowua Tesla 車用配件",
+      "code": "eagle",
+      "discount": {
+        "percent": 5,
+        "display": "全館 95 折"
+      },
+      "destinationUrl": "https://global.jowua-life.com/eagle",
+      "articlePath": "/blog/jowua/",
+      "image": {
+        "path": "/assets/jowua/product-card.webp",
+        "sha256": "3cd34fa635b7c31a4a1ebe19195d8c23a048dd89ace6c506167c892c356dd2b3",
+        "alt": "Jowua 折扣碼 eagle 全館 95 折，Qi2 車架與車用配件"
+      },
+      "source": {
+        "kind": "hiram-supplied-offer",
+        "sha256": "a664dd55569aed584bf1c7981c70db31f52e21dbb9f3dea2416ddbeac6379cce",
+        "authority": "Hiram direct request 2026-11-16 (Grace session)"
+      },
+      "observedAt": "2026-11-16",
+      "terms": {},
+      "disclosure": "使用推薦折扣碼或連結購買，我們可能獲得分潤。",
+      "state": "published",
+      "publicationNotYetAccepted": false
+    }
+  ]
+}

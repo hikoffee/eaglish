@@ -1,0 +1,29 @@
+/* 育兒知識文章（舊部落格搬遷）：沿用 article.css 的色票，只補表格、口說例句、延伸閱讀。 */
+.guide-article .guide-crumb{margin:0 0 4px;font-size:14px;color:var(--muted,#6c6257)}
+.guide-article .guide-crumb a{color:var(--rust,#8a4f36);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.guide-article .article-body table{width:100%;border-collapse:collapse;margin:12px 0 16px;font-size:15px}
+.guide-article .article-body th,.guide-article .article-body td{padding:9px 12px;border-bottom:1px solid var(--line,#e2dbcf);text-align:left;vertical-align:top}
+.guide-article .article-body thead th{background:#f4efe5;font-weight:700}
+.guide-article .article-body td:last-child{font-family:ui-serif,Georgia,serif}
+.guide-article .guide-say{margin:10px 0 0;padding:12px 16px;border-left:4px solid var(--green,#36594f);background:#f6f4ec;border-radius:0 10px 10px 0;line-height:1.8}
+.guide-article .guide-say em{font-style:normal;font-weight:700}
+.guide-article .guide-related{list-style:none;padding:0;margin:8px 0 0}
+.guide-article .guide-related li{border-top:1px solid var(--line,#e2dbcf)}
+.guide-article .guide-related li:last-child{border-bottom:1px solid var(--line,#e2dbcf)}
+.guide-article .guide-related a{display:flex;align-items:center;min-height:52px;padding:6px 0;font-weight:700;text-decoration:none}
+.guide-article .guide-related a::after{content:"→";margin-left:auto;padding-left:12px;color:var(--rust,#8a4f36)}
+.guide-article .guide-figure{margin:12px 0 16px}
+.guide-article .guide-figure img{display:block;width:100%;height:auto;border-radius:12px;background:#f4efe5}
+.guide-article .guide-figure figcaption{margin-top:6px;font-size:14px;color:var(--muted,#6c6257)}
+.guide-article .article-cover{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:14px;margin:18px 0 6px;background:#f4efe5}
+.guide-article .guide-figure.is-tall img{width:auto;max-width:100%;max-height:min(78vh,640px);margin:0 auto}
+.guide-article .guide-figure.is-tall figcaption{text-align:center}
+.guide-article .guide-aff-note{margin-top:10px;font-size:13px;color:var(--muted,#6c6257)}
+.guide-article .article-body th,.guide-article .article-body td{overflow-wrap:anywhere}
+.guide-article .guide-facts{display:grid;gap:0;margin:18px 0 14px;border-top:1px solid var(--line,#e2dccf)}
+.guide-article .guide-facts div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line,#e2dccf)}
+.guide-article .guide-facts dt{font-weight:600;color:var(--ink,#333b32)}
+.guide-article .guide-facts dd{margin:0;overflow-wrap:anywhere}
+.guide-article .guide-plan-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:14px 0 4px}
+.guide-article .guide-plan-links a{font-weight:600}
+@media (max-width:420px){.guide-article .guide-facts div{grid-template-columns:1fr;gap:2px}}

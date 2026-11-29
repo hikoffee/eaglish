@@ -1,0 +1,751 @@
+[
+  {
+    "id": "bkk-jurassic-raptor-family",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "媽媽與孩子在 Jurassic World 猛禽訓練室造景前合照",
+    "section": "jurassic",
+    "photoNumber": 1,
+    "originalSha256": "c3e7bb0a2167aac9a84801cfccf681379fc6c22caa01d388a573b69a8096b17c",
+    "originalBytes": 263043,
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-jurassic-raptor-family.webp",
+        "bytes": 107586,
+        "sha256": "467187102788db58980e47f753cbd822b5c6d6f5409b517aeac9746c564dc1d8"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-raptor-family-640.webp",
+        "bytes": 49698,
+        "sha256": "b0cb1c06ff278928bcfb736abc3d386ce6b0c86c11c11831947a1646f08108e4"
+      }
+    ]
+  },
+  {
+    "id": "bkk-jurassic-family",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "鷹式一家五人在 Jurassic World 發光入口招牌下合照",
+    "section": "jurassic",
+    "photoNumber": 2,
+    "originalSha256": "c1d6fb17306afcf1fef0dbd1e41f253d8de5e59ba5e959e1adc5fceeaa3392b1",
+    "originalBytes": 273941,
+    "width": 1023,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-jurassic-family.webp",
+        "bytes": 113068,
+        "sha256": "b004fe8dafc16c91369b4c5755e96fee094cd4670371a0aa02eae47ac9fb93b4"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-family-640.webp",
+        "bytes": 50868,
+        "sha256": "209bf3dcd69edcc0ff4522c837f1abc29fdf8b3c60c30ced7ef4b961d7be4d92"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-family-960.webp",
+        "bytes": 83156,
+        "sha256": "5ba1cbff8ef0b2c363c1f33b98a1d6852dd06fa8f3d6f0948a2e7830c4d30251"
+      }
+    ]
+  },
+  {
+    "id": "bkk-canal-family",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "一家人在彩色船篷下搭乘曼谷運河長尾船，身旁是水岸房屋",
+    "section": "canal",
+    "photoNumber": 3,
+    "originalSha256": "9e1c60308f06d39148a9d9a3fcb5f8afbbec8e8cc43b9947a88b103dfcdd76f9",
+    "originalBytes": 306674,
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-canal-family.webp",
+        "bytes": 128800,
+        "sha256": "aff644233747b7b9f0c4ccd0d7c4d28934fd22ec3cd41c3183d9b6d957a9b2cc"
+      },
+      {
+        "file": "/trip/assets/bkk-canal-family-640.webp",
+        "bytes": 59362,
+        "sha256": "67de95a9c10521259c677ab50a9fbae8396a5bac412d11794e9d36fd4ce8ae76"
+      }
+    ]
+  },
+  {
+    "id": "bkk-canal-buddha",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "孩子坐在長尾船上，後方是 Wat Paknam 的金色大佛",
+    "section": "canal",
+    "photoNumber": 4,
+    "originalSha256": "4d5730596daa83b1593a23ad8040375d3233345d5f6310a806fa6d3bd9270242",
+    "originalBytes": 178135,
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-canal-buddha.webp",
+        "bytes": 61334,
+        "sha256": "fe5323afbfe1b144215c6b0d092fb7618626b25004c0cc293a845f187ee1b68e"
+      },
+      {
+        "file": "/trip/assets/bkk-canal-buddha-640.webp",
+        "bytes": 31866,
+        "sha256": "d152a168d9ebbb0c12100d13c3272fc9774bf82f0fe88c119842f7e120d31476"
+      }
+    ]
+  },
+  {
+    "id": "bkk-bangkok-family",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "鷹式一家五人帶著推車，在曼谷的商店步道合照",
+    "section": "bangkok",
+    "photoNumber": 5,
+    "originalSha256": "969bc092aae7ecc1e23b24e9583a8b6be6d4e03dc4c21974f1bebfe1d76b2ef7",
+    "originalBytes": 445986,
+    "width": 1024,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-bangkok-family.webp",
+        "bytes": 225724,
+        "sha256": "9043e9354752493ab381bdfa38fc3f06ded52102798845b022ddb412ec60d7ff"
+      },
+      {
+        "file": "/trip/assets/bkk-bangkok-family-640.webp",
+        "bytes": 94638,
+        "sha256": "0bf46fb43593e1d1096c3b30f37348b769a3ca4c90fe31f8efbdb6d20ef0e4d3"
+      },
+      {
+        "file": "/trip/assets/bkk-bangkok-family-960.webp",
+        "bytes": 161156,
+        "sha256": "0f6092e448e0a566cdf936df55f7d7018b0db0efe46eeff3076742c8e3b0d363"
+      }
+    ]
+  },
+  {
+    "id": "bkk-canal-mother-kids",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "媽媽與孩子坐在曼谷運河長尾船上，船後可見水岸建築",
+    "section": "canal",
+    "photoNumber": 6,
+    "originalSha256": "881b8b7c94598a5fc6644f218da0d4e16b33fb88e1009e5f1ff236662d6b4535",
+    "originalBytes": 242657,
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-canal-mother-kids.webp",
+        "bytes": 97082,
+        "sha256": "f2146b9dc07e01fd1e9722f6af30da813df8a0a9f692e96850b73cc614f95b37"
+      },
+      {
+        "file": "/trip/assets/bkk-canal-mother-kids-640.webp",
+        "bytes": 49400,
+        "sha256": "92c27bc142149ddc28c09e355e1d48d3d2e2aada3f468e9bec2d4baa485c3e02"
+      }
+    ]
+  },
+  {
+    "id": "bkk-safari-family",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "爸爸與孩子在 Safari World 長頸鹿平台，兩隻長頸鹿靠近欄杆",
+    "section": "safari",
+    "photoNumber": 7,
+    "originalSha256": "17c5ca38601a0d83df2ada182813cd86953f96c4fecdfe5c94041bc52e46ada2",
+    "originalBytes": 364769,
+    "width": 1023,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-safari-family.webp",
+        "bytes": 167356,
+        "sha256": "f6b8a73f2635cb815971241a895254ac6b1d5a99c11cf342e69d5fbfb1ba9e26"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-family-640.webp",
+        "bytes": 69964,
+        "sha256": "321fb95f8a93a49e34f9c9970065b5eb6baef3ae9bb58e1d920b0fca891ece7c"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-family-960.webp",
+        "bytes": 120324,
+        "sha256": "8aea7abe2bf6c5f7ec665bdfcc1790d68cd17a071097bbe632e6a548af873f68"
+      }
+    ]
+  },
+  {
+    "id": "bkk-sealife-boat-kids",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "兩個孩子穿著橘色救生衣，坐在 SEA LIFE 的玻璃底船上",
+    "section": "indoors",
+    "photoNumber": 8,
+    "originalSha256": "e10f450b51a08de36de3a1bab411f2267a12b840d8c0da7a897fd4708908b37c",
+    "originalBytes": 229006,
+    "width": 1023,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-sealife-boat-kids.webp",
+        "bytes": 86740,
+        "sha256": "fdb4d7e213dbf99ef627b4312ec161c7eb3954cd965de982498a4681572eaa34"
+      },
+      {
+        "file": "/trip/assets/bkk-sealife-boat-kids-640.webp",
+        "bytes": 43014,
+        "sha256": "173e8fa49929684ba35f2083b536f4c165f7f04fa8af3b50b83e9b9fe34fb1e2"
+      },
+      {
+        "file": "/trip/assets/bkk-sealife-boat-kids-960.webp",
+        "bytes": 65790,
+        "sha256": "23d48cef67c4948b6435dc3818cbc0cd813785d6f2eaf0de3677547fe1bf0d96"
+      }
+    ]
+  },
+  {
+    "id": "bkk-city-stroller",
+    "source": "Hiram 提供的曼谷家庭照片（2026-09-27）",
+    "kind": "user-supplied-photo",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-27",
+    "alt": "媽媽推著嬰兒車，與兩個孩子走在曼谷市區人行道上",
+    "section": "practical",
+    "photoNumber": 9,
+    "originalSha256": "956ba7e30900f9adb267dfe663e3d48ffefbb00fef34557ea7af9e3e6c510c9b",
+    "originalBytes": 283354,
+    "width": 960,
+    "height": 1280,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-city-stroller.webp",
+        "bytes": 110424,
+        "sha256": "914de4ec00f111f42791c0ba3c338d2b33c2f45d130f5a587c8370d9f12f8162"
+      },
+      {
+        "file": "/trip/assets/bkk-city-stroller-640.webp",
+        "bytes": 51162,
+        "sha256": "d7faf74715fd02a9b36b153bd1d77115d75cc0df85be0ab3e65a1516a5a61116"
+      }
+    ]
+  },
+  {
+    "id": "bkk-safari-giraffes",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=670s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "Safari World 的長頸鹿靠近參觀平台，能看清楚臉部和花紋",
+    "crop": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-safari-giraffes.webp",
+        "bytes": 44524,
+        "sha256": "2d76d4a6e5648d579d14bc7518a3b5cd4d7325d4cd9ab8bd6fba4608e359e86d"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-giraffes-640.webp",
+        "bytes": 17082,
+        "sha256": "5418e5abdc6c22cd464fc92dd5031500493708a914c80c54e53c875d15d04591"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-giraffes-960.webp",
+        "bytes": 26080,
+        "sha256": "68c1f549a516a0ddfe86d1dd3493c7ba9f7c2ba5cbce6aa8f761c5773398e08d"
+      }
+    ]
+  },
+  {
+    "id": "bkk-safari-drive",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=790s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "從遊覽車窗看 Safari World 草地與開放區域中的犀牛",
+    "crop": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "width": 1280,
+    "height": 620,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-safari-drive.webp",
+        "bytes": 113422,
+        "sha256": "28c0d2f1f1eaef48ecf3549fc73ac090b90d7cfc696a8a1e49894c14412133d4"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-drive-640.webp",
+        "bytes": 37026,
+        "sha256": "3a63b0820be53397dbda15e7a636809f654dd6ae3191228b0a227a689c953069"
+      },
+      {
+        "file": "/trip/assets/bkk-safari-drive-960.webp",
+        "bytes": 62906,
+        "sha256": "be0aa9e66e8fa00453e6a2c3aaad2f91ddc3c0e688ef2c46df968c35bb536ebb"
+      }
+    ]
+  },
+  {
+    "id": "bkk-jurassic-dinosaur",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=1645s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "曼谷侏羅紀世界體驗裡，巨大的恐龍探向叢林步道",
+    "crop": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-jurassic-dinosaur.webp",
+        "bytes": 31866,
+        "sha256": "375bd5ac93a73b6a064d06427db6f1b7dcfc1fa366f1d9ddfa14b7eadcfc5973"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-dinosaur-640.webp",
+        "bytes": 12896,
+        "sha256": "af69e52bdd5eb96b91b9f486f1943b44c67f033f17901c643e42fbec93f76a74"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-dinosaur-960.webp",
+        "bytes": 19020,
+        "sha256": "75977fdfab173033384197cf83ece002158693ae5b069ff00e103a80ef448916"
+      }
+    ]
+  },
+  {
+    "id": "bkk-jurassic-lab",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=1710s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "侏羅紀體驗的玻璃展示與研究室場景，燈光照亮裡面的恐龍",
+    "crop": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-jurassic-lab.webp",
+        "bytes": 49124,
+        "sha256": "84dd45c4caca0034aec14a8a2ae8ef83087fd2da771371bb09f258c6abbb6cc1"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-lab-640.webp",
+        "bytes": 16996,
+        "sha256": "638ce97e33c04f141b7a8101faaed8ab70c4d5eaed44fd203328b10072a063ed"
+      },
+      {
+        "file": "/trip/assets/bkk-jurassic-lab-960.webp",
+        "bytes": 26728,
+        "sha256": "7929f9c872cc3a14bd1cc0c01068b1442fa8210a0df1bbe1cb774e34631280de"
+      }
+    ]
+  },
+  {
+    "id": "bkk-asiatique-street",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=1940s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "白天的 Asiatique 倉庫式商店街，遠處可看見摩天輪",
+    "crop": [
+      0,
+      0,
+      1280,
+      620
+    ],
+    "width": 1280,
+    "height": 620,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-asiatique-street.webp",
+        "bytes": 45796,
+        "sha256": "c7402d9c61e804178a28ee9d158b16c12531b2c6908cc6a792c54d563aec4b27"
+      },
+      {
+        "file": "/trip/assets/bkk-asiatique-street-640.webp",
+        "bytes": 17768,
+        "sha256": "d0e14b1906546da6d93cdf6515c1777b822c225d36e5fb49e79d0dc759efa566"
+      },
+      {
+        "file": "/trip/assets/bkk-asiatique-street-960.webp",
+        "bytes": 27758,
+        "sha256": "bfce10bc7847c0c166477d72588f143e1c0bb2f334c5a6ab277502dbcb55a072"
+      }
+    ]
+  },
+  {
+    "id": "bkk-serpentarium-snake",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=2390s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "Siam Serpentarium 展示箱裡的蛇與棲地造景",
+    "crop": [
+      0,
+      0,
+      1280,
+      530
+    ],
+    "width": 1280,
+    "height": 530,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-serpentarium-snake.webp",
+        "bytes": 29436,
+        "sha256": "5539ebac646d7a3891c8cf2f15a99cdb5857426e44cfe4287d498c9be51d52dd"
+      },
+      {
+        "file": "/trip/assets/bkk-serpentarium-snake-640.webp",
+        "bytes": 11862,
+        "sha256": "e089cc77fa3dd5493bb05c10518d5ce60a6c0ac1c9c9ce9d2a420afe32849d2d"
+      },
+      {
+        "file": "/trip/assets/bkk-serpentarium-snake-960.webp",
+        "bytes": 17658,
+        "sha256": "575cad30d33d64eed561436f2245cc0f2f29dcaacf4d01beba81e8abfa31735c"
+      }
+    ]
+  },
+  {
+    "id": "bkk-serpentarium-gallery",
+    "source": "https://www.youtube.com/watch?v=F5cQv1yS69g&t=2330s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "孩子從入口走進 Siam Serpentarium 的室內蛇類展覽空間",
+    "crop": [
+      0,
+      0,
+      1280,
+      720
+    ],
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-serpentarium-gallery.webp",
+        "bytes": 32168,
+        "sha256": "6aa5d9bd54e65d88d0a3eaba6ac58a9593632aab3755f49061024c9c021f9a22"
+      },
+      {
+        "file": "/trip/assets/bkk-serpentarium-gallery-640.webp",
+        "bytes": 13234,
+        "sha256": "214d506b3e59f3a0c80e6cbf8b32363e5b34256ed1fd8b9b94096a0a58e8f397"
+      },
+      {
+        "file": "/trip/assets/bkk-serpentarium-gallery-960.webp",
+        "bytes": 20054,
+        "sha256": "0705444ee1be7b89b9e6f66d84856520cbfd893724c8099a0349f95e2b1a05c3"
+      }
+    ]
+  },
+  {
+    "id": "bkk-baan-langsuan",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=2038s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "Baan Langsuan 庭院裡，孩子指著老屋餐廳的介紹牌",
+    "crop": [
+      0,
+      0,
+      1920,
+      928
+    ],
+    "width": 1440,
+    "height": 696,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-baan-langsuan.webp",
+        "bytes": 37530,
+        "sha256": "2dff39eb4c646154798c9211e7de3f5a043882e4240c667e56e55e45ff2b0c7f"
+      },
+      {
+        "file": "/trip/assets/bkk-baan-langsuan-640.webp",
+        "bytes": 13174,
+        "sha256": "3ae86a591c8eeb639ac68c336f4b053dbb4d855f07a4191dcbf53888070b0bfb"
+      },
+      {
+        "file": "/trip/assets/bkk-baan-langsuan-960.webp",
+        "bytes": 21044,
+        "sha256": "058f6ed0eaa49942886d744dda5d889167d3b23ef59c671752441f8f0c075edd"
+      }
+    ]
+  },
+  {
+    "id": "bkk-market-stalls",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=810s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "恰圖恰市集的服飾攤位與逛街巷道",
+    "crop": [
+      0,
+      0,
+      1920,
+      928
+    ],
+    "width": 1440,
+    "height": 696,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-market-stalls.webp",
+        "bytes": 48958,
+        "sha256": "b22ba2b8a3120049075860492535c7ca5d03099910ae1aba499f3855a8fa2557"
+      },
+      {
+        "file": "/trip/assets/bkk-market-stalls-640.webp",
+        "bytes": 17128,
+        "sha256": "c54f21a4d2716e65edfcd739a35ff4f1cf59768f4b43c3934be8685e5b5c857c"
+      },
+      {
+        "file": "/trip/assets/bkk-market-stalls-960.webp",
+        "bytes": 27196,
+        "sha256": "32ab19d1f0c08981d56d91c8ffc87bd47deba00667d45cd8e3c4cd733f0dedb8"
+      }
+    ]
+  },
+  {
+    "id": "bkk-market-section",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=744s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "恰圖恰市集的 Section 2 與 Soi 41 分區路牌",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-market-section.webp",
+        "bytes": 40524,
+        "sha256": "2d92ee5b6d98b1ed99c83a97d665770270e9d3ee89e7705fa177ed9d2e8ed4d9"
+      },
+      {
+        "file": "/trip/assets/bkk-market-section-640.webp",
+        "bytes": 14296,
+        "sha256": "1809a7af1d6fae5f33d02193ac53c01c3b456f1328ebef12e1faae2af56f68de"
+      },
+      {
+        "file": "/trip/assets/bkk-market-section-960.webp",
+        "bytes": 22806,
+        "sha256": "12bb4163a6cc51a0b3e73231b01a8ba1a572eb9a851567405e1939f6870a6627"
+      }
+    ]
+  },
+  {
+    "id": "bkk-museum-climb",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=1092s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "孩子在曼谷兒童探索博物館的戶外攀爬網上活動",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-museum-climb.webp",
+        "bytes": 309384,
+        "sha256": "e64e0701c994c8c1b735c0bb500b7ed57394febdabd91d3a7d602b8cfe961deb"
+      },
+      {
+        "file": "/trip/assets/bkk-museum-climb-640.webp",
+        "bytes": 75902,
+        "sha256": "79bf09ee94a852a5553d03286d70ba4934e3f6e813e93290df99395a0cb01a45"
+      },
+      {
+        "file": "/trip/assets/bkk-museum-climb-960.webp",
+        "bytes": 148296,
+        "sha256": "caf9cb9b34ee0502bf79f497b895956e17f3fa6c49f9b00a04ae721dbb6a918f"
+      }
+    ]
+  },
+  {
+    "id": "bkk-museum-sand",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=1094s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "兒童探索博物館裡，孩子在岩壁造景旁的沙坑玩沙",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-museum-sand.webp",
+        "bytes": 225890,
+        "sha256": "f77ca169e8d390e14255f42ace32081317459f647be110863406d3254823af96"
+      },
+      {
+        "file": "/trip/assets/bkk-museum-sand-640.webp",
+        "bytes": 51144,
+        "sha256": "70237469f95372bf5cfcab30f36d128a61f65b0696ced4b8accc9265557e2c87"
+      },
+      {
+        "file": "/trip/assets/bkk-museum-sand-960.webp",
+        "bytes": 98794,
+        "sha256": "9021dcbd9ac41c946727dc6dfb44f7bd066f9b73e10700f8c3424af31641c2ec"
+      }
+    ]
+  },
+  {
+    "id": "bkk-aquarium-reef",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=2220s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "SEA LIFE 曼谷海洋世界水槽中的魚與彩色水族造景",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-aquarium-reef.webp",
+        "bytes": 74590,
+        "sha256": "e5e56baff20efb3b16f9adc3e32c4da6ddbc2c0b4956cd8675a09db0046e4852"
+      },
+      {
+        "file": "/trip/assets/bkk-aquarium-reef-640.webp",
+        "bytes": 26058,
+        "sha256": "0636674051bb020b67b48d892f2c992376838e24efab0f6dca8de7afd220be80"
+      },
+      {
+        "file": "/trip/assets/bkk-aquarium-reef-960.webp",
+        "bytes": 42198,
+        "sha256": "7d8c88f4e269d02f9ed1bc38d24ef3c3ebe2cdde7792087c161fffc13422080f"
+      }
+    ]
+  },
+  {
+    "id": "bkk-aquarium-sharks",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=2380s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "SEA LIFE 曼谷海洋世界的大型水槽裡，鯊魚從前方游過",
+    "crop": [
+      0,
+      0,
+      1920,
+      1080
+    ],
+    "width": 1440,
+    "height": 810,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-aquarium-sharks.webp",
+        "bytes": 59088,
+        "sha256": "b0a1bf85af0fc0cfb59e0cbbcf985c078752df4e8f18b5fcf4cd5363bf551e95"
+      },
+      {
+        "file": "/trip/assets/bkk-aquarium-sharks-640.webp",
+        "bytes": 18534,
+        "sha256": "6076a40d757ccfb8097b554c6338aa4b2e5c3b3304bd802e7a89ffef1c612fb5"
+      },
+      {
+        "file": "/trip/assets/bkk-aquarium-sharks-960.webp",
+        "bytes": 30902,
+        "sha256": "b7ded70216da359a8c3b8479508cec446fa60df01af66b41aee4663447df33af"
+      }
+    ]
+  },
+  {
+    "id": "bkk-glass-boat",
+    "source": "https://www.youtube.com/watch?v=f5h0gGdaX2c&t=2370s",
+    "kind": "owned-video-frame",
+    "creator": "鷹式一家",
+    "reviewedAt": "2026-09-26",
+    "alt": "孩子穿著救生衣坐在 SEA LIFE 玻璃底船上，觀看水中的動物",
+    "crop": [
+      0,
+      0,
+      1920,
+      928
+    ],
+    "width": 1440,
+    "height": 696,
+    "variants": [
+      {
+        "file": "/trip/assets/bkk-glass-boat.webp",
+        "bytes": 41734,
+        "sha256": "265635e9edcfa997777d1fff82af3c6a1c03e270cce95ef105f6b55b480b0b73"
+      },
+      {
+        "file": "/trip/assets/bkk-glass-boat-640.webp",
+        "bytes": 14470,
+        "sha256": "06fedb013b892a998a859e2ee082d84c524464b87075b9fed18843526e6869f4"
+      },
+      {
+        "file": "/trip/assets/bkk-glass-boat-960.webp",
+        "bytes": 22868,
+        "sha256": "b98d24c0b02ffaf11c23c75ff7909311d7c6d0925f4a0227865484049fd10e4d"
+      }
+    ]
+  }
+]

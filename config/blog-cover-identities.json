@@ -1,0 +1,2000 @@
+{
+  "schema": "eaglish.blog-cover-identity/v1",
+  "effectiveDate": "2026-09-14",
+  "articles": {
+    "/blog/shinwa-living/": {
+      "identity": "心窪生活",
+      "image": "/assets/shinwa-living/cover.webp",
+      "imageSha256": "976dea336e7334f2475cf2294a93ac358cac3191ed2b90e4dcba48322dbaee92",
+      "source": "/assets/shinwa-living/blocks-forest.webp",
+      "sourceSha256": "ea645a5892d077744c936f3862eab584657dd9e707c64937caabfd6a92bce61f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "976dea336e7334f2475cf2294a93ac358cac3191ed2b90e4dcba48322dbaee92",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Root Eliora actual cover review",
+        "rootDirectionAccepted": true,
+        "rootFinalAcceptance": true,
+        "reviewScope": "Unchanged g7 pixels: prior Root 320/390 review supplemented with live 768/1440 and mobile journal-card review on 2026-10-15."
+      }
+    },
+    "/blog/knsh/": {
+      "identity": "康軒學習雜誌",
+      "image": "/assets/knsh/cover.webp",
+      "imageSha256": "f769a705cdffcc06017d8819953c8f5e46ec2454f6cbcbb4b76d4647b2c683b7",
+      "source": "/assets/knsh/source-brothers.jpg",
+      "sourceSha256": "b881615037dac7e0957eef9e7ff5a4dd47981242f3d70dd1c50a869e58213aac",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f769a705cdffcc06017d8819953c8f5e46ec2454f6cbcbb4b76d4647b2c683b7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/locknlock/": {
+      "identity": "樂扣樂扣",
+      "image": "/assets/locknlock/cover.webp",
+      "imageSha256": "3a8eb8147f9d7f09715d6d61afb9f230ae1a0164771d158000c94f3a4dd3a8a5",
+      "source": "/assets/locknlock/family-2.webp",
+      "sourceSha256": "917b8e4c67de093fdc623c9438124a9982d871c8c7e1b2e8e19c4f9b7b7d7d15",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3a8eb8147f9d7f09715d6d61afb9f230ae1a0164771d158000c94f3a4dd3a8a5",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/playzu/": {
+      "identity": "Playzu",
+      "image": "/assets/playzu/cover.webp",
+      "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+      "source": "/assets/playzu/family-1.webp",
+      "sourceSha256": "f752428da37111dd1e09b9b5cc27b1cf471c847c763f38f21769c8aacef5901e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/leofoo/": {
+      "identity": "六福莊",
+      "image": "/assets/leofoo/cover.webp",
+      "imageSha256": "1300254cec1ad3dd6e6d0d47c4f6ab626efccf7f23771acd0c7f2ffd1690de55",
+      "source": "/assets/leofoo/cover-source.html",
+      "sourceSha256": "b3da5616f5c3ee8262587d0873897e723b79d3210bf205a594c9572ac5826b13",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "1300254cec1ad3dd6e6d0d47c4f6ab626efccf7f23771acd0c7f2ffd1690de55",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/eben-kombucha/": {
+      "identity": "EBEN 生康普茶",
+      "image": "/assets/eben/blog-cover.webp",
+      "imageSha256": "3cca1dda428fe97d4bd0521e149e0b6ed5834fada1ec317f540309f0390ff0f7",
+      "source": "/assets/eben/blog-cover-source.html",
+      "sourceSha256": "db4e7ccf6aab0e91c2d62ec9a4656a5c93aa612f5b02b464f1be43f630ad4f28",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3cca1dda428fe97d4bd0521e149e0b6ed5834fada1ec317f540309f0390ff0f7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/lange/": {
+      "identity": "紗布巾",
+      "image": "/assets/lange/cover.webp",
+      "imageSha256": "b300a5632562e1d24e43fc87f0869d993f88a643c1107e86734990e22b790aa7",
+      "source": "/assets/lange/cover.jpg",
+      "sourceSha256": "f0dbe887af9a6b8103518a942fd364fc4e25326f12e41df11986b5039505eb95",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "b300a5632562e1d24e43fc87f0869d993f88a643c1107e86734990e22b790aa7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/shoumaji/": {
+      "identity": "收麻吉手捲壓縮袋",
+      "image": "/assets/shoumaji/cover.webp",
+      "imageSha256": "4f1f97b75dd5829543ac1c86186a1f6c48d8aff60cda75337cc438ebc677230d",
+      "source": "/assets/shoumaji/cover-source.html",
+      "sourceSha256": "f038a646c989fe9aa8ca034b5f39e2cc200bd2544e994122233e0e161f69c29b",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "4f1f97b75dd5829543ac1c86186a1f6c48d8aff60cda75337cc438ebc677230d",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/miamily/": {
+      "identity": "MiaMily",
+      "image": "/assets/miamily/cover.webp",
+      "imageSha256": "99a0148fe8ea8f4d1adad65a2566850242a6941c8a33361f9c0c81ff1f14859e",
+      "source": "/assets/miamily/cover-source.html",
+      "sourceSha256": "2b89ee17b09babfdca60c1bc74c4fc122a491cba5c3fe82f50257dfc05e3faa7",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "99a0148fe8ea8f4d1adad65a2566850242a6941c8a33361f9c0c81ff1f14859e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/caesar-kenting/": {
+      "identity": "墾丁凱撒大飯店",
+      "image": "/assets/caesar-kenting/journal/cover-title-v2.webp",
+      "imageSha256": "f19127dfcdf6f87f9121503040a746429843449a80df6e2250447d53f7250f08",
+      "source": "/assets/caesar-kenting/journal/cover-source.html",
+      "sourceSha256": "e3e7e3c30714250cabe7aece5f1377e516a36c33a58529b068cf17f71880812b",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f19127dfcdf6f87f9121503040a746429843449a80df6e2250447d53f7250f08",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/branden/": {
+      "identity": "旅行壓縮袋",
+      "image": "/assets/branden/cover.webp",
+      "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+      "source": "/assets/branden/cover-source.html",
+      "sourceSha256": "6c2036e1f53a078ec7be2f239c42e0496ea8ac4c22478c009b35161cb3cde5dc",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true
+      }
+    },
+    "/blog/hummus-guide/": {
+      "identity": "鷹嘴豆泥",
+      "image": "/assets/hummus-guide/cover-v1.webp",
+      "imageSha256": "e7694cef420d4548436b09f8f08ed783a45fa45d01f0d1cc8bdcd6e17f739ee0",
+      "source": "/assets/hummus-guide/cover-source-v2.html",
+      "sourceSha256": "aa42da2b26914bc957e626f669c418aa4d173dea95e0ea064c8a1da64eb529c8",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e7694cef420d4548436b09f8f08ed783a45fa45d01f0d1cc8bdcd6e17f739ee0",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Kira accountable integration chat",
+        "rootFinalAcceptance": false
+      }
+    },
+    "/blog/parakito/": {
+      "identity": "Para’Kito",
+      "image": "/assets/parakito/cover.webp",
+      "imageSha256": "bc16169fac7de0e85b28112909a803c4ad36bf1a68bb3487ff2ac7e75dcd6a3e",
+      "source": "/assets/parakito/cover-source.webp",
+      "sourceSha256": "d19bb9c0e319a21f881aa69352155eef1375eafaac051baf748a0d8b5eb698ef",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "bc16169fac7de0e85b28112909a803c4ad36bf1a68bb3487ff2ac7e75dcd6a3e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Codex editorial acceptance (#44) + Grace rendered review on the integration branch",
+        "reviewScope": "Unchanged #44 pixels: Codex accepted 320/390/768/1440 before handoff; Grace re-checked the article hero and the journal card at 320/390/768/1440 on 2026-10-16. The cover is a crop of cover-source.webp and the parakito package is legible in the father's hand."
+      }
+    },
+    "/blog/blackmores/": {
+      "identity": "澳佳寶",
+      "image": "/assets/blackmores/cover-v2.webp",
+      "imageSha256": "d54bab94e7a47bbb61fc811e7f9a9ac667c14d1af438d6dcfbb18ea2e9f50137",
+      "source": "/assets/blackmores/cover-source-v2.html",
+      "sourceSha256": "e52dfbbbaf43effb379ad201fc53dc4e39e2a398bcee18e3b677228ce714f226",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d54bab94e7a47bbb61fc811e7f9a9ac667c14d1af438d6dcfbb18ea2e9f50137",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Eliora accountable Codex content chat",
+        "reviewScope": "New v2 cover pixels personally inspected full resolution and in the actual 320/390/768/1440 Tailnet article plus the 390px journal card. Original product RGB retained with true-alpha background removal; studio background generated. Full publication/integration review remains separate."
+      }
+    },
+    "/blog/done-by-deer/": {
+      "identity": "Done by deer",
+      "image": "/assets/done-by-deer/cover.webp",
+      "imageSha256": "0d3f12e5da6f72d12c06e387b7d9a44467bb83724e08885d8c929b400c6442ee",
+      "source": "/assets/done-by-deer/cover-source.html",
+      "sourceSha256": "77b2fb900a1b5efeb13a232c322873ef0756e1a9b578619bb2858b5e375bea76",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0d3f12e5da6f72d12c06e387b7d9a44467bb83724e08885d8c929b400c6442ee",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Lydia",
+        "reviewScope": "Personally inspected Tailnet review-page screenshots at four widths and the source artwork. Brand and plate/bottle/gift-set identities visible; small decorative copy is not intended as the mobile reading source. Actual catalogue-card acceptance is recorded separately after integration."
+      }
+    },
+    "/blog/sanfufarm/": {
+      "identity": "三富",
+      "image": "/assets/sanfufarm/cover.webp",
+      "imageSha256": "c27c64fedf40fbfdc454aed39fd943f0f99909bab640a3df19f64e25aaa0381c",
+      "source": "/assets/sanfufarm/cover-source.html",
+      "sourceSha256": "5bbf2e0b2b5a9701bdb2d870bdd9c01b79dd75a421c0d6353d805c526cdd356c",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "c27c64fedf40fbfdc454aed39fd943f0f99909bab640a3df19f64e25aaa0381c",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Claude (Chloe city), automated render + visual check",
+        "reviewScope": "Cover and journal card viewed at 320/390/768/1440 px in headless Chromium; 三富 title legible, real vendor garden photo unaltered."
+      }
+    },
+    "/blog/bernie/": {
+      "identity": "伯尼寢具",
+      "image": "/assets/bernie/cover.webp",
+      "imageSha256": "25b20050dff1403754fee055aac92cc9f09c636322673162c424d0563a9b6fda",
+      "source": "/assets/bernie/cover-source.html",
+      "sourceSha256": "18dbda8ff502ef8d28a416d2c943438b1727a100a5abaadf3334e5fae07dcf80",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "25b20050dff1403754fee055aac92cc9f09c636322673162c424d0563a9b6fda",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-06 看過 cover.webp、product-card.webp 原圖，以及選物誌卡片與文章頁在 320/390/768/1440 寬的實際渲染：伯尼寢具字樣清楚、家庭實拍未改動。"
+      }
+    },
+    "/blog/zoofamily-kids-camera/": {
+      "identity": "ZooFamily",
+      "image": "/assets/zoofamily-kids-camera/cover.webp",
+      "imageSha256": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
+      "source": "/assets/zoofamily-kids-camera/cover-source.html",
+      "sourceSha256": "c9ab20f62f8ed3c825453753186f4999e53a2cef91ec1d4c3aad378d5ea55557",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-06 看過 cover.webp、product-card.webp 原圖，及選物誌卡片與文章頁在 320/390/768/1440（裝置像素比 3）實際渲染：ZooFamily 字樣與標題可讀、家庭實拍未改動。圖稿採用見 RV-20261104-X01；公開上線見 decisions/2026-11-06-hiram-gb019-zoofamily-publish-ok.md。"
+      }
+    },
+    "/blog/wave-hummus/": {
+      "identity": "Wave 鷹嘴豆泥",
+      "image": "/assets/wave/cover.webp",
+      "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+      "source": "/assets/wave/cover-source.html",
+      "sourceSha256": "e365e108cdd6c0993ed1e255bfc17fe0ee3686fdd5a6de35b8c728a4bbd53303",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-06 看過 GB-021R cover／card 原圖與 288px 縮圖（Ophelia mobile-288px-review.png）及文章頁 320／390／768／1440 實際渲染：品牌字清楚、實拍菇類餐盤未重畫。"
+      }
+    },
+    "/blog/momax-locator/": {
+      "identity": "Momax",
+      "image": "/assets/momax-locator/cover.webp",
+      "imageSha256": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
+      "source": "/assets/momax-locator/cover-source.html",
+      "sourceSha256": "82ee332e19b78f77db74812215642997ceb0480be89cdf04f424126628fc149d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：左側大字標題「iPhone、Android 都能找」＋價格徽章，右側為賣場官方商品圖未修改；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與 Momax 字樣可讀。"
+      }
+    },
+    "/blog/kids-active-toys/": {
+      "identity": "放電神器",
+      "image": "/assets/kids-active-toys/cover.webp",
+      "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+      "source": "/assets/kids-active-toys/cover-source.html",
+      "sourceSha256": "c592df231872aa74dde37787d2a67047de10bb39502da5de43b34f413e2e7a85",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：鷹家實拍 Vespa 電動車滿版＋大字標題「電力滿格的孩子這樣放電」＋開團徽章；照片未修改只加漸層；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與放電神器字樣可讀。"
+      }
+    },
+    "/blog/ilovekids-rotating-bookcase/": {
+      "identity": "旋轉書櫃",
+      "image": "/assets/ilovekids-rotating-bookcase/cover.webp",
+      "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+      "source": "/assets/ilovekids-rotating-bookcase/cover-source.html",
+      "sourceSha256": "7c56b5e9486f1cb2218de66db7a2ac594bbd26ec8a109019ab7f1e1b6dbac280",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 288/390/768/1440 的渲染：左欄大字「房間不炸書 孩子自己放回去」與旋轉書櫃字樣可讀；右側為鷹家實拍，未修改。；2026-11-20 GB-061 徽章檔期依賣場改 11/19–11/28，cover、product-card、share 重出後實看可讀。"
+      }
+    },
+    "/blog/acer-luggage/": {
+      "identity": "acer",
+      "image": "/assets/acer-luggage/cover.webp",
+      "imageSha256": "26f1f817ecf550852249e67e8f8a856c8bdb7a249538081c55ee26440cb3e5fb",
+      "source": "/assets/acer-luggage/cover-source.html",
+      "sourceSha256": "ca89dc3f7b6c2b5816b03eea306e73eb70a4b66c348906298840ee7441e62ecb",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "26f1f817ecf550852249e67e8f8a856c8bdb7a249538081c55ee26440cb3e5fb",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：左欄大字「出國拿東西不用攤開整個箱子」，右側賣場官方五色圖未修改。2026-11-20 GB-061 拿掉已結團的價格與「11/15 截止」徽章，改「前開式・上蓋直接拿」「五色可選」；cover、product-card、share 重出後實看可讀。"
+      }
+    },
+    "/blog/brush-baby/": {
+      "identity": "Brush Baby",
+      "image": "/assets/brush-baby/cover.webp",
+      "imageSha256": "c96f60023fa312e64cf7b8a61af2aa4de8c868b8e310ed72a5b8c206f9b2dc9b",
+      "source": "/assets/brush-baby/cover-source.html",
+      "sourceSha256": "85eaad016eb3e51c0a38e8b9ed8c63e1778a6825265166e5011f4c41949b549b",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "c96f60023fa312e64cf7b8a61af2aa4de8c868b8e310ed72a5b8c206f9b2dc9b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-13 看過 cover.webp、product-card.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Brush Baby 字樣與標題可讀；右側為自家照片，未修改。"
+      }
+    },
+    "/blog/jowua/": {
+      "identity": "Jowua",
+      "image": "/assets/jowua/cover.webp",
+      "imageSha256": "fe448b05e0873463dd52cbd6b6d74f24defafbae7ff3a1b19a4baba72fc750c9",
+      "source": "/assets/jowua/cover-source.html",
+      "sourceSha256": "cb25eafc0b4b3c5eefe97a99b62d7da88444985b8d2a8769718d36900a14ed0f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "fe448b05e0873463dd52cbd6b6d74f24defafbae7ff3a1b19a4baba72fc750c9",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-16 看過 cover.webp、product-card.webp 原圖與選物誌卡片在 320/390/768/1440 的渲染：Jowua 字樣、折扣碼 eagle、全館 95 折可讀；右側為官方商品圖，未修改。"
+      }
+    },
+    "/blog/insta360-ezway/": {
+      "identity": "EZ WAY",
+      "image": "/assets/insta360-ezway/cover.webp",
+      "imageSha256": "cb76deb214d44482da06a29db37d7ac67b24b7ad253e41cb9b024910e73bbde8",
+      "source": "/assets/insta360-ezway/cover-source.html",
+      "sourceSha256": "58e3bbf78e462845692ab54cb54ca2c0f36d955935ffc243f7ca8c5c4507e8a1",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "cb76deb214d44482da06a29db37d7ac67b24b7ad253e41cb9b024910e73bbde8",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-17 看過 cover.webp 原圖與選物誌卡片 320/390/768/1440：EZ WAY 報關教學字樣可讀；右側為 Insta360 官方商品圖，未修改。"
+      }
+    },
+    "/blog/jan-jul-winter/": {
+      "identity": "Jan",
+      "image": "/assets/jan-jul-winter/cover.webp",
+      "imageSha256": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
+      "source": "/assets/jan-jul-winter/cover-source.html",
+      "sourceSha256": "9da7f4e3233d7672a251daef07f522857bbe956b49b96c73cf5d2ce4b711fa70",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-22 看過 cover.webp、product-card.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Jan & Jul 字樣與標題可讀；右側為 Hiram 提供的家庭照片裁切，未修改。"
+      }
+    },
+    "/blog/kidsread/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/hub.webp",
+      "imageSha256": "6755a4ade6cfa1580934d81049dd31a848e6823cb8f096f40b196d9f57fed087",
+      "source": "/assets/kidsread/covers/hub-source.html",
+      "sourceSha256": "58b3282c3968e01366b683905435f660a743a7db2af50296f5162715cdd4527a",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "6755a4ade6cfa1580934d81049dd31a848e6823cb8f096f40b196d9f57fed087",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/kidsread-pen/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/pen.webp",
+      "imageSha256": "0debdf17d4d4625d473edb333e6c8d1fa6190af4ea2d3f6460b04293abc68be0",
+      "source": "/assets/kidsread/covers/pen-source.html",
+      "sourceSha256": "54d495f098d5ee9fde43ac0000c5eae8268ca5ddb309046d0955f6d358294634",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0debdf17d4d4625d473edb333e6c8d1fa6190af4ea2d3f6460b04293abc68be0",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/kidsread-phonics-roadmap/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/reading.webp",
+      "imageSha256": "2213f36ab64697ec8fa981d7d3f6976ffd7d542d76b5aeac69901267df9be0a3",
+      "source": "/assets/kidsread/covers/reading-source.html",
+      "sourceSha256": "f2f3683cf86f8ccd52d8a5cbe5db7c3695fb7364ab96f01241c5b146e5631432",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "2213f36ab64697ec8fa981d7d3f6976ffd7d542d76b5aeac69901267df9be0a3",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/kidsread-english/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/english.webp",
+      "imageSha256": "e0d2a0666481c9584d7dc0bef3aeaf10d57c673ac29dfc142bfe5ba57f356751",
+      "source": "/assets/kidsread/covers/english-source.html",
+      "sourceSha256": "e2c06fb0e5fb5cd1abf76012cadac4ef6602ca6c76261fd4317873d9dd2f4b5f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e0d2a0666481c9584d7dc0bef3aeaf10d57c673ac29dfc142bfe5ba57f356751",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/kidsread-zhuyin/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/zhuyin.webp",
+      "imageSha256": "9ea9723cc49890538bcc1b235e8494c6c77d7ed3732a02f332134d1777485f7e",
+      "source": "/assets/kidsread/covers/zhuyin-source.html",
+      "sourceSha256": "e85688ce2bebab0a6d25e6722794c2e42c568e9628247d272b430ccd37530e67",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "9ea9723cc49890538bcc1b235e8494c6c77d7ed3732a02f332134d1777485f7e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/kidsread-chinese/": {
+      "identity": "KidsRead",
+      "image": "/assets/kidsread/covers/chinese.webp",
+      "imageSha256": "8342c88a4e9963ca3a037e33605d708b3e480ef8521610b9050e88de839c4abc",
+      "source": "/assets/kidsread/covers/chinese-source.html",
+      "sourceSha256": "e67051a7e36809bd1d301af6f4b1d58fb12dbe22ba93b2ae86cf97d3b4e93950",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8342c88a4e9963ca3a037e33605d708b3e480ef8521610b9050e88de839c4abc",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-23（依 Hiram「綠色只是點綴」改版後重看）：六張封面 960px 原圖是鷹式一家自己拍的實拍照滿版，左下紙色小框寫 KidsRead＋頁名，綠色只剩框邊細線；選物誌首頁 KidsRead 卡片在 320/390/768/1440 的渲染，KidsRead 在封面與卡片標題都看得到。"
+      }
+    },
+    "/blog/giaretti/": {
+      "identity": "Giaretti",
+      "image": "/assets/giaretti/cover.webp",
+      "imageSha256": "b6829193c5e4f733e0ea1266c21d1b7117350d8b0d584a4d48ae0c3f2648e11d",
+      "source": "/assets/giaretti/cover-source.html",
+      "sourceSha256": "aecafccd90e967421c37662be78faa4fa7f8b0d7df002c57be389fe69e8f4bc3",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "b6829193c5e4f733e0ea1266c21d1b7117350d8b0d584a4d48ae0c3f2648e11d",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-27 看過 cover.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Giaretti 字樣與標題可讀；右側為團購 Sheet 提供的圖片，未修改。"
+      }
+    },
+    "/blog/how-to-pick-english-name/": {
+      "identity": "英文名字",
+      "image": "/assets/guides/how-to-pick-english-name/cover.webp",
+      "imageSha256": "82884edf82119af017ea8c9dbea5dd83bc535ab674eca165bfded21f4b5d06e7",
+      "source": "/assets/guides/how-to-pick-english-name/cover-source.html",
+      "sourceSha256": "53df2b90a30145d8639028afbce375434c89101d7624d7bdb5462596771b64a5",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "82884edf82119af017ea8c9dbea5dd83bc535ab674eca165bfded21f4b5d06e7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/teach-english-baby-bottle/": {
+      "identity": "英文怎麼說",
+      "image": "/assets/guides/teach-english-baby-bottle/cover.webp",
+      "imageSha256": "fcf4b875a4eea2cf308146691355e9b32c260b547f2437e0e912fa9eaf9f9d87",
+      "source": "/assets/guides/teach-english-baby-bottle/cover-source.html",
+      "sourceSha256": "446ff42be34b95233a2f603db6223220d63887fcd96ad02aca20e18bf9cb9afa",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "fcf4b875a4eea2cf308146691355e9b32c260b547f2437e0e912fa9eaf9f9d87",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/6-kids-ytchannel/": {
+      "identity": "YouTube 頻道",
+      "image": "/assets/guides/6-kids-ytchannel/cover.webp",
+      "imageSha256": "cd52065cfc8c4af9fb8bc59cee2b13a08fa96f4e2caf77e4b32296127d009424",
+      "source": "/assets/guides/6-kids-ytchannel/cover-source.html",
+      "sourceSha256": "b4709781906b6c3569fdb6001458340d5bf204720e9923786d8897cf34086494",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "cd52065cfc8c4af9fb8bc59cee2b13a08fa96f4e2caf77e4b32296127d009424",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/cubo-ai-baby-monitor/": {
+      "identity": "Cubo Ai",
+      "image": "/assets/guides/cubo-ai-baby-monitor/cover.webp",
+      "imageSha256": "ae35967ee0ba574ae30fe6b62eb6c16a7bda387ed79ec333114ad1ceb3f5876b",
+      "source": "/assets/guides/cubo-ai-baby-monitor/cover-source.html",
+      "sourceSha256": "06829a5768c15824853381fa60ef0e48f99a27bc2e1396e78acdf09af485b0d5",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "ae35967ee0ba574ae30fe6b62eb6c16a7bda387ed79ec333114ad1ceb3f5876b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/luk/": {
+      "identity": "LUK",
+      "image": "/assets/guides/luk/cover.webp",
+      "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+      "source": "/assets/guides/luk/cover-source.html",
+      "sourceSha256": "213ed89d3fef6613bc774956ada5905bcfdf428747f19fdb8617217f713b3b8f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/sobble-mat/": {
+      "identity": "Sobble",
+      "image": "/assets/guides/sobble-mat/cover.webp",
+      "imageSha256": "c4e1cda99bc329bc62657091ea8752a93e937a4d8287d2a19dfa4bc7fff9c5f2",
+      "source": "/assets/guides/sobble-mat/cover-source.html",
+      "sourceSha256": "30c60e85e2ecdd3bea2b27d769712f53fb3a9f13bc54746172dfff34ca4e4a42",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "c4e1cda99bc329bc62657091ea8752a93e937a4d8287d2a19dfa4bc7fff9c5f2",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）；左右分欄避免標題卡蓋到寶寶"
+      }
+    },
+    "/blog/eat-by-self/": {
+      "identity": "自己吃飯",
+      "image": "/assets/guides/eat-by-self/cover.webp",
+      "imageSha256": "60bac56467c2915a4081a568eddaf1630f0f3218249a8b2f085c3a3d0bcc2241",
+      "source": "/assets/guides/eat-by-self/cover-source.html",
+      "sourceSha256": "742c463d1d55d8181955766d085c359d18052d14eba8525b001e59276785c456",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "60bac56467c2915a4081a568eddaf1630f0f3218249a8b2f085c3a3d0bcc2241",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/english-reading-learning/": {
+      "identity": "英文閱讀",
+      "image": "/assets/guides/english-reading-learning/cover.webp",
+      "imageSha256": "9dad48b69ed8dd8fe9c2ba40ce9f23877a6f398c3c56d52567fb08fac128ac6e",
+      "source": "/assets/guides/english-reading-learning/cover-source.html",
+      "sourceSha256": "557e51a8fc7dea02ae7ee56011d0012c5379d41c78e819e7142b7cd2f125cb26",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "9dad48b69ed8dd8fe9c2ba40ce9f23877a6f398c3c56d52567fb08fac128ac6e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+      }
+    },
+    "/blog/baby-bottles/": {
+      "identity": "奶瓶",
+      "image": "/assets/guides/baby-bottles/cover.webp",
+      "imageSha256": "d8c28c3d6537862bbd326f3554d27209785ab48db79600d90ccea5966255c335",
+      "source": "/assets/guides/baby-bottles/cover-source.html",
+      "sourceSha256": "42a85388e0388b602fca7fa5fe90992716a2b7756b841f7629edb590ffa32f2f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d8c28c3d6537862bbd326f3554d27209785ab48db79600d90ccea5966255c335",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/baby-talk-talk/": {
+      "identity": "疊字",
+      "image": "/assets/guides/baby-talk-talk/cover.webp",
+      "imageSha256": "45fff9e0246d68d644eed8a180cc311c49446bb1c21f11588306e8815b2432cd",
+      "source": "/assets/guides/baby-talk-talk/cover-source.html",
+      "sourceSha256": "baa773c3b7e2fbd92aee7332066815d3860a435c9e138dfc0da4eebf4d7b1077",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "45fff9e0246d68d644eed8a180cc311c49446bb1c21f11588306e8815b2432cd",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/bible-for-kids/": {
+      "identity": "聖經繪本",
+      "image": "/assets/guides/bible-for-kids/cover.webp",
+      "imageSha256": "52c10ae716fbf6a6a9273a4390f60adbd5712272a4b5d3ae2b66d11a7ce38b0f",
+      "source": "/assets/guides/bible-for-kids/cover-source.html",
+      "sourceSha256": "4ed63851fac77814803677bdfa917e6b8c946bff0567557c304acf3d6e0586b4",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "52c10ae716fbf6a6a9273a4390f60adbd5712272a4b5d3ae2b66d11a7ce38b0f",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/breast-pump/": {
+      "identity": "電動擠乳器",
+      "image": "/assets/guides/breast-pump/cover.webp",
+      "imageSha256": "ab1545b8514235fc9d7697550332df60df29960fed1eae274e2c6b843d39a565",
+      "source": "/assets/guides/breast-pump/cover-source.html",
+      "sourceSha256": "35687497ea7f481bbdd02094a6e07384e29333bcdd17997216e2b38db848e24e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "ab1545b8514235fc9d7697550332df60df29960fed1eae274e2c6b843d39a565",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/confinement-center/": {
+      "identity": "月子中心",
+      "image": "/assets/guides/confinement-center/cover.webp",
+      "imageSha256": "0c8a9b62a7fb2574e0f3d821ddd277f1254cf694e5aad6c155031c884135f4b1",
+      "source": "/assets/guides/confinement-center/cover-source.html",
+      "sourceSha256": "b42d3f2fc184dba625526a46be9fdafaaa37aab4de1ed2de777eff7928cd3509",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0c8a9b62a7fb2574e0f3d821ddd277f1254cf694e5aad6c155031c884135f4b1",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/diaper-rash/": {
+      "identity": "紅屁屁",
+      "image": "/assets/guides/diaper-rash/cover.webp",
+      "imageSha256": "6a6feba68988c285235a97a6e3eebf1e1a1d8ba0a7df3c6933be37ea97f42d1b",
+      "source": "/assets/guides/diaper-rash/cover-source.html",
+      "sourceSha256": "1e289125a21cdfec5d38c3b36047608281f986a70d3c5da4536a86920ab10c69",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "6a6feba68988c285235a97a6e3eebf1e1a1d8ba0a7df3c6933be37ea97f42d1b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/dirty-but-healthy/": {
+      "identity": "髒養",
+      "image": "/assets/guides/dirty-but-healthy/cover.webp",
+      "imageSha256": "86b391a8cb6ef8f7d757c6267bcec5712b52467f8958f701eca5758a4f62092b",
+      "source": "/assets/guides/dirty-but-healthy/cover-source.html",
+      "sourceSha256": "7982223d9a12a2f105ed9d7417ca6063ba3924c9875f9b44bf8fa15339f3e941",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "86b391a8cb6ef8f7d757c6267bcec5712b52467f8958f701eca5758a4f62092b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/early-education/": {
+      "identity": "早期教育",
+      "image": "/assets/guides/early-education/cover.webp",
+      "imageSha256": "0a74745a2da233006f9c287a7f9ce010391f1ba943f36f1a9788f9f25ea9ffba",
+      "source": "/assets/guides/early-education/cover-source.html",
+      "sourceSha256": "d5552f2e4d579a51b5cfa450f27bd8d40f17ef01954ec93c74c3a4e5230e953e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0a74745a2da233006f9c287a7f9ce010391f1ba943f36f1a9788f9f25ea9ffba",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/first-birthday-party/": {
+      "identity": "周歲派對",
+      "image": "/assets/guides/first-birthday-party/cover.webp",
+      "imageSha256": "3b6ab2650b6cf7891ab48547707bc40022664d625343c15a7dadfe94212cd3da",
+      "source": "/assets/guides/first-birthday-party/cover-source.html",
+      "sourceSha256": "cfde0d2f8dd8bb8ed1436fd3e19eedfc21d3ceeb24215402858ab704c6056ec0",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3b6ab2650b6cf7891ab48547707bc40022664d625343c15a7dadfe94212cd3da",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/jews-education/": {
+      "identity": "猶太教育法",
+      "image": "/assets/guides/jews-education/cover.webp",
+      "imageSha256": "a5b87e300ff9d1fe23c279bb950c8cd41c976fdd0b0483ba3e5ccdcf56c666c1",
+      "source": "/assets/guides/jews-education/cover-source.html",
+      "sourceSha256": "d16889737d847b78d7861aadb5bf39781d6e180729e4467fb83ef3e6bf81df2d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "a5b87e300ff9d1fe23c279bb950c8cd41c976fdd0b0483ba3e5ccdcf56c666c1",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/kid-cal/": {
+      "identity": "幼兒熱量",
+      "image": "/assets/guides/kid-cal/cover.webp",
+      "imageSha256": "d66f627158ca468ba17f3879a80ef762f66b36d55dd36d1cd22ff87cb217f32a",
+      "source": "/assets/guides/kid-cal/cover-source.html",
+      "sourceSha256": "edd584f0bce8f2b864ed57552fddb35fe576357c56dc8a4b6435f7b37177a872",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d66f627158ca468ba17f3879a80ef762f66b36d55dd36d1cd22ff87cb217f32a",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/wealthy-or-poor-education/": {
+      "identity": "窮養",
+      "image": "/assets/guides/wealthy-or-poor-education/cover.webp",
+      "imageSha256": "6fac0613833c8595838d60095d116c1defbdd48c5c82333b43b87234958fcb20",
+      "source": "/assets/guides/wealthy-or-poor-education/cover-source.html",
+      "sourceSha256": "4e5a1f2f25a50f52ddb3145b216ec53c19655c70e53cebf5407409e71500a009",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "6fac0613833c8595838d60095d116c1defbdd48c5c82333b43b87234958fcb20",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/when-to-have-solid-food/": {
+      "identity": "副食品",
+      "image": "/assets/guides/when-to-have-solid-food/cover.webp",
+      "imageSha256": "296583fd7272cb70451f61dc6eefb1e15ff88ff11f288987f5a5cef24988a257",
+      "source": "/assets/guides/when-to-have-solid-food/cover-source.html",
+      "sourceSha256": "8e0a4a1884307fa6c409b61fa8f39fbebcebc8982763641d07a85b5188c572d7",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "296583fd7272cb70451f61dc6eefb1e15ff88ff11f288987f5a5cef24988a257",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/win-win/": {
+      "identity": "我沒有要你贏",
+      "image": "/assets/guides/win-win/cover.webp",
+      "imageSha256": "cd770631e4a112810efde96c069edb7d5b5294ff7c9c477b611b052b9e48871f",
+      "source": "/assets/guides/win-win/cover-source.html",
+      "sourceSha256": "2809ba981fa5c0790a227ad98bf2c6a19bfff29cd12be83b54b83b74415cf1b4",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "cd770631e4a112810efde96c069edb7d5b5294ff7c9c477b611b052b9e48871f",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/alzipmat/": {
+      "identity": "Alzipmat",
+      "image": "/assets/guides/alzipmat/cover.webp",
+      "imageSha256": "fccf733f749a2cd00f7b2451d29f672f6624566d0d4f072c3157d3624a2c1c16",
+      "source": "/assets/guides/alzipmat/cover-source.html",
+      "sourceSha256": "3adadeb355ca6bb27d7331381d8ddef3c1443ae5db65aff1f3c5bf0b80f69e39",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "fccf733f749a2cd00f7b2451d29f672f6624566d0d4f072c3157d3624a2c1c16",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/bonson/": {
+      "identity": "Bonson",
+      "image": "/assets/guides/bonson/cover.webp",
+      "imageSha256": "5f4edb744249a9690f4e917b697f63397b0cb578fc744a6edd46dfba51f3522e",
+      "source": "/assets/guides/bonson/cover-source.html",
+      "sourceSha256": "932d1b406f1cbd3ac909492a663f5b92cca13bbf2f4c2b5671f8678cf1855656",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "5f4edb744249a9690f4e917b697f63397b0cb578fc744a6edd46dfba51f3522e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/bruno-iron/": {
+      "identity": "BRUNO",
+      "image": "/assets/guides/bruno-iron/cover.webp",
+      "imageSha256": "795018569d2f6f93ea6430b1c42f3e91fb825b2952dc38a0b2c6e36fd6a16db2",
+      "source": "/assets/guides/bruno-iron/cover-source.html",
+      "sourceSha256": "7c24d1cfe529a1c48f9ed1964aae3a55869daca07fbef190c1b01865979b129c",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "795018569d2f6f93ea6430b1c42f3e91fb825b2952dc38a0b2c6e36fd6a16db2",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/buddyphones/": {
+      "identity": "兒童耳機",
+      "image": "/assets/guides/buddyphones/cover.webp",
+      "imageSha256": "f52818f45abf025f8764a3740087e2542de3f98a5f8291cbda0478eb542db0da",
+      "source": "/assets/guides/buddyphones/cover-source.html",
+      "sourceSha256": "b9e1e26c3df18f01224ca3e565b5678be21b27c48994f988bf43ed20af76e15a",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f52818f45abf025f8764a3740087e2542de3f98a5f8291cbda0478eb542db0da",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/camelbak-eddy/": {
+      "identity": "Camelbak",
+      "image": "/assets/guides/camelbak-eddy/cover.webp",
+      "imageSha256": "f57f05495383b2a525788cbd49c89629712ea392255b2d292496c9ea9d4cc80b",
+      "source": "/assets/guides/camelbak-eddy/cover-source.html",
+      "sourceSha256": "19fb7fe555ec50f6559088c2a5303dbec4f43fd86da33fc00e64b8235bd1b572",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f57f05495383b2a525788cbd49c89629712ea392255b2d292496c9ea9d4cc80b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/dust-mite-vacuum/": {
+      "identity": "塵蟎機",
+      "image": "/assets/guides/dust-mite-vacuum/cover.webp",
+      "imageSha256": "8a83a0c5c4aab896580229b10624857b8a98c0c6f7d92ded1ef2a5b11a833315",
+      "source": "/assets/guides/dust-mite-vacuum/cover-source.html",
+      "sourceSha256": "66c8b26485fb9867c95d8bc035831bdf1b899730bf597284f8daf33f2f3d568b",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8a83a0c5c4aab896580229b10624857b8a98c0c6f7d92ded1ef2a5b11a833315",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/eton-photo/": {
+      "identity": "全家福",
+      "image": "/assets/guides/eton-photo/cover.webp",
+      "imageSha256": "785e04e2c503e550950ea8d12c37a96f6437cb4a7a0e30b4e730a6375d813bbe",
+      "source": "/assets/guides/eton-photo/cover-source.html",
+      "sourceSha256": "6eead2a05be7e3aeba72b44e10bb9b278d7ee5b079f63f63bea20ee2336abbd9",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "785e04e2c503e550950ea8d12c37a96f6437cb4a7a0e30b4e730a6375d813bbe",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/kids-books/": {
+      "identity": "童書",
+      "image": "/assets/guides/kids-books/cover.webp",
+      "imageSha256": "cf7a566a434e1bc2d72f1b2d98244320307c218f46ef9eb916026908a9a70086",
+      "source": "/assets/guides/kids-books/cover-source.html",
+      "sourceSha256": "d0980a2f4391374dcfeafd5517aa93d164f22e3ca36b33666df4414c9062a7c8",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "cf7a566a434e1bc2d72f1b2d98244320307c218f46ef9eb916026908a9a70086",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/kids-crayons/": {
+      "identity": "幼兒蠟筆",
+      "image": "/assets/guides/kids-crayons/cover.webp",
+      "imageSha256": "8a774e211b9cf9b9cc7e5ccd9d7ddfe24143a0b86bfed83c7b5b0255a544a5e9",
+      "source": "/assets/guides/kids-crayons/cover-source.html",
+      "sourceSha256": "7ca9ef46f7a8402f07c189bb9f26abdb60716e743f9f5b2ec29a2dbaf75e73e5",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8a774e211b9cf9b9cc7e5ccd9d7ddfe24143a0b86bfed83c7b5b0255a544a5e9",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/lapo/": {
+      "identity": "行動電源",
+      "image": "/assets/guides/lapo/cover.webp",
+      "imageSha256": "56d59480dbaaaffc399d5123996dc8093a5f89730921ffbfd7bf20989b55eebc",
+      "source": "/assets/guides/lapo/cover-source.html",
+      "sourceSha256": "268a2a6259f4d39f7de4ae6e66fa7d4b173c21385d7add677ac25170431f3f84",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "56d59480dbaaaffc399d5123996dc8093a5f89730921ffbfd7bf20989b55eebc",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/magnetic-tiles/": {
+      "identity": "磁力片",
+      "image": "/assets/guides/magnetic-tiles/cover.webp",
+      "imageSha256": "3eaf1376e4eab52c231091f459f0ea6f8b67c23483ade278b82a960ff1666335",
+      "source": "/assets/guides/magnetic-tiles/cover-source.html",
+      "sourceSha256": "508123597ac943f9641ab2eee5f975bc9c2a79338f2ebab739fa9188b0285a53",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3eaf1376e4eab52c231091f459f0ea6f8b67c23483ade278b82a960ff1666335",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/mamayo-clay/": {
+      "identity": "記憶黏土",
+      "image": "/assets/guides/mamayo-clay/cover.webp",
+      "imageSha256": "d1fee1b2a54e8bf0d57ba93a216461c2a7126c73f135a0c4b148bbca0d44dff3",
+      "source": "/assets/guides/mamayo-clay/cover-source.html",
+      "sourceSha256": "c50ed05f534e24af2deddb4de0bdfb541784d41f32ccc6802f11bd1430fa6bc6",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d1fee1b2a54e8bf0d57ba93a216461c2a7126c73f135a0c4b148bbca0d44dff3",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/melissa-doug/": {
+      "identity": "Melissa",
+      "image": "/assets/guides/melissa-doug/cover.webp",
+      "imageSha256": "e643539fc74b1bd36acf25db3e041c85eb3a1500354e5b4c5b0d2e3a0ad492cf",
+      "source": "/assets/guides/melissa-doug/cover-source.html",
+      "sourceSha256": "a42196ab5b21bb8594123d53eedafab2cf0151de2643990ffa5bf508c8b2c198",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e643539fc74b1bd36acf25db3e041c85eb3a1500354e5b4c5b0d2e3a0ad492cf",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/mr-living/": {
+      "identity": "MR. LIVING",
+      "image": "/assets/guides/mr-living/cover.webp",
+      "imageSha256": "7f4591a19f4e171ce9fc453724ce87a813b0dbe07f3671e7eb78948b5fd82c9d",
+      "source": "/assets/guides/mr-living/cover-source.html",
+      "sourceSha256": "227e652832fbe27449d5f602cc11b1c6971bbd2ab13af6dd59450915a2f78c5f",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "7f4591a19f4e171ce9fc453724ce87a813b0dbe07f3671e7eb78948b5fd82c9d",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/osmo/": {
+      "identity": "Osmo",
+      "image": "/assets/guides/osmo/cover.webp",
+      "imageSha256": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
+      "source": "/assets/guides/osmo/cover-source.html",
+      "sourceSha256": "c5dc070d5cf7eaa76d1de8b04347e11ed23f09310a5d54299272ecb65f711295",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/puzzle/": {
+      "identity": "拼圖",
+      "image": "/assets/guides/puzzle/cover.webp",
+      "imageSha256": "763ee8f10da4d5a386fb20ee738b21f3fd3e997216c3438db28613515ae02c78",
+      "source": "/assets/guides/puzzle/cover-source.html",
+      "sourceSha256": "45cf60f3eefa24dc3b8e7dac4332c064d7f4c6311daa8727757d03cdf0e2f09d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "763ee8f10da4d5a386fb20ee738b21f3fd3e997216c3438db28613515ae02c78",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/qbi/": {
+      "identity": "Qbi",
+      "image": "/assets/guides/qbi/cover.webp",
+      "imageSha256": "46c6bcb9649a0a91b11a55287368a248e2d795c1b47b06969a2892eb05252b16",
+      "source": "/assets/guides/qbi/cover-source.html",
+      "sourceSha256": "dc7cdea01431096bd697c0cc0a3460d00a5acc2c16c06daf80ec7489fbfbbcfa",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "46c6bcb9649a0a91b11a55287368a248e2d795c1b47b06969a2892eb05252b16",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/rollybike/": {
+      "identity": "Rollybike",
+      "image": "/assets/guides/rollybike/cover.webp",
+      "imageSha256": "5ca63c848592920a0c4505fdad49af2996948073117e76abe09e4e383296cbfd",
+      "source": "/assets/guides/rollybike/cover-source.html",
+      "sourceSha256": "43708f1e7b1e9069d3959d66c156ebf5821c79f7c088e695626878b050f7fd4e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "5ca63c848592920a0c4505fdad49af2996948073117e76abe09e4e383296cbfd",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/smart-games/": {
+      "identity": "Smart Games",
+      "image": "/assets/guides/smart-games/cover.webp",
+      "imageSha256": "e372404bde0566b17027b3134964bd6546b9d084ddad7459c516157cc6780907",
+      "source": "/assets/guides/smart-games/cover-source.html",
+      "sourceSha256": "5fbaa6585a51ef65f4f7bf41da3b335a972cc2e8496d488946a6011fc19bc829",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e372404bde0566b17027b3134964bd6546b9d084ddad7459c516157cc6780907",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/storytime-toys/": {
+      "identity": "Storytime Toys",
+      "image": "/assets/guides/storytime-toys/cover.webp",
+      "imageSha256": "584320d07e489255a39471bb4ee6863b304fa4cbb86213ecdaf5568524ff7e8c",
+      "source": "/assets/guides/storytime-toys/cover-source.html",
+      "sourceSha256": "0f9d07664a50a32d4846060ce1abe6f4441d8254429083c72a7e7d19fff39266",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "584320d07e489255a39471bb4ee6863b304fa4cbb86213ecdaf5568524ff7e8c",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/unilove-feed-me/": {
+      "identity": "Unilove",
+      "image": "/assets/guides/unilove-feed-me/cover.webp",
+      "imageSha256": "f5415e0403d2e8eb4b102b59f5c11e6bbb928600e0f3c21f4ec08e33a4f59e5c",
+      "source": "/assets/guides/unilove-feed-me/cover-source.html",
+      "sourceSha256": "a908324abcb84da1a7d62228a09be69e422cc029d20312c11ebabe9daa6234a5",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "f5415e0403d2e8eb4b102b59f5c11e6bbb928600e0f3c21f4ec08e33a4f59e5c",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/vilac/": {
+      "identity": "Vilac",
+      "image": "/assets/guides/vilac/cover.webp",
+      "imageSha256": "c21a503e1761c183d3f0f3671aff50f9f7924af40f66c953717259fb8b83cbae",
+      "source": "/assets/guides/vilac/cover-source.html",
+      "sourceSha256": "7bf78a93dca2f8251512050043c41581b18adaec1e72f1e24250233f5c7c285e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "c21a503e1761c183d3f0f3671aff50f9f7924af40f66c953717259fb8b83cbae",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+      }
+    },
+    "/blog/flying-with-baby/": {
+      "identity": "嬰兒搭飛機",
+      "image": "/assets/guides/flying-with-baby/cover.webp",
+      "imageSha256": "bacbededaee49d8739cd7b3e39abc3f15e40ee986feebfd23913bd97e4512790",
+      "source": "/assets/guides/flying-with-baby/cover-source.html",
+      "sourceSha256": "88a8d0c68ca3071867eb9555327f469e1eb3bd74278f1668112abc7bcbefed57",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "bacbededaee49d8739cd7b3e39abc3f15e40ee986feebfd23913bd97e4512790",
+        "mobileCardLegible": true,
+        "note": "左側機上家庭自拍完整保留，右側卡片「嬰兒搭飛機」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/cpc-museum/": {
+      "identity": "石油探索館",
+      "image": "/assets/guides/cpc-museum/cover.webp",
+      "imageSha256": "a432334d9c49ab56398877c7ff4d28aadc559e785e908208773ffea4a69b0484",
+      "source": "/assets/guides/cpc-museum/cover-source.html",
+      "sourceSha256": "ca8e687f4661485b9f62d3845c8632f258496ecbc298d143edd65b8dce8edfb8",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "a432334d9c49ab56398877c7ff4d28aadc559e785e908208773ffea4a69b0484",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「石油探索館」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/feed-deer-tree/": {
+      "identity": "鹿羽松牧場",
+      "image": "/assets/guides/feed-deer-tree/cover.webp",
+      "imageSha256": "5eae61a2f7daa7d160909d8ca49cde4ad5c48385376bad92540046f4c4323c3f",
+      "source": "/assets/guides/feed-deer-tree/cover-source.html",
+      "sourceSha256": "e75764769f31642f489ee563bf3ec927a796b639b2536ee6d2f570daae62d871",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "5eae61a2f7daa7d160909d8ca49cde4ad5c48385376bad92540046f4c4323c3f",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「鹿羽松牧場」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/futian-farm/": {
+      "identity": "富田農場",
+      "image": "/assets/guides/futian-farm/cover.webp",
+      "imageSha256": "d38d2e79c13d7f2b782d0226cbd874a4188f041dfbd3f7bf7673c6a639d0e321",
+      "source": "/assets/guides/futian-farm/cover-source.html",
+      "sourceSha256": "2a3ae5ff6b7c745a1252bc1fcecf82a2e30d5da65d718a75b0f344daa648b938",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "d38d2e79c13d7f2b782d0226cbd874a4188f041dfbd3f7bf7673c6a639d0e321",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「富田農場」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/fuxing-park/": {
+      "identity": "福星公園",
+      "image": "/assets/guides/fuxing-park/cover.webp",
+      "imageSha256": "36aef2e4e3dc39b2eafb8ad1d029a67f9797b705c29b6f1328da7cc2679507ee",
+      "source": "/assets/guides/fuxing-park/cover-source.html",
+      "sourceSha256": "22c684e2afa5ac9700a4129922a1729b699c4023d2d93f09f9d15bb0d8022537",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "36aef2e4e3dc39b2eafb8ad1d029a67f9797b705c29b6f1328da7cc2679507ee",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「福星公園」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/kaohsiung-jingyuan/": {
+      "identity": "淨園農場",
+      "image": "/assets/guides/kaohsiung-jingyuan/cover.webp",
+      "imageSha256": "a95817408c98013a04ad5aff1568e613a35151d6235001192e62d970e2bd11ef",
+      "source": "/assets/guides/kaohsiung-jingyuan/cover-source.html",
+      "sourceSha256": "36b4b1774dbf102ed975b66e2af285d12722e82e7f84fc8062d4fe1363bc3b83",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "a95817408c98013a04ad5aff1568e613a35151d6235001192e62d970e2bd11ef",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「淨園農場」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/laomei/": {
+      "identity": "老梅",
+      "image": "/assets/guides/laomei/cover.webp",
+      "imageSha256": "2c2320b1b3a5437d9d4ffac71342d2d400a58f94508ffa3811c351d2f93d8073",
+      "source": "/assets/guides/laomei/cover-source.html",
+      "sourceSha256": "b58ae5e97701421289146fdb289253148067189b64eddeaa1287f0ffb3c7283e",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "2c2320b1b3a5437d9d4ffac71342d2d400a58f94508ffa3811c351d2f93d8073",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「老梅」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/qbdays/": {
+      "identity": "Q.B.Days",
+      "image": "/assets/guides/qbdays/cover.webp",
+      "imageSha256": "db48f91e889e68e8cd165357c6cfbf864d712b0ce7e7a910b73292f6b0edd616",
+      "source": "/assets/guides/qbdays/cover-source.html",
+      "sourceSha256": "44e7b541670f5980bab3966bae98f659c94a93f85385b3eb6ccc3a3a3cbab427",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "db48f91e889e68e8cd165357c6cfbf864d712b0ce7e7a910b73292f6b0edd616",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「Q.B.Days」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/window-on-world/": {
+      "identity": "小人國",
+      "image": "/assets/guides/window-on-world/cover.webp",
+      "imageSha256": "f6cb09243e802a5009b565d34338aff8ed1cad13423cc3109fc79f5d085911bb",
+      "source": "/assets/guides/window-on-world/cover-source.html",
+      "sourceSha256": "bc40dc95bb0126309d6ca78d056e3aa8bac88e5970b5e4790ac02f4c69d92faf",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "f6cb09243e802a5009b565d34338aff8ed1cad13423cc3109fc79f5d085911bb",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「小人國」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/yehliu-ocean-world/": {
+      "identity": "野柳海洋世界",
+      "image": "/assets/guides/yehliu-ocean-world/cover.webp",
+      "imageSha256": "ee3d59033c203e42c00101b378a1bf467320ce1aa595b81fb204eb8415922ff1",
+      "source": "/assets/guides/yehliu-ocean-world/cover-source.html",
+      "sourceSha256": "ae0e4cc5dabe6afdebfcb8c7864b0fc29394b16723a3a1313c3ea50c80c41b68",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "ee3d59033c203e42c00101b378a1bf467320ce1aa595b81fb204eb8415922ff1",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「野柳海洋世界」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/bambiland/": {
+      "identity": "斑比山丘",
+      "image": "/assets/guides/bambiland/cover.webp",
+      "imageSha256": "f1d323781fe373f73a83b7d00445033908c110613d225bc979be3933e91a34bd",
+      "source": "/assets/guides/bambiland/cover-source.html",
+      "sourceSha256": "6606ddd72ed298336b5623220601f92331145beb8fd8555a3bff9fb0336ed0dc",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "f1d323781fe373f73a83b7d00445033908c110613d225bc979be3933e91a34bd",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「斑比山丘」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/e-long-farm/": {
+      "identity": "宜農牧場",
+      "image": "/assets/guides/e-long-farm/cover.webp",
+      "imageSha256": "e3beb471823bcb7eee8deb0584061d76b06f607688e9c2a3b46aacb318de42f5",
+      "source": "/assets/guides/e-long-farm/cover-source.html",
+      "sourceSha256": "4f960e579aca28b2d90bb1159d23ecc431afc52d1c2e5b906b085a747465d081",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "e3beb471823bcb7eee8deb0584061d76b06f607688e9c2a3b46aacb318de42f5",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「宜農牧場」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/hualien-lakehouse/": {
+      "identity": "黑屋camp",
+      "image": "/assets/guides/hualien-lakehouse/cover.webp",
+      "imageSha256": "f4043d2ac67e485c80101833fc2feeceea45c9e60740a692bbdc43b33a6ff2f6",
+      "source": "/assets/guides/hualien-lakehouse/cover-source.html",
+      "sourceSha256": "58a83b7dffc83839288c1f480269f6547648a38f2129464cce1331a105cc6455",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "f4043d2ac67e485c80101833fc2feeceea45c9e60740a692bbdc43b33a6ff2f6",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「黑屋camp」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/yilan-walden-hotel/": {
+      "identity": "悅川酒店",
+      "image": "/assets/guides/yilan-walden-hotel/cover.webp",
+      "imageSha256": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
+      "source": "/assets/guides/yilan-walden-hotel/cover-source.html",
+      "sourceSha256": "a3d5bf7bf8ed7783744bb9fbb5a6c447aacd48abd4c3388d5f58cc4f0ee11d2a",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
+        "mobileCardLegible": true,
+        "note": "舊站自拍實景完整保留在左側，右側卡片「悅川酒店」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/pusin-ranch/": {
+      "identity": "埔心牧場",
+      "image": "/assets/guides/pusin-ranch/cover.webp",
+      "imageSha256": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
+      "source": "/assets/guides/pusin-ranch/cover-source.html",
+      "sourceSha256": "a0573e5896da5886422ccb5248a54955d8b4c407b854e3016c646fdb58d07a4b",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
+        "mobileCardLegible": true,
+        "note": "在恩隔鐵網餵羊的舊站實拍完整保留；背景大人失焦戴口罩、無法辨識。右側卡片「埔心牧場」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-29",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    }
+  }
+}

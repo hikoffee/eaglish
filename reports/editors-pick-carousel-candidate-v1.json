@@ -1,0 +1,43 @@
+{
+  "status": "verified_candidate_not_deployed",
+  "date": "2026-09-10",
+  "baseSha": "ca492b159ead8f09740729a46671e2a6244ed556",
+  "scope": "Replace the fixed homepage Editor's Pick visual with a six-article editorial carousel",
+  "preview": "https://zosiamac-mini.tailb3e7be.ts.net:26443/?review=editors-picks-v7",
+  "contentSource": "ProductContent.catalog article entries with explicit publication dates",
+  "behavior": {
+    "initialSelection": "Newest published article; stable editorial order for same-day ties",
+    "automaticAdvanceMs": 6500,
+    "manualControls": ["bottom dots", "desktop previous/next", "compact pause/play"],
+    "mobileGesture": "horizontal swipe",
+    "mobileImageFit": "full-bleed cover in a shorter responsive 250-300px frame; left-anchored so excess is cropped from the right",
+    "overlayCaption": "full-width bottom fade with one readable single-line article title",
+    "articleEntry": "the whole visible image remains the article link beneath the non-interactive title fade",
+    "controlPlacement": "independent strip below the image and above the discovery section",
+    "interactionPause": ["hover", "keyboard focus", "touch gesture", "background tab"],
+    "reducedMotion": "automatic rotation starts paused and fades are disabled",
+    "inactiveSlides": "aria-hidden and inert"
+  },
+  "verification": {
+    "siteAudit": "28/28",
+    "blogAudit": "101/101",
+    "tests": "34/34",
+    "desktopArticles": 6,
+    "desktopHorizontalOverflow": false,
+    "manualNext": "pass",
+    "pauseControl": "pass",
+    "singleAccessibleActiveSlide": "pass",
+    "mobileScreenshot": "/tmp/editors-picks-mobile-v7.png",
+    "mobileEmbeddedHeadlineVisible": "pass",
+    "mobileControls": "six bottom dots plus compact pause icon; arrows hidden",
+    "desktopControls": "bottom dots, compact pause icon and previous/next arrows"
+  },
+  "unchanged": [
+    "group-buy Sheet data",
+    "purchase links",
+    "article content",
+    "product cards",
+    "production website"
+  ],
+  "note": "UXUI Pro Max informed touch targets, motion controls, focus behavior, alternative text and reduced-motion support."
+}

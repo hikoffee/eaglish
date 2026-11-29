@@ -1,0 +1,205 @@
+{
+  "schemaVersion":1,
+  "kind":"suggested-area-routes",
+  "note":"按區域重組的遊玩日，不是原影片天數；不含抵達、離境與跨城日。",
+  "routes":[
+    {
+      "id":"chatuchak","label":"A｜市集＋兒童館","area":"Chatuchak","duration":"白天遊玩，晚餐回住宿區","placeIds":["th-bangkok-chatuchak-weekend-market","th-bangkok-childrens-discovery-museum-1"],
+      "condition":"優先週六、週日；兒童館週一休館。下雨時改選 Siam 路線。",
+      "steps":[
+        {"time":"09:30","title":"恰圖恰逛小店","anchor":"market","text":"從想逛的分區開始，留約一個半小時，記下喜歡的店面與巷號。"},
+        {"time":"11:00","title":"市集午餐、補水","text":"選現場有座位的熟食攤或附近餐飲；用餐後預留走到兒童館的時間。"},
+        {"time":"12:30","title":"兒童探索博物館","anchor":"museum","text":"攀爬、玩沙或看室內展示，活動以當天開放為準。"},
+        {"time":"14:30","title":"點心與休息，再選是否補逛","text":"體力還夠可回市集找上午看中的小物；孩子需要午睡，就直接回飯店。"},
+        {"time":"16:00","title":"返回住宿區","text":"預留車程、洗澡與休息；晚餐不再安排到另一個遠端景點。"},
+        {"time":"18:00","title":"住宿附近吃晚餐","text":"這是用餐時間建議，依住宿位置選餐廳，不是我們實訪過的指定店家。"}
+      ],
+      "compactDuration":"09:30–19:30，耀華力晚間延伸",
+      "compactNote":"晚間加一個延伸區域：耀華力的街景和小吃。這是新推薦的行程，並非影片實訪；大雨或孩子累了就改回悠閒版。",
+      "compactSourceUrl":"https://www.tourismthailand.org/Articles/top-5-street-food-restaurants-in-yaowarat-to-turn-your-hunger-into-happiness",
+      "compactSourceLabel":"泰國觀光局：耀華力與 Wat Mangkon 交通",
+      "compactSteps":[
+        {"time":"09:30","title":"恰圖恰週末市集","anchor":"market","text":"選一兩區逛街，保留午餐和找出口的時間。"},
+        {"time":"11:00","title":"市集午餐與補水","text":"先找座位用餐，再步行到兒童館；不要把吃飯壓到下一站。"},
+        {"time":"12:30","title":"兒童探索博物館","anchor":"museum","text":"挑攀爬、玩沙或當日開放的室內區；週一休館。"},
+        {"time":"15:30","title":"前往耀華力","text":"離開兒童館後預留找出口與交通時間；可以搭 MRT 到 Wat Mangkon，再步行前往耀華力。"},
+        {"time":"17:30","title":"耀華力街景與小吃","mapsQuery":"Yaowarat Road Chinatown Bangkok","hours":"街區無統一營業時間；各攤另查","text":"逛一小段、挑當晚有營業且有座位的店吃飯；這是延伸推薦，不是我們影片裡去過的點。"},
+        {"time":"19:30","title":"返程","text":"尖峰車流和孩子體力都會影響停留時間，想早回飯店就直接結束。"}
+      ],
+      "compactJurassicDuration":"09:30–20:30，兒童館後接侏羅紀晚場",
+      "compactJurassicNote":"沒有另外安排 D 河畔日的 2～3 日行程，可在兒童館後前往 Asiatique，先吃晚餐，再選 19:00 左右的侏羅紀體驗場次。這是新增的緊湊排法，不是原影片同一天的動線；帶孩子跨區請保留車程和休息時間。",
+      "compactJurassicSourceUrl":"https://jurassicworldexperience.com/th/en/",
+      "compactJurassicSourceLabel":"侏羅紀體驗官方場次與接駁時間",
+      "compactJurassicSteps":[
+        {"time":"09:30","title":"恰圖恰週末市集","anchor":"market","text":"只逛一兩區，主要購物區週末 09:00 開始。"},
+        {"time":"11:00","title":"市集午餐與補水","text":"先坐下吃飯，再走到兒童館。"},
+        {"time":"12:30","title":"兒童探索博物館","anchor":"museum","text":"週二至日 10:00–16:00 開放；挑想玩的區域，約 15:00 準備離開。"},
+        {"time":"15:00","title":"休息並前往 Asiatique","text":"預留市區跨區車程；如果塞車或孩子疲累，晚場可以取消，不趕 21:00 最後入場。"},
+        {"time":"17:30","title":"Asiatique 提早吃晚餐","anchor":"asiatique","text":"園區 11:00 起開放，但餐廳各有時段；挑有座位的店並保留報到時間。"},
+        {"time":"19:00","title":"Jurassic World 侏羅紀體驗","anchor":"jurassic","text":"官方每日營業到 22:00，最後入場 21:00；19:00 僅是建議訂票時段，以實際票券為準。"},
+        {"time":"20:30","title":"返程","text":"先確認回程交通；這天不再加夜景或其他景點。"}
+      ]
+    },
+    {
+      "id":"siam","label":"B｜老屋早午餐＋水族館","area":"Chit Lom → Siam","duration":"約 10:00–18:00，可改成全室內","placeIds":["th-bangkok-baan-langsuan","th-bangkok-sea-life-ocean-world"],
+      "condition":"Baan Langsuan 先確認營業日與座位；大雨時省略老屋，直接在 Siam Paragon 用餐。",
+      "steps":[
+        {"time":"10:00","title":"Baan Langsuan 早午餐","anchor":"baanlangsuan","text":"慢慢吃一餐、看看老屋；若候位太久，改在百貨用餐，不壓縮已訂好的入場時間。"},
+        {"time":"11:30","title":"移動到 Siam Paragon","text":"這兩站不在同一棟。預留交通、找水族館入口、廁所和報到時間。"},
+        {"time":"12:30","title":"SEA LIFE 與玻璃底船","anchor":"indoors","text":"以所訂票券和船班為準；沒有搭船的人可把時間留給水槽展示。"},
+        {"time":"15:30","title":"百貨點心與休息","text":"在同棟挑餐飲、補水，也可分頭逛街；不用為了填滿時間再跑遠。"},
+        {"time":"17:30","title":"Siam Paragon 晚餐","text":"留在同棟美食街或餐廳吃飯，再回飯店。想早睡的家庭可以提早用餐。"}
+      ],
+      "compactDuration":"10:00–19:30，Siam Square 晚間延伸",
+      "compactNote":"水族館後接 Siam Square 附近步行與晚餐。這是行程延伸建議，並非影片實訪；兩站相近，不必再跨到另一個遠端景點。",
+      "compactSteps":[
+        {"time":"10:00","title":"Baan Langsuan 早午餐","anchor":"baanlangsuan","text":"先確認餐廳營業日與座位；候位太久可直接移到 Siam 用餐。"},
+        {"time":"11:30","title":"移動到 Siam Paragon","text":"預留交通、找入口和驗票時間。"},
+        {"time":"12:30","title":"SEA LIFE 水族館","anchor":"indoors","text":"走完主要展區；玻璃底船依實際票種與場次決定。"},
+        {"time":"15:30","title":"同棟點心與休息","text":"坐下來補水，讓孩子有時間恢復體力。"},
+        {"time":"17:00","title":"Siam Square 周邊逛街","mapsQuery":"Siam Square Bangkok","hours":"街區無統一營業時間；各店另查","text":"從 Siam Paragon 周邊步行一段；看想逛的店是否營業，雨大時就留在百貨。"},
+        {"time":"18:30","title":"附近晚餐後返程","text":"餐廳依現場營業與候位選擇，晚餐時間可依孩子狀態前後調整。"}
+      ]
+    },
+    {
+      "id":"safari","label":"C｜Safari World 整日","area":"曼谷東北郊","duration":"含交通預留約 08:00–18:00","placeIds":["th-bangkok-safari-world"],
+      "condition":"事先安排來回車輛與票種；下列順序依當日園區、車班和活動調整，不是官方場次表。",
+      "steps":[
+        {"time":"08:00","title":"從市區出發","text":"依住宿和當日路況調整接送時間，兒童安全座椅需求也先與業者確認。"},
+        {"time":"09:30","title":"抵達、換票與看園區地圖","anchor":"safari","text":"先確認車遊安排及想看的活動，再決定兩區順序。"},
+        {"time":"10:00","title":"步行園區與動物展示","text":"留意遮陽、飲水和孩子體力；長頸鹿活動是否可參加，以現場規定為準。"},
+        {"time":"12:00","title":"園內午餐與坐下休息","text":"先確認門票是否附餐；沒有附餐則現場選擇，不預設可隨意離園再入場。"},
+        {"time":"13:00","title":"車遊區或尚未參觀的區域","text":"依車班調整，若上午先車遊，下午改步行；閉園前提早到接送集合點。"},
+        {"time":"15:30","title":"集合返程","text":"實際出園時間依園區和票券調整，回程另留塞車緩衝。"},
+        {"time":"18:00","title":"回住宿區吃晚餐","text":"今天已是整日戶外，不再接河濱夜市或水族館。"}
+      ],
+      "compactDuration":"08:00–18:00，園內行程較密",
+      "compactNote":"Safari World 只能排在白天；緊湊版把車遊和步行展區安排得更完整，返城後不再跨區加站。館方目前列平日 16:00、週末 17:00 閉園，出發前再確認當日公告。",
+      "compactSourceUrl":"https://ticket.safariworld.com/",
+      "compactSourceLabel":"Safari World 官方票務與營業時間",
+      "compactSteps":[
+        {"time":"08:00","title":"從市區出發","text":"接送與交通先安排好，避免把園區時間花在臨時找車。"},
+        {"time":"09:30","title":"入園並先確認車遊區","anchor":"safari","text":"查看當天動線和遊園車安排；車遊、步行園區依現場情況調換。"},
+        {"time":"11:30","title":"先坐下吃午餐","text":"確認票券是否含餐，用餐後繼續另一區。"},
+        {"time":"12:30","title":"步行園區與動物展示","text":"挑最想看的區域，表演及長頸鹿活動以當日安排為準。"},
+        {"time":"15:30","title":"集合離園","text":"平日要特別注意閉園時間，週末也預留出園與返城塞車時間。"},
+        {"time":"18:00","title":"住宿附近吃晚餐","text":"這天交通和戶外活動已滿，晚餐留在住宿區比較實際。"}
+      ]
+    },
+    {
+      "id":"riverside","label":"D｜侏羅紀＋河畔晚餐","area":"Asiatique 同區銜接","duration":"約 15:00–19:30；上午自由安排","placeIds":["th-bangkok-jurassic-world-experience","th-bangkok-asiatique-riverfront"],
+      "condition":"適合晚起、午睡後出門；想搭接駁船先查開始服務時間。大雨縮成已訂體驗＋室內餐廳。",
+      "steps":[
+        {"time":"上午","title":"飯店早餐、附近活動與休息","text":"這是下午出發的路線，不必再塞一個郊區景點；中午先吃飯，讓孩子休息。"},
+        {"time":"15:00","title":"抵達 Asiatique","text":"先找入口、上廁所、停推車。交通方式按抵達時間選擇，不等沒有開的船班。"},
+        {"time":"16:00","title":"侏羅紀世界體驗","anchor":"jurassic","text":"這是建議選票時段，並非已代訂；依票券時間完成報到。"},
+        {"time":"17:00","title":"點心、商店與河畔散步","anchor":"asiatique","text":"體驗後留時間坐下來，再看天氣決定是否往河岸。"},
+        {"time":"18:00","title":"Asiatique 晚餐","text":"選有空位的園區餐廳；這段晚餐是行程延伸，不是影片裡的用餐紀錄。"},
+        {"time":"19:30","title":"返程，或自選夜景活動","text":"孩子還有體力才考慮摩天輪，另確認票價與天候；離開前查接駁和叫車位置。"}
+      ],
+      "compactDuration":"10:30–20:30，ICONSIAM 與侏羅紀晚場",
+      "compactCondition":"上午逛 ICONSIAM，午後跨河到 Asiatique；遇大雨可省略河畔散步，保留已訂場次。",
+      "compactNote":"上午加入 ICONSIAM；午後預留跨河到 Asiatique 的交通。這是新增的延伸推薦，並非原影片走過的順序。",
+      "compactSteps":[
+        {"time":"10:30","title":"ICONSIAM 逛街","mapsQuery":"ICONSIAM Bangkok","hours":"商場每日 10:00–22:00；各店另查","hoursSourceUrl":"https://www.iconsiam.com/th/directory/content-id-5cd6f180-e233-11e8-990c-75d7230f0d71","text":"商場 10:00 才開；找一兩個想逛的區域，不用把全館走完。"},
+        {"time":"12:00","title":"商場午餐","text":"吃完先休息，再搭車到 Asiatique；這兩處不在同一岸，不能當作步行銜接。"},
+        {"time":"14:00","title":"前往 Asiatique","text":"另留過河與車流緩衝，確認所訂的侏羅紀體驗場次。"},
+        {"time":"16:00","title":"Asiatique 河畔散步與休息","anchor":"asiatique","text":"園區 11:00 起開放；先找晚餐位置和體驗入口，雨大就縮短戶外時間。"},
+        {"time":"17:30","title":"園區提早吃晚餐","text":"餐廳各有營業時段，先選當天有座位的店；預留票券報到時間。"},
+        {"time":"19:00","title":"侏羅紀世界體驗晚場","anchor":"jurassic","text":"每日 11:00–22:00，最後入場 21:00；19:00 是建議訂票時段，不是已訂好的場次。"},
+        {"time":"20:30","title":"返程","text":"體驗約 45–60 分鐘，回程先查接駁末班；孩子累了就不再加摩天輪。"}
+      ]
+    },
+    {
+      "id":"airport","label":"E｜暹羅蛇園機場區半日","area":"Lat Krabang","duration":"約 10:30–14:00；非固定離境日行程","placeIds":["th-bangkok-siam-serpentarium"],
+      "condition":"適合已住機場附近、接下來移宿機場區，或願意專程前往者。先確認開館；同日班機須另作交通與報到評估。",
+      "steps":[
+        {"time":"10:30","title":"抵達暹羅蛇園","anchor":"serpentarium","text":"以館方回覆的當日開館和售票時間為前提，再安排接送。"},
+        {"time":"11:00","title":"室內展覽與蛇類展示","text":"慢慢觀察，活動與劇場另依當日安排，不強迫怕蛇的人接觸動物。"},
+        {"time":"12:30","title":"午餐與休息","text":"先確認園內咖啡區當日是否供餐；也可改在已訂的機場區飯店用餐。"},
+        {"time":"14:00","title":"機場區住宿或下一段交通","text":"這段本來就是半日選項。若當天搭飛機，從班機時間倒推，不使用這張表保證趕得上。"}
+      ],
+      "compactDuration":"10:30 起，機場區半日與條件式晚餐",
+      "compactNote":"這是機場區半日，不用『緊湊』選項硬塞夜間景點。只有當天不搭飛機、已住機場區時，才把傍晚用餐延長；有班機就直接保留報到與交通時間。",
+      "compactSteps":[
+        {"time":"10:30","title":"抵達暹羅蛇園","anchor":"serpentarium","text":"先向館方確認當日開館和售票，安排往返車輛。"},
+        {"time":"11:00","title":"室內展覽","text":"選想看的展區，劇場和互動依現場開放。"},
+        {"time":"12:30","title":"午餐與休息","text":"先確認園內咖啡區是否供餐，或回機場區住宿用餐。"},
+        {"time":"14:00","title":"依班機或住宿安排下一段","text":"有當日航班就從報到時間倒推。這份試排不保證趕上飛機。"},
+        {"time":"傍晚","title":"可選：機場區晚餐","text":"只適用於當天不飛、留宿機場附近的旅客；依住宿地點選餐廳。"}
+      ]
+    },
+    {
+      "id": "canal",
+      "label": "F｜水上市集＋運河遊船",
+      "area": "Thonburi・曼谷西岸",
+      "duration": "白天約半日，晚餐回住宿區",
+      "placeIds": [
+        "th-bangkok-khlong-bang-luang"
+      ],
+      "condition": "以下是選船與安排用餐的建議時段；先確認業者船班，再調整順序。",
+      "steps": [
+        {
+          "time": "10:00",
+          "title": "抵達空邦龍水上市集",
+          "anchor": "canal",
+          "text": "先找集合點、確認船程和回程碼頭；有空檔再逛岸邊小店。"
+        },
+        {
+          "time": "10:30",
+          "title": "依預訂班次搭長尾船",
+          "anchor": "canal",
+          "text": "10:30 是建議預約時段，實際開船與船程依業者安排；先確認是否經過 Wat Paknam 大佛。"
+        },
+        {
+          "time": "12:30",
+          "title": "岸上午餐與休息",
+          "text": "時間隨船程調整；找有座位的餐廳補水、用餐。"
+        },
+        {
+          "time": "14:00",
+          "title": "返回住宿區或自由活動",
+          "text": "預留回程車流和孩子午睡，晚上在住宿附近吃飯。"
+        }
+      ],
+      "compactDuration": "約 10:00–16:00，增加水岸小店與藝術空間",
+      "compactNote": "緊湊版延長岸上散步，開放店家依當日狀況選擇。船程結束後再決定加逛多久。",
+      "compactSteps": [
+        {
+          "time": "10:00",
+          "title": "到市集、確認集合點",
+          "anchor": "canal",
+          "text": "依船家班次調整到達時間，先處理上船與行李安排。"
+        },
+        {
+          "time": "10:30",
+          "title": "運河長尾船看景",
+          "anchor": "canal",
+          "text": "依預訂方案出發；大佛路線與是否停靠先和船家確認。"
+        },
+        {
+          "time": "12:30",
+          "title": "岸上午餐",
+          "text": "找陰涼座位或冷氣餐廳休息，實際時間隨船程調整。"
+        },
+        {
+          "time": "14:00",
+          "title": "水岸小店與藝術空間",
+          "anchor": "canal",
+          "text": "挑當天開放的小店走走，看到喜歡的手作可以多留一點時間。"
+        },
+        {
+          "time": "16:00",
+          "title": "返回市區",
+          "text": "晚餐依住宿位置安排；保留跨區車程和休息。"
+        }
+      ]
+    }
+  ],
+  "combinations":[
+    {"days":2,"routes":["chatuchak","siam"],"label":"第一次帶孩子：市集遊戲＋水族館","note":"沒有碰到週末，可把 A 換成 D；想看動物園則用 C 換掉其中一日。"},
+    {"days":3,"routes":["chatuchak","siam","safari"],"label":"加一個整日動物園","note":"不喜歡長途車程，第三天改 D 河畔組合；避開各場館休館日。"},
+    {"days":4,"routes":["chatuchak","siam","safari","riverside"],"label":"城市、動物與恐龍都想玩","note":"D 上午可休息，讓前三天的戶外與步行不會一路累積。"},
+    {"days":5,"routes":["chatuchak","siam","safari","riverside","airport"],"label":"加機場區半日，或留自由日","note":"E 是可選項，不順路就拿掉；第五天也可以留給購物、泳池和休息。"}
+  ]
+}

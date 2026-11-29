@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>鷹家買物社｜把喜歡的日常，帶回家</title>
+    <meta
+      name="description"
+      content="從餐桌、居家到旅行，跟著鷹式一家發現生活選物、當期團購與真實使用筆記。"
+    />
+    <link rel="stylesheet" href="./design.css" />
+    <link rel="stylesheet" href="./mobile-grid.css?v=2" />
+    <link rel="stylesheet" href="./complete-content.css?v=20261126-badge" />
+    <link rel="stylesheet" href="./travel-entry.css" />
+    <link rel="stylesheet" href="./welcome-guide.css" />
+    <script defer src="./papaparse.min.js"></script>
+    <script defer src="/product-content.js?v=20261002-leofoo-booking-sync"></script>
+    <script defer src="./permanent-offers.js?v=20261014-shinwa-offer-adapter"></script>
+    <script defer src="./entry-image-widths.js"></script>
+    <script defer src="./editor-picks.js"></script>
+    <script defer src="./catalog-core.js"></script>
+    <script defer src="./design.js"></script>
+    <script defer src="./mobile-grid.js?v=2"></script>
+    <script defer src="./complete-content.js?v=20261125-works"></script>
+    <script defer src="./campaign-banners.js"></script>
+    <script defer src="./welcome-guide.js"></script>
+  <link rel="stylesheet" href="/release.css?v=20260909">
+<script defer src="/site-runtime.js?v=20260914-analytics-v1"></script>
+</head>
+  <body>
+    <a class="skip" href="#catalog">跳至團購商品</a>
+    <div class="preview-strip">
+      獨立設計提案 <span>・</span> 正式網站維持原樣
+      <a href="/index.html" target="_blank">對照原版 ↗</a>
+    </div>
+    <header class="site-header">
+      <a href="./" class="logo"
+        ><img
+          src="/logo-eaglish-text.png"
+          alt="鷹家買物社"
+          width="220"
+          height="65"
+      /></a>
+      <div class="header-actions">
+        <button class="icon-button" id="search-open" aria-label="搜尋商品">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="m16 16 5 5" />
+          </svg></button
+        ><button class="saved-button" id="saved-open">
+          <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z" /></svg
+          ><span>收藏</span><b id="saved-count">0</b>
+        </button>
+      </div>
+    </header>
+    <nav class="content-nav" aria-label="所有網站內容">
+      <a href="#catalog">開團好物</a><a class="nav-everyday" href="/everyday/">鷹家日常</a><a href="/calendar/">團購行事曆</a><a href="#coupon">折扣碼</a
+      ><a href="#kang-books">康先生的作品</a><a href="#edu">教育公益</a
+      ><a href="#journal">生活筆記</a><a href="#latestVideo">最新影片</a
+      ><a href="#shopping-notice">購物須知</a><a href="#about">關於我們</a>
+    </nav>
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">
+            <span class="sr-only">把喜歡的日常帶回家</span>
+            <img
+              src="./assets/hero-handwriting-v1.svg"
+              alt=""
+              aria-hidden="true"
+              width="900"
+              height="112"
+            />
+          </h1>
+          <p class="hero-description">
+            一頓期待的早餐，一個順手的小物。<br />從餐桌到旅途，陪你找到生活裡的剛剛好。
+          </p>
+          <div class="hero-entry-actions">
+            <a class="button primary" href="#catalog">看看現在開什麼團 <span aria-hidden="true">↗</span></a>
+            <a class="hero-travel-link" href="/trip/">找下一趟旅行 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-footnote">
+            <span class="rule"></span> 鷹式一家的生活選物提案
+          </div>
+        </div>
+        <div class="hero-carousel" data-editor-picks aria-label="Editor's Pick 選物文章" aria-roledescription="carousel">
+          <div class="hero-visual">
+            <div class="hero-slides">
+              <article class="hero-slide is-active" data-pick-key="playzu" aria-label="第 1 篇精選文章">
+                <a class="hero-image-link" href="/blog/playzu/" aria-label="閱讀：地板留給孩子，風格留給自己。">
+                  <img src="/assets/playzu/cover.webp" alt="Playzu 地墊家庭遊戲角落，地板留給孩子、風格留給自己" fetchpriority="high" width="1600" height="1000" decoding="async" loading="eager" srcset="/assets/playzu/cover-480.webp 480w, /assets/playzu/cover-960.webp 960w, /assets/playzu/cover.webp 1600w" sizes="(max-width:700px) 100vw, 50vw" />
+                </a>
+                <div class="hero-caption" aria-hidden="true"><strong>地板留給孩子，風格留給自己。</strong></div>
+                <span class="photo-index">EDITOR'S PICK / 01</span>
+              </article>
+            </div>
+          </div>
+          <div class="hero-pick-controls" aria-label="輪播控制" hidden>
+            <button type="button" class="pick-toggle" data-pick-toggle aria-label="暫停自動輪播" aria-pressed="false"><span aria-hidden="true">Ⅱ</span></button>
+            <div class="pick-navigation">
+              <button type="button" class="pick-arrow" data-pick-prev aria-label="上一篇 Editor's Pick">←</button>
+              <div class="pick-dots" data-pick-dots aria-hidden="true"></div>
+              <button type="button" class="pick-arrow" data-pick-next aria-label="下一篇 Editor's Pick">→</button>
+            </div>
+            <span class="pick-control-spacer" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+      <section class="discovery wrap" aria-label="依生活情境找商品">
+        <div>
+          <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+          <h2>今天，想為生活加點什麼？</h2>
+          <button
+            class="text-link category-reset"
+            data-category=""
+            aria-pressed="true"
+          >
+            看全部好物
+          </button>
+          <button type="button" class="welcome-reopen" data-welcome-open>✦ 幫我找：你想找什麼？</button>
+        </div>
+        <div class="category-links">
+          <button type="button" class="welcome-reopen-chip" data-welcome-open aria-label="幫我找：打開分類引導">✦ 幫我找</button><button data-category="食品">
+            <span>01</span>餐桌好食<small>每天都值得好好吃</small></button
+          ><button data-category="居家">
+            <span>02</span>舒服的家<small>把日常變得更順手</small></button
+          ><button data-category="母嬰">
+            <span>03</span>一起長大<small>陪伴孩子的小幫手</small></button
+          ><button data-category="旅遊">
+            <span>04</span>輕鬆出發<small>帶上喜歡，一起走走</small>
+          </button>
+        </div>
+      </section>
+      <a class="everyday-banner wrap" href="/everyday/" data-everyday-banner>
+        <span class="everyday-faces" aria-hidden="true"><img src="/assets/play/characters/cast/shihan.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="/assets/play/characters/cast/yating.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="/assets/play/characters/cast/kexin.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="/assets/play/characters/cast/jiahao.webp" alt="" width="56" height="56" loading="lazy" decoding="async"><img src="/assets/play/characters/cast/shufen.webp" alt="" width="56" height="56" loading="lazy" decoding="async"></span>
+        <span class="everyday-text"><small>鷹家日常</small><strong>跟著鄰居的一天，看看他們用什麼</strong></span>
+        <span class="everyday-go" aria-hidden="true">去逛逛 →</span>
+      </a>
+      <section class="catalog-section" id="catalog">
+        <div class="wrap">
+          <header class="section-heading">
+            <div>
+              <p class="eyebrow">GOOD FINDS, RIGHT NOW</p>
+              <h2>好物，正在這裡。</h2>
+            </div>
+            <p>喜歡的可以先收藏，<br />需要時再回來慢慢選。</p>
+          </header>
+          <section id="today-closing" class="today-closing" aria-label="今日結團提醒" hidden>
+            <div class="today-closing-heading"><strong>今天結團</strong><span>台北時間・今晚截止</span><time id="today-closing-clock" aria-label="距今日結團剩餘時間"></time></div>
+            <div id="today-closing-products" class="today-closing-products"></div>
+          </section>
+          <div class="catalog-toolbar">
+            <div class="status-tabs" role="group" aria-label="團購狀態">
+              <button data-status="all" aria-pressed="true">全部商品</button
+              ><button data-status="open" aria-pressed="false">限時團購</button
+              ><button data-status="long" aria-pressed="false">常駐團購</button
+              ><button data-status="upcoming" aria-pressed="false">
+                即將開團</button
+              ><button data-status="saved" aria-pressed="false">我的收藏</button>
+            </div>
+            <label class="search"
+              ><svg viewBox="0 0 24 24">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 5 5" /></svg
+              ><input
+                id="search"
+                type="search"
+                placeholder="找商品、品牌或生活靈感"
+                aria-label="搜尋商品"
+            /></label>
+          </div>
+          <div class="filter-row">
+            <label
+              >分類
+              <select id="category">
+                <option value="">全部分類</option>
+              </select></label
+            ><label
+              >排序
+              <select id="sort">
+                <option value="recommended" selected>預設排序</option>
+                <option value="closing">即將結團優先</option>
+                <option value="new">最新開團優先</option>
+              </select></label
+            ><label
+              >國家
+              <select id="country">
+                <option value="">全部國家</option>
+              </select></label
+            ><button
+              class="text-link category-reset"
+              data-category=""
+              aria-pressed="true"
+            >
+              看全部</button
+            ><span id="result-count" role="status">正在讀取最新團購…</span>
+          </div>
+          <div class="active-filters" id="active-filters" hidden>
+            <span id="active-filters-label"></span>
+            <button type="button" class="filter-clear" data-reset-filters>✕ 清除篩選，看全部商品</button>
+          </div>
+          <p class="source-status" id="source-status" aria-live="polite"></p>
+          <noscript><p>以下可直接閱讀商品介紹與文章。即時開團狀態、篩選及購買入口需要啟用 JavaScript；未開啟時不顯示即時優惠。</p><style>.catalog-toolbar,.filter-row,.category-links,.more-row{display:none!important}</style></noscript>
+          <div class="product-grid" id="products" aria-busy="true">
+            <div class="loading">正在為你整理今天的好物…</div>
+          </div>
+          <div class="more-row">
+            <p id="browse-progress" role="status"></p>
+            <button class="button secondary" id="load-more" hidden>
+              再看更多好物 <span>＋</span>
+            </button>
+            <button class="text-link" id="show-all-products" hidden>
+              一次看全部
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- travel-entry:start -->
+      <section class="travel-entry wrap"><h2>鷹家遠行所</h2><a href="/trip/">探索旅行指南 →</a></section>
+      <!-- travel-entry:end -->
+      <section class="calendar-section wrap" id="calendar">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">SAVE THE DATE</p>
+            <h2>團購行事曆</h2>
+          </div>
+          <div class="calendar-heading-actions">
+            <a class="text-link calendar-page-link" href="/calendar/">看本週開團與即將截止 <span aria-hidden="true">→</span></a>
+            <button id="export-calendar" class="button secondary">
+              匯入開結團提醒
+            </button>
+          </div>
+        </header>
+        <div id="calendar-content">
+          <p class="calendar-intro">
+            哪天開團、哪天截止，一眼看清楚。點選日期展開明細，只顯示今天起的開結團行程。
+          </p>
+          <div class="calendar-layout">
+            <div class="calendar-board">
+              <div class="month-controls">
+                <button id="month-prev" aria-label="上一個月">←</button>
+                <h3 id="calendar-month"></h3>
+                <button id="month-next" aria-label="下一個月">→</button
+                ><button id="month-today">本月</button>
+              </div>
+              <div class="calendar-legend">
+                <span>● 開團</span><span>● 截止／連結更新</span>
+              </div>
+              <div id="month-grid" class="month-grid"></div>
+            </div>
+            <button
+              id="calendar-toggle"
+              class="button secondary"
+              aria-expanded="false"
+              aria-controls="calendar-details"
+            >
+              展開團購明細
+            </button>
+            <div class="calendar-agenda" id="calendar-details" hidden>
+              <header>
+                <h3 id="agenda-title">本月行程</h3>
+                <button id="calendar-all" class="text-link">
+                  看本月剩餘行程
+                </button>
+              </header>
+              <div id="calendar-events" aria-live="polite">
+                正在讀取開團日期…
+              </div>
+              <div class="calendar-collapse-row">
+                <button
+                  id="calendar-collapse-bottom"
+                  class="button secondary"
+                  aria-expanded="false"
+                  aria-controls="calendar-details"
+                >
+                  收起團購明細 ↑
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="resource-section wrap" id="coupon">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">A LITTLE EXTRA, FOR YOU</p>
+            <h2>折扣碼優惠</h2>
+          </div>
+          <p>先複製優惠碼，再到賣場使用。</p>
+        </header>
+        <div class="product-grid resource-grid" id="coupon-products">
+          <p>正在整理折扣優惠…</p>
+          <noscript><p class="resource-empty">請啟用 JavaScript 讀取已核准的折扣優惠；使用前仍請在廠商網站確認適用條件。</p></noscript>
+        </div>
+      </section>
+      <section class="resource-section works-section wrap" id="kang-books" aria-labelledby="works-title">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">MADE BY MR. KANG</p>
+            <h2 id="works-title">康先生的作品</h2>
+          </div>
+          <p>寫給爸媽的書，做給孩子的遊戲。</p>
+        </header>
+        <div class="works-list">
+          <div class="works-slot" id="book-products" data-works-books>
+            <p class="resource-empty">正在讀取書籍與購書通路…</p>
+          </div>
+          <article class="works-card works-game" id="work-wenlu" aria-labelledby="work-wenlu-title">
+            <div class="works-visual works-visual-game">
+              <img class="works-app-icon" src="/assets/works/wenlu/icon.webp" alt="問路 App 圖示" width="240" height="240" loading="lazy" decoding="async" />
+              <figure class="works-shots" aria-label="問路遊戲畫面">
+                <img src="/assets/works/wenlu/shot1.webp" alt="答對注音，魔法飛出去打倒怪物" width="360" height="782" loading="lazy" decoding="async" />
+                <img src="/assets/works/wenlu/shot2.webp" alt="阿瑪老師在黑板前教注音符號" width="360" height="782" loading="lazy" decoding="async" />
+                <img src="/assets/works/wenlu/shot3.webp" alt="讀有聲故事，幫大家找路" width="360" height="782" loading="lazy" decoding="async" />
+              </figure>
+            </div>
+            <div class="works-body">
+              <p class="works-kind">遊戲・Zenk Studio</p>
+              <h3 id="work-wenlu-title">問路</h3>
+              <p class="works-subtitle">用注音施法的閱讀冒險</p>
+              <p class="works-desc">給剛開始學注音的孩子：聽字音、選注音，答對了魔法就飛出去打倒怪物。國字、讀句子、邏輯和生活數學也都藏在冒險裡。</p>
+              <ul class="works-facts" aria-label="遊戲資訊">
+                <li>免費下載</li><li>6～12 歲</li><li>iPhone・iPad</li><li>沒有廣告</li>
+              </ul>
+              <div class="works-actions">
+                <div class="works-group">
+                  <p class="works-group-label">下載</p>
+                  <div class="works-chips">
+                    <a class="works-chip is-primary" href="https://apps.apple.com/tw/app/id6827108724" target="_blank" rel="noopener noreferrer" data-outbound-product-id="wenlu-ios" data-outbound-product-name="問路" data-outbound-group-type="app" data-outbound-source-surface="homepage_works" data-outbound-campaign-key="wenlu" data-outbound-retailer="App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.2 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>iOS 下載</a>
+                    <span class="works-chip is-soon" aria-label="Google Play 版審核中，即將上架">Google Play<small>即將上架</small></span>
+                  </div>
+                </div>
+                <a class="works-link" href="https://zenk.studio/" target="_blank" rel="noopener noreferrer" data-outbound-product-id="wenlu-zenk" data-outbound-product-name="問路" data-outbound-group-type="app" data-outbound-source-surface="homepage_works" data-outbound-campaign-key="wenlu" data-outbound-retailer="Zenk Studio">Zenk Studio 官網<span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="resource-section wrap" id="edu">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">GOOD THINGS, SHARED</p>
+            <h2>教育／公益資源</h2>
+          </div>
+          <p>值得認識的資源，也一起留在這裡。</p>
+        </header>
+        <div class="product-grid resource-grid" id="edu-products">
+          <p>正在讀取教育公益資訊…</p>
+        </div>
+      </section>
+      <section class="journal wrap" id="journal">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">LIFE, BEFORE THE BUY BUTTON</p>
+            <h2>先讀一段生活，再選一件好物。</h2>
+          </div>
+          <a class="text-link" href="/blog/">所有選物文章 ↗</a>
+        </header>
+        <div class="journal-grid">
+<a class="story" href="/blog/mitoy-rice-blocks/"><div class="story-image"><img src="/assets/mitoy-rice-blocks/play.webp" width="1400" height="1000" loading="lazy" alt="MiToy 米積木" decoding="async" fetchpriority="low" srcset="/assets/mitoy-rice-blocks/play-480.webp 480w, /assets/mitoy-rice-blocks/play-960.webp 960w, /assets/mitoy-rice-blocks/play.webp 1400w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"><span>孩子的遊戲時光</span></div><h3>同一盒積木，每天都有新的樣子。</h3><p>從在恩、在熙的遊戲時光，看看 25 顆、50 顆與主題組怎麼選。</p><span class="text-link">讀讀這篇筆記 ↗</span></a>
+<a class="story" href="/blog/chulu-aomori-drinks/"><div class="story-image"><img src="/assets/chulu-aomori-drinks/flavored.webp" width="1400" height="1000" loading="lazy" alt="台東初鹿與青森飲品" decoding="async" fetchpriority="low" srcset="/assets/chulu-aomori-drinks/flavored-480.webp 480w, /assets/chulu-aomori-drinks/flavored-960.webp 960w, /assets/chulu-aomori-drinks/flavored.webp 1400w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"><span>餐桌上的日常</span></div><h3>早餐的那一杯，留給家人喜歡的味道。</h3><p>原味、可可、伯爵、黑豆芝麻與蘋果香，從家人的飲用習慣慢慢挑。</p><span class="text-link">讀讀這篇筆記 ↗</span></a>
+          <a class="story" href="/blog/atojet/"
+            ><div class="story-image">
+              <img
+                src="/assets/atojet/vendor-shower.webp"
+                loading="lazy"
+                alt="Atojet 浴室蓮蓬頭"
+                width="1000"
+                height="740" decoding="async" fetchpriority="low" srcset="/assets/atojet/vendor-shower-480.webp 480w, /assets/atojet/vendor-shower-960.webp 960w, /assets/atojet/vendor-shower.webp 1000w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"
+              /><span>居家觀察</span>
+            </div>
+            <h3>洗澡的水，看起來很乾淨。<br />直到我們拆開了濾芯。</h3>
+            <p>從一次旅行的換芯紀錄，重新留意每天洗澡的水。</p>
+            <span class="text-link">讀讀這篇筆記 ↗</span></a
+          >
+          <a class="story" href="/blog/wave-hummus/"
+            ><div class="story-image">
+              <img
+                src="/assets/wave/toast.webp"
+                loading="lazy"
+                alt="吐司抹上 Wave 鷹嘴豆泥"
+                width="1125"
+                height="1312" decoding="async" fetchpriority="low" srcset="/assets/wave/toast-480.webp 480w, /assets/wave/toast-960.webp 960w, /assets/wave/toast.webp 1125w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"
+              /><span>餐桌日常</span>
+            </div>
+            <h3>一片吐司，<br />還有多少種好吃的可能？</h3>
+            <p>從抹、沾到拌，一盒鷹嘴豆泥可以參與的日常。</p>
+            <span class="text-link">讀讀這篇筆記 ↗</span></a
+          >
+          <a class="story" href="/blog/artisan-cb301/"
+            ><div class="story-image">
+              <img
+                src="/assets/artisan-cb301/blog-cover-v2.webp"
+                loading="lazy"
+                alt="ARTISAN 電動清潔刷居家清潔導購圖"
+                width="1586"
+                height="992" decoding="async" fetchpriority="low" srcset="/assets/artisan-cb301/blog-cover-v2-480.webp 480w, /assets/artisan-cb301/blog-cover-v2-960.webp 960w, /assets/artisan-cb301/blog-cover-v2.webp 1586w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"
+              /><span>順手好物</span>
+            </div>
+            <h3>真正難刷的，<br />往往不是最髒的地方。</h3>
+            <p>高處、角落和需要彎腰的地方，怎麼清得更順手？</p>
+            <span class="text-link">讀讀這篇筆記 ↗</span></a
+          >
+          <a class="story" href="/blog/meroware/"
+            ><div class="story-image">
+              <img
+                src="/assets/meroware/blog-cover-v1.webp"
+                loading="lazy"
+                alt="在恩與在熙身旁擺著 Meroware 水壺、餐具與零食球"
+                width="1600"
+                height="1000" decoding="async" fetchpriority="low" srcset="/assets/meroware/blog-cover-v1-480.webp 480w, /assets/meroware/blog-cover-v1-960.webp 960w, /assets/meroware/blog-cover-v1.webp 1600w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"
+              /><span>親子餐桌</span>
+            </div>
+            <h3>從第一口，<br />到孩子自己吃。</h3>
+            <p>三個孩子的餐桌時光，也把各款水杯、餐具與外出用品一次說清楚。</p>
+            <span class="text-link">讀讀這篇筆記 ↗</span></a
+          >
+        </div>
+      </section>
+      <section class="community wrap" id="about">
+        <div>
+          <p class="eyebrow">A GOOD LIFE, SHARED</p>
+          <h2>好東西，一起發現更有意思。</h2>
+          <p>
+            我們是鷹式一家。把旅途與日常裡的發現，<br />整理成你可以慢慢逛、放心了解的選物清單。
+          </p>
+        </div>
+        <div>
+          <a
+            class="button primary"
+            href="https://line.me/ti/g2/YOQM0ZQlrN3jj_R5BP4W-hnxE3Ij1005VxJT7w"
+            target="_blank"
+            rel="noopener noreferrer"
+            >加入 LINE 買物社 <span>↗</span></a
+          >
+          <p class="small">開團消息、生活分享，都在社群裡。</p>
+        </div>
+      </section>
+      <section class="latest-video wrap" id="latestVideo">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">COME ALONG WITH US</p>
+            <h2>鷹式一家最新影片</h2>
+          </div>
+          <a
+            class="text-link"
+            href="https://www.youtube.com/@eaglish.family/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >訂閱我們的頻道</a
+          >
+        </header>
+        <iframe
+          title="鷹式一家最新 YouTube 影片"
+          src="https://www.youtube-nocookie.com/embed/videoseries?list=UUoiECoSdugZDJltQ8WkNw3w"
+          loading="lazy"
+          allowfullscreen
+        ></iframe>
+      </section>
+      <section class="shopping-notice wrap" id="shopping-notice">
+        <header class="section-heading">
+          <div>
+            <p class="eyebrow">BEFORE YOU ORDER</p>
+            <h2>購物須知</h2>
+          </div>
+        </header>
+        <div id="original-notice"><details class="notice-qa" open>
+          <summary>在這裡怎麼下單？</summary>
+          <p>我們是嚴選團購的入口。點各團的「前往團購」會另開該品牌／廠商的官方團購表單，在那裡填寫、付款即完成訂購。鷹家負責幫你把關選品，<strong>實際出貨與付款由各團廠商處理</strong>。</p>
+        </details>
+<details class="notice-qa">
+          <summary>大概多久出貨／收到？</summary>
+          <p>依各團而定（現貨較快、預購會在團購頁標示預計出貨日）。確切時程<strong>以你下單的那個團購頁說明為準</strong>；不確定的話，歡迎用該團客服或我們的 LINE 詢問。</p>
+        </details>
+<details class="notice-qa">
+          <summary>商品有問題、想退換貨？</summary>
+          <p>售後與退換貨由出團廠商依其政策處理。請保留訂單資訊，優先聯繫團購頁上的客服；若找不到或需要協助，<strong>加入我們的 LINE 社群告訴我們，我們幫你對接</strong>。</p>
+        </details>
+<details class="notice-qa">
+          <summary>你們怎麼挑團的？</summary>
+          <p>鷹式一家只放<strong>我們自己也會買、敢推薦給朋友</strong>的東西。以親子家庭的實用、品質與信任為優先 —— 寧可少推，不亂推。</p>
+        </details>
+<details class="notice-qa">
+          <summary>怎麼不錯過下一檔開團？</summary>
+          <p>加入我們的 LINE 社群，開團預告、群友限定優惠、補貨／再開團都會第一時間通知。</p>
+        </details>
+<details class="notice-qa">
+          <summary>連結有合作推廣嗎？</summary>
+          <p>部分連結為合作推廣（我們可能因此獲得回饋），但<strong>不影響你的價格，也不影響我們的嚴選標準</strong> —— 我們只推真心覺得好的。</p>
+        </details></div>
+        <nav class="social-links" aria-label="鷹式一家社群">
+          <a
+            href="https://line.me/ti/g2/WcewqAFHz9CZ4zQRMCeiMNilA281HRQvfH71yg"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LINE 社群</a
+          ><a
+            href="https://www.instagram.com/eaglish.fam/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          ><a
+            href="https://www.facebook.com/eaglish.family/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Facebook</a
+          ><a
+            href="https://www.youtube.com/@eaglish.family/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >YouTube</a
+          ><a
+            href="https://www.tiktok.com/@eaglish.family/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >TikTok</a
+          >
+        </nav>
+      </section>
+    </main>
+    <footer class="wrap">
+      <img
+        src="/logo-eaglish-text.png"
+        alt="鷹家買物社"
+        width="180"
+        height="54"
+      />
+      <p>從日常出發，把喜歡分享給你。</p>
+      <div>
+        <a href="/blog/">選物部落格</a><a href="/trip/">旅行指南・鷹家遠行所</a><a href="/guides/">選購指南</a><a href="/how-we-select/">我們怎麼選物</a><a href="#shopping-notice">購物須知</a
+        ><a
+          href="https://www.youtube.com/@eaglish.family"
+          target="_blank"
+          rel="noopener noreferrer"
+          >YouTube ↗</a
+        >
+      </div>
+      <small>商品由合作廠商提供，訂購、付款、配送與售後請依各賣場說明。</small>
+    </footer>
+    <dialog id="welcome-guide" class="welcome-guide" aria-labelledby="welcome-title" aria-describedby="welcome-desc">
+      <p class="welcome-eyebrow">歡迎來到鷹家買物社</p>
+      <h2 id="welcome-title">你想找什麼？</h2>
+      <p id="welcome-desc">選一類，直接帶你看那一類的團購好物。</p>
+      <div class="welcome-options">
+        <button type="button" data-category="母嬰" data-welcome-choice="母嬰"><strong>母嬰</strong><small>陪伴孩子的小幫手</small></button>
+        <button type="button" data-category="食品" data-welcome-choice="食品"><strong>食品</strong><small>每天都值得好好吃</small></button>
+        <button type="button" data-category="居家" data-welcome-choice="居家"><strong>居家</strong><small>把日常變得更順手</small></button>
+        <button type="button" data-category="旅遊" data-welcome-choice="旅遊"><strong>旅遊</strong><small>帶上喜歡，一起走走</small></button>
+        <button type="button" data-category="3C 家電" data-welcome-choice="3C 家電"><strong>3C 家電</strong><small>好用的科技小物</small></button>
+        <button type="button" data-category="" data-welcome-choice="all"><strong>全部好物</strong><small>一次看所有開團</small></button>
+        <a class="welcome-everyday" href="/everyday/" data-welcome-choice="everyday"><strong>看鷹家日常，從故事挑</strong><small>跟著角色的一天，看他們用什麼</small></a>
+      </div>
+      <button type="button" class="welcome-skip" data-welcome-skip>先自己逛逛</button>
+    </dialog>
+    <dialog id="product-dialog" aria-labelledby="detail-title">
+      <div class="dialog-header">
+        <span>選物詳情</span
+        ><button id="dialog-close" class="close" aria-label="關閉商品詳情">
+          關閉 ×
+        </button>
+      </div>
+      <div id="detail"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

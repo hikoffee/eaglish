@@ -1,0 +1,58 @@
+{
+  "activeVersion": "morocco",
+  "versions": {
+    "all-series": {"source": "config/article-variants/playzu/all-series.json"},
+    "morocco": {
+      "source": "config/article-variants/playzu/morocco.html.txt",
+      "title": "Playzu 地墊摩洛哥系列怎麼選？兩款灰色圖騰、尺寸與清潔｜鷹家選物誌",
+      "h1": "Playzu 地墊：把低調的灰色圖騰，鋪進日常。",
+      "description": "Playzu 地墊這一檔團購是摩洛哥系列：濛霧之影（灰色）、鹽梅之寄（淺灰色），每組團購價 NT$2,394，11/30 收團。一組 6 片加 12 條邊條，單片 62 公分、鋪好 124×183 公分；從鋪設照片看兩款灰色怎麼搭，再確認拼接、清潔與滿 NT$3,000 免運的買法。",
+      "cardTitle": "Playzu 摩洛哥地墊｜兩款灰色怎麼挑？",
+      "excerpt": "濛霧之影、鹽梅之寄：一組 6 片、鋪好 124×183 公分，先量空間再挑深淺。",
+      "cover": "/assets/playzu/cover.webp",
+      "coverAlt": "我們家的 Playzu 地墊遊戲角落與不同花色，地板留給孩子、風格留給自己",
+      "dateModified": "2026-11-20",
+      "keywords": ["Playzu 地墊", "Playzu 摩洛哥系列", "灰色地墊", "地墊尺寸與清潔"],
+      "coverReview": {
+        "identity": "Playzu",
+        "image": "/assets/playzu/cover.webp",
+        "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+        "source": "/assets/playzu/family-1.webp",
+        "sourceSha256": "f752428da37111dd1e09b9b5cc27b1cf471c847c763f38f21769c8aacef5901e",
+        "review": {
+          "identityVisible": true,
+          "realPhotoPreserved": true,
+          "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+          "viewportWidths": [320, 390, 768, 1440],
+          "mobileCardLegible": true
+        }
+      }
+    },
+    "vintage": {
+      "source": "config/article-variants/playzu/vintage.html.txt",
+      "title": "Playzu 地墊復古系列怎麼選？三款花色搭配、尺寸與清潔｜鷹家選物誌",
+      "h1": "Playzu 地墊：把復古地毯的樣子，鋪進日常。",
+      "description": "Playzu 地墊當期主打復古系列：醉月星空、初衷之心、秘境沙灘。從三款真實花色照片、冷暖配色與家具搭配，找到適合客廳和遊戲角落的款式；一起確認每組六片、58 公分單片與 114×168 公分鋪設尺寸，再看拼接、清潔及當期團購入口。",
+      "cardTitle": "Playzu 復古地墊｜三款花色怎麼挑？",
+      "excerpt": "醉月星空、初衷之心、秘境沙灘：先用家具配色縮小選擇，再量好鋪設範圍。",
+      "cover": "/assets/playzu/vintage-cover.webp",
+      "coverAlt": "Playzu 復古地墊花色怎麼挑文字，搭配孩子在藍灰色復古地墊上玩積木的品牌照片",
+      "dateModified": "2026-10-06",
+      "keywords": ["Playzu 地墊", "Playzu 復古系列", "復古地墊花色", "地墊尺寸與清潔"],
+      "coverReview": {
+        "identity": "Playzu",
+        "image": "/assets/playzu/vintage-cover.webp",
+        "imageSha256": "440f6ac9d5d7fb647ac3d35ad194c99b6447dfb760babfca435ce6c375a7682d",
+        "source": "/assets/playzu/vintage-cover-source.svg",
+        "sourceSha256": "d7aa2805d6075e3eb9947c552d90ccd70e4b79c0395c60aa0317cd9a1f0629cc",
+        "review": {
+          "identityVisible": true,
+          "realPhotoPreserved": true,
+          "imageSha256": "440f6ac9d5d7fb647ac3d35ad194c99b6447dfb760babfca435ce6c375a7682d",
+          "viewportWidths": [320, 390, 768, 1440],
+          "mobileCardLegible": true
+        }
+      }
+    }
+  }
+}

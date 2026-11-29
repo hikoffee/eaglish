@@ -1,0 +1,306 @@
+{
+  "source": "Hiram 2026-11-29 傳的 Google Drive 資料夾（KidsRead 新書實拍 14 張，IMG_1721–1768）；文字依 data/kidsread/catalog.json 的教材資料與照片畫面；11/29 同資料夾再補的 27 張（IMG_1395–1426，DNG／JPEG，取手機內嵌的全尺寸預覽轉檔）",
+  "books": [
+    {
+      "id": "n05-goodnight-baby-dinosaurs",
+      "hook": "書轉開，就是一盞睡前小夜燈",
+      "text": "立體書一轉開就站起來、亮起燈，背景點一下有 4 首舒眠曲，7 隻小恐龍用英文介紹自己。附的恐龍抱枕（小暴龍或三角龍）可以抱著一起聽。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1759-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1759-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "哥哥用點讀筆點亮著燈的小恐龍夜燈書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1758-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1758-640.webp",
+          "w": 1280,
+          "h": 1706,
+          "alt": "妹妹抱著小暴龍抱枕，旁邊是亮著的夜燈書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1763-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1763-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "哥哥抱著抱枕，點讀 Goodnight Diplodocus 那一頁"
+        }
+      ]
+    },
+    {
+      "id": "n03-dog-detective-london",
+      "hook": "當一次小偵探，三個孩子一起找犯人",
+      "text": "倫敦 8 個案件場景，四周的抽拉圖卡都是嫌疑人。用點讀筆聽目擊者怎麼說，一條一條排除，最後抽出犯人。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1721-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1721-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "餐廳案件的跨頁，四周擺著八張嫌疑人圖卡"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1722-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1722-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "點讀筆點嫌疑人圖卡，聽目擊者的線索"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1727-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1727-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "三個孩子圍著狗探長推理書一起找線索"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1417-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1417-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "狗探長的倫敦謎案大追查封面，四邊插著嫌疑人圖卡"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1420-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1420-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "車站案件跨頁，四周抽出八張嫌疑人圖卡"
+        }
+      ]
+    },
+    {
+      "id": "n04-shine-a-light",
+      "hook": "黑漆漆的頁面，用手電筒照出答案",
+      "text": "把手電筒道具伸到書頁後面，藏起來的動物和東西就會出現，找到再用點讀筆點，聽英文單字。兩本一共 120 個尋寶任務。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1739-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1739-640.webp",
+          "w": 1280,
+          "h": 1706,
+          "alt": "孩子拿手電筒道具照大草原那一頁"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1743-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1743-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "兩兄弟一個拿手電筒、一個拿點讀筆找動物"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1423-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1423-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "WILDLIFE、BIG WORLD 兩本手電筒遊戲書和手電筒道具"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1424-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1424-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "用手電筒道具照出太空場景裡的太空人"
+        }
+      ]
+    },
+    {
+      "id": "n08-copy-that-copy-cat",
+      "hook": "蛙鞋為什麼長得像青蛙腳？",
+      "text": "翻開翻頁，看人類怎麼從動物身上學到發明：青蛙的腳變成蛙鞋，鳥的翅膀變成飛機。點讀可以中英一鍵切換。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1756-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1756-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "孩子掀開翻頁，點讀蛙鞋和青蛙腳那一頁"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1753-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1753-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "哥哥坐在沙發上翻飛機那一頁的翻頁"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1409-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1409-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "Copy That, Copy Cat! 封面"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1410-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1410-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "鳥的翅膀和飛機那一頁"
+        }
+      ]
+    },
+    {
+      "id": "n07-kingsley",
+      "hook": "一隻想領養人類的狗",
+      "text": "Gabriel Evans 的兩個 Kingsley 故事，好笑又暖心。點讀書旁邊附原文口袋書，聽完可以拿小本的再讀一次英文版。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1768-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1768-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "孩子讀 Kingsley 內頁，旁邊放著封面和原文口袋書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1421-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1421-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "Kingsley 尋找一隻完美人類、尋找一份完美工作兩本書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1422-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1422-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "Kingsley 內頁和附的原文口袋書"
+        }
+      ]
+    },
+    {
+      "id": "n06-word-magic",
+      "hook": "注音之後，開始認國字",
+      "text": "繪本用情境故事帶出常用字，像「數字點點名」這一頁一邊唸一邊認一到十；另外一疊遊戲圖卡可以拿來玩、拿來複習。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1745-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1745-640.webp",
+          "w": 1280,
+          "h": 1706,
+          "alt": "文字魔法世界的數字點點名內頁和識字圖卡"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1425-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1425-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "文字魔法世界的繪本、遊戲圖卡和錄音貼紙"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1426-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1426-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "文字魔法世界的內頁"
+        }
+      ]
+    },
+    {
+      "id": "n01-tino-farm",
+      "hook": "小小孩也能自己拿筆點",
+      "text": "跟著小象 TINO 到農場拍照，每翻一頁機關就「印」出一張照片。硬頁好翻、中英對照，照片裡就是妹妹自己拿著點讀筆在點。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1735-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1735-640.webp",
+          "w": 1280,
+          "h": 1707,
+          "alt": "妹妹坐在地上，拿點讀筆點小象 TINO 的書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1405-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1405-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "翻開書頁，相機「印」出一張小雞的照片"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1408-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1408-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "孩子拿點讀筆點 TINO 的相機和小豬照片"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1404-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1404-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "小象 TINO 的農場攝影集封面"
+        }
+      ]
+    },
+    {
+      "id": "n02-expandable-explorations",
+      "hook": "一拉開，就是一整座羅馬競技場",
+      "text": "全景拉頁書攤開幾乎和孩子一樣寬，郵輪、太空站、城堡、競技場一頁一個大場景，兄弟倆可以趴在地上一起找細節。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1733-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1733-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "攤開羅馬競技場的全景拉頁，兩兄弟用點讀筆找細節"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1414-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1414-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "Big Builds 和 Mega Machines 兩本全景拉頁書"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1415-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1415-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "拉開羅馬競技場的全景頁"
+        }
+      ]
+    },
+    {
+      "id": "n16-sensory-dictionary",
+      "hook": "摸得到的單字書",
+      "text": "每一頁都有可以摸的材質，鸚鵡胸前毛茸茸、狼的背也摸得到毛，旁邊的小圖都標了英文和中文。照片裡是妹妹一手拿點讀筆、一手摸著書頁在點。",
+      "photos": [
+        {
+          "f": "/assets/kidsread/new-2026-11/1412-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1412-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "妹妹坐在地上，拿點讀筆點我的第一本認知圖典"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1399-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1399-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "妹妹把手放在認知圖典的封面上"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1398-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1398-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "摸著書裡鸚鵡毛茸茸的羽毛"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1403-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1403-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "毛茸茸的動物那一頁，摸著狼的毛"
+        },
+        {
+          "f": "/assets/kidsread/new-2026-11/1400-1280.webp",
+          "f640": "/assets/kidsread/new-2026-11/1400-640.webp",
+          "w": 1280,
+          "h": 960,
+          "alt": "食物那一頁，每個小圖都標了中英文"
+        }
+      ]
+    }
+  ]
+}

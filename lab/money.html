@@ -1,0 +1,1146 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>錢是金生｜故事架構書</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#15110d; --bg2:#1c1712; --panel:#221b14; --panel2:#2a2118;
+  --line:#3a2f23; --line-soft:#2e261c;
+  --ink:#ede5d6; --ink-soft:#c6baa6; --ink-mute:#8c8070;
+  --hot:#ef8c3e; --hot-bright:#ffb469; --hot-deep:#bd5d1d;
+  --cold:#7ba9c3; --cold-bright:#a6cbdd; --cold-deep:#4d7488;
+  --gas:#9a8f7e; --brass:#cda561;
+  --serif:'Noto Serif TC',serif;
+  --sans:'Noto Sans TC',sans-serif;
+  --lat:'Fraunces',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:var(--sans); font-weight:300;
+  line-height:1.85; letter-spacing:.02em;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background:
+   radial-gradient(720px 520px at 82% -4%, rgba(239,140,62,.16), transparent 70%),
+   radial-gradient(680px 600px at 6% 18%, rgba(123,169,195,.10), transparent 72%),
+   radial-gradient(900px 700px at 50% 116%, rgba(239,140,62,.10), transparent 72%);
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:0; pointer-events:none; opacity:.40;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/></svg>");
+  mix-blend-mode:overlay;
+}
+.wrap{position:relative; z-index:1; max-width:1080px; margin:0 auto; padding:0 28px}
+
+.kicker{font-family:var(–lat); font-size:.74rem; letter-spacing:.42em; text-transform:uppercase; color:var(–hot); font-weight:600}
+.sec-num{font-family:var(–lat); font-size:.78rem; letter-spacing:.3em; color:var(–brass); font-weight:600}
+h2.sec{font-family:var(–serif); font-weight:700; line-height:1.3; font-size:clamp(1.7rem,4.4vw,2.7rem); color:var(–ink); margin:.5rem 0 1.3rem; letter-spacing:.01em}
+h3.sub{font-family:var(–serif); font-weight:700; font-size:1.16rem; color:var(–ink); margin:36px 0 4px}
+h3.sub .pre{font-family:var(–lat); font-size:.7rem; letter-spacing:.2em; color:var(–brass); display:block; font-weight:600; margin-bottom:5px}
+.lead{font-size:1.04rem; color:var(–ink-soft); max-width:680px; font-weight:300}
+section{padding:84px 0; position:relative}
+.divider{height:1px; background:linear-gradient(90deg,transparent,var(–line),transparent)}
+
+.reveal{opacity:0; transform:translateY(26px); transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1; transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.d4{transition-delay:.32s}
+
+/* HERO */
+.hero{min-height:96vh; display:flex; flex-direction:column; justify-content:center; padding:120px 0 80px; position:relative}
+.hero .box{position:absolute; right:-10px; top:50%; transform:translateY(-50%); width:min(40vw,360px); opacity:.46; pointer-events:none}
+.hero-tag{font-family:var(–lat); font-size:.78rem; letter-spacing:.3em; text-transform:uppercase; color:var(–ink-mute); font-weight:600; margin-bottom:30px}
+.hero-tag b{color:var(–brass); font-weight:600}
+.hero h1{font-family:var(–serif); font-weight:900; font-size:clamp(2.5rem,7.6vw,5rem); line-height:1.22; color:var(–ink)}
+.hero h1 .q{color:var(–hot-bright)}
+.hero-sub{margin-top:32px; max-width:626px; font-size:1.08rem; color:var(–ink-soft); border-left:2px solid var(–hot); padding-left:22px}
+.hero-meta{margin-top:44px; display:flex; gap:30px; flex-wrap:wrap; font-size:.82rem; color:var(–ink-mute)}
+.hero-meta span b{color:var(–ink-soft); font-weight:500; display:block; font-size:.72rem; letter-spacing:.2em; text-transform:uppercase; margin-bottom:3px; font-family:var(–lat)}
+.scroll-cue{margin-top:54px; font-family:var(–lat); font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; color:var(–ink-mute); display:flex; align-items:center; gap:12px}
+.scroll-cue::after{content:””; width:1px; height:40px; background:linear-gradient(var(–hot),transparent); animation:drip 2.4s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* band */
+.band{background:linear-gradient(180deg,var(–bg2),var(–bg)); border-top:1px solid var(–line-soft); border-bottom:1px solid var(–line-soft)}
+.band .wrap{padding-top:64px;padding-bottom:64px}
+.band p{font-family:var(–serif); font-weight:500; font-size:clamp(1.2rem,2.8vw,1.62rem); line-height:1.7; color:var(–ink)}
+.band p .mk{color:var(–hot-bright)}
+
+/* manifesto */
+.manifesto{margin:34px 0 8px; padding:36px 34px; border:1px solid var(–line); border-left:4px solid var(–hot); border-radius:3px; background:linear-gradient(110deg,var(–panel2),var(–panel))}
+.manifesto p{font-family:var(–serif); font-weight:600; font-size:clamp(1.22rem,3vw,1.74rem); line-height:1.62; color:var(–ink)}
+.manifesto p .mk{color:var(–hot-bright)}
+.manifesto .sm{font-family:var(–lat); font-size:.7rem; letter-spacing:.22em; text-transform:uppercase; color:var(–ink-mute); margin-top:16px; font-weight:600}
+
+/* chain */
+.chain{display:flex; align-items:stretch; margin-top:34px}
+.gen-node{flex:1; background:var(–panel); border:1px solid var(–line); border-radius:3px; padding:20px 16px; text-align:center}
+.gen-node .gl{font-family:var(–lat); font-size:.56rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(–ink-mute); margin-bottom:7px}
+.gen-node .gn{font-family:var(–serif); font-weight:700; font-size:1.06rem; color:var(–ink); margin-bottom:9px}
+.gen-node .gp{font-size:.78rem; color:var(–ink-soft); line-height:1.7}
+.gen-node .gp em{font-style:normal; color:var(–cold-bright)}
+.gen-node.cold{border-color:rgba(123,169,195,.32)}
+.gen-node.free{border-color:rgba(239,140,62,.46); background:linear-gradient(180deg,rgba(239,140,62,.09),var(–panel))}
+.gen-node.free .gn{color:var(–hot-bright)}
+.gen-node.free .gp em{color:var(–hot-bright)}
+.clink{display:flex; align-items:center; justify-content:center; padding:0 8px; color:var(–line-soft); font-size:1.15rem}
+.clink.cut{color:var(–hot); font-size:1rem; flex-direction:column; gap:2px}
+.clink.cut small{font-family:var(–lat); font-size:.5rem; letter-spacing:.1em; text-transform:uppercase; color:var(–hot-bright); font-weight:600}
+
+/* decisions */
+.decisions{display:flex; flex-direction:column; gap:16px; margin-top:32px}
+.dec{display:grid; grid-template-columns:auto 1fr; gap:22px; background:var(–panel); border:1px solid var(–line); border-radius:3px; padding:26px 28px; align-items:start}
+.dec .dn{font-family:var(–lat); font-weight:900; font-size:2.3rem; color:var(–hot-deep); line-height:.9}
+.dec h3{font-family:var(–serif); font-weight:700; font-size:1.16rem; color:var(–ink); margin-bottom:8px}
+.dec p{font-size:.93rem; color:var(–ink-soft)}
+.dec p .em{color:var(–hot-bright); font-weight:400}
+
+/* device + rule */
+.rulecard{margin-top:22px; padding:22px 26px; border:1px solid var(–brass); border-radius:3px; background:var(–panel2); text-align:center}
+.rulecard .rk{font-family:var(–lat); font-size:.64rem; letter-spacing:.2em; text-transform:uppercase; color:var(–brass); font-weight:600; margin-bottom:8px}
+.rulecard p{font-family:var(–serif); font-weight:600; font-size:1.12rem; color:var(–ink)}
+
+/* vs compare */
+.vs{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:22px}
+.vscol{border:1px solid var(–line); border-radius:3px; padding:22px 24px; background:var(–panel)}
+.vscol.no{border-color:rgba(123,169,195,.3)}
+.vscol.yes{border-color:rgba(239,140,62,.4)}
+.vscol .vh{font-family:var(–serif); font-weight:700; font-size:1.05rem; margin-bottom:12px}
+.vscol.no .vh{color:var(–cold-bright)}
+.vscol.yes .vh{color:var(–hot-bright)}
+.vscol li{list-style:none; font-size:.88rem; color:var(–ink-soft); padding-left:18px; position:relative; margin-bottom:7px}
+.vscol li::before{position:absolute; left:0; font-family:var(–lat); font-weight:700}
+.vscol.no li::before{content:“×”; color:var(–cold-deep)}
+.vscol.yes li::before{content:“✦”; color:var(–hot)}
+
+/* loops */
+.loopviz{display:flex; gap:34px; align-items:center; margin-top:30px; flex-wrap:wrap}
+.rings{position:relative; width:230px; height:230px; flex-shrink:0; margin:0 auto}
+.ring{position:absolute; border-radius:50%}
+.ring.outer{inset:0; border:2px dashed rgba(239,140,62,.55)}
+.ring.inner{inset:46px; border:2px solid rgba(123,169,195,.5); background:rgba(123,169,195,.05)}
+.ring-core{position:absolute; inset:84px; border-radius:50%; background:var(–panel2); border:1px solid var(–brass); display:flex; align-items:center; justify-content:center; text-align:center; padding:8px}
+.ring-core span{font-family:var(–serif); font-weight:700; font-size:.76rem; color:var(–brass); line-height:1.45}
+.loop-text{flex:1; min-width:240px; display:flex; flex-direction:column; gap:14px}
+.lt{border-left:3px solid; border-radius:0 3px 3px 0; padding:13px 18px; background:var(–panel)}
+.lt.cold{border-color:var(–cold)}
+.lt.hot{border-color:var(–hot)}
+.lt .ltk{font-family:var(–lat); font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; display:block; margin-bottom:4px}
+.lt.cold .ltk{color:var(–cold-bright)}
+.lt.hot .ltk{color:var(–hot-bright)}
+.lt p{font-size:.87rem; color:var(–ink-soft)}
+
+/* people */
+.people{display:flex; flex-direction:column; gap:22px; margin-top:34px}
+.person{display:grid; grid-template-columns:128px 1fr; border:1px solid var(–line); border-radius:4px; overflow:hidden; background:var(–panel)}
+.person .rail{display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; padding:30px 14px; text-align:center}
+.person .rail .gen{font-family:var(–lat); font-size:.58rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(–ink-mute)}
+.person .rail .nm{font-family:var(–serif); font-weight:900; font-size:1.5rem; color:var(–ink); line-height:1.25}
+.person .rail .ic{font-size:1.7rem}
+.person .body{padding:28px 30px; border-left:1px solid var(–line)}
+.person.cold .rail{background:rgba(123,169,195,.09)} .person.cold .rail .nm{color:var(–cold-bright)}
+.person.cold{border-color:rgba(123,169,195,.34)}
+.person.warm-n .rail{background:rgba(205,165,97,.09)} .person.warm-n .rail .nm{color:var(–brass)}
+.person.warm-n{border-color:rgba(205,165,97,.32)}
+.person.hot .rail{background:rgba(239,140,62,.10)} .person.hot .rail .nm{color:var(–hot-bright)}
+.person.hot{border-color:rgba(239,140,62,.38)}
+.person .proto{font-size:.86rem; color:var(–ink-mute); font-style:italic; margin-bottom:16px; padding-bottom:14px; border-bottom:1px dashed var(–line-soft)}
+.prow{margin-bottom:12px}
+.prow:last-child{margin-bottom:0}
+.prow .pk{font-family:var(–lat); font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; font-weight:600; color:var(–brass); display:block; margin-bottom:2px}
+.prow p{font-size:.9rem; color:var(–ink-soft)}
+.pquote{margin-top:14px; padding:12px 18px; border-left:3px solid var(–cold); background:var(–panel2); border-radius:0 3px 3px 0; font-family:var(–serif); font-size:1rem; color:var(–ink)}
+.pquote.warm{border-left-color:var(–brass)}
+.core-line{margin:4px 0 14px; font-family:var(–serif); font-weight:700; font-size:1.04rem; color:var(–ink)}
+.core-line .ck{font-family:var(–lat); font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(–brass); font-weight:600; display:block; margin-bottom:3px}
+.fragment{display:grid; grid-template-columns:1fr 1fr; gap:0; margin:14px 0; border:1px solid var(–line); border-radius:3px; overflow:hidden}
+.frag-col{padding:15px 17px}
+.frag-col.truth{background:rgba(205,165,97,.06)}
+.frag-col.gap{background:rgba(123,169,195,.05); border-left:1px solid var(–line)}
+.frag-col .fh{font-family:var(–lat); font-size:.6rem; letter-spacing:.13em; text-transform:uppercase; font-weight:600; margin-bottom:9px}
+.frag-col.truth .fh{color:var(–brass)}
+.frag-col.gap .fh{color:var(–cold-bright)}
+.frag-col ul{list-style:none}
+.frag-col li{font-size:.83rem; color:var(–ink-soft); padding-left:16px; position:relative; margin-bottom:7px; line-height:1.62}
+.frag-col li:last-child{margin-bottom:0}
+.frag-col li b{color:var(–ink); font-weight:500}
+.frag-col.truth li::before{content:“✦”; position:absolute; left:0; top:1px; color:var(–brass); font-size:.66rem}
+.frag-col.gap li::before{content:“○”; position:absolute; left:0; top:2px; color:var(–cold-deep); font-size:.62rem}
+.synth{margin:14px 0; padding:16px 18px; border:1px dashed var(–line); border-radius:3px; background:var(–panel2)}
+.synth .sk{font-family:var(–lat); font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:var(–hot-bright); font-weight:600; display:block; margin-bottom:9px}
+.synth-row{display:flex; gap:10px; flex-wrap:wrap}
+.shard{flex:1; min-width:130px; padding:11px 13px; border-radius:3px; text-align:center; border:1px solid var(–line)}
+.shard .sn{font-family:var(–serif); font-weight:700; font-size:.96rem; display:block; margin-bottom:2px}
+.shard .sd{font-size:.74rem; color:var(–ink-mute)}
+.shard.s1{background:rgba(123,169,195,.07)} .shard.s1 .sn{color:var(–cold-bright)}
+.shard.s2{background:rgba(205,165,97,.07)} .shard.s2 .sn{color:var(–brass)}
+.shard.s3{background:rgba(239,140,62,.08)} .shard.s3 .sn{color:var(–hot-bright)}
+
+/* catchphrase arc */
+.phrase{margin-top:14px; border:1px solid var(–brass); border-radius:3px; overflow:hidden}
+.phrase .ph-top{background:rgba(205,165,97,.1); padding:13px 18px; font-size:.9rem; color:var(–ink-soft)}
+.phrase .ph-top b{font-family:var(–serif); font-weight:700; font-size:1.18rem; color:var(–brass)}
+.phrase .ph-stage{padding:11px 18px; font-size:.84rem; color:var(–ink-soft); border-top:1px solid var(–line-soft); display:flex; gap:13px; align-items:baseline}
+.phrase .ph-stage .pst{font-family:var(–lat); font-size:.58rem; letter-spacing:.1em; text-transform:uppercase; color:var(–ink-mute); font-weight:600; white-space:nowrap; flex-shrink:0; width:62px}
+.phrase .ph-stage b{color:var(–ink); font-weight:600; font-family:var(–serif)}
+.phrase .ph-stage:last-child b{color:var(–hot-bright)}
+
+/* journey stages */
+.journey{position:relative; margin-top:36px}
+.journey-spine{position:absolute; left:23px; top:24px; bottom:34px; width:2px; background:linear-gradient(180deg,var(–cold) 0%,var(–gas) 28%,var(–brass) 62%,var(–hot) 100%); opacity:.6}
+.jstage{position:relative; padding-left:66px; margin-bottom:16px}
+.jstage .jnum{position:absolute; left:8px; top:2px; width:32px; height:32px; border-radius:50%; background:var(–bg2); border:2px solid var(–brass); display:flex; align-items:center; justify-content:center; font-family:var(–lat); font-weight:700; font-size:.84rem; color:var(–brass); z-index:2}
+.jstage.cool .jnum{border-color:var(–cold); color:var(–cold-bright)}
+.jstage.warm .jnum{border-color:var(–hot); color:var(–hot-bright); box-shadow:0 0 14px rgba(239,140,62,.35)}
+.jbox{background:var(–panel); border:1px solid var(–line); border-radius:3px; padding:18px 22px}
+.jstage.warm .jbox{border-color:rgba(239,140,62,.3)}
+.jhead{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin-bottom:7px}
+.jhead .jn{font-family:var(–serif); font-weight:700; font-size:1.12rem; color:var(–ink)}
+.jhead .jm{font-family:var(–lat); font-size:.62rem; letter-spacing:.09em; text-transform:uppercase; color:var(–ink-mute); font-weight:600}
+.jhead .jm .emo{color:var(–hot-bright)}
+.jbox p{font-size:.88rem; color:var(–ink-soft)}
+
+/* uncertainty ways */
+.uways{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px}
+.uway{border:1px solid var(–line); border-radius:3px; padding:18px 18px; text-align:center}
+.uway .uw-who{font-family:var(–serif); font-weight:700; font-size:1.04rem; margin-bottom:3px}
+.uway .uw-how{font-family:var(–lat); font-size:.6rem; letter-spacing:.13em; text-transform:uppercase; font-weight:600; color:var(–ink-mute); margin-bottom:9px}
+.uway p{font-size:.83rem; color:var(–ink-soft)}
+.uway.u1{background:rgba(123,169,195,.06)} .uway.u1 .uw-who{color:var(–cold-bright)}
+.uway.u2{background:rgba(205,165,97,.06)} .uway.u2 .uw-who{color:var(–brass)}
+.uway.u3{background:rgba(239,140,62,.08)} .uway.u3 .uw-who{color:var(–hot-bright)}
+
+/* leverage ladder */
+.levs{display:flex; align-items:stretch; margin-top:28px}
+.lev{flex:1; background:var(–panel); border:1px solid var(–line); border-radius:3px; padding:19px 16px}
+.lev .lvk{font-family:var(–lat); font-size:.55rem; letter-spacing:.13em; text-transform:uppercase; font-weight:600; color:var(–ink-mute); margin-bottom:5px}
+.lev .lvn{font-family:var(–serif); font-weight:700; font-size:1.1rem; margin-bottom:8px}
+.lev .lvd{font-size:.79rem; color:var(–ink-soft); line-height:1.66; margin-bottom:9px}
+.lev .lvgate{font-size:.74rem; color:var(–ink-mute); border-top:1px dashed var(–line-soft); padding-top:8px; line-height:1.6}
+.lev .lvgate b{font-weight:500}
+.lev.l1{border-color:rgba(154,143,126,.3)} .lev.l1 .lvn{color:var(–gas)} .lev.l1 .lvgate b{color:var(–gas)}
+.lev.l2{border-color:rgba(123,169,195,.3)} .lev.l2 .lvn{color:var(–cold-bright)} .lev.l2 .lvgate b{color:var(–cold-bright)}
+.lev.l3{border-color:rgba(205,165,97,.34)} .lev.l3 .lvn{color:var(–brass)} .lev.l3 .lvgate b{color:var(–brass)}
+.lev.l4{border-color:rgba(239,140,62,.42); background:linear-gradient(180deg,rgba(239,140,62,.07),var(–panel))} .lev.l4 .lvn{color:var(–hot-bright)} .lev.l4 .lvgate b{color:var(–hot-bright)}
+.levlink{display:flex; align-items:center; justify-content:center; padding:0 7px; color:var(–line-soft); font-size:1.05rem}
+
+/* timeline */
+.tl{position:relative; margin-top:38px; padding-left:4px}
+.tl-spine{position:absolute; left:74px; top:14px; bottom:18px; width:2px; background:linear-gradient(180deg,var(–cold) 0%,var(–brass) 48%,var(–hot) 100%); opacity:.6}
+.tl-node{position:relative; display:grid; grid-template-columns:60px 1fr; gap:34px; margin-bottom:18px; align-items:start}
+.tl-node .yr{font-family:var(–lat); font-weight:700; font-size:.82rem; color:var(–brass); text-align:right; padding-top:1px}
+.tl-node .dot{position:absolute; left:68px; top:4px; width:14px; height:14px; border-radius:50%; background:var(–bg2); border:2px solid var(–brass); z-index:2}
+.tl-node.key .dot{border-color:var(–hot); background:var(–hot); box-shadow:0 0 12px rgba(239,140,62,.5)}
+.tl-node .ev{padding-left:6px}
+.tl-node .ev .et{font-family:var(–serif); font-weight:600; font-size:1rem; color:var(–ink)}
+.tl-node .ev .ed{font-size:.85rem; color:var(–ink-soft)}
+.tl-node.key .ev .et{color:var(–hot-bright)}
+
+/* part banner */
+.partband{display:grid; grid-template-columns:auto 1fr; gap:24px; align-items:center; margin:40px 0 22px; padding:24px 28px; background:linear-gradient(100deg,var(–panel2),var(–panel)); border:1px solid var(–line); border-left:4px solid var(–hot); border-radius:3px}
+.partband .pno{font-family:var(–lat); font-weight:900; font-size:2.4rem; color:var(–hot-deep); line-height:.9}
+.partband h3{font-family:var(–serif); font-weight:700; font-size:1.34rem; color:var(–ink); margin-bottom:4px}
+.partband p{font-size:.86rem; color:var(–ink-mute)}
+
+/* chapter cards */
+.ch{background:var(–panel); border:1px solid var(–line); border-radius:3px; padding:22px 24px; margin-bottom:14px; transition:border-color .3s}
+.ch:hover{border-color:var(–brass)}
+.ch-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:16px; padding-bottom:13px; border-bottom:1px solid var(–line-soft)}
+.ch-no{font-family:var(–lat); font-weight:700; font-size:.74rem; color:var(–brass); border:1px solid var(–line); border-radius:3px; padding:3px 9px; white-space:nowrap}
+.ch-head h4{font-family:var(–serif); font-weight:700; font-size:1.1rem; color:var(–ink); flex:1; min-width:200px}
+.ch-who{font-family:var(–lat); font-size:.66rem; letter-spacing:.1em; text-transform:uppercase; color:var(–ink-mute); font-weight:600}
+.ch-beats{display:grid; grid-template-columns:1fr 1fr 1fr; gap:0}
+.beat{padding:4px 18px; position:relative}
+.beat:first-child{padding-left:0}
+.beat:last-child{padding-right:0}
+.beat + .beat{border-left:1px solid var(–line-soft)}
+.beat .bl{font-family:var(–lat); font-size:.6rem; letter-spacing:.13em; text-transform:uppercase; font-weight:600; display:block; margin-bottom:6px}
+.beat.scene .bl{color:var(–ink-mute)}
+.beat.turn .bl{color:var(–brass)}
+.beat.hook .bl{color:var(–hot-bright)}
+.beat p{font-size:.86rem; color:var(–ink-soft); line-height:1.74}
+.beat.turn p{color:var(–ink)}
+.ch.author{border-color:rgba(239,140,62,.4); background:linear-gradient(180deg,rgba(239,140,62,.06),var(–panel))}
+.ch.author .ch-no{border-color:var(–hot); color:var(–hot-bright)}
+.author-tag{font-family:var(–lat); font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; font-weight:600; color:var(–hot-bright); border:1px solid rgba(239,140,62,.4); border-radius:20px; padding:2px 10px}
+
+/* note */
+.note-box{margin-top:22px; padding:18px 22px; border-left:3px solid var(–brass); background:var(–panel2); border-radius:0 3px 3px 0; font-size:.9rem; color:var(–ink-soft)}
+.note-box b{color:var(–ink); font-weight:500}
+.note-box.cold{border-left-color:var(–cold)}
+
+/* todo */
+.todo{margin-top:30px; display:flex; flex-direction:column; gap:2px}
+.todo-item{display:grid; grid-template-columns:auto 1fr; gap:18px; align-items:start; padding:17px 4px; border-bottom:1px solid var(–line-soft)}
+.todo-item:last-child{border-bottom:none}
+.todo-item .bx{width:24px; height:24px; border:1.5px solid var(–hot-deep); border-radius:4px; flex-shrink:0; margin-top:2px}
+.todo-item .tt{font-family:var(–serif); font-weight:700; color:var(–ink); font-size:.99rem}
+.todo-item .td{font-size:.86rem; color:var(–ink-soft); display:block; margin-top:3px}
+
+/* footer */
+footer{border-top:1px solid var(–line); padding:54px 0 70px; margin-top:20px}
+footer .wrap{display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px}
+footer .fl{font-family:var(–serif); font-size:1.05rem; color:var(–ink-soft)}
+footer .fl b{color:var(–hot-bright); font-weight:700}
+footer .fr{font-family:var(–lat); font-size:.74rem; letter-spacing:.16em; text-transform:uppercase; color:var(–ink-mute); text-align:right; line-height:1.9}
+
+@media(max-width:760px){
+.wrap{padding:0 20px}
+section{padding:58px 0}
+.hero .box{display:none}
+.chain{flex-direction:column; gap:0}
+.clink{transform:rotate(90deg); padding:8px 0}
+.dec{grid-template-columns:1fr; gap:6px}
+.vs{grid-template-columns:1fr}
+.fragment{grid-template-columns:1fr}
+.frag-col.gap{border-left:none; border-top:1px solid var(–line)}
+.uways{grid-template-columns:1fr}
+.levs{flex-direction:column}
+.levlink{transform:rotate(90deg); padding:7px 0}
+.journey-spine{left:19px}
+.jstage{padding-left:52px}
+.synth-row{flex-direction:column}
+.person{grid-template-columns:1fr}
+.person .rail{flex-direction:row; gap:14px; padding:16px}
+.person .body{border-left:none; border-top:1px solid var(–line); padding:22px 18px}
+.tl-spine{left:50px}
+.tl-node{grid-template-columns:42px 1fr; gap:24px}
+.tl-node .dot{left:44px}
+.partband{grid-template-columns:1fr; gap:8px; padding:18px 18px}
+.ch-beats{grid-template-columns:1fr}
+.beat{padding:14px 0}
+.beat:first-child{padding-top:0}
+.beat + .beat{border-left:none; border-top:1px solid var(–line-soft)}
+}
+</style>
+
+</head>
+<body>
+
+<!-- HERO -->
+
+<header class="hero">
+  <svg class="box" viewBox="0 0 240 200" fill="none" aria-hidden="true">
+    <defs><linearGradient id="gold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#bd5d1d"/><stop offset="0.5" stop-color="#cda561"/><stop offset="1" stop-color="#ffb469"/>
+    </linearGradient></defs>
+    <rect x="48" y="74" width="144" height="96" rx="4" stroke="#3a2f23" stroke-width="2"/>
+    <path d="M48 92 L120 60 L192 92" stroke="#3a2f23" stroke-width="2" fill="none"/>
+    <path d="M48 92 L48 74 L120 42 L192 74 L192 92" stroke="#3a2f23" stroke-width="2" fill="none"/>
+    <rect x="92" y="118" width="22" height="12" rx="2" fill="url(#gold)"/>
+    <rect x="118" y="118" width="22" height="12" rx="2" fill="url(#gold)"/>
+    <rect x="105" y="132" width="22" height="12" rx="2" fill="url(#gold)"/>
+    <circle cx="120" cy="92" r="5" fill="#cda561"/>
+  </svg>
+  <div class="wrap">
+    <div class="hero-tag reveal">鷹式系列・第二部　<b>／</b>　故事架構書　<b>／</b>　敘事版藍圖</div>
+    <div class="reveal d1" style="font-family:var(--lat);font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--brass);font-weight:600;margin-bottom:14px">暫定書名 · Working Title</div>
+    <h1 class="reveal d1">《錢是<span class="q">金生</span>》</h1>
+    <p class="reveal d2" style="margin-top:20px;font-family:var(--serif);font-weight:600;font-size:clamp(1rem,2.4vw,1.24rem);color:var(--ink-soft)">諧音「前世今生」。一個家族四代人，與一道聽不真切的謎。</p>
+    <p class="hero-sub reveal d2">阿公留在鐵盒裡的問題：「錢是什麼，你想過嗎。」一本會回話的筆記本，一個決定不再把貧窮傳下去的人。這本書，要用一個家族三代人的故事，讓讀者在不知不覺裡，讀完一整套理財世界觀。</p>
+    <div class="hero-meta reveal d3">
+      <span><b>體裁</b>故事帶動的理財書</span>
+      <span><b>主軸</b>一個家族，三代人</span>
+      <span><b>裝置</b>一本會回話的本子</span>
+      <span><b>使命</b>終結三代的貧窮劇本</span>
+    </div>
+    <div class="scroll-cue reveal d4">向下，走進這個家</div>
+  </div>
+</header>
+
+<!-- BAND -->
+
+<div class="band">
+  <div class="wrap reveal">
+    <p>理財書讀起來，總是冰冷的：滿滿的數字、歷史與術語。<br>這一本，要讓讀者<span class="mk">一不小心，就把它看完</span>。</p>
+  </div>
+</div>
+
+<!-- 01 終極使命 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">01 ／ THE MISSION</div>
+    <h2 class="sec reveal d1">終極使命：定海神針</h2>
+    <p class="lead reveal d2">一個只想讓自己變有錢的主角，讀者會跟著他，卻不會真的愛他。這本書的格局不往外推，不去拯救世界。它往內、往深：一個家族，三代人，每一代都把自己的局限，當成禮物，傳給了下一代。</p>
+
+```
+<div class="manifesto reveal d2">
+  <p>這不是一個人讓自己<span class="mk">變有錢</span>的故事。<br>這是一個人，決定不再把<span class="mk">貧窮</span>，當成遺產傳下去的故事。</p>
+  <div class="sm">The book's north star</div>
+</div>
+
+<div class="chain reveal d3">
+  <div class="gen-node cold">
+    <div class="gl">第一代</div>
+    <div class="gn">阿公</div>
+    <div class="gp">他傳下的是：<em>對紙鈔的恐懼</em></div>
+  </div>
+  <div class="clink">▸</div>
+  <div class="gen-node cold">
+    <div class="gl">第二代</div>
+    <div class="gn">媽媽</div>
+    <div class="gp">她傳下的是：<em>一張過時的地圖</em></div>
+  </div>
+  <div class="clink">▸</div>
+  <div class="gen-node">
+    <div class="gl">第三代</div>
+    <div class="gn">主角</div>
+    <div class="gp">第一個有機會「看懂」的人。鎖鏈，要在他這裡剪斷。</div>
+  </div>
+  <div class="clink cut">✂<small>斷鏈</small></div>
+  <div class="gen-node free">
+    <div class="gl">第四代</div>
+    <div class="gn">孩子</div>
+    <div class="gp">第一個，<em>生來就自由</em>的人。</div>
+  </div>
+</div>
+<div class="note-box reveal d3">每一代人都出於愛，卻把自己的局限，當成禮物送給下一代。主角的任務，不是變富有，是讓這條傳了三代的鎖鏈，在他這裡斷掉。</div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 02 敘事策略 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">02 ／ NARRATIVE STRATEGY</div>
+    <h2 class="sec reveal d1">敘事策略：四條準則</h2>
+    <p class="lead reveal d2">把一套很硬的框架，變成一個讓人放不下的故事。這四件事已經定案，是動筆時要一直遵守的規矩。</p>
+    <div class="decisions">
+      <div class="dec reveal d2">
+        <div class="dn">01</div>
+        <div>
+          <h3>虛構的主角，但他的靈魂，是作者自己的</h3>
+          <p>主角的「靈魂」是真的：那種抓住一個問題非追到底的勁、那個「好玩」的內核、跨領域的腦，還有真實的抉擇與掙扎。但他的「履歷」是自由塑造的。<span class="em">借出內在的真實，保留塑造外在的自由</span>，這樣讀者才站得進他的位置。</p>
+        </div>
+      </div>
+      <div class="dec reveal d3">
+        <div class="dn">02</div>
+        <div>
+          <h3>用「年老的主角」當敘事者，回頭講自己的故事</h3>
+          <p>整本書是主角走過來之後，回望這一生。每一次轉身印出框架，<span class="em">都不是老師上課，是過來人說「我當年不懂的事」</span>。讀者跟著年輕的主角一起犯錯、一起發現。</p>
+        </div>
+      </div>
+      <div class="dec reveal d2">
+        <div class="dn">03</div>
+        <div>
+          <h3>每一章是「編織好的整體」，四拍一章</h3>
+          <p>這是鷹式敘事法放大到一章：場景開啟，故事建立共感，<span class="em">轉身對讀者印出框架</span>，回到故事收一個鉤子。紀律：轉身那一拍，永遠扣著開場的場景，它不是新的一節課。</p>
+        </div>
+      </div>
+      <div class="dec reveal d3">
+        <div class="dn">04</div>
+        <div>
+          <h3>第二人稱：那個「你」，同時是主角，也是讀者</h3>
+          <p>故事主體用「我」。但在轉身那一拍，敘事者可以穿過紙面，直接對「你」說話。<span class="em">那個「你」，分不清是書裡的人，還是正在讀的人</span>，而那個分不清，就是代入感最強的地方。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 03 會回話的本子 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">03 ／ THE ENGINE</div>
+    <h2 class="sec reveal d1">那本會回話的本子</h2>
+    <p class="lead reveal d2">這是全書的引擎。它讓「解釋框架」這件事有一個有血有肉的出口，也讓整本書最深的那個比喻，變成了劇情本身。</p>
+
+```
+<h3 class="sub reveal d2"><span class="pre">The Device</span>裝置：一條規則，講一次就好</h3>
+<p class="lead reveal d2" style="margin-top:6px">阿公留下一本舊筆記本。主角開始在空白頁上寫字，某一個晚上，那一頁回話了。字跡是他自己的，只是更老。沒有發光的機器，沒有科幻的特效。</p>
+<div class="rulecard reveal d2">
+  <div class="rk">唯一的規則</div>
+  <p>你寫，它回。字是你的，只是更老。<br>它怎麼運作，全書不解釋。一個裝置，一條規則。</p>
+</div>
+
+<h3 class="sub reveal d2"><span class="pre">The Voice</span>那個聲音，不是 AI</h3>
+<p class="lead reveal d2" style="margin-top:6px">只要那個聲音的功能是「供應正確答案」，它就一定會像 AI。所以它的身分，必須從「老師」改成「一個帶著悔意的過來人」。</p>
+<div class="vs">
+  <div class="vscol no reveal d2">
+    <div class="vh">它不是</div>
+    <ul>
+      <li>一個知識的供應站</li>
+      <li>有問必答、永遠在線</li>
+      <li>中立、乾淨、沒有情緒</li>
+      <li>無所不知</li>
+    </ul>
+  </div>
+  <div class="vscol yes reveal d3">
+    <div class="vh">它是</div>
+    <ul>
+      <li>一個真的活過這一遭的人</li>
+      <li>會犯錯、會固執、會逃避講太痛的事</li>
+      <li>帶著悔，會不耐煩，也會心疼</li>
+      <li>權威來自「我活過，而且活得不漂亮」</li>
+    </ul>
+  </div>
+</div>
+<div class="note-box reveal d3"><b>紀律：</b>它每一次開口，要先有情緒、有立場，才有資訊。框架不從它嘴裡「教」出來，是從它的懊悔裡漏出來。</div>
+
+<h3 class="sub reveal d2"><span class="pre">The Loop</span>閉合迴圈，沒有悖論</h3>
+<p class="lead reveal d2" style="margin-top:6px">主角會成功，是因為未來的他指引了他；而未來的他之所以指引，是因為他記得自己曾經被指引，於是選擇把它傳下去。沒有東西被「改變」，這條路本來就是通的。它不是時光機，它是一個父親，寫給孩子的一本書。</p>
+
+<h3 class="sub reveal d2"><span class="pre">The Double Loop</span>雙閉環：讀者，就是未來的自己</h3>
+<p class="lead reveal d2" style="margin-top:6px">讀者翻開這本書的那一刻，就坐進了「未來的自己」那個位置。他讀的不是別人的故事，是一封信，一封他自己寫給此刻這個還在掙扎的自己的信。書裡那本本子是虛構的，讀者手上這本書是真的。這本書本身，就是那本會回話的本子。</p>
+<div class="loopviz reveal d2">
+  <div class="rings">
+    <div class="ring outer"></div>
+    <div class="ring inner"></div>
+    <div class="ring-core"><span>這本書<br>＝那本本子</span></div>
+  </div>
+  <div class="loop-text">
+    <div class="lt cold">
+      <span class="ltk">內圈 · 主角的迴圈</span>
+      <p>被未來的自己指引 → 長大、走過來 → 成為那個指引者。他被拯救，所以他去拯救。</p>
+    </div>
+    <div class="lt hot">
+      <span class="ltk">外圈 · 讀者的迴圈</span>
+      <p>翻開書，就坐進「未來的自己」的位置 → 被這個聲音帶著走完一程 → 闔上書，被交棒。書的最後一句，敘事者轉過來對讀者說：現在，輪到你寫了。</p>
+    </div>
+  </div>
+</div>
+
+<h3 class="sub reveal d2"><span class="pre">A Recurring Scene</span>反覆用到的場景：雙線對話</h3>
+<p class="lead reveal d2" style="margin-top:6px">這是本子最常被用到的一種場景結構。主角在同一個夜晚，一邊跟媽媽說話，一邊跟本子說話：左邊是舊地圖，右邊是新地圖，兩種金錢世界觀正面對撞，而主角夾在中間。讀者不需要被解釋兩者的差別，他親眼看著兩個聲音交錯。</p>
+<div class="note-box reveal d2"><b>紀律：</b>當媽媽說出她的辛苦（例如還房貸還得好累），本子的回應，不可以是「房貸是好工具，你媽不懂」。本子要先給情緒，而且站在心疼媽媽這一邊：先嘆一口氣，說「我們都讓她一個人，在那裡還了二十年」，然後框架才從這份悔意裡漏出來。框架，是用來讓主角心疼媽媽、進而下定決心，不是用來證明媽媽笨。</div>
+
+<h3 class="sub reveal d2"><span class="pre">Character Sheet</span>本子的角色卡</h3>
+<p class="lead reveal d2" style="margin-top:6px">寫作時的依據。一句話定義它：介面像 AI，靈魂是真人。</p>
+<div class="vs">
+  <div class="vscol yes reveal d2">
+    <div class="vh">介面：像 AI</div>
+    <ul>
+      <li>對話式、即時，像 2023 年的 AI 視窗</li>
+      <li>這個形式貼合張杰亞的時代，他這代人本能信任它</li>
+      <li>讀者一開始會以為它就是個 AI 工具</li>
+      <li>讀到後來才驚覺：背後是一個真實的靈魂</li>
+    </ul>
+  </div>
+  <div class="vscol no reveal d3" style="border-color:rgba(239,140,62,.4)">
+    <div class="vh" style="color:var(--hot-bright)">靈魂：是真人</div>
+    <ul>
+      <li>背後是年老的張杰亞，一個帶悔意的過來人</li>
+      <li>說的每一句話，要有真人的體溫、脾氣、悔意</li>
+      <li>會岔題、會固執、會說「這個我當年也搞砸過」</li>
+      <li>它比 AI 更高級，因為它不是工具，它是一個人</li>
+    </ul>
+  </div>
+</div>
+<div class="note-box reveal d2"><b>最關鍵的分寸：</b>「介面像 AI」和「字句像 AI」是兩回事。視窗可以是冷的、AI 形狀的，但裡面跳出來的每一句話，必須是熱的、是人。介面像 AI 不是問題，字句像 AI 才是問題。要的是一個 AI 形狀的視窗裡，住著一個有體溫的人，這個反差本身就迷人。</div>
+<div class="note-box reveal d3"><b>本子 vs AI 工具，書裡並存：</b>本子是「未來的自己」，給的是智慧、方向、為什麼，它是人。AI 是張杰亞手上真實的工具，給的是技能、執行、怎麼做，它是工具。本子甚至會教張杰亞善用 AI。本子給方向（熱），AI 給執行（冷），而人，始終坐在駕駛座上。讀者要學會的，正是分辨：同樣是螢幕上跳出來的字，哪個是工具，哪個是一個靈魂。</div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 04 三代人物 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">04 ／ THREE GENERATIONS</div>
+    <h2 class="sec reveal d1">三代人物小傳</h2>
+    <p class="lead reveal d2">阿公、媽媽、主角。三個人，一個家。他們不是「錯、錯、對」的進步階梯，是三個人各握著一塊真理的碎片。每一代都沒有錯，每一代都只是還沒看到全部。主角要做的，不是推翻他們，是把碎片拼起來。</p>
+    <div class="people">
+
+```
+  <div class="person cold reveal d2">
+    <div class="rail">
+      <span class="ic">🪙</span>
+      <span class="gen">第一代 ／ 金本位</span>
+      <span class="nm">阿公</span>
+    </div>
+    <div class="body">
+      <p class="proto">原型：作者真實的爺爺。一位醫生，一個有信仰的人，一個別人塞錢、他卻不收的人。他來自一條血脈：他的父親（作者的曾祖父）也是醫生，曾在自家粒米束薪時，拿錢給一個求助的陌生婦人蓋草房，連來鬥爭他的人都說，他不是惡霸，是「善霸」。</p>
+      <div class="core-line"><span class="ck">他的核心</span>他不是不懂流動。他懂，但他被困住，做不到。</div>
+      <div class="prow"><span class="pk">生平</span><p>約 1948 年出生，十幾歲時隻身渡海來台，鄉音跟了他一輩子。他把錢換成黃金，收進鐵盒，這不是貪財，也不是守舊。他是醫生，他很聰明，他其實知道「錢使金生」這個道理。但在他的處境裡，黃金是他唯一敢做的、最聰明的保本。1971 年尼克森關閉黃金窗口那年他二十出頭，他不懂那些名詞，卻用一生的直覺防著同一件事。信仰與「善霸」的血脈，流在他身上。他這一生最放不下的，是那個獨自帶著孩子的女兒。</p></div>
+      <div class="fragment">
+        <div class="frag-col truth">
+          <div class="fh">他握有的真理碎片</div>
+          <ul>
+            <li><b>真實資產：</b>把勞動存進印不出來的東西，一生對抗通膨</li>
+            <li><b>資產握在自己手裡：</b>對「交易對手風險」天生不安，不把命運交給一間銀行</li>
+            <li><b>為錢賦予任務：</b>每塊金子都記下「為了誰」，錢就不亂跑</li>
+            <li><b>他其實懂最高那一層：</b>他知道「錢使金生」，知道流動才會增值</li>
+          </ul>
+        </div>
+        <div class="frag-col gap">
+          <div class="fh">他的缺角：懂，卻做不到</div>
+          <ul>
+            <li><b>時代不允許：</b>隻身來台、沒有家底與安全網，他輸不起「流動」的風險</li>
+            <li><b>他要守的是女兒：</b>背後有要守護的人，他不敢拿那個「底」去冒險</li>
+            <li><b>他沒有工具：</b>那個年代沒給他安全流動的管道，他空有道理，沒有手段</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note-box reveal d2" style="margin-top:14px"><b>關鍵：阿公不是「不懂的人」，是「懂、卻做不到的人」。</b>　這比「不懂」要悲傷一百倍。他每一次把金子放進鐵盒，心裡都清楚這塊金子本來可以「生」，但他不敢。他的「靜止」，不是無知的固執，是一個清醒的人，認清自己輸不起的處境後，做出的、悲傷而負責任的選擇。前半書「主角眼中固執的阿公」，是刻意的限制視角，為的是後半謎底揭開時，那一記全面翻案的衝擊：原來我們跟主角一樣，錯看了阿公一輩子。</div>
+      <div class="prow"><span class="pk">在書中的功能</span><p>第一部「金錢的真相」最好的老師。同時，他也是第四部「冷資產的極限」最好的證據，但那個極限不是他的無知，是他的時代。最深的一層：鐵盒裡那四個字「錢使金生」，不是一個老人的教誨，是一個懂卻沒能做到的人，留給後代的託付，甚至是懺悔。他在說：這件事我懂，但我這輩子沒機會、沒膽量去做，你，替我做。</p></div>
+      <div class="prow"><span class="pk">關鍵物件</span><p>那個鐵盒，裝著金子，與一本記著「每塊金子為了誰」的小本子。那本子，就是後來會回話的本子。</p></div>
+      <div class="prow"><span class="pk">一個橫跨全書的諧音謎</span><p>阿公是外省人，鄉音很重。他有一句話，主角從小到大，一輩子聽不真切。這句聽不清的話，是一道拉滿全書的長鉤子，也是主角的進度條：他每聽懂一層，人生就往前一個階段。口音在書裡不是笑點，是溫柔的東西，是主角與阿公之間那道又親密、又隔著一整段顛沛流離的牆。主角最後「聽懂」的那一刻，讀者會掉眼淚，不會發笑。</p></div>
+      <div class="phrase">
+        <div class="ph-top">那道謎，有<b>三層</b></div>
+        <div class="ph-stage"><span class="pst">第一層</span><span>主角從小聽成 <b>「錢是金生」</b>。錢就是金子，財富是天生那塊金屬。靜止的世界觀，冷資產。這是主角誤解了一輩子的版本，也是阿公的處境逼他活成的樣子。</span></div>
+        <div class="ph-stage"><span class="pst">第二層</span><span>開竅後以為的修正：<b>「錢是勤生」</b>。錢是勤勞、靠一雙手生出來的。源頭從金子挪到了人的勞動，對，但停在「賺錢」，還沒講到流動。</span></div>
+        <div class="ph-stage"><span class="pst">第三層</span><span>真正的答案：<b>「錢使金生」</b>。關鍵在「使」。錢不是拿來抓住的，是拿來推動的，讓錢流動、做功，它才會生。這是熱資產，是流動，是全書的本質。</span></div>
+      </div>
+      <div class="note-box reveal d2" style="margin-top:14px"><b>謎底，是用看的，不是用聽的。</b>　主角不是「聽懂」那四個字，是在最後，親眼「看見」它們，刻在鐵盒上、或寫在本子的最後一頁。阿公知道自己的口音會糊掉最重要的話，所以他把答案，用寫的、用刻的，留了下來。聽的會錯，留下來的不會。這也呼應那本會回話的本子：重要的東西，要用寫的。</div>
+      <div class="pquote">「錢是什麼，你想過嗎。」<span style="font-size:.78rem;color:var(--ink-mute);font-family:var(--sans)">　一個誠實的人，把一個他自己一輩子沒解開的問題，慎重地交了下去</span></div>
+    </div>
+  </div>
+
+  <div class="person warm-n reveal d3">
+    <div class="rail">
+      <span class="ic">🕯️</span>
+      <span class="gen">第二代 ／ 退休金劇本</span>
+      <span class="nm">媽媽<span style="font-size:.82rem;font-weight:500;color:var(--ink-mute);display:block;margin-top:2px">本名 家菁</span></span>
+    </div>
+    <div class="body">
+      <p class="proto">原型：在經濟變動的年代裡，一個人撐起整個家的單親媽媽。她是阿公的女兒，名叫家菁。</p>
+      <div class="core-line"><span class="ck">她的核心</span>在一個搖晃的世界裡，為孩子，抓住一點踏實。</div>
+      <div class="prow"><span class="pk">生平</span><p>約 1968 年出生，阿公的女兒，獨自把主角帶大。書裡，敘事者是她兒子，所以平常都喚她「媽」；她的本名「家菁」只在幾個特別的時刻亮起，例如阿公本子上那一行「家菁的學費」，例如後記。名字平常藏著，只在對的時刻響一次。她到現在還不用網銀、不用數位帳戶，堅持那本邊角翻爛的存摺。這不是跟不上時代，是不安：螢幕上的數字會跳、會變、滑一下就不見，但存摺刷出來，黑字印在紙上，她的手指可以壓著那一行。那一行，是她一整個月省吃儉用，唯一摸得到的證據。她記帳也用手寫，一筆一筆。她要的，是真實地、用身體感覺到她的每一塊錢。</p></div>
+      <div class="prow"><span class="pk">職涯 · 一部她自己的金錢史</span><p>她做過三段工作，剛好是「面對金錢，三種越來越保守的姿態」。<b style="color:var(--ink);font-weight:500">早年</b>，她在一家公司做行政，那其實是一個後來爆掉的老鼠會。那是個全民投資、人人喊發財的年代，她身在其中，被泡沫的氛圍捲著走，並不知道自己在做什麼。公司出事，她是被蒙在鼓裡的小齒輪、是受害者之一。她第一次，被錢狠狠燙過。<b style="color:var(--ink);font-weight:500">後來</b>，她做過證券營業員，天天看盤、跟客戶談股票。所以她絕不是「不懂理財的女人」，她太懂了，她在最靠近浪的地方站過，看過太多人翻船。<b style="color:var(--ink);font-weight:500">最後</b>，她選擇成為公務員。</p></div>
+      <div class="core-line"><span class="ck">那句話的真正重量</span>她去當公務員，是因為那是當時最能把孩子養大的穩定收入。</div>
+      <div class="prow"><span class="pk">這句話的意思</span><p>公務員對她，不是一個職業選擇，是一個母親的犧牲。她做過熱鬧的行政、刺激的證券，她的人生本來可以是另一個樣子。但她有一個孩子要養，她一個人，所以她把自己人生所有的可能性收起來、折好，換成一份最不會出錯的工作。她叫主角「找個穩定的工作」，是因為「穩定」這兩個字，是她用全部的人生，替孩子換來的。她的保守不是天生膽小，是一個被燙過、又看過太多翻船的人，留下的疤。</p></div>
+      <div class="fragment">
+        <div class="frag-col truth">
+          <div class="fh">她握有的真理碎片</div>
+          <ul>
+            <li><b>信封袋理財法：</b>為每一塊錢先指定任務，再花用</li>
+            <li><b>手寫記帳：</b>對金錢的「在場感」，從不與錢失聯</li>
+            <li><b>極致節流：</b>把支出控制，做到人類的極限</li>
+            <li><b>穩健的冷資產投資：</b>買房、買龍頭股與國營事業股</li>
+            <li><b>絕不碰惡性負債：</b>天生避開了那台掏空人的加壓馬達</li>
+          </ul>
+        </div>
+        <div class="frag-col gap">
+          <div class="fh">她的缺角</div>
+          <ul>
+            <li>所有信封都是「支出」信封，沒有一格叫「讓錢長大」</li>
+            <li>節流有天花板，最多減到零；開源沒有天花板</li>
+            <li>把所有負債都當毒蛇：連低利房貸這條良性的繩子，都拼命提前還掉</li>
+            <li>把「一份穩定的工作」當成唯一的資產，沒想過她自己、她的孩子，才是</li>
+          </ul>
+        </div>
+      </div>
+      <div class="prow"><span class="pk">在書中的功能</span><p>「守」的滿分示範，也是「光靠守，在這個時代不夠」的活證據。<b style="color:var(--ink);font-weight:500">她不是因為做錯什麼而辛苦，她是把所有「對的事」都做盡了，卻發現那一整套只有守、沒有攻。</b>書要尊敬她退到公務員的決定：在她的年代、她的處境，那是百分之百正確、充滿愛的選擇。這本書批評的不是媽媽，是時代變了，連「穩定」本身都不穩定了。我們批評的永遠是那張過時的地圖，不是畫地圖、並把它鄭重交出來的母親。</p></div>
+      <div class="prow"><span class="pk">關鍵物件</span><p>一本邊角翻爛的存摺、一疊信封、一本手寫帳。還有那句話：「找個穩定的工作，做到退休就好。」</p></div>
+      <div class="pquote warm">「她把一張過時的地圖，當成最珍貴的禮物，交到了兒子手上。」</div>
+    </div>
+  </div>
+
+  <div class="person hot reveal d2">
+    <div class="rail">
+      <span class="ic">📱</span>
+      <span class="gen">第三代 ／ AI 時代</span>
+      <span class="nm">張杰亞</span>
+    </div>
+    <div class="body">
+      <p class="proto">設定：虛構主角，但靈魂是作者自己的。履歷自由，靈魂真實。</p>
+      <div class="prow"><span class="pk">他是誰</span><p>1994 年出生，故事的「現在」是 2023 年，他 29 歲。29 歲，是那個「我好像該有點什麼了，但我手上什麼都沒有」的年紀。由媽媽一個人帶大。他的內在是作者的：抓著一個問題非追到底、連半夜都在想的那種勁。</p></div>
+      <div class="prow"><span class="pk">名字的重量</span><p>他姓張，跟著媽媽姓。這個名字對作者有一份私密的意義：他是「平行時空裡的那個自己」，在某個岔路口走了另一條路、因此沒有變成今天的作者、還困在掙扎裡的那個人。靈魂忠於作者，履歷留給讀者。書外的「年老敘事者」與書內的張杰亞，是同一個人的兩端。</p></div>
+      <div class="prow"><span class="pk">他的工作 · 房務</span><p>他在一間商務旅館做房務，派遣，合約一年一簽。房務這份工作，身上同時藏著四個這本書需要的東西：它是純粹的<b style="color:var(--ink);font-weight:500">冷算力</b>（有 SOP、有標準答案）；它正被自動化與排房系統<b style="color:var(--ink);font-weight:500">優化掉</b>；它要求他「彷彿沒有人來過」，一份被要求<b style="color:var(--ink);font-weight:500">徹底不在場</b>的勞動；而他每天進出二三十個房間，沉默地<b style="color:var(--ink);font-weight:500">觀察著各式各樣的人生</b>。他的素材庫，在做房務時就一間房一間房地囤積著了。</p></div>
+      <div class="prow"><span class="pk">他的數字 · 卡住</span><p>時薪約 190 元，旺季做好做滿月入約 3 萬 8 到 4 萬，淡季班被排得很少。關鍵的對照：他清一間「彷彿沒有人來過」的房，標準時間約 25 到 30 分鐘，為自己掙到 80 幾塊；而那間房，旅館一晚賣三五千。他不是在創造價值，是在維護價值，讓別人的資產可以重複收費。扣掉房租、吃飯、勞健保，月底帳戶剩個位數的千。他不是赤貧，是「卡住」，一種看得到天花板的卡住。</p></div>
+      <div class="prow"><span class="pk">他的學歷 · 一張冷掉的支票</span><p>他大學讀國際企業系（學校留白，讓讀者對號入座）。他學了四年「企業如何運作、價值如何創造」，畢業卻在企業最底層清房間。但更深的一層是：他大學學的經濟學、管理學，本質上是一整套<b style="color:var(--ink);font-weight:500">冷的知識</b>，有標準答案、可被考卷量化、因此可被任何人學、被 AI 一秒取代。他以為「擁有知識」就等於「擁有能力」，他親身證明了這個觀念已經過時。這條線會走一段弧：學歷一開始是一張冷掉、無法兌現的支票，最後會被他重新拿起，焊上自己的人生，加熱成「熱的能力」。他大學沒有白讀，他只是晚了十年，才知道那四年為了什麼。<b style="color:var(--ink);font-weight:500">分寸：不是「讀大學沒用」，是「以為擁有知識就等於擁有能力」這個觀念過時了。</b></p></div>
+      <div class="synth">
+        <span class="sk">他要做的，不是推翻，是拼起三塊碎片</span>
+        <div class="synth-row">
+          <div class="shard s1"><span class="sn">阿公的「保存」</span><span class="sd">真實資產、對抗通膨</span></div>
+          <div class="shard s2"><span class="sn">媽媽的「紀律」</span><span class="sd">分流、在場感、不浪費</span></div>
+          <div class="shard s3"><span class="sn">他自己的「創造」</span><span class="sd">熱資產、價值複利</span></div>
+        </div>
+      </div>
+      <div class="prow"><span class="pk">他與框架的貫通</span><p>他不需要「去學」框架，他的人生本來就是框架。做房務，他活成了冷算力；旅館導入 AI 排房，他撞見冷算力被取代；每天清完的房明天又髒，他活在氣態裡，勞動從不凝結；阿公的鐵盒，是他第一次摸到的固態；他試冷資產，撞牆；最後他把房間裡看過的無聲人生說出來，第一次把氣態凝結成液態。框架對他，不是新知識，是一副終於讓他看懂自己人生的眼鏡。</p></div>
+      <div class="prow"><span class="pk">在書中的功能</span><p>他就是讀者。他的人生弧線，就是整本書的論點鏈。他對阿公與媽媽，最後不是超越，是繼承：把三塊碎片拼成完整的一塊，再加上自己這一塊，傳給第四代。</p></div>
+    </div>
+  </div>
+
+  <div class="person warm-n reveal d3">
+    <div class="rail">
+      <span class="ic">🕊️</span>
+      <span class="gen">旅途中 ／ 給予者</span>
+      <span class="nm">那位醫生</span>
+    </div>
+    <div class="body">
+      <p class="proto">原型：作者真實的曾祖父。一位虛構的當地人，但他的靈魂藍圖，是那位「醫者＋傳道＋粒米束薪卻給予」的善霸。身體是新的，靈魂是真的。</p>
+      <div class="core-line"><span class="ck">他的核心</span>什麼都沒有，卻一直在給。</div>
+      <div class="prow"><span class="pk">他是誰</span><p>張杰亞旅途中，某個貧困之地遇到的一位醫生，同時照顧著一間小教會、或一群人。他物質上幾乎一無所有，心靈卻明顯富足。他不是雲遊四海、開口是哲理的智者，他從不說教，他只是「活著」給張杰亞看。在張杰亞最狼狽、最自我懷疑的夜晚，這個什麼都沒有的人，把僅有的東西分給了他。</p></div>
+      <div class="prow"><span class="pk">在書中的功能</span><p>他讓張杰亞第一次分清楚兩種帳戶。<b style="color:var(--ink);font-weight:500">銀行帳戶</b>那一層，有結構性的不公平，不是努力就能簡單跨過，媽媽的辛苦是真的。<b style="color:var(--ink);font-weight:500">心靈帳戶</b>那一層，不管你銀行帳戶多少，你今天就可以選擇富有。論銀行帳戶，張杰亞比這位醫生富有；論心靈帳戶，他在這位醫生面前窮得發抖。這個道理不是醫生「講」給他聽的，是張杰亞自己看懂的。</p></div>
+      <div class="prow"><span class="pk">分寸</span><p>絕不能寫成「貧窮是你的錯、是你思維不對」，那會打媽媽、也打所有努力卻仍辛苦的讀者一巴掌。他要說的是更誠實的話：錢的那一層，用一整本書教你做大；心靈那一層，你現在、不管多窮，就能開始富有。他的信仰與善，保持普世性，不貼任何宗教標籤，每一個讀者都會被打動。</p></div>
+      <div class="prow"><span class="pk">他怎麼進入這本書</span><p>身體不穿越，靈魂在場。張杰亞遇到「那位醫生」之後，那天晚上帶著震動翻開本子，本子（未來的他）告訴他：你今天遇到的那種人，你不陌生，你的血裡本來就有一個。本子，講出曾祖父的故事。最後在後記，真相揭曉：那位醫生的靈魂，來自一個真實的人，作者的曾祖父。</p></div>
+    </div>
+  </div>
+
+</div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 05 主角的人生弧線 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">05 ／ THE PROTAGONIST'S ARC</div>
+    <h2 class="sec reveal d1">主角的人生弧線</h2>
+    <p class="lead reveal d2">這是讀者的情緒主線。五個階段，剛好就是六部框架的情緒版。主角的時間點，是 ChatGPT 剛出現的那一兩年：他不是 AI 專家，他是一個「聽說有種東西叫 AI」的普通人，半信半疑、有點焦慮、又有點看不起。讀者，會跟他完全同步。</p>
+
+```
+<div class="journey">
+  <div class="journey-spine"></div>
+  <div class="jstage cool reveal d2">
+    <div class="jnum">1</div>
+    <div class="jbox">
+      <div class="jhead"><span class="jn">沉睡</span><span class="jm">序章～第一部 · 情緒：<span class="emo">不知不覺</span></span></div>
+      <p>他按媽媽給的地圖老實走：一份穩定的工作、認真做、月底把錢分進信封。他偶爾覺得累、覺得不太對，卻說不出來，甚至有點瞧不起「在網路上亂搞」的人。他必須先是一個讀者認得出來、跟自己一樣的普通人。</p>
+    </div>
+  </div>
+  <div class="jstage cool reveal d2">
+    <div class="jnum">2</div>
+    <div class="jbox">
+      <div class="jhead"><span class="jn">裂縫</span><span class="jm">第一部結尾 · 情緒：<span class="emo">害怕</span></span></div>
+      <p>三道裂縫同時敲打他：阿公走了，留下鐵盒，死亡逼他想「錢是什麼」；工作出現 AI 的陰影，那個像玩具的東西，竟做得來他每天的事；媽媽老了，她用盡全力，卻好像沒真的贏過。他終於打開鐵盒，本子第一次回話。他不是因為想致富才開始，是因為害怕。</p>
+    </div>
+  </div>
+  <div class="jstage reveal d2">
+    <div class="jnum">3</div>
+    <div class="jbox">
+      <div class="jhead"><span class="jn">看見</span><span class="jm">第二、三部 · 情緒：<span class="emo">驚</span></span></div>
+      <p>本子不給錢、不給方法，本子換掉他的眼睛。他重看阿公的金子、媽媽的信封袋、自己帳戶裡的數字。冷熱算力、三態、熵增，在這裡一一亮起。AI 在此的角色是一面照妖鏡：它照出哪些事是冷的、可被取代的，於是也照出了，什麼才是熱的、是他該去的地方。</p>
+    </div>
+  </div>
+  <div class="jstage reveal d2">
+    <div class="jnum">4</div>
+    <div class="jbox">
+      <div class="jhead"><span class="jn">撞牆</span><span class="jm">第四部 · 情緒：<span class="emo">謙卑</span></span></div>
+      <p>看懂框架後，他像所有人一樣，先試最安全的路：投資、存錢、算 FIRE。他很努力，然後撞牆，本金太小、複利太慢、要算四十年。這個撞牆是必須的：讓讀者裡「靠投資就好」的人一起死心，也讓主角親身證實，媽媽那道「守」的牆，真的是一道牆。</p>
+    </div>
+  </div>
+  <div class="jstage warm reveal d2">
+    <div class="jnum">5</div>
+    <div class="jbox">
+      <div class="jhead"><span class="jn">創造與交棒</span><span class="jm">第五、六部 · 情緒：<span class="emo">點燃</span></span></div>
+      <p>他走投無路，回頭看他唯一有的東西：他自己。他的經歷、他笨拙地想搞懂一切的過程，本身就是素材。他建起熱資產，2020 那場紅海與短影音的抉擇在這裡發生。他終於讀懂了阿公與媽媽。最後，他有了孩子，坐下來，成為那個寫本子的人。他終結了。</p>
+    </div>
+  </div>
+</div>
+
+<h3 class="sub reveal d2"><span class="pre">The Soul of the Arc</span>這條弧線真正的靈魂</h3>
+<p class="lead reveal d2" style="margin-top:6px">主角這一路，表面在「變有錢」。但他真正在經歷的，是學會怎麼跟「不確定」相處。三代人，是面對同一種不安的三種方式。</p>
+<div class="uways">
+  <div class="uway u1 reveal d2">
+    <div class="uw-who">阿公</div>
+    <div class="uw-how">用「凍結」</div>
+    <p>把一切凍成固體（金子），用「不動」對抗不確定。</p>
+  </div>
+  <div class="uway u2 reveal d3">
+    <div class="uw-who">媽媽</div>
+    <div class="uw-how">用「掌控」</div>
+    <p>把一切掐得死緊（信封、存摺、提前還貸），用「控制」對抗不確定。</p>
+  </div>
+  <div class="uway u3 reveal d2">
+    <div class="uw-who">主角</div>
+    <div class="uw-how">學第三種：走進去</div>
+    <p>不靠凍結、也不靠掌控，直接走進那個流動的世界，在裡面創造。</p>
+  </div>
+</div>
+<div class="note-box reveal d3">AI 時代最大的特徵，就是不確定。所以主角的成長，跟整本書的時代背景，是同一件事。<b>這是一個關於「一個害怕不確定的人，如何學會在不確定裡，活成一個創造者」的故事。錢，只是這個故事的外衣。</b></div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 06 家族時間軸 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">06 ／ FAMILY TIMELINE</div>
+    <h2 class="sec reveal d1">貫穿全書的家族時間軸</h2>
+    <p class="lead reveal d2">這條線是全書真正的脊椎。每一章的開場場景，依時間順序串起來，就是這個家族的一部長篇。</p>
+    <div class="tl reveal d2">
+      <div class="tl-spine"></div>
+      <div class="tl-node"><div class="yr">1945–49</div><div class="dot"></div><div class="ev"><div class="et">舊台幣惡性通膨，四萬換一元</div><div class="ed">阿公的父母那一代的金錢創傷。</div></div></div>
+      <div class="tl-node"><div class="yr">約 1948</div><div class="dot"></div><div class="ev"><div class="et">阿公出生</div><div class="ed">在「紙鈔會變壁紙」的故事裡長大。</div></div></div>
+      <div class="tl-node"><div class="yr">約 1968</div><div class="dot"></div><div class="ev"><div class="et">媽媽出生</div><div class="ed">阿公的女兒。</div></div></div>
+      <div class="tl-node key"><div class="yr">1971</div><div class="dot"></div><div class="ev"><div class="et">尼克森關閉黃金窗口</div><div class="ed">阿公二十出頭。世界的錢，悄悄變成了另一種東西。</div></div></div>
+      <div class="tl-node"><div class="yr">70–80s</div><div class="dot"></div><div class="ev"><div class="et">阿公行醫的年代</div><div class="ed">阿公是醫生，別人塞錢他不收。他看不懂法幣，餘錢就換成金子收進鐵盒。</div></div></div>
+      <div class="tl-node"><div class="yr">約 1990</div><div class="dot"></div><div class="ev"><div class="et">媽媽的職涯</div><div class="ed">在一家後來爆掉的老鼠會做行政，被泡沫捲著走；後做證券營業員。她被錢燙過，也看過太多人翻船。</div></div></div>
+      <div class="tl-node"><div class="yr">1994</div><div class="dot"></div><div class="ev"><div class="et">主角出生</div><div class="ed">不久後，媽媽成為單親媽媽。為了一份最能把孩子養大的穩定收入，她去當了公務員。</div></div></div>
+      <div class="tl-node"><div class="yr">2000s</div><div class="dot"></div><div class="ev"><div class="et">主角的童年</div><div class="ed">媽媽一個人撐家。阿公帶童年的主角去銀行（第 3 章的場景）。</div></div></div>
+      <div class="tl-node"><div class="yr">2008</div><div class="dot"></div><div class="ev"><div class="et">金融海嘯</div><div class="ed">當過證券營業員的媽媽，看著市場崩跌，更確信「退到穩定」是對的。</div></div></div>
+      <div class="tl-node"><div class="yr">約 2015</div><div class="dot"></div><div class="ev"><div class="et">主角畢業</div><div class="ed">迎接他的是不穩定的零工世代，他拿不到媽媽要他找的那種工作。</div></div></div>
+      <div class="tl-node"><div class="yr">約 2017</div><div class="dot"></div><div class="ev"><div class="et">媽媽到了退休的年紀</div><div class="ed">她發現，一輩子的精打細算，撐不起接下來的日子，而她還那麼健康。</div></div></div>
+      <div class="tl-node"><div class="yr">2019</div><div class="dot"></div><div class="ev"><div class="et">阿公過世</div><div class="ed">留下鐵盒。主角帶回家，沒有勇氣打開。</div></div></div>
+      <div class="tl-node"><div class="yr">2020</div><div class="dot"></div><div class="ev"><div class="et">疫情，零工經濟爆量</div><div class="ed">主角的不安全感被徹底攤開。</div></div></div>
+      <div class="tl-node key"><div class="yr">2023</div><div class="dot"></div><div class="ev"><div class="et">AI 浪潮，他終於打開了鐵盒</div><div class="ed">序章從這裡開始。本子，第一次回話。</div></div></div>
+      <div class="tl-node"><div class="yr">23–27</div><div class="dot"></div><div class="ev"><div class="et">看懂框架，撞牆，再翻身</div><div class="ed">試了冷資產撞牆，用他唯一有的東西建起熱資產。</div></div></div>
+      <div class="tl-node key"><div class="yr">約 2030</div><div class="dot"></div><div class="ev"><div class="et">主角的孩子出生</div><div class="ed">終章。他坐下來，成為那個寫本子的人。</div></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 06 章節藍圖 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">07 ／ CHAPTER BLUEPRINT</div>
+    <h2 class="sec reveal d1">章節藍圖</h2>
+    <p class="lead reveal d2">每一章四拍：誰的場景、開場那一幕、轉身印出的框架、收尾的鉤子。序章、終章、後記由你親自寫，以下是結構建議。每一張卡都已校準到最新的人物與設定。</p>
+
+```
+<div class="ch author reveal d2">
+  <div class="ch-head"><span class="ch-no">序章</span><h4>一只鐵盒，和一個沒解開的問題</h4><span class="author-tag">你親自寫</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>2023 年。一封系統訊息：張杰亞旅館房務的派遣合約不續約，理由欄寫著流程「優化」。29 歲的他回到租屋處，電視在播黃金創新高。他打開衣櫃深處，那個阿公過世後放了四年、他一直沒勇氣打開的鐵盒。裡面是金子，和一本舊筆記本。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 放一個問題</span><p>不講任何框架。盒裡還有阿公的紙條：「錢是什麼，你想過嗎。」敘事者（年老的張杰亞）說：這個問題，我花了後半輩子才答出來。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>要回答這個問題，得先回到阿公還在的時候。</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">I</div>
+  <div><h3>第一部　金錢的真相：一張會自己變冷的借據</h3><p>用一個家族，揭露金錢的本質。負責回答：為什麼你非投資不可。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第1章</span><h4>薪水，是一份「買鹽的錢」</h4><span class="ch-who">張杰亞 · 第一份薪水</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞第一次領到房務的薪水。時薪一百九，清一間房二十五分鐘，掙八十幾塊。進帳的瞬間很踏實，月底就空了。他算了一下：這份薪水，剛好讓他撐到下一次發薪。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>Salarium，薪水的拉丁字源是「買鹽的錢」。薪水不是讓你自由的資產，是讓你活著、繼續工作的補給。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>他把薪水的事跟媽媽說，媽媽很高興，說了一句：「找個穩定的工作，做到退休就好。」那句話，是媽媽用她的一生換來的結論。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第2章</span><h4>從黃金到借據：金本位的興衰</h4><span class="ch-who">阿公 · 倒敘</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>阿公的診間，看診的空檔，小時候的張杰亞在旁邊。阿公是醫生，鄉音很重。他把收到的診費換成金子，收進鐵盒。他嘴裡念著一句話，張杰亞聽不真切，只聽成四個字：「錢是金生。」</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>錢曾經是看得到摸得到的東西。金本位、布列敦森林、美金。然後 1971，尼克森關閉黃金窗口，錢跟黃金斷開了。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>阿公斷開的那一年，世界上的錢變成了另一種東西。它不再是金子。那它，變成了什麼？</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第3章</span><h4>貨幣即債務：還款，就是銷毀金錢</h4><span class="ch-who">張杰亞的當下 ＋ 童年記憶</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞打開鐵盒後，動的是阿公的本子。他在空白頁上寫下「我快撐不下去了」。隔天，那一頁多了一行不是他寫的字，是他自己的字，只是更老。本子，第一次回話。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>那個聲音不直接給答案，它要張杰亞重看「阿公帶他去銀行那天」：行員沒有搬錢，只是打字。貸款創造存款，貨幣即債務，還款銷毀貨幣。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>如果借的永遠比有的多，每一筆都帶利息，那這個系統，要怎麼活下去。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第4章</span><h4>通膨，是這個系統的宿命</h4><span class="ch-who">媽媽（家菁） · 約 2017 後</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>媽媽到了該退休的年紀。她當過會爆掉的老鼠會公司的行政、當過證券營業員，她對錢一點都不外行。她一輩子精打細算，刷存摺、手寫帳、把錢分進信封。但她算了算，發現那些省下來的，撐不起接下來的日子。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>通膨是宿命，金錢被設計成必定貶值。三個結論：金錢是虛構的想像、通膨是必要之惡、金錢必須流動。媽媽不是不會理財，她比誰都會省，但舊地圖的極限，不是再省就能跨過。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>阿公守金子守了一輩子，媽媽省了一輩子。張杰亞最愛的兩個人，都用盡了全力，還是被困住。那要怎麼做，才不會輸？</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">II</div>
+  <div><h3>第二部　金錢是一種能量</h3><p>張杰亞開始找答案。把上一部的痛，升級成一套他能用的框架。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第5章</span><h4>兩種算力：可以買的，和只能養的</h4><span class="ch-who">張杰亞 · 約 2023</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>旅館導入了新的 AI 排房與自動化系統。沒多久，張杰亞旁邊幾個阿姨的班，就被「優化」掉了。他發現，自己每天在做的房務，一個聰明一點的系統，遲早做得來。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>冷算力是解一道有標準答案的題，可被買、被取代。熱算力是回答一道只有你能回答的題。被取代的工，全是冷算力。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>他開始觀察，發現有些東西時間一久就壞，有些反而長大。差別到底在哪。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第6章</span><h4>熵增與做功：為什麼靜止就是衰敗</h4><span class="ch-who">張杰亞 · 日常觀察</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞把存款放戶頭，想說至少不會變少。但他算了通膨，發現那筆錢每年實質都在縮。他想起阿公的金子，放了幾十年反而沒被吃掉。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>金錢是能量，能量會自發發散。靜止就是被通膨抽乾，這是熵增。對抗它唯一的方法是「做功」：讓能量被導去建造一個結構。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>守住能量是一回事，讓能量變大是另一回事。張杰亞需要一張地圖，看清錢往哪流。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第7章</span><h4>金錢三態模型：氣、液、固</h4><span class="ch-who">張杰亞 · 「水」的場景</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞發薪日，看著錢一筆筆流出去：房租、吃飯、訂閱、還款。他第一次不是看數字，是看著錢像水一樣流走。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>金錢三態模型：氣態（消費）、液態（熱資產，快車道）、固態（冷資產，慢車道）、負債（加壓馬達）。先加溫，後冷凍。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>阿公一輩子在做固態；媽媽拼了命節流，卻沒有人能教她液態那條快車道。但液態，到底是什麼？</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第8章</span><h4>冷與熱：一根溫度計，不是兩個盒子</h4><span class="ch-who">張杰亞 · 對照場景</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞觀察兩個人：一個把錢丟進大盤 ETF 穩穩賺；另一個把舊公寓改造成有風格的空間出租，房客是為了「那個味道」來的。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>直接 vs 間接投資。冷熱是一根溫度計，不是兩個盒子。最底層的判準：你在解一道有標準答案的題，還是回答一道只有你能回答的題。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>張杰亞幾乎什麼都沒有。那像他這樣的人，有沒有資格玩「熱」這一邊？</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">III</div>
+  <div><h3>第三部　這場遊戲，人類玩了一萬年</h3><p>把鏡頭拉遠。敘事體裁裡最輕的一部，全程綁在張杰亞的視角，回答他的疑心。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第9章</span><h4>從文字到生產線：價值，如何一次次離開了人</h4><span class="ch-who">張杰亞 · 研究與思考</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞懷疑「熱資產」只是這幾年紅的概念。他開始查資料、做筆記，這是他第一次「為了搞懂而輸出」。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>文字、印刷術、股份公司、生產線。每一次，原本屬於某個人的能力被冷化、被外包。這不是新遊戲，是一萬年的老遊戲。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>如果這遊戲這麼老，那這一輪，AI 這一輪，有什麼不一樣？</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第10章</span><h4>電腦與 AI：邊界史上最大的一次位移</h4><span class="ch-who">張杰亞 · 當下</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞質疑：AI 不就是一個會回答問題的工具嗎。他看著 AI 幾個月內把他以為安全的工作一塊塊吃掉，但也有些人，反而因為 AI 活得更好。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 半歷史、半教導</span><p>本子用人話講 AI：為什麼是現在，因為三件事剛好到齊：一顆夠快的腦、人類把知識全搬上了網（一整座圖書館）、機器終於讀懂了上下文。然後它會一階一階長大：先能對話，再能自己動手做事，再能像人一樣思考。它把所有「標準答案」的題做掉。<b style="color:var(--ink);font-weight:500">全程不出現任何技術術語。</b></p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>張杰亞確定要往「熱」走。但他先做了一件大部分人會做的事：去試那條看起來最安全的路，冷資產。</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">IV</div>
+  <div><h3>第四部　舊地圖：冷資產，間接投資的世界</h3><p>張杰亞親身走一遍冷資產這張舊地圖。誠實點出極限，也給它應得的位置。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第11章</span><h4>用錢賺錢：冷資產是一道有標準答案的題</h4><span class="ch-who">張杰亞 · 嘗試冷資產</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞開始省錢、投資。他把能擠出來的每一塊錢丟進 ETF，每天看盤、讀財報，非常努力。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>冷資產是間接投資、用錢賺錢、解標準答案題。它穩，但是「本金的遊戲」。張杰亞的本金太小，複利幾乎看不見。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>他算了一筆帳，想知道這樣下去幾歲能自由。算出來的數字，讓他坐在那裡很久。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第12章</span><h4>FIRE：把消費，變成一座融不完的冰山</h4><span class="ch-who">張杰亞 · 算 FIRE</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞認真算 FIRE：4% 法則、年支出乘以二十五。以他現在的本金和儲蓄率，要四十幾年。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>二十五倍法則。三種收入交出三種自由：生存、工作、財務自由。冷資產對張杰亞不是錯的，是太慢了。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>冷資產是富人的保險，不是窮人的階梯。但離開這張舊地圖前，張杰亞發現了它一個沒人說過的用法。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第13章</span><h4>連冷資產，都可以被你加熱</h4><span class="ch-who">張杰亞 · 重新認識阿公</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞本來把阿公當守財奴。但他細讀鐵盒裡的小本子，發現阿公每買一塊金子都記下「為了誰」：屋頂漏、家菁的學費、外孫出生。他開始發現，他可能，從頭到尾都看錯了阿公。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架，也翻案</span><p>冷資產可以被「賦予意義」加熱，錢本身沒有溫度，溫度是你給的。更深的一層：阿公不是不懂流動，他什麼都懂。他只是被他的時代、被他要守護的女兒、被他沒有的工具，困住了。他不是守財奴，他是一個懂、卻做不到的人。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>張杰亞對阿公徹底改觀。但他自己唯一有的，是每天在過的這種爛日子。下一部，他發現那竟然就夠了。</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">V</div>
+  <div><h3>第五部　新地圖：熱資產，直接創造價值</h3><p>全書高潮。張杰亞用他唯一有的東西，他自己的生活，完成逆襲。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第14章</span><h4>價值複利：一條未必需要大本金的曲線</h4><span class="ch-who">張杰亞 · 轉折點</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞決定要做點自己的東西。他想做那個最正統、最被看好的平台（影音長片），卻發現那裡早已擠滿了人，是一片紅海。本子上，未來的自己要他換一個方向看。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>資產複利 vs 價值複利，價值複利不一定需要大本金。更關鍵的是一個冷熱判準：往人人都在解的紅海擠（偏冷），還是往一個還能放進你獨特性的位置（偏熱）。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>他半信半疑地轉向當時還沒人看好的形式（短影音）。然後，它起飛了。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第15章</span><h4>載體與凝結：把會散掉的消費，攔下來</h4><span class="ch-who">張杰亞 · 認真經營</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞開始固定地拍。他發現，同樣是生活裡的鳥事，以前做完就蒸發了，現在它會變成素材。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>載體把氣態消耗攔截、凝結成液態。但凝結有門檻：不是記錄就好，真正讓它凝結的是注入熱算力，你的觀點、你這個人。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>系列開始有人追。但他撞到瓶頸：他想做的，是更大的東西。</p></div>
+  </div>
+</div>
+
+<div class="ch author reveal d2">
+  <div class="ch-head"><span class="ch-no">旅程插曲</span><h4>走出房間：一場賭注，不是一場旅行</h4><span class="author-tag">編織於 15～16 章之間</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">賭注，不是旅行</span><p>張杰亞辭掉房務，拿出僅剩的一點存款去旅行，邊走邊拍、邊寫。辭職那一刻不是解脫的爽感，是恐懼：他做了一個媽媽整夜睡不著的決定，把唯一的安全網拿去燒。象徵：一個一輩子在房間裡「抹掉自己」的人，第一個翻身動作，是走出房間、開始「留下自己」。</p></div>
+    <div class="beat turn"><span class="bl">旅途與那位醫生</span><p>旅途克難、孤獨、自我懷疑，前幾支影片沒人看。他去的地方逼他面對真實與底層，因為那些不被看見的人，就是他自己、是媽媽。然後他遇見「那位醫生」，第一次分清銀行帳戶與心靈帳戶。那晚翻開本子，本子講出曾祖父的故事，他在世界的盡頭，撞見了自己的根。</p></div>
+    <div class="beat hook"><span class="bl">價值複利</span><p>同樣是「去玩」，沒凝結就是氣態、玩完就蒸發；凝結成影片，就是液態的資產。某一支因為他終於誠實、放掉「拍得漂亮」、拍出了他這個人，被看見了。廠商邀約來得「遲」，讓讀者跟著鬆一口氣。雪球滾起來，這就是價值複利。</p></div>
+  </div>
+</div>
+<div class="note-box reveal d2"><b>寫作分寸：</b>這一段要寫「重」，不要寫「美」。讓讀者為他捏一把汗，不是羨慕他。複利不是從「去玩」開始的，是從他敢賭、敢誠實、敢留下自己開始的。不要把「裸辭去旅行」寫成浪漫、人人都該做的選擇。</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第16章</span><h4>熱資產的三個等級：主動、複製、授權</h4><span class="ch-who">張杰亞 · 往上爬</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞的頻道穩了。有廠商來找他，有讀者問他能不能出書，他自己也從留言裡看見了一個沒被滿足的需求。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>熱資產三等級：主動（技能、人脈）、複製（內容，邊際成本趨近零）、授權（系統、權利）。張杰亞正從複製往授權爬。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>張杰亞站在一個他從不敢想的位置。但他清楚，他真正想講的故事，還沒講。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第17章</span><h4>在場，而不是介紹：敢做自己，是最便宜的資產</h4><span class="ch-who">張杰亞 · 回扣家族</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞決定，下一個系列要拍他自己家的故事：阿公的金子、媽媽一個人撐家的那些年、他自己的掙扎。身邊有人勸他別碰。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>在場 vs 資訊。讓人「跟你一起經歷」的內容，信任只迴流給人。獨特性、敢做自己，是唯一冷算力複製不了的資產，也是最便宜的。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>說著說著，張杰亞自己終於聽懂了：阿公、媽媽、和他，三代人其實在回答同一個問題。</p></div>
+  </div>
+</div>
+
+<div class="partband reveal d2">
+  <div class="pno">VI</div>
+  <div><h3>第六部　剩下的，才是你</h3><p>把鏡片交到讀者手上，從「為了你自己」收束，再交棒出去。</p></div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第18章</span><h4>引擎與飛輪：讓熱資產，凝固成冷資產</h4><span class="ch-who">張杰亞 · 成熟期</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞收入穩了。但他半夜會醒，想到一件事：這一切依賴他還能做、還有靈感、還有人看。萬一做不動了呢。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 印出框架</span><p>引擎與飛輪。熱資產是引擎、創造能量，冷資產是飛輪、鎖住能量。相變：價值複利終究要凝固成資產複利。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>他終於走到了阿公站過的位置，只是這一次他懂了。他打開鐵盒，把自己買的第一塊金子放了進去。</p></div>
+  </div>
+</div>
+
+<div class="ch reveal d2">
+  <div class="ch-head"><span class="ch-no">第19章</span><h4>冷資產，是你寫給年老自己的一封信</h4><span class="ch-who">張杰亞 · 與阿公和解</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞整理阿公那本小本子，翻到最後一頁。在那裡，他終於親眼看見阿公親手寫的、那道他聽了一輩子卻聽不真切的話，四個字：「錢使金生」。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 謎底，也是託付</span><p>他這才懂，他從小聽成「錢是金生」，後來以為是「錢是勤生」，都不對。阿公寫的是「使」。錢要被推動、要流動，才會生。阿公一直都懂，他只是做不到。這四個字不是教誨，是一個懂卻沒能做到的人，留給後代的託付。同時：冷資產真正的價值不是報酬高，是它「不需要你」，因為熱算力會隨人老去而枯竭。冷資產，是年輕的你寫給年老自己的一封信。</p></div>
+    <div class="beat hook"><span class="bl">收尾的鉤子</span><p>張杰亞寫信的對象，不只有年老的自己。還有一個人，剛剛來到這個世界。</p></div>
+  </div>
+</div>
+
+<div class="ch author reveal d2">
+  <div class="ch-head"><span class="ch-no">終章</span><h4>在一個變冷的世界裡，當一個熱的人</h4><span class="author-tag">你親自寫</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">開場那一幕</span><p>張杰亞抱著自己剛出生的孩子。手邊，是阿公那本本子。</p></div>
+    <div class="beat turn"><span class="bl">轉身 · 很輕，幾乎不說教</span><p>他終於懂了，本子從來不是時光機，是一個父母寫給孩子的東西。他不交給孩子一張過時的地圖，他要交給孩子的是意圖，和留白。他翻開空白的一頁，開始寫，他成為了那個「未來的自己」。</p></div>
+    <div class="beat hook"><span class="bl">收尾 · 交棒</span><p>這裡和《鷹式教養》握手。最後一句，敘事者轉過來對讀者說：你手上這本，就是那本會回話的本子。現在，輪到你寫了。</p></div>
+  </div>
+</div>
+
+<div class="ch author reveal d2" style="margin-top:22px">
+  <div class="ch-head"><span class="ch-no">後記</span><h4>這些人，是真的</h4><span class="author-tag">你親自寫</span></div>
+  <div class="ch-beats">
+    <div class="beat scene"><span class="bl">它做什麼</span><p>故事外的收尾。掀開那層紗：那個收金子、留下「錢是什麼」的阿公，原型是作者真實的爺爺，一位醫生；他的父親，那位粒米束薪卻拿錢給陌生婦人蓋草房的「善霸」，也是真的。可從一個很小的入口切進去：主角叫張杰亞，但作者本人，姓康。</p></div>
+    <div class="beat turn"><span class="bl">信仰在這裡的身分</span><p>信仰在這一頁，以「事實」現身，不是「教條」。作者不是叫讀者信什麼，是誠實地說出，這個家族，是被什麼推動的。沒有信仰的讀者，讀到的是真誠，不是說服。真誠，會穿透信仰的隔閡。</p></div>
+    <div class="beat hook"><span class="bl">守則</span><p>克制、簡短、白描。不要重講一次主旨。把事實平平地放出來，事實自己會發光。越克制，讀者心裡的迴音越大。</p></div>
+  </div>
+</div>
+
+<div class="note-box reveal d2"><b>這本書有兩個收尾。</b>　終章，是故事內的收尾，對讀者交棒：「現在，輪到你寫了。」後記，是故事外的收尾，對讀者加冕：「我剛剛說的這一切，是真的。」一個給行動，一個給重量。讀者闔上書時握著的，不再是一本理財書，是一份遺產。</div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 07 第三部說明 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">08 ／ THE FOUR LEVERAGES</div>
+    <h2 class="sec reveal d1">第三部的骨幹：四類槓桿</h2>
+    <p class="lead reveal d2">這本書一直在說「去走熱資產」。但讀者心裡會有一個質疑：如果這條路這麼好，為什麼阿公、媽媽那一代沒人走？答案是：液態熱資產這條路，以前根本不存在。它不是以前的人沒想到，是就算想到了，也走不了。人類「以小搏大」的槓桿，是一代一代長出來的。</p>
+    <div class="levs reveal d2">
+      <div class="lev l1">
+        <div class="lvk">第一類</div>
+        <div class="lvn">勞動</div>
+        <div class="lvd">用你的時間與力氣。最古老，人人都有。</div>
+        <div class="lvgate">門檻：<b>有天花板。</b>一天只有 24 小時。</div>
+      </div>
+      <div class="levlink">▸</div>
+      <div class="lev l2">
+        <div class="lvk">第二類</div>
+        <div class="lvn">金錢</div>
+        <div class="lvd">用錢賺錢，複利。冷資產，阿公媽媽那條路。</div>
+        <div class="lvgate">門檻：<b>要先有一筆夠大的本金。</b>沒錢的人，被擋在門外。</div>
+      </div>
+      <div class="levlink">▸</div>
+      <div class="lev l3">
+        <div class="lvk">第三類</div>
+        <div class="lvn">網路</div>
+        <div class="lvd">把「複製與分發」的成本，打到趨近於零。液態熱資產能成立的物理基礎。</div>
+        <div class="lvgate">突破：<b>第一次，槓桿不需要本金。</b>門，開給了沒有錢的人。</div>
+      </div>
+      <div class="levlink">▸</div>
+      <div class="lev l4">
+        <div class="lvk">第四類</div>
+        <div class="lvn">AI</div>
+        <div class="lvd">縮短「創造」本身的成本，把一個念頭到一個成品的距離大幅拉近。</div>
+        <div class="lvgate">突破：<b>連「不會做」的門檻，都被拆掉了。</b></div>
+      </div>
+    </div>
+    <div class="note-box reveal d3">這四類槓桿排在一起，就是一部「機會，如何一步步流向沒有資源的人」的歷史。阿公媽媽活在只有前兩類槓桿的年代，所以他們只能拼命勞動、拼命存錢，他們沒有做錯，他們只是早生了二三十年。<b>張杰亞不是比他們聰明，他是剛好活在第三、第四道門打開的這一刻。</b>這給了第三部一根強壯的骨頭：它不再只是「講一堆歷史」，它在講槓桿如何一代代把機會的門愈開愈大，最後落到主角身上。</div>
+    <div class="note-box reveal d3"><b>但必須守住的分寸：</b>門打開了，不等於路好走。網路和 AI 只是讓這條路「存在」、讓它「不需要本金」，它依然需要熱算力：你的觀點、你的誠實、你願意在場。工具的門檻一路被拆掉，最後擋在你和成功之間的，只剩你自己。剩下的，才是你。這正好接到第六部。</div>
+
+```
+<h3 class="sub reveal d2"><span class="pre">An Honest Note</span>關於第三部份量的提醒</h3>
+<div class="note-box reveal d2">第三部「人類一萬年的商業史」，在故事體裁裡仍是最難寫、最容易變回課本的一部。原則不變：它被刻意做小，只有兩章，全程綁在張杰亞的視角，是「他為了搞懂自己的處境而去研究」，不是作者跳出來上一堂歷史課。「四類槓桿」是它的骨幹，但骨幹也要藏在故事裡。</div>
+<div class="note-box cold reveal d3"><b>仍保留的激進選項：</b>若它在節奏裡還是太突兀，可把第三部拆掉，歷史份量當背景紋理灑進第二、五部，書變成五部。之後再決定。</div>
+```
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- 08 待定案 -->
+
+<section>
+  <div class="wrap">
+    <div class="sec-num reveal">09 ／ TO DECIDE</div>
+    <h2 class="sec reveal d1">待你定案的幾件事</h2>
+    <p class="lead reveal d2">骨架已經完整。剩下的，是把人物的外在補滿。</p>
+    <div class="todo">
+      <div class="todo-item reveal d2"><div class="bx" style="border-color:var(--cold-deep);background:rgba(123,169,195,.12)"></div><div><span class="tt" style="color:var(--ink-mute)">主角的名字　✓ 已定：張杰亞</span><span class="td">阿公、媽媽維持原稱。阿公以作者真實的爺爺為原型。</span></div></div>
+      <div class="todo-item reveal d2"><div class="bx" style="border-color:var(--cold-deep);background:rgba(123,169,195,.12)"></div><div><span class="tt" style="color:var(--ink-mute)">主角的外在履歷　✓ 已定</span><span class="td">29 歲，旅館房務派遣，國際企業系畢業。時薪約 190，月底帳戶剩個位數的千。</span></div></div>
+      <div class="todo-item reveal d2"><div class="bx" style="border-color:var(--cold-deep);background:rgba(123,169,195,.12)"></div><div><span class="tt" style="color:var(--ink-mute)">媽媽的職業背景　✓ 已定</span><span class="td">單親。職涯三段：老鼠會公司行政、證券營業員、最後為了養大孩子當公務員。</span></div></div>
+      <div class="todo-item reveal d2"><div class="bx"></div><div><span class="tt">終章與後記最後一個畫面</span><span class="td">全書的最後一口氣。終章對讀者交棒，後記對讀者加冕，兩句收尾的話，留給你。</span></div></div>
+      <div class="todo-item reveal d2"><div class="bx"></div><div><span class="tt">第三部的去留</span><span class="td">維持兩章，或整個拆掉、變成五部。</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="wrap">
+    <div class="fl">一個家族，三代人，<b>和一條決定在這裡斷掉的鎖鏈。</b><br>骨架完整了，可以往逐章劇本走。</div>
+    <div class="fr">鷹式系列・第二部<br>《錢是金生》<br>故事架構書</div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver((es)=>{
+  es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.10, rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>

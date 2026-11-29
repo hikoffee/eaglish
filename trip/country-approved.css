@@ -1,0 +1,50 @@
+/* Thin opt-in presentation in the existing cream/sandstone language. */
+.approved-country{color:#494139;background:#fcfaf5}
+.approved-country section{margin-block:36px;scroll-margin-top:120px}
+.approved-country figure{margin:0;min-width:0;background:none}
+.approved-country figure img,.approved-country-map-frame>img{width:100%;height:auto;aspect-ratio:var(--photo-ratio);display:block;background:none}
+.approved-country figcaption{font-size:12px;line-height:1.7;margin-top:8px}
+.approved-country-cities{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.approved-country-cities article{padding:20px;border:1px solid #dcd5c9;background:#f2eee5;scroll-margin-top:120px}
+.approved-country-map-frame{position:relative}
+.approved-country-map-frame>a{position:absolute;transform:translate(-50%,-50%);padding:8px;background:#fcfaf5;border:1px solid #dcd5c9;min-height:44px}
+.approved-country nav{display:flex;flex-wrap:wrap;gap:16px}
+.approved-country a:focus-visible,.approved-country summary:focus-visible{outline:3px solid #784b39;outline-offset:4px}
+.approved-country #plan h2:focus{outline:3px solid #784b39;outline-offset:5px}
+.approved-country .trip-plan-entry{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+.approved-country .th-atlas{align-items:start}
+.approved-country .approved-geographic-map{margin-block:0}
+.approved-geographic-map nav a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
+.approved-reference-plan{margin-top:24px;border-top:1px solid #dcd5c9;padding-top:16px}
+.approved-reference-plan summary{cursor:pointer;min-height:44px;font-size:18px}
+.approved-reference-plan ol{padding-left:24px}
+.approved-reference-plan li{margin-block:16px;line-height:1.8}
+.approved-reference-plan h3{font-size:15px;margin:0}
+.approved-transport-routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-block:20px}
+.approved-transport-routes article{min-width:0;background:#faf7f0;border:1px solid #dcd5c9;border-radius:6px;padding:18px}
+.approved-transport-routes h3{font-size:19px;margin:0 0 12px}
+.approved-transport-sequence{font-size:13px;overflow-wrap:anywhere}
+@media(max-width:760px){.approved-transport-routes{grid-template-columns:minmax(0,1fr);gap:12px}.approved-transport-routes article{padding:16px}}
+@media(max-width:760px){.approved-country .approved-geographic-map nav{gap:4px 12px}.approved-country .approved-geographic-map{margin-block:0}}
+
+/* Illustrated country map (country.map): the original drawn map with city pins. */
+.approved-illustrated-map figure{max-width:580px;margin-inline:auto}
+.approved-illustrated-map-frame{position:relative;isolation:isolate}
+.approved-illustrated-map-frame img{border:1px solid #dcd5c9;border-radius:48% 48% 4px 4px}
+.approved-map-pin{position:absolute;left:var(--x);top:var(--y);display:flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;color:#494139;transform:translate(-9px,-50%);z-index:2}
+.approved-map-pin--left{flex-direction:row-reverse;transform:translate(calc(-100% + 9px),-50%)}
+.approved-map-pin i{display:block;flex-shrink:0;width:16px;height:16px;border:3px solid #fff9f0;background:#bd4029;border-radius:50%;box-shadow:0 0 0 1px #bd4029}
+.approved-map-pin span{font-weight:700;font-size:15px;line-height:1.4;background:#fcfaf5f2;border:1px solid #dcd5c9;box-shadow:2px 3px 0 #dcd5c955;padding:4px 9px;border-radius:3px}
+.approved-map-pin small{display:block;font-size:9px;letter-spacing:.06em;font-weight:400}
+.approved-map-pin:hover span,.approved-map-pin:focus-visible span{border-color:#bd4029}
+@media(max-width:700px){.approved-map-pin span{font-size:13px;padding:3px 7px}.approved-map-pin small{font-size:8px}}
+.approved-map-pin--numbered{transform:translate(-50%,-50%);min-height:0;min-width:0}
+.approved-map-pin--numbered i{width:24px;height:24px;border-width:2px;display:grid;place-items:center;color:#fff;font:700 12px/1 system-ui,sans-serif;font-style:normal}
+.approved-map-pin--numbered:hover i,.approved-map-pin--numbered:focus-visible i{background:#15366a;box-shadow:0 0 0 1px #15366a}
+.approved-map-legend{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 18px}
+.approved-map-legend a{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;color:#494139}
+.approved-map-legend b{flex-shrink:0;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#bd4029;color:#fff;font:700 12px/1 system-ui,sans-serif}
+.approved-map-legend span{font-weight:700;font-size:14px;line-height:1.35}
+.approved-map-legend small{display:block;font-size:10px;font-weight:400;letter-spacing:.04em}
+.approved-map-legend a:hover span{color:#bd4029}
+@media(max-width:420px){.approved-map-legend{grid-template-columns:1fr}.approved-map-pin--numbered i{width:20px;height:20px;font-size:11px}}

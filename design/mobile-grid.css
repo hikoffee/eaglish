@@ -1,0 +1,144 @@
+/* Preserve full action labels at every width; never orphan an external-link arrow. */
+.button {
+  white-space: nowrap;
+}
+.card-actions .button {
+  min-width: 0;
+  gap: 6px;
+}
+.card-reading {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  text-align: left;
+}
+/* Static introduction cards also work before JS loads or when Sheet is offline. */
+#products:has([data-snapshot-card]) { grid-auto-rows: auto; gap: 20px 12px; }
+[data-snapshot-card] .card-reading { white-space: normal; height: auto; overflow-wrap: anywhere; }
+[data-snapshot-card] .image-open { display: block; }
+.hero-visual { min-width: 0; }
+.hero-pick-controls { grid-template-columns: 44px minmax(0, 1fr) 44px; min-width: 0; }
+.pick-navigation { min-width: 0; max-width: 100%; justify-content: center; }
+.pick-dots { min-width: 0; overflow-x: auto; justify-content: flex-start; }
+.pick-navigation .pick-arrow { flex-shrink: 0; }
+@media (max-width: 700px) {
+  .hero-carousel { width: 100%; }
+  .hero-pick-controls { grid-template-columns: 44px minmax(0, 1fr); }
+  .catalog-section > .wrap {
+    padding-inline: 14px;
+  }
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1px;
+    gap: 0 12px;
+    align-items: start;
+  }
+  .product-card {
+    min-width: 0;
+    align-self: start;
+  }
+  .product-picture {
+    aspect-ratio: auto;
+  }
+  .product-picture > .image-open {
+    position: relative;
+  }
+  .save {
+    width: 44px;
+    height: 44px;
+    top: 2px;
+    right: 2px;
+  }
+  .product-body {
+    padding: 12px 11px 14px;
+  }
+  .product-meta {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 12px;
+  }
+  .product-meta > span:last-child {
+    display: none;
+  }
+  .status {
+    padding: 3px 6px;
+    font-size: 12px;
+  }
+  .product-card h3 {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+  }
+  .product-card h3 button {
+    min-height: 44px;
+  }
+  .product-description {
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 10px;
+  }
+  .date-line {
+    font-size: 12px;
+    line-height: 1.65;
+    min-height: 0;
+    margin-bottom: 0;
+  }
+  .product-bottom {
+    margin-top: 0;
+    display: grid;
+    grid-auto-rows: max-content;
+    align-content: start;
+  }
+  .card-actions {
+    display: none;
+  }
+  /* Photos and product names open full details; give the only primary action all the width. */
+  .card-actions > .secondary:first-child {
+    display: none;
+  }
+  .card-actions .button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 15px;
+    padding: 9px 6px;
+  }
+  .card-primary-action .button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 15px;
+    padding: 9px 6px;
+  }
+  .card-reading {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 4px 0 0;
+    padding: 0;
+    min-height: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    flex: none;
+  }
+  .card-calendar {
+    margin: 0;
+    padding: 0;
+    min-height: 36px;
+    height: 36px;
+    flex: none;
+  }
+  .card-primary-action {
+    margin-top: 8px;
+  }
+  .loading {
+    grid-column: 1 / -1;
+    grid-row: span 180;
+  }
+  .filter-row {
+    gap: 0 10px;
+  }
+  .status-tabs {
+    margin-right: -14px;
+    padding-right: 14px;
+  }
+}

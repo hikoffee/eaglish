@@ -1,0 +1,45 @@
+/* Shared journal chrome: persistent wordmark, independently retractable categories. */
+html { scroll-padding-top: 150px; }
+.journal-chrome { position: sticky; top: 0; z-index: 60; pointer-events: none; }
+.journal-chrome .masthead {
+  position: relative; z-index: 2; max-width: none; margin: 0;
+  min-height: 68px; padding: calc(10px + env(safe-area-inset-top, 0px)) max(24px, calc((100vw - 1100px) / 2)) 10px;
+  gap: 16px; background: var(--paper); pointer-events: auto;
+}
+.journal-chrome .masthead .brand { width: 150px; flex-shrink: 0; min-height: 44px; display: flex; align-items: center; }
+.journal-chrome .masthead .brand img { width: 100%; height: auto; }
+.journal-chrome .masthead nav { gap: 20px; }
+.journal-chrome .masthead a { min-height: 44px; }
+.journal-chrome .article-filters {
+  position: relative; z-index: 1; margin: 0;
+  display: flex; align-items: center;
+  padding: 8px max(24px, calc((100vw - 1100px) / 2));
+  background: var(--paper); border-bottom: 1px solid var(--line);
+  box-shadow: 0 5px 10px rgb(52 59 50 / 4%); pointer-events: auto;
+  transition: transform 200ms ease, opacity 160ms ease, visibility 200ms;
+}
+.journal-chrome .filter-scroll { min-width: 0; margin: 0; padding: 4px; gap: 8px; overscroll-behavior-x: contain; }
+.journal-chrome .filter-scroll button { min-height: 44px; padding: 7px 16px; }
+.journal-chrome.is-categories-hidden .article-filters {
+  transform: translateY(-100%); opacity: 0; visibility: hidden; pointer-events: none;
+}
+.skip:focus { position: fixed; z-index: 100; }
+@media (max-width: 700px) {
+  .journal-chrome .masthead { min-height: 64px; padding: calc(8px + env(safe-area-inset-top, 0px)) 18px 8px; gap: 12px; }
+  .journal-chrome .masthead .brand { width: 140px; }
+  .journal-chrome .masthead nav { gap: 14px; }
+  .journal-chrome .article-filters { padding: 5px 14px; }
+  .journal-chrome .filter-scroll button { padding-inline: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journal-chrome .article-filters { transition: none; }
+  html { scroll-behavior: auto; }
+}
+/* G（2026-11）：分類標籤不再是一整塊綠色。選中的是紙色膠囊＋墨色字＋細邊，和三站其他分頁同一套；綠色只當點綴。
+   這一排也和買物社一樣，左右兩邊都淡出（journal-home.js 依捲動位置加 has-more-start／has-more-end）。 */
+.journal-chrome .filter-scroll button{border-color:var(--line);background:transparent;color:var(--muted,#676d60)}
+.journal-chrome .filter-scroll button[aria-pressed="true"]{background:#fffdf8;border-color:var(--ink,#343a30);color:var(--ink,#343a30);box-shadow:0 1px 6px rgba(52,58,48,.12)}
+.journal-chrome .filter-scroll button:hover{border-color:var(--ink,#343a30);color:var(--ink,#343a30)}
+.journal-chrome .filter-scroll,.journal-chrome .status-scroll{--fade-start:0px;--fade-end:0px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--fade-start),#000 calc(100% - var(--fade-end)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--fade-start),#000 calc(100% - var(--fade-end)),transparent 100%)}
+.journal-chrome .has-more-start{--fade-start:28px}
+.journal-chrome .has-more-end{--fade-end:28px}

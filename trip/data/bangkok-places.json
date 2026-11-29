@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "country": "TH",
+  "city": "bangkok",
+  "checkedAt": "2026-09-27",
+  "video": "https://www.youtube.com/watch?v=f5h0gGdaX2c",
+  "videos": [
+    {"id":"f5h0gGdaX2c","url":"https://www.youtube.com/watch?v=f5h0gGdaX2c","label":"市集、兒童館、老屋餐廳與水族館","coverage":"實際涵蓋兩天，不是單日路線"},
+    {"id":"F5cQv1yS69g","url":"https://www.youtube.com/watch?v=F5cQv1yS69g","label":"動物園、水上市場、侏羅紀體驗與暹羅蛇園","coverage":"實際涵蓋數天，並非一天走完"}
+  ],
+  "places": [
+    {
+      "id": "th-bangkok-chatuchak-weekend-market",
+      "anchor": "market",
+      "name": "恰圖恰週末市集",
+      "englishName": "Chatuchak Weekend Market",
+      "area": "Chatuchak",
+      "kind": "市集・購物・小吃",
+      "visited": true,
+      "summary": "服飾、手作、家飾與小吃攤聚在一起的大型市集。先挑想逛的區域，再接附近的兒童探索博物館。",
+      "intro": "恰圖恰也常被叫作洽圖洽或 JJ Market，是曼谷很有代表性的週末市集。攤位沿著一條條小巷排列，從衣服、包包、飾品到生活雜貨都有。喜歡逛街的人可以找泰式花樣與小物，不購物也能看看攤販和街景，沿途挑一份想吃的小吃。",
+      "activities": [
+        {"title": "先選類別，再逛巷子", "text": "把想找的衣服、手作或家飾列成兩三項，到場後看分區與巷號。看到喜歡的店，先拍店面和附近標示；市集巷子相似，只記得「剛剛轉角那家」很容易找不到。"},
+        {"title": "小吃安排在休息時段", "text": "市集有飲料和熟食攤，可以挑椰子飲品、冰品或一份熱食。帶孩子先找好能坐的地方，再決定吃什麼；想吃完整一餐，就提早離開最擁擠的巷道找座位。"}
+      ],
+      "experience": "我們這次讓孩子拿著錢，試著自己向店員開口買東西。想試試看的家庭，可以先給孩子一筆小預算，挑一件喜歡的小物，由大人在旁陪同。",
+      "duration": "建議 1.5–2 小時；想認真購物可留半天",
+      "hours": "泰國觀光局列主要購物區週六、週日 09:00–18:00；植物區與週五晚間市集範圍不同，各攤時間也不同。",
+      "plannerHours": "主要購物區：週六、日 09:00–18:00",
+      "transport": "可搭 MRT 至 Kamphaeng Phet，或搭 BTS 至 Mo Chit 再步行；先依想逛的區域選入口。",
+      "weather": "戶外與半露天・不適合作為大雨備案",
+      "tip": "帶水、遮陽用品與小額現金。人多時推車較難通行，先約好走散時的集合點。",
+      "mapsQuery": "Chatuchak Weekend Market Bangkok",
+      "image": "bkk-market-stalls",
+      "gallery": ["bkk-market-section"],
+      "videoSeconds": 742,
+      "sources": [
+        {"label": "泰國觀光局：市集分區與營業時間", "url": "https://www.thailandtravel.or.jp/chatuchak-weekend-market/"},
+        {"label": "曼谷市政府：市集介紹", "url": "https://publicspace.bangkok.go.th/Spaces/Info/2FBD1377-1BC8-4565-86CA-2C647E59F18A"},
+        {"label": "泰國觀光局：曼谷交通與景點指南", "url": "https://www.tattpe.org.tw/uploads/content/files/E-Brochure%20Bangkok%28En%29.pdf"}
+      ],
+      "booking": []
+    },
+    {
+      "id": "th-bangkok-childrens-discovery-museum-1",
+      "anchor": "museum",
+      "name": "曼谷兒童探索博物館",
+      "englishName": "Children’s Discovery Museum · Chatuchak",
+      "area": "Chatuchak",
+      "kind": "動手探索・攀爬・玩沙",
+      "visited": true,
+      "summary": "恰圖恰附近的兒童活動館，有室內探索空間，也有戶外攀爬與遊戲區。適合和市集排在同一天。",
+      "intro": "Children’s Discovery Museum 是讓孩子透過操作與遊戲認識世界的博物館。這裡介紹的是恰圖恰的一館，位於詩麗吉王后公園一帶，不是另一處 Thung Khru 分館。館內有展覽與學習空間，戶外則有遊戲設施；可以先看看孩子對哪一區有興趣，再分配時間。",
+      "activities": [
+        {"title": "攀爬網與沙坑，適合安排一段遊戲時間", "text": "我們拍到孩子在攀爬網上活動，以及岩壁造景旁的玩沙空間。戶外遊具會受到天氣與維護影響，先看現場是否開放，並按孩子的能力選擇設施。"},
+        {"title": "入館先問當天的活動", "text": "室內展示、工作坊與戲水活動不一定能隨到隨玩。抵達時先問開放區域、報名方式和場次；想玩水可預備替換衣物，不把影片當年的時段當成固定時間表。"}
+      ],
+      "experience": "我們逛恰圖恰時，把這一站接進行程，讓孩子玩攀爬設施。若大人想分頭活動，可以一位家長陪孩子，另一位逛市集，再約時間會合。",
+      "duration": "建議 1.5–2 小時，另留入館與換裝時間",
+      "hours": "曼谷市政府公布：週二至週日 10:00–16:00，週一休館；特殊休館另依公告。",
+      "plannerHours": "週二至日 10:00–16:00；週一休",
+      "transport": "定位 Children’s Discovery Museum 第一館（Chatuchak）。從市集前往需走戶外路段，距離取決於所在攤區。",
+      "weather": "室內＋戶外・小雨可調整，大雨先確認室內區開放",
+      "tip": "帶護照等入館可能需要的證件，並在抵達前確認登記規定。年齡限制依各項設施，不把全館視為同一種遊具。",
+      "mapsQuery": "Children's Discovery Museum Bangkok 1 Chatuchak Kamphaeng Phet 4",
+      "image": "bkk-museum-climb",
+      "gallery": ["bkk-museum-sand"],
+      "videoSeconds": 1097,
+      "sources": [
+        {"label": "曼谷市政府：第一館與開放時間", "url": "https://learning.bangkok.go.th/location/loca_0085/"},
+        {"label": "曼谷市政府：館舍位置與設施", "url": "https://publicspace.bangkok.go.th/Spaces/Info/7CC542F5-1AA9-4325-9F2F-0539A2A53D4A"}
+      ],
+      "booking": []
+    },
+    {
+      "id": "th-bangkok-sea-life-ocean-world",
+      "anchor": "indoors",
+      "name": "SEA LIFE 曼谷海洋世界",
+      "englishName": "SEA LIFE Bangkok Ocean World",
+      "area": "Siam",
+      "kind": "水族館・玻璃底船・室內雨備",
+      "visited": true,
+      "summary": "Siam Paragon 百貨地下的水族館，可以看魚群、鯊魚與水族展示；想搭玻璃底船，要另外確認票券包含的項目。",
+      "intro": "SEA LIFE 曼谷海洋世界，也就是暹羅海洋世界，位於 Siam Paragon 的 B1–B2。從市區搭 BTS 到 Siam 站就能前往，很適合把水族館、午餐與逛街排成同一天。展區以海洋生物為主，可以沿著水槽觀察魚群、在大型展示區看鯊魚，再依票種加入玻璃底船等活動。",
+      "activities": [
+        {"title": "先看水族展示，再安排加購體驗", "text": "孩子容易在喜歡的水槽前停很久，建議先留完整參觀時間。館方以約 90 分鐘介紹一般參觀；這份親子路線建議抓 2–3 小時，若加船或電影，再計入排隊與報到。"},
+        {"title": "玻璃底船：從水面往下看", "text": "這項活動是在館內水槽上方搭船，透過透明船底看水中的魚與鯊魚，不是出海行程。我們有搭乘，孩子穿著救生衣觀察水裡的動物。想體驗的人，訂票前要確認方案是否包含玻璃底船，以及當天可搭場次、年齡與陪同規定。"}
+      ],
+      "experience": "我們這次除了逛水族展示，也搭了玻璃底船。孩子對鯊魚很有興趣，在展示窗前看了一段時間；如果同行孩子也喜歡海洋生物，可以多留一些時間在這一區。",
+      "duration": "建議 2–3 小時；加購活動另留等候時間",
+      "hours": "館方公布每日 10:00–20:00，最後入場 19:00；活動場次另計。",
+      "plannerHours": "每日 10:00–20:00；最後入場 19:00",
+      "transport": "BTS Siam 站 → Siam Paragon → B1 水族館入口。百貨內仍要步行，預留找入口與驗票時間。",
+      "weather": "室內・可與同棟百貨用餐合併作雨天行程",
+      "tip": "基本入場、玻璃底船、4D 電影是不同項目。比較方案時，確認適用旅客、日期、兒童條件與退改規則；不要只買了加購券，卻沒有入場票。",
+      "mapsQuery": "SEA LIFE Bangkok Ocean World Siam Paragon",
+      "image": "bkk-aquarium-reef",
+      "gallery": ["bkk-aquarium-sharks", "bkk-glass-boat"],
+      "videoSeconds": 2205,
+      "sources": [
+        {"label": "館方：營業與最後入場時間", "url": "https://www.visitsealife.com/bangkok/plan/before-you-visit/opening-hours/"},
+        {"label": "館方：玻璃底船體驗", "url": "https://www.visitsealife.com/bangkok/en/explore/experiences/glass-bottom-boat/"},
+        {"label": "館方：交通與入口", "url": "https://www.visitsealife.com/bangkok/en/plan/before-you-visit/how-to-get-here/"}
+      ],
+      "bookingIntro": "基本入場、玻璃底船和 4D 電影可能分開販售。比較相同日期與旅客條件，再確認套票包含的活動。",
+      "booking": [
+        {"provider": "Klook", "label": "Klook：查看入場與套票", "url": "https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F357-sea-life-bangkok-ocean-world-bangkok%2F", "affiliate": true},
+        {"provider": "KKday", "label": "KKday：查看入場與套票", "url": "https://www.kkday.com/zh-tw/product/2735?cid=22159", "affiliate": true}
+      ]
+    },
+    {
+      "id":"th-bangkok-safari-world",
+      "anchor":"safari",
+      "name":"Safari World 曼谷野生動物園",
+      "englishName":"Safari World",
+      "area":"Khlong Sam Wa・曼谷東北郊",
+      "kind":"整日動物園・車遊・長頸鹿",
+      "visited":true,
+      "summary":"把完整白天留給動物園。車遊 Safari Park 和步行 Marine Park 是不同區域，門票、接送與園內車輛要分開看清楚。",
+      "intro":"Safari World 是曼谷東北郊的大型動物園，適合喜歡觀察動物的家庭。它分成車輛遊覽的 Safari Park，以及以步行參觀、動物展示和活動為主的 Marine Park。兩區的玩法不同：一邊隔著車窗看開放區域裡的動物，一邊走進園區看展示、依現場安排參加活動。從市中心過來需要專程搭車，建議當天只排這一個主要景點。",
+      "activities":[
+        {"title":"Safari Park：先確認用什麼車入園","text":"這一區以車輛遊覽為主，不是下車在動物旁散步。訂票時確認是否含園內遊園車；若包車，則向業者確認能否駛入、是否另收費。車遊途中依工作人員指示，不任意下車或開窗餵食。"},
+        {"title":"Marine Park：挑想看的動物，不必追完所有場次","text":"長頸鹿是我們這次很有印象的體驗。入園後先看地圖與當日活動，再安排步行、午餐和休息；餵食與近距離活動是否另收費，以現場為準。是否參與動物互動或表演，可以依家庭對動物福利的考量選擇。"}
+      ],
+      "experience":"我們這次實際看了長頸鹿，也坐車看園區動物。出發前遇到叫車取消，最後另找接送；帶孩子跑這種郊區整日行程，回程怎麼回飯店，最好出發前一起確定。",
+      "duration":"園內約 5–6 小時；加交通預留完整白天",
+      "hours":"官網票務頁列週二至週五 09:00–16:00、週六至週日 09:00–17:00；週一未列開放。選票前確認兩區及活動時刻。",
+      "plannerHours":"週二至五 09:00–16:00；週末至 17:00；週一先查",
+      "transport":"建議事先安排來回包車或含接送方案。此處不是市中心捷運站旁的景點，出發與返程都要留塞車時間。",
+      "weather":"車遊＋戶外步行・不適合當大雨備案",
+      "tip":"核對兩區門票、園內車、午餐、接送是否包含。帶水與遮陽用品，餵食只用園方允許的飼料並遵守指示。",
+      "mapsQuery":"Safari World 99 Panya Indra Road Bangkok",
+      "image":"bkk-safari-giraffes",
+      "gallery":["bkk-market-section"],
+      "video":"https://www.youtube.com/watch?v=F5cQv1yS69g",
+      "videoSeconds":161,
+      "sources":[{"label":"Safari World 官方票務與開園日","url":"https://ticket.safariworld.com/"},{"label":"泰國觀光局：Safari World 園區介紹","url":"https://www.tourismthailand.org/Attraction/safari-world"}],
+      "bookingIntro":"先選 Safari Park、Marine Park 或雙園方案，再檢查車遊、接送、午餐與餵食是否包含。市區接送車不代表一定含園內車。",
+      "booking":[{"provider":"Klook","label":"Klook：比較雙園與接送方案","url":"https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F365-safari-world-bangkok%2F","affiliate":true}]
+    },
+    {
+      "id":"th-bangkok-jurassic-world-experience",
+      "anchor":"jurassic",
+      "relatedReading":{
+        "title":"行程排好，再慢慢整理行李",
+        "description":"如果也在準備這趟旅行的衣物收納，可以接著看我們的打包筆記：比較拉鍊式與手捲式，再按自己的衣物和行李箱挑尺寸。",
+        "links":[
+          {"slug":"branden","label":"BRANDEN：二代、Lite 與尺寸怎麼選"},
+          {"slug":"shoumaji","label":"收麻吉：手捲方式與袋數估算"}
+        ]
+      },
+      "name":"Jurassic World 侏羅紀世界體驗",
+      "englishName":"Jurassic World: The Experience Bangkok",
+      "area":"Asiatique・昭披耶河畔",
+      "kind":"恐龍場景・沉浸式步行體驗",
+      "visited":true,
+      "summary":"在河濱商場裡走進侏羅紀世界，以大型恐龍、研究室場景與聲光效果串起體驗。適合接 Asiatique 散步與晚餐。",
+      "intro":"Jurassic World: The Experience 位於 Asiatique The Riverfront，是以侏羅紀世界電影為主題的步行體驗。參觀者跟著動線走過場景，看大型機械恐龍與研究室造景，也會遇到聲光和突發效果。這裡不是能玩一整天遊樂設施的主題樂園；喜歡恐龍、願意接受較刺激效果的人，可以把它排成河畔行程的一站。",
+      "activities":[
+        {"title":"跟著場景前進，留意孩子對聲光的反應","text":"官方以約 45–60 分鐘介紹體驗，另留報到與等候時間。裡面有較暗的環境、突然的聲音與恐龍動作；幼兒或容易受驚的孩子，先看內容再決定是否入場，同行大人可事前詢問中途離場方式。"},
+        {"title":"先訂場次，之後就近逛 Asiatique","text":"它採分時入場，別把訂票時間當成從飯店出發時間。看完可以在同一園區休息、用餐，不必立刻跨區。想拍照也應遵守現場規定，不為取景擋住團體動線。"}
+      ],
+      "experience":"我們覺得場景很精彩，但孩子對突如其來的恐龍效果也真的會害怕。這個反應值得放進選點考量：喜歡恐龍，不一定就喜歡被恐龍嚇一跳。",
+      "duration":"體驗約 45–60 分鐘；連報到預留 1.5–2 小時",
+      "hours":"官網公布每日 11:00–22:00，最後入場時段為 21:00；請以所訂日期和票券報到規定為準。",
+      "plannerHours":"每日 11:00–22:00；最後入場 21:00",
+      "transport":"直接前往 Asiatique，或從 BTS Saphan Taksin 轉接駁。船與車的服務時段不同，下午較早的場次不要預設已經有船。",
+      "weather":"以室內場景為主；抵達、候場與周邊散步仍可能淋雨",
+      "tip":"官方目前不允許推車進入體驗區，售票區附近有室外遮蔽停放處。帶小小孩先規劃抱行方式，進場前先上廁所。",
+      "mapsQuery":"Jurassic World The Experience Bangkok Asiatique",
+      "image":"bkk-jurassic-dinosaur",
+      "gallery":["bkk-museum-sand"],
+      "video":"https://www.youtube.com/watch?v=F5cQv1yS69g",
+      "videoSeconds":1548,
+      "sources":[{"label":"Jurassic World 官方：場次、交通與參觀規則","url":"https://jurassicworldexperience.com/th/en/"}],
+      "bookingIntro":"挑好日期與入場時段，確認兒童票、陪同規定和退改條款。餐點套票並非每個方案都有，依實際包含項目選擇。",
+      "booking":[{"provider":"Klook","label":"Klook：查看侏羅紀體驗場次","url":"https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F187815-jurassic-world-the-experience-bangkok-at-asiatique-the-riverfront%2F","affiliate":true}]
+    },
+    {
+      "id":"th-bangkok-asiatique-riverfront",
+      "anchor":"asiatique",
+      "name":"Asiatique 河濱夜市與商場",
+      "englishName":"Asiatique The Riverfront Destination",
+      "area":"Charoen Krung・昭披耶河畔",
+      "kind":"河畔散步・商店・晚餐選擇",
+      "visited":true,
+      "summary":"倉庫式街區、摩天輪與河畔餐飲集中在同一園區。去完侏羅紀體驗，可以直接在這裡接晚餐。",
+      "intro":"Asiatique 是昭披耶河邊結合商店、餐飲與娛樂活動的園區，中文常叫河濱夜市。這裡有倉庫式的街區、紀念品店、Big C 和醒目的摩天輪，與恰圖恰那種密集小巷市集感受不同。Jurassic World 就在同一園區，適合把兩站接在一起，留到傍晚用餐，再看天氣決定要不要到河邊走走。",
+      "activities":[
+        {"title":"依侏羅紀場次決定先玩還是先吃","text":"選 16:00 左右的場次，可在體驗後吃晚餐；選 19:00 晚場，就先在園區用餐、預留報到時間。若想看河畔夜景，把散步放在餐前或餐後；遇到大雨就以已確認有室內座位的餐廳為主，不硬走河岸。"},
+        {"title":"餐廳、商店與摩天輪各自看條件","text":"這裡有多種餐飲和商店，園區開放不等於每一家都同時營業。摩天輪及個別活動另看營業、天候和票券條件；不要以為買了侏羅紀門票，就連其他娛樂都能參加。"}
+      ],
+      "experience":"我們在侏羅紀體驗前後有逛園區，也去了 Big C。當天孩子累了，沒有留下來吃晚餐或搭摩天輪；本文的河畔晚餐與夜景，是方便讀者延伸安排的選項。",
+      "duration":"散步與用餐約 2–3 小時；不含侏羅紀體驗",
+      "hours":"園區官網列每日 11:00–00:00；各商店、餐廳與設施營業時間不同，晚餐前先確認想去的店。",
+      "plannerHours":"園區每日 11:00–00:00；店家各異",
+      "transport":"與侏羅紀體驗在同一園區，可步行銜接。回程先查接駁末班與叫車位置，預留走到碼頭或停車場的時間。",
+      "weather":"半戶外園區・河畔散步與碼頭不適合大雨",
+      "tip":"親子同行可把晚餐排早一點；餐廳選擇以有座位、當天菜單與等候時間為準。",
+      "mapsQuery":"Asiatique The Riverfront Destination Bangkok",
+      "image":"bkk-asiatique-street",
+      "gallery":["bkk-aquarium-sharks","bkk-glass-boat","bkk-sealife-boat-kids"],
+      "video":"https://www.youtube.com/watch?v=F5cQv1yS69g",
+      "videoSeconds":1940,
+      "sources":[{"label":"Asiatique 官方：餐飲與園區介紹","url":"https://www.asiatiquethailand.com/"}],
+      "booking":[]
+    },
+    {
+      "id":"th-bangkok-siam-serpentarium",
+      "anchor":"serpentarium",
+      "name":"Siam Serpentarium 暹羅蛇園",
+      "englishName":"Siam Serpentarium",
+      "area":"Lat Krabang・素萬那普機場周邊",
+      "kind":"蛇類展示・知識探索・機場區半日",
+      "visited":true,
+      "summary":"以蛇為主題的學習與展示空間。位置在曼谷東側，適合本來就住機場附近的行程，不是 Siam 百貨商圈的景點。",
+      "intro":"Siam Serpentarium 結合蛇類展示、多媒體學習空間與活動，讓旅客認識蛇的外觀、生活方式和棲地。參觀重點可以放在看展、比較不同蛇類，以及觀察展示箱裡的動物。它位於 Lat Krabang 的 Luang Phaeng Road，靠近素萬那普機場一帶；名稱雖然有 Siam，卻不是位在市中心 Siam 站，也不是席隆的另一座蛇園。",
+      "activities":[
+        {"title":"先看多媒體，再慢慢觀察展示箱","text":"和動物園一次看很多類動物不同，這一站把主題集中在蛇。可以讓孩子觀察身體的花紋與移動方式，但不要敲玻璃；遇到不動的蛇，也不需要設法驚動牠。"},
+        {"title":"是否參加互動，依當天開放與個人意願","text":"活動、劇場和咖啡區的開放可能與一般展區不同，出發前向館方確認，不把互動列為一定能參加的項目。若有接觸動物的活動，只依現場專業人員規範進行；不想接觸的人看展示就好。"}
+      ],
+      "experience":"我們是在準備搬到機場附近住宿的那一天過來，先吃東西，再進展區。對這趟旅行而言，它比較像機場區的獨立半日，而不是從市中心跨來跨去的一站。",
+      "duration":"參觀與休息約 2–3 小時；另計交通",
+      "hours":"Museum Thailand 有分平日、週末的時間資訊，但公告起始日期較早。出發前請向館方 Facebook 確認當日開館、售票與活動，不直接沿用影片時間。",
+      "plannerHours":"舊資料：售票平日 10:00–16:00、週末至 17:00；須再確認",
+      "transport":"定位 Lat Krabang 的 Siam Serpentarium，安排車輛前往及返程。若當天要搭飛機，先扣除車程與航空公司要求的報到緩衝再決定是否前往。",
+      "weather":"主要展覽在室內；入園與餐飲銜接仍須看現場動線",
+      "tip":"不是因為靠機場就適合塞在任何班機前。上午或中午起飛者不建議硬排；營業與票價確認後再出發。",
+      "mapsQuery":"Siam Serpentarium 969 Luang Phaeng Road Lat Krabang",
+      "image":"bkk-serpentarium-snake",
+      "gallery":["bkk-safari-drive","bkk-safari-family"],
+      "video":"https://www.youtube.com/watch?v=F5cQv1yS69g",
+      "videoSeconds":2250,
+      "sources":[{"label":"Museum Thailand：館舍資訊與地點","url":"https://www.museumthailand.com/museum/siamserpentarium"},{"label":"暹羅蛇園官方 Facebook：確認最新開館與活動","url":"https://www.facebook.com/siamserpentarium"}],
+      "booking":[]
+    },
+    {
+      "id":"th-bangkok-baan-langsuan",
+      "anchor":"baanlangsuan",
+      "name":"Baan Langsuan 老屋餐廳",
+      "englishName":"Baan Langsuan Bangkok",
+      "area":"Langsuan・Chit Lom",
+      "kind":"泰式餐食・老屋・庭院用餐",
+      "visited":true,
+      "summary":"Langsuan 巷內的老屋餐廳，是我們去水族館前的用餐地點。喜歡庭院與老房子，可以排在 Chit Lom／Siam 日的前半段。",
+      "intro":"Baan Langsuan 位於 Chit Lom 一帶的 Langsuan 巷內，在有庭院和植栽的老屋裡提供餐食與飲品。它適合想坐下來吃一餐、看看屋內陳設的旅客，不是百貨美食街那種快速用餐動線。我們當天吃完再往 Siam 方向走；帶孩子規劃時，要把離開餐廳、移動到百貨及找水族館入口的時間一起留出來。",
+      "activities":[
+        {"title":"餐點與用餐環境一起選","text":"抵達先看當日菜單、座位和等候時間；需要冷氣的人要確認實際座位安排，不能只看到庭院照片就以為全部在室內。帶孩子可先問適合分享的餐點，以及是否能調整辣度。"},
+        {"title":"接 Siam 行程，別把兩站當成同一棟","text":"餐廳在 Langsuan，水族館則在 Siam Paragon。可以依天氣選擇步行搭配大眾交通或短程車行；若下雨、孩子已經累了，直接在百貨用餐會更簡單，不必為了這一餐繞出來。"}
+      ],
+      "experience":"我們在這裡吃了早午餐，也看了老屋的介紹與陳設。庭院很有氣氛，但當天坐在戶外仍覺得熱；帶小小孩時，座位是否舒服比拍照位置更需要先確認。",
+      "duration":"用餐約 1–1.5 小時；候位另計",
+      "hours":"泰國觀光局日本站列 08:00–18:00、週一休息；行前再看餐廳社群公告。",
+      "plannerHours":"泰國觀光局：08:00–18:00；週一休",
+      "transport":"BTS Chit Lom 一帶，定位 39/2 Soi Langsuan。往 Siam Paragon 另留交通與步行時間。",
+      "weather":"老屋與庭院座位・下雨前確認室內座位，不保證隨到隨坐",
+      "tip":"餐點價格、支付方式與供餐時段以現場為準；影片中的舊菜單不當成現價。",
+      "mapsQuery":"Baan Langsuan Bangkok 39/2 Soi Langsuan",
+      "image":"bkk-baan-langsuan",
+      "gallery":["bkk-jurassic-lab","bkk-jurassic-raptor-family","bkk-jurassic-family"],
+      "videoSeconds":1830,
+      "sources":[{"label":"泰國觀光局：Baan Langsuan 地址與介紹","url":"https://www.thailandtravel.or.jp/baanlangsuan/"},{"label":"餐廳官方 Facebook","url":"https://www.facebook.com/baanlangsuanbangkok/"}],
+      "booking":[]
+    },
+    {
+      "id": "th-bangkok-khlong-bang-luang",
+      "anchor": "canal",
+      "name": "空邦龍水上市集與運河遊船",
+      "englishName": "Khlong Bang Luang Floating Market · ตลาดน้ำคลองบางหลวง",
+      "area": "Thonburi・曼谷西岸",
+      "kind": "長尾船・水岸街區・金色大佛",
+      "activity": "運河搭船・水岸小店・船上看大佛",
+      "visited": true,
+      "summary": "搭長尾船看水岸房屋與 Wat Paknam 金色大佛，回到岸上再逛小店、吃午餐。想替曼谷行程加一段搭船體驗，可以留半天給這裡。",
+      "intro": "空邦龍水上市集在曼谷西岸的吞武里一帶，沿著運河發展出木屋、小店、餐飲與藝術空間。來這裡可以先沿岸散步，再搭長尾船看水邊住家、寺院與運河生活。我們這次也從船上看見 Wat Paknam 的金色大佛。喜歡拍照、想帶孩子換一種交通方式認識曼谷，很適合把搭船、逛街和午餐放在同一個半日。",
+      "activities": [
+        {
+          "title": "先逛水岸小店，再搭長尾船",
+          "text": "這裡的購物與用餐多在岸邊步道和店面，遊船則是看運河風景。可以先買飲料、小吃，確認船班後再逛附近；喜歡手作的人也能留意藝術空間與當天開放的店家。期待坐船一攤一攤買東西的旅客，要先看清楚行程內容，這次我們搭的是遊河看景的船。"
+        },
+        {
+          "title": "從水面看 Wat Paknam 金色大佛",
+          "text": "長尾船沿著運河前進，兩側的房屋、橋梁與寺院會接連出現。大佛也是我們這次船程裡很有印象的畫面，孩子坐在船上就能一起看。訂船時可直接問「會經過 Wat Paknam 嗎？會停靠嗎？」行經大佛與下船入寺是兩種安排，選自己想玩的那一種。"
+        },
+        {
+          "title": "帶孩子搭船，把上船準備也排進去",
+          "text": "先向業者確認兒童救生衣尺寸、嬰幼兒乘船條件和推車收放方式。長尾船上下有高低差，帶嬰兒背巾會比全程推車靈活；大人可以分工照顧孩子與行李。等船時先喝水、上廁所，隨身包放好防曬、飲水和手機防水袋。"
+        },
+        {
+          "title": "搭完船吃午餐，下午接回市區",
+          "text": "建議留約半日，船程長度以選的方案為準，岸上再留時間散步與用餐。我們當時搭完船，就找能坐下休息、有冷氣的餐廳吃飯。想排得緊湊一點，可以增加岸上小店的停留；若同日接侏羅紀晚場，兩區之間仍要另外安排車程與休息。"
+        }
+      ],
+      "experience": "我們先在市場買飲料和小吃，再帶三個孩子一起上船。等船、喬座位的時候真的很熱，開船後就忙著看沿岸景色；孩子也一直往水邊找有趣的東西。搭完船，全家最期待的是找個有冷氣的地方坐下來吃午餐。",
+      "duration": "搭船、岸上散步與用餐建議留半日；船程依方案另確認",
+      "hours": "Google Maps 目前列每日 09:30–18:30（2026-09-27 核對）。店家、藝術空間與船班各有時段；出發前再查當日營業，並向船家確認出發、回程與最後一班。",
+      "plannerHours": "市集每日 09:30–18:30；船班另向業者確認",
+      "transport": "用下方 Google Maps 定位 Khlong Bang Luang Floating Market。叫車先和司機確認可抵達的下車點，末段依導航步行；若已訂船，以業者提供的集合碼頭為準。",
+      "weather": "戶外與水上活動；大雨或雷雨時依船家通知改期，可改排 SEA LIFE 室內日",
+      "tip": "訂船先問總價、計價方式、船程、停靠點、兒童條件與天候取消辦法；回程下船位置也一起確認。",
+      "mapsQuery": "Khlong Bang Luang Floating Market Bangkok",
+      "mapsUrl": "https://maps.app.goo.gl/aegTtEfDUrmkHQeHA?g_st=ic",
+      "image": "bkk-canal-family",
+      "gallery": [
+        "bkk-canal-buddha",
+        "bkk-canal-mother-kids"
+      ],
+      "video": "https://www.youtube.com/watch?v=F5cQv1yS69g",
+      "videoSeconds": 1041,
+      "checkedAt": "2026-09-27",
+      "sources": [
+        {
+          "label": "Google Maps：空邦龍水上市集與當日營業資訊",
+          "url": "https://maps.app.goo.gl/aegTtEfDUrmkHQeHA?g_st=ic"
+        },
+        {
+          "label": "泰國 OKMD：空邦龍水岸社區與藝術空間",
+          "url": "https://knowledgeportal.okmd.or.th/kmap/all/8a6fec8e78601463eb767f40843be253"
+        }
+      ],
+      "booking": []
+    }
+  ]
+}

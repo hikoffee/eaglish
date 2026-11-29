@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>鷹家買物社團購行事曆｜本週開團、即將截止一次看</title>
+  <meta name="description" content="一頁看鷹式一家本週開團、即將截止與即將開團的團購，附商品介紹、選物誌與加入行事曆，加入 LINE 社群不漏團。">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://www.eaglish.store/calendar/">
+  <meta property="og:site_name" content="鷹家買物社">
+  <meta property="og:url" content="https://www.eaglish.store/calendar/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="鷹家買物社團購行事曆｜本週開團、即將截止一次看">
+  <meta property="og:description" content="一頁看鷹式一家本週開團、即將截止與即將開團的團購，附商品介紹、選物誌與加入行事曆，加入 LINE 社群不漏團。">
+  <meta property="og:image" content="https://www.eaglish.store/assets/calendar/og-calendar-v1.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="鷹家買物社｜團購行事曆">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="鷹家買物社團購行事曆｜本週開團、即將截止一次看">
+  <meta name="twitter:description" content="一頁看鷹式一家本週開團、即將截止與即將開團的團購，附商品介紹、選物誌與加入行事曆，加入 LINE 社群不漏團。">
+  <meta name="twitter:image" content="https://www.eaglish.store/assets/calendar/og-calendar-v1.jpg">
+  <meta name="twitter:image:alt" content="鷹家買物社｜團購行事曆">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.eaglish.store/calendar/#webpage","url":"https://www.eaglish.store/calendar/","name":"鷹家買物社團購行事曆","description":"一頁看鷹式一家本週開團、即將截止與即將開團的團購，附商品介紹、選物誌與加入行事曆，加入 LINE 社群不漏團。","inLanguage":"zh-TW","isPartOf":{"@type":"WebSite","name":"鷹家買物社","url":"https://www.eaglish.store/"},"publisher":{"@type":"Organization","name":"鷹式一家","url":"https://www.eaglish.store/"},"breadcrumb":{"@id":"https://www.eaglish.store/calendar/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://www.eaglish.store/calendar/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"鷹家買物社","item":"https://www.eaglish.store/"},{"@type":"ListItem","position":2,"name":"團購行事曆","item":"https://www.eaglish.store/calendar/"}]}]}</script>
+  <link rel="stylesheet" href="/calendar/calendar.css?v=20261026-calendar-g2">
+  <script defer src="/design/papaparse.min.js?v=20261021-calendar-g1"></script>
+  <script defer src="/product-content.js?v=20261021-calendar-g1"></script>
+  <script defer src="/design/permanent-offers.js?v=20261116-jowua-percent"></script>
+  <script defer src="/design/catalog-core.js?v=20261129-guozi"></script>
+  <script defer src="/calendar/calendar.js?v=20261021-calendar-g1"></script>
+  <script defer src="/site-runtime.js?v=e2e6406db0e8"></script>
+<!-- site-navigation-assets:start --><link rel="stylesheet" href="/site-navigation.css?v=359cc265fd78"><!-- site-navigation-assets:end -->
+</head>
+<body>
+  <a class="skip" href="#calendar-lists">跳到團購清單</a>
+  <header class="site-header">
+    <a href="/" class="logo"><img src="/logo-eaglish-text.png" alt="鷹家買物社" width="220" height="65"></a>
+    <nav class="header-nav" aria-label="買物社">
+      <a href="/#catalog">開團好物</a><a href="/calendar/" aria-current="page">團購行事曆</a><a href="/#coupon">折扣碼</a>
+    </nav>
+  </header>
+  <main id="content">
+    <section class="calendar-hero wrap" aria-labelledby="calendar-title">
+      <a class="back-link" href="/#catalog"><span aria-hidden="true">←</span> 回鷹家買物社，看全部開團好物</a>
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h1 id="calendar-title">團購行事曆</h1>
+    </section>
+
+    <section class="month-view wrap" id="month" aria-labelledby="month-title">
+      <header class="month-heading"><h2 id="month-title">月曆</h2><p>點有圓點的日期，就會列出當天開團和截止的團。</p></header>
+      <div class="month-layout">
+        <div class="month-board">
+          <div class="month-controls">
+            <button type="button" id="month-prev" aria-label="上一個月">←</button>
+            <h3 id="month-label" aria-live="polite"></h3>
+            <button type="button" id="month-next" aria-label="下一個月">→</button>
+            <button type="button" id="month-today" class="month-today">本月</button>
+          </div>
+          <div class="month-legend"><span class="legend-start">開團</span><span class="legend-end">截止</span></div>
+          <div class="month-grid" id="month-grid"></div>
+        </div>
+        <div class="month-agenda" aria-live="polite">
+          <h3 id="agenda-title">正在讀取開結團日期…</h3>
+          <div class="calendar-items agenda-items" id="agenda-items"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="calendar-intro wrap" aria-label="加入 LINE 社群與資料說明">
+      <div class="hero-actions">
+        <a class="button primary" href="https://line.me/ti/g2/YOQM0ZQlrN3jj_R5BP4W-hnxE3Ij1005VxJT7w" target="_blank" rel="noopener noreferrer">加入 LINE 社群，開團不漏接 <span aria-hidden="true">↗</span></a>
+        <button class="button secondary" type="button" id="subscribe-all">把全部開結團日期加入行事曆</button>
+      </div>
+      <p class="lead">鷹式一家正在開的團、快截止的團和下一檔預告，都整理在這一頁。資料和首頁同步，每次打開都是最新的。</p>
+      <p class="summary" id="calendar-summary" aria-live="polite">正在讀取最新團購…</p>
+      <noscript><p class="summary">這一頁需要開啟 JavaScript 才能讀取即時團購。也可以<a href="/">回到鷹家買物社首頁</a>，或加入上方的 LINE 社群收開團通知。</p></noscript>
+    </section>
+
+    <div class="wrap calendar-lists" id="calendar-lists" aria-busy="true">
+      <section class="calendar-group" id="closing" aria-labelledby="closing-title">
+        <header><h2 id="closing-title">即將截止</h2><p>3 天內結束，想買的別錯過。</p></header>
+        <div class="calendar-items" data-group="closing"></div>
+      </section>
+      <section class="calendar-group" id="open" aria-labelledby="open-title">
+        <header><h2 id="open-title">開團中</h2><p>還有時間慢慢看，截止日最近的排前面。</p></header>
+        <div class="calendar-items" data-group="open"></div>
+      </section>
+      <section class="calendar-group" id="upcoming" aria-labelledby="upcoming-title">
+        <header><h2 id="upcoming-title">即將開團</h2><p>先加入行事曆，開團當天提醒你。</p></header>
+        <div class="calendar-items" data-group="upcoming"></div>
+      </section>
+      <details class="calendar-group evergreen" id="evergreen">
+        <summary><h2>常駐好物</h2><span class="count" data-count="evergreen"></span></summary>
+        <p class="group-note">不限時間、隨時可以買的商品。</p>
+        <div class="calendar-items" data-group="evergreen"></div>
+      </details>
+    </div>
+    <section class="back-cta wrap" aria-labelledby="back-title">
+      <h2 id="back-title">看完行事曆，回買物社逛逛</h2>
+      <p>所有開團商品、折扣碼和選物筆記，都在鷹家買物社首頁。</p>
+      <div class="hero-actions">
+        <a class="button primary" href="/#catalog">回買物社看全部開團好物 <span aria-hidden="true">→</span></a>
+        <a class="button secondary" href="/#coupon">看折扣碼</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <p>商品、配送與售後由廠商提供，詳情以當期賣場為準。</p>
+    <p><a href="/">回到鷹家買物社首頁</a>・<a href="/blog/">鷹家選物誌</a></p>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+<!-- site-navigation:start --><nav class="site-switcher" aria-label="鷹式一家三站導覽"><div class="site-switcher-inner"><a href="/" data-site-section="store" aria-label="鷹家買物社" aria-current="location">買物社</a><a href="/blog/" data-site-section="journal" aria-label="鷹家選物誌">選物誌</a><a href="/trip/" data-site-section="travel" aria-label="鷹家遠行所">遠行所</a></div></nav><script defer src="/site-font-loader.js?v=238161fc63dc" data-font-entry="false"></script><!-- site-navigation:end --></body>
+</html>

@@ -1,0 +1,290 @@
+{
+  "counts": {
+    "pages": 141,
+    "blocking": 0,
+    "warnings": 40,
+    "total": 40
+  },
+  "findings": [
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-giaretti",
+      "file": "blog/giaretti/index.html",
+      "index": 10483
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
+      "file": "blog/jan-jul-winter/index.html",
+      "index": 12530
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-jowua",
+      "file": "blog/jowua/index.html",
+      "index": 12181
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
+      "file": "trip/guides/chiang-rai-with-kids/index.html",
+      "index": 73760
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /trip/taiwan/#north",
+      "file": "trip/index.html",
+      "index": 89478
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /trip/taiwan/#central",
+      "file": "trip/index.html",
+      "index": 89653
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /trip/taiwan/#south",
+      "file": "trip/index.html",
+      "index": 89809
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
+      "file": "trip/index.html",
+      "index": 90121
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/branden/index.html",
+      "index": 7059
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (375KB): /assets/caesar-kenting/journal/pool-detail.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/caesar-kenting/index.html",
+      "index": 18352
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (357KB): /assets/kids-active-toys/scoot-ride-sit.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/kids-active-toys/index.html",
+      "index": 8540
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
+      "file": "blog/kidsread/index.html",
+      "index": 5953
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/kidsread/index.html",
+      "index": 28294
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/kidsread-english/index.html",
+      "index": 12696
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/kidsread-english/index.html",
+      "index": 39281
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (443KB): /assets/kidsread/2026-07-IMG_9537.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/kidsread-english/index.html",
+      "index": 51764
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/spray-6h.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 6364
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/spray-7h.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 6514
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-intensive.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 6664
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-classic.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 6826
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/rollon-6h.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 7563
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/rollon-7h.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 7718
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /assets/parakito/rollon-8h-intensive.jpg",
+      "file": "blog/parakito/index.html",
+      "index": 7873
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (554KB): /assets/shinwa-living/fold-table-mahjong.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/shinwa-living/index.html",
+      "index": 9300
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (495KB): /assets/shinwa-living/cat-shoehorn-whole.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/shinwa-living/index.html",
+      "index": 10776
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (474KB): /assets/shinwa-living/cat-shoehorn-use.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/shinwa-living/index.html",
+      "index": 11063
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/zoofamily-kids-camera/index.html",
+      "index": 6834
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
+      "file": "calendar/index.html",
+      "index": 3063
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
+      "file": "index.html",
+      "index": 4240
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image missing meaningful alt text",
+      "file": "index.html",
+      "index": 9063
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image missing meaningful alt text",
+      "file": "index.html",
+      "index": 9177
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image missing meaningful alt text",
+      "file": "index.html",
+      "index": 9291
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image missing meaningful alt text",
+      "file": "index.html",
+      "index": 9404
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Image missing meaningful alt text",
+      "file": "index.html",
+      "index": 9518
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
+      "file": "index.html",
+      "index": 59829
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
+      "file": "index.html",
+      "index": 59829
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
+      "file": "trip/flights/index.html",
+      "index": 8789
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Hero/first image should not be lazy-loaded",
+      "file": "trip/index.html",
+      "index": 82533
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Hero/first image should not be lazy-loaded",
+      "file": "trip/new-zealand/index.html",
+      "index": 36513
+    },
+    {
+      "level": "warn",
+      "category": "images",
+      "message": "Hero/first image should not be lazy-loaded",
+      "file": "trip/thailand/index.html",
+      "index": 35482
+    }
+  ]
+}

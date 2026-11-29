@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "clusters": [
+    {"id":"family","title":"和孩子一起長大","question":"先看年齡、使用空間，還是孩子自己的習慣？","answer":"先寫下孩子現在的使用情境：在哪裡玩、坐著吃飯或外出多久。地墊看空間與花色；餐具看進食階段；積木看玩法和組合；紗布巾則先看洗臉、拍嗝、擦髮或洗澡等用途。不要只因同屬兒童用品，就用同一套標準比較。","articles":["lange","playzu","meroware","mitoy-rice-blocks"],"nextTopics":[{"mode":"problem","title":"寶寶開始在地板活動，地墊該怎麼選？","requires":"補齊 ALZIP mat 與 Playzu 的同口徑尺寸、清潔、收納與真實使用資料"},{"mode":"comparison","title":"折疊地墊與拼接地墊，適合哪一種空間？","requires":"兩類產品實際尺寸與收納證據，不能由外觀猜測"}]},
+    {"id":"travel","title":"一家人的出門準備","question":"房間、配件與行李都很多，怎麼縮小選擇？","answer":"住宿先看同行人數、床型與整筆預算；旅行用品再看天數、人數、衣物厚度與實際使用情境。下面各篇把房型、行李收納、兒童眼鏡和定位器拆開說明。","articles":["leofoo","caesar-kenting","sanfufarm","shoumaji","kietla-kids-sunglasses","hereu-tag","miamily"],"nextTopics":[{"mode":"scenario","title":"親子飯店訂房前，怎麼算一家人的總價？","requires":"引用可核對的加人、餐食、日期及取消條款，清楚標示各檔有效時間"},{"mode":"explainer","title":"兒童太陽眼鏡的 UV、CAT 與偏光怎麼看？","requires":"更新官方產品與眼科來源，先檢查是否直接擴充既有 Ki ET LA 文章"}]},
+    {"id":"table","title":"餐桌與送禮","question":"自己吃與送人，應該用同樣的挑法嗎？","answer":"日常餐桌可以從吃法、口味與開封後的安排開始；送禮則先確認收禮者的喜好，再決定組合和包裝。不要把禮盒外觀、內容物、份量與當期售價當成同一件事。","articles":["fushan-gifts","chulu-aomori-drinks","wave-hummus"],"nextTopics":[{"mode":"problem","title":"禮盒怎麼挑，才能兼顧口味、份量與保存？","requires":"食品標示、過敏原與保存方式，沒有試吃紀錄不可代寫心得"}]},
+    {"id":"home","title":"把居家問題拆小","question":"想改善日常，先辨認哪個問題？","answer":"清潔工具先看難處是在高處、角落還是施力；浴室用品先分清楚清潔需求與濾芯更換。日常木作則先想使用位置、收納和最常拿起來做的事。使用紀錄可以幫助理解情境，但不能取代產品規格，也不應延伸成未經證實的效果。","articles":["shinwa-living","artisan-cb301","atojet"],"nextTopics":[{"mode":"use_care","title":"浴室清潔工具怎麼選，才能照顧高處與角落？","requires":"工具使用範圍、限制與實際操作照片"}]}
+  ]
+}

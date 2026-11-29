@@ -1,0 +1,2571 @@
+/* ===================================================
+   鷹家Fun生買物社 - 合併佈局樣式
+   來源: hybrid-layout.css + masonry-layout.css
+   =================================================== */
+
+/* ============================================
+   手機端：團購＋折扣碼 雙排瀑布流
+   ============================================ */
+@media (max-width: 767px) {
+
+  /* 主內容區增加間距 */
+  #content {
+    padding-left: 1px;
+    padding-right: 1px;
+  }
+
+  /* Section 標題增加間距 */
+  section h2 {
+    margin-bottom: 16px !important;
+  }
+
+  /* 團購卡片容器 - 雙排瀑布流（左右對齊 calendar 白框邊緣，吃外層 px-4 即可，不再額外內縮）*/
+  .masonry-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 12px 0;
+    grid-auto-flow: dense;
+  }
+
+  /* 折扣碼容器 - 雙排瀑布流 */
+  .coupon-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 8px 0;
+    grid-auto-flow: dense;
+  }
+
+  /* 團購卡片樣式 */
+  .masonry-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    transition: all 0.2s ease;
+  }
+
+  .masonry-card:active {
+    transform: scale(0.96);
+    opacity: 0.92;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  /* 圖片容器 */
+  .masonry-card-image-wrapper {
+    position: relative;
+    width: 100%;
+    background: #f9fafb;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .masonry-card-image-wrapper:active .masonry-card-image {
+    opacity: 0.7;
+    transform: scale(0.95);
+  }
+
+  .masonry-card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  /* 內容區 */
+  .masonry-card-content {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  /* 標題 */
+  .masonry-card-title {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word;
+    color: #1f2937;
+  }
+
+  /* 標籤容器 */
+  .masonry-card-content .flex.flex-wrap {
+    gap: 6px;
+  }
+
+  .masonry-card-content .flex.flex-wrap span {
+    font-size: 11px;
+    padding: 4px 8px;
+    white-space: nowrap;
+    border-radius: 4px;
+  }
+
+  /* 描述文字 */
+  .masonry-card-content p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #6b7280;
+  }
+
+  /* 按鈕 */
+  .masonry-card-content button,
+  .masonry-card-content a.block {
+    font-size: 14px;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  /* 倒數計時 */
+  .masonry-card-content .flex.items-center.gap-2 {
+    font-size: 13px;
+  }
+
+  /* 折扣碼卡片 - 雙排 */
+  .coupon-grid > div {
+    border-radius: 10px;
+    border-width: 1px;
+    overflow: hidden;
+  }
+
+  .coupon-grid > div:active {
+    transform: scale(0.96);
+    opacity: 0.92;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+
+  /* 折扣碼圖片 - 與團購卡片共用 .masonry-card-image-wrapper */
+  .coupon-grid .masonry-card-image-wrapper {
+    position: relative;
+    width: 100%;
+    background: #f9fafb;
+    overflow: hidden;
+  }
+
+  .coupon-grid .masonry-card-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+  }
+
+  /* 折扣碼內容區 - 覆蓋 p-6 */
+  .coupon-grid > div > div:last-child {
+    padding: 16px !important;
+  }
+
+  /* 折扣碼標題 */
+  .coupon-grid h3 {
+    font-size: 18px !important;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8px !important;
+  }
+
+  /* 折扣碼副標題/描述 */
+  .coupon-grid > div p {
+    font-size: 14px !important;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* 折扣碼標籤 */
+  .coupon-grid .flex.flex-wrap span {
+    font-size: 11px !important;
+    padding: 4px 8px !important;
+    border-radius: 4px;
+  }
+
+  /* 折扣碼區間距 */
+  .coupon-grid .mb-3 {
+    margin-bottom: 12px !important;
+  }
+
+  .coupon-grid .mb-4 {
+    margin-bottom: 12px !important;
+  }
+
+  .coupon-grid .gap-3 {
+    gap: 8px !important;
+  }
+
+  .coupon-grid .gap-2 {
+    gap: 6px !important;
+  }
+
+  /* 折扣碼顯示區 */
+  .coupon-grid .border-green-200 {
+    padding: 12px !important;
+    border-radius: 8px !important;
+  }
+
+  .coupon-grid code {
+    font-size: 14px !important;
+  }
+
+  .coupon-grid .border-green-200 button {
+    padding: 8px 12px !important;
+    font-size: 13px !important;
+    border-radius: 6px !important;
+  }
+
+  /* 折扣碼功能按鈕 */
+  .coupon-grid button,
+  .coupon-grid a.block {
+    font-size: 14px !important;
+    padding: 10px 12px !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+  }
+
+  /* CTA 按鈕 */
+  .coupon-grid > div > div > a {
+    font-size: 15px !important;
+    padding: 12px 16px !important;
+    border-radius: 10px !important;
+  }
+
+  /* 倒數計時 */
+  .coupon-grid .flex.items-center.gap-2 {
+    font-size: 13px !important;
+  }
+}
+
+/* ============================================
+   平板端：3 欄網格
+   ============================================ */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+  .masonry-grid,
+  .coupon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding: 12px;
+  }
+
+  /* Apple-style：無外框，靠陰影分層 */
+  .masonry-card,
+  .coupon-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: none;
+    box-shadow:
+      0 1px 3px rgba(0, 0, 0, 0.04),
+      0 1px 2px rgba(0, 0, 0, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .masonry-card:hover,
+  .coupon-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      0 14px 32px rgba(0, 0, 0, 0.08),
+      0 4px 10px rgba(0, 0, 0, 0.04);
+  }
+
+  .masonry-card-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    background: #f5f5f5;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .masonry-card-image-wrapper:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .masonry-card-image-wrapper:hover .masonry-card-image {
+    opacity: 0.92;
+    transform: scale(1.03);
+  }
+
+  .masonry-card-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .masonry-card-content {
+    padding: 16px;
+  }
+
+  .masonry-card-title {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  .coupon-code-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    background: #fef3c7;
+    border-radius: 6px;
+  }
+
+  .coupon-code-text {
+    font-size: 15px;
+  }
+
+  .coupon-copy-button {
+    font-size: 13px;
+    padding: 8px 14px;
+  }
+}
+
+/* ============================================
+   桌面端：3-4 欄網格
+   ============================================ */
+@media (min-width: 1024px) {
+
+  .masonry-grid,
+  .coupon-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 16px;
+  }
+
+  /* Apple-style：無外框，靠陰影分層 */
+  .masonry-card,
+  .coupon-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: none;
+    box-shadow:
+      0 1px 3px rgba(0, 0, 0, 0.05),
+      0 1px 2px rgba(0, 0, 0, 0.03);
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .masonry-card:hover,
+  .coupon-card:hover {
+    transform: translateY(-6px);
+    box-shadow:
+      0 18px 44px rgba(0, 0, 0, 0.1),
+      0 6px 14px rgba(0, 0, 0, 0.05);
+  }
+
+  .masonry-card-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    background: #f5f5f5;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .masonry-card-image-wrapper:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .masonry-card-image-wrapper:hover .masonry-card-image {
+    opacity: 0.92;
+    transform: scale(1.03);
+  }
+
+  .masonry-card-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .masonry-card-content {
+    padding: 20px;
+  }
+
+  .masonry-card-title {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 12px;
+  }
+
+  .coupon-code-display {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: #fef3c7;
+    border-radius: 8px;
+  }
+
+  .coupon-code-text {
+    font-size: 16px;
+  }
+
+  .coupon-copy-button {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+}
+
+@media (min-width: 1280px) {
+
+  .masonry-grid,
+  .coupon-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ============================================
+   通用樣式
+   ============================================ */
+
+/* 過期商品 */
+.masonry-card.opacity-60,
+.coupon-card.opacity-60 {
+  opacity: 0.6;
+  filter: grayscale(50%);
+}
+
+/* 載入動畫 */
+.masonry-card.loading,
+.coupon-card.loading {
+  animation: shimmer 1.5s infinite;
+  background: linear-gradient(90deg,
+      #f0f0f0 25%,
+      #e0e0e0 50%,
+      #f0f0f0 75%);
+  background-size: 200% 100%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* 圖片載入中的佔位 */
+.masonry-card-image[loading="lazy"] {
+  background: linear-gradient(135deg, #fef3c7 0%, #fcd34d 50%, #fef3c7 100%);
+}
+
+/* ============================================
+   今日截止倒數 — Apple Coffee 風（冷調 stone 底 + 咖啡棕焦點 + 旋轉數字）
+   ============================================ */
+/* 狹長帶：純時間 + 品牌 chip，沒 label 沒 emoji，self-evident */
+.countdown-banner {
+  background: #fafaf9;                   /* stone-50 — 冷調米白 */
+  border: 1px solid #e7e5e4;             /* stone-200 — 細邊幾乎透明 */
+  border-radius: 12px;
+  padding: 10px 18px;                    /* 收薄上下 padding 變狹長帶 */
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+@media (min-width: 768px) {
+  .countdown-banner {
+    flex-direction: row;
+    justify-content: center;             /* 整列置中 */
+    gap: 24px;
+    padding: 12px 24px;
+    max-width: 640px;                    /* 桌面限寬，變焦點 pill 不再跨整個畫面 */
+    margin: 0 auto 16px;                  /* 置中 + 維持下邊距 */
+  }
+}
+
+.countdown-time {
+  /* Cormorant Garamond — 跟 9to21 同一支字體，襯線復古優雅 */
+  font-family: "Cormorant Garamond", "Songti TC", "PMingLiU", "Times New Roman", serif;
+  font-weight: 400;        /* Regular，serif 字身已有重量感不用拉太重 */
+  color: #6b4226;           /* coffee 棕 */
+  font-size: 40px;          /* serif 顯得比 sans 小，所以再放大一點 */
+  font-variant-numeric: tabular-nums lining-nums;   /* 強制等寬 + 一致基線（解決 serif 數字寬度不一） */
+  font-feature-settings: "tnum" 1, "lnum" 1;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+@media (min-width: 768px) {
+  .countdown-time { font-size: 36px; letter-spacing: 0.05em; }
+}
+
+/* Cormorant 字身較寬，cell 跟著放寬 */
+.digit-cell { width: 0.62em; }
+.cd-sep {
+  width: 0.32em;
+  opacity: 0.35;             /* 淡化 separator，digits 更主導 */
+  font-weight: 300;
+}
+
+/* 數字旋轉容器：每個位數一個 cell，內含 0-9 stack，靠 transform 切換 */
+.digit-cell {
+  display: inline-block;
+  height: 1em;
+  width: 0.62em;
+  line-height: 1;
+  overflow: hidden;
+  vertical-align: -0.1em;
+}
+
+.digit-stack {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);   /* spring overshoot */
+  will-change: transform;
+}
+
+.digit-stack > span {
+  display: block;
+  height: 1em;
+  text-align: center;
+}
+
+.cd-sep {
+  display: inline-block;
+  width: 0.42em;
+  text-align: center;
+  opacity: 0.4;
+  font-weight: 400;
+}
+
+/* 品牌 chip — refined */
+.countdown-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;          /* 手機版置中 */
+}
+
+@media (min-width: 768px) {
+  .countdown-chips { justify-content: flex-start; }
+}
+
+.countdown-chip {
+  background: #ffffff;
+  border: 1px solid #e7e5e4;       /* stone-200 */
+  color: #57534e;                   /* stone-600 */
+  font-size: 12px;
+  font-weight: 500;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.12s ease;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.countdown-chip:hover {
+  background: #fafaf9;
+  border-color: #d6d3d1;            /* stone-300 */
+  color: #6b4226;                    /* hover 變咖啡色，跟時間呼應 */
+}
+
+.countdown-chip:active {
+  transform: scale(0.96);
+}
+
+.countdown-more {
+  color: #78716c;                   /* stone-500 */
+  font-size: 12px;
+  font-weight: 500;
+  padding: 0 4px;
+}
+
+/* ============================================
+   Hero Banner — 大圖主推
+   ============================================ */
+.hero-banner {
+  margin: 0 auto 24px;
+  padding: 0 12px;
+  max-width: 1280px;
+}
+
+.hero-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 21 / 9;       /* 統一 21:9，純縮放不裁切 banner */
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  background: #1f2937;        /* 圖載入前的暫時色 */
+  box-shadow:
+    0 1px 3px rgba(0, 0, 0, 0.08),
+    0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  /* button reset — multi-link 模式時 .hero-card 會渲染成 <button> */
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.hero-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.12),
+    0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.hero-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-card:hover img {
+  transform: scale(1.03);
+}
+
+.hero-card-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+  background: linear-gradient(135deg, #fef3c7, #fcd34d, #fef3c7);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "badge ."
+    ".     ."
+    "info  cta";
+  gap: 12px;
+  padding: 16px;
+  background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.4) 70%, rgba(0, 0, 0, 0.7) 100%);
+  pointer-events: none;
+}
+
+.hero-badge {
+  grid-area: badge;
+  align-self: start;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #92400e;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  pointer-events: auto;
+}
+
+.hero-info {
+  grid-area: info;
+  align-self: end;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;                /* 標題跟描述貼近，不要視覺斷層 */
+}
+
+.hero-title {
+  color: white;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.15;     /* 從 1.2 收緊 → 跟描述距離更近 */
+  margin: 0 0 2px;       /* 用 2px margin 取代 gap，留一點呼吸但不分離 */
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero-desc {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero-cta {
+  grid-area: cta;
+  align-self: end;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.95);
+  color: #1f2937;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  pointer-events: auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .hero-banner { padding: 0 16px; margin-bottom: 32px; }
+  /* aspect-ratio 21:9 已在 .hero-card 統一設定，這裡只調 padding / 字級 */
+  .hero-overlay { padding: 32px 40px; }
+  .hero-title { font-size: 32px; }
+  .hero-desc { font-size: 16px; max-width: 60%; }
+  .hero-cta { font-size: 14px; padding: 8px 18px; }
+  .hero-badge { font-size: 12px; padding: 5px 12px; }
+}
+
+@media (min-width: 1024px) {
+  .hero-title { font-size: 38px; }
+}
+
+/* Carousel for multi-hero */
+.hero-carousel {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  border-radius: 16px;
+  /* PWA standalone 模式必須明確宣告：iOS 在 standalone 下 <a> 子層的長按預覽 / 拖曳
+     會吃掉橫向 swipe，加上 pan-x pan-y 才能讓 scroll-snap 容器本身收到觸控。
+     瀏覽器版 fallback 較寬鬆所以正常，PWA 不行。 */
+  touch-action: pan-x pan-y;
+}
+
+.hero-carousel::-webkit-scrollbar { display: none; }
+
+.hero-carousel > .hero-card,
+.hero-carousel > img,
+.hero-carousel > a {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+/* 卡片內 carousel 的 <a> 包圖：去掉預設樣式，圖片佔滿 */
+.hero-carousel > a > img,
+.hero-carousel > a > .card-image-slide > img {
+  width: 100%;
+  display: block;
+}
+
+/* span wrapper：撐滿 <a>，確保 scroll-snap 寬度正確；同時阻斷 iOS PWA
+   把 anchor→img 當「可拖曳圖片」的偵測（這是 hero banner 能滑、卡片 carousel
+   不能滑的根本差異） */
+.card-image-slide {
+  display: block;
+  width: 100%;
+}
+
+/* iOS PWA 修法：關掉 anchor 原生長按預覽 + 圖片拖曳，否則它們會吃掉 swipe */
+.hero-carousel > a {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  touch-action: pan-x pan-y;
+}
+.hero-carousel > a > img,
+.hero-carousel > img {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* 卡片內的 carousel 不要圓角、不要 gap — 跟單圖視覺對齊
+   hero banner 是獨立 section 才需要圓角；
+   塞進 .masonry-card-image-wrapper 後上下左右會形成「浮一塊」的突兀感 */
+.masonry-card-image-wrapper > .hero-carousel {
+  border-radius: 0;
+  gap: 0;
+  /* 把橫向觸控從原生剝離，交給 JS pointer 驅動的 swipe 處理。
+     原生 scroll-snap 在 iOS PWA standalone + 半寬卡片 + anchor 子層
+     會被觸控仲裁吞掉橫向 swipe，CSS 再多招都救不回來；
+     hero banner 不套這條（它沒 wrapper），維持原生 scroll-snap。 */
+  touch-action: pan-y;
+}
+
+/* 內含多圖 carousel 的卡片：停掉所有 :active 縮小動畫，讓 scroll-snap 容器
+   獨佔觸控。不關掉的話 touchstart 同時觸發 scale(0.96) 動畫，PWA 把整段
+   touchmove 當「按住中」消耗掉，carousel 收不到水平 swipe（只剩 dots 能動）。
+   桌面 hover 不受影響；單圖卡片不受影響（沒套 .has-carousel） */
+.masonry-card.has-carousel:active,
+.masonry-card.has-carousel .masonry-card-image-wrapper:active,
+.masonry-card.has-carousel .masonry-card-image-wrapper:active .masonry-card-image {
+  transform: none;
+  opacity: 1;
+  filter: none;
+  box-shadow: none;
+}
+.masonry-card.has-carousel .hero-carousel a:active,
+.masonry-card.has-carousel .hero-carousel a:active img {
+  transform: none;
+  filter: none;
+  opacity: 1;
+}
+
+/* tablet/desktop carousel 修復：單圖版的 padding-top + img absolute 4:3 hack
+   不能 carry 到多圖 carousel — N 張 absolute img 全疊在 wrapper (0,0)，
+   只看到 source order 最後一張，scrollLeft 移動 carousel 但 img 是相對
+   wrapper 定位，所以圖片不會跟著滑動。手機版用 normal flow + img
+   aspect-ratio 沒這問題。多圖卡片改 aspect-ratio + static img，讓 flex 行佈局
+   正常吃到 scroll-snap。 */
+@media (min-width: 768px) {
+  .masonry-card.has-carousel .masonry-card-image-wrapper {
+    padding-top: 0;
+    aspect-ratio: 4 / 3;
+  }
+  .masonry-card.has-carousel .masonry-card-image {
+    position: static;
+    height: 100%;
+  }
+}
+
+.hero-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.hero-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.2);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.2s ease, width 0.2s ease;
+}
+
+.hero-dot.active {
+  background: #92400e;       /* amber-800 */
+  width: 24px;
+}
+
+/* ============================================
+   方案詳情 Modal 內的圖片 carousel
+   首圖 + 附加圖片，可左右滑。吃滿 modal 寬（比雙排卡片大）；
+   object-fit: contain 顯示完整圖不裁切，固定 4:3 視窗讓多張切換不跳高，
+   gray 底補滿留白。swipe / 圓點 reuse 卡片那套 JS（wireCarousel）。
+   ============================================ */
+.details-carousel {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  /* 手勢完全交給 JS pointer swipe：touch-action: none 讓瀏覽器不對此元素做任何
+     原生捲動。用 none 而非 pan-y 是因為 pan-y 會讓斜向滑動漏出垂直分量去捲 modal
+     body，造成左右滑時的上下晃動；none 鎖死成純水平，垂直拖曳由 JS 忽略不動作。 */
+  touch-action: none;
+  aspect-ratio: 4 / 3;
+  background: #f3f4f6;       /* gray-100 letterbox */
+}
+
+.details-carousel::-webkit-scrollbar { display: none; }
+
+.details-carousel > .details-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-slide > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;       /* 顯示完整圖，不裁切 */
+  display: block;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ============================================
+   卡片 Secondary Button — 統一中性樣式
+   讓主要 CTA「立即前往」獨佔重點色，其他 action 全部退到中性
+   ============================================ */
+.card-secondary-btn,
+.contact-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1.5px solid var(--color-border-muted);
+  color: var(--color-text-title-dark);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease, transform 0.12s ease;
+  font-family: inherit;
+}
+
+.card-secondary-btn:hover,
+.contact-button:hover {
+  background: var(--color-bg-surface);
+  border-color: var(--color-text-muted);
+}
+
+.card-secondary-btn:active,
+.contact-button:active {
+  transform: scale(0.98);
+}
+
+/* Modal 內 — 大 row 樣式 */
+.contact-modal-row {
+  display: block;
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: linear-gradient(to right, #f1f5ec, #e6ede0);
+  border: 1.5px solid #a3b89c;
+  color: #2e4a32;
+  text-decoration: none;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.contact-modal-row:hover {
+  background: linear-gradient(to right, #e6ede0, #d8e2cf);
+  border-color: #7d9876;
+}
+
+.contact-modal-row .row-icon { font-size: 24px; }
+.contact-modal-row .row-name { font-weight: 700; font-size: 15px; }
+.contact-modal-row .row-value { font-size: 12px; color: #587158; word-break: break-all; }
+
+/* ============================================
+   客服管道按鈕列（Email / LINE / 電話 等）
+   ============================================ */
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.04);
+  color: #374151;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.contact-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  color: #111827;
+}
+
+.contact-btn:active {
+  transform: scale(0.95);
+}
+
+/* ============================================
+   卡片動作列（左：國家 pill；右：分享 + 收藏）
+   ============================================ */
+.card-actions-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  margin-top: -4px;          /* 跟圖片底部貼近一點 */
+}
+
+.card-actions-left {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: center;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.card-actions-right {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+/* 國家鈕：22x22 真圓形，灰底對齊 share/wishlist。
+   iOS Safari button UA style 會把 border-radius 蓋成圓角矩形，必須 appearance:none */
+.card-country-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(0, 0, 0, 0.05);
+  color: #57534e;                    /* stone-600 */
+  font-family: inherit;
+  font-size: 10px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+  flex-shrink: 0;
+}
+
+.card-country-pill:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.card-country-pill:active {
+  transform: scale(0.9);
+}
+
+.card-country-flag {
+  font-size: 12px;
+  line-height: 1;
+}
+
+.card-country-name {
+  display: none;                     /* 永不顯示，aria-label 仍提供無障礙文字 */
+}
+
+.wishlist-heart,
+.card-share-btn {
+  width: 32px;
+  height: 32px;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 50%;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(0, 0, 0, 0.05);   /* 維持原本灰底 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.12s ease;
+  -webkit-tap-highlight-color: transparent;
+  flex-shrink: 0;
+}
+
+.wishlist-heart:hover,
+.card-share-btn:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.wishlist-heart:active,
+.card-share-btn:active {
+  transform: scale(0.9);
+}
+
+.wishlist-heart svg,
+.card-share-btn svg {
+  width: 18px;
+  height: 18px;
+  color: #6b7280;       /* gray-500 */
+  transition: color 0.2s ease, fill 0.2s ease;
+}
+
+.wishlist-heart.saved svg {
+  color: #ef4444;       /* red-500 已收藏 */
+}
+
+.wishlist-heart.saved {
+  animation: heartPop 0.32s ease-out;
+}
+
+@keyframes heartPop {
+  0%   { transform: scale(1); }
+  45%  { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+/* ============================================
+   收藏頁面專用：精簡卡片 + 展開更多
+   ============================================ */
+
+/* 收藏區的卡片：圖片+標題+CTA，其他塞進 details 展開 */
+.wishlist-compact .masonry-card-content {
+  padding: 12px 14px 14px !important;
+}
+
+.wishlist-compact .masonry-card-title {
+  margin-bottom: 10px !important;
+}
+
+.wishlist-expand {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(0, 0, 0, 0.08);
+}
+
+.wishlist-expand summary {
+  cursor: pointer;
+  font-size: 0.8125rem;
+  color: #6b7280;
+  text-align: center;
+  padding: 4px 0;
+  list-style: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: color 0.15s ease;
+}
+
+.wishlist-expand summary:hover {
+  color: #374151;
+}
+
+.wishlist-expand summary::-webkit-details-marker {
+  display: none;
+}
+
+.wishlist-expand summary::after {
+  content: ' ▾';
+  font-size: 0.75rem;
+  display: inline-block;
+  transition: transform 0.25s ease;
+  margin-left: 2px;
+}
+
+.wishlist-expand[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.wishlist-expand-body {
+  padding-top: 10px;
+  animation: wishlistExpand 0.28s ease-out;
+}
+
+@keyframes wishlistExpand {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* scrollToCard 落地點上方留白 — 避免 sticky header 壓到卡片頂端 */
+/* 主要 scroll 目標是 section（已有 Tailwind scroll-mt-24/28），這是 fallback */
+.masonry-card {
+  scroll-margin-top: 90px;
+}
+@media (min-width: 768px) {
+  .masonry-card { scroll-margin-top: 120px; }
+}
+
+/* 從外部分享連結 / hero 點擊進來時，目標卡片懸浮 + 發光 2.5 秒 */
+.card-highlighted {
+  animation: cardFloatGlow 2.5s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  z-index: 1;        /* 蓋過鄰卡，避免光暈被裁切 */
+}
+
+@keyframes cardFloatGlow {
+  0% {
+    transform: translateY(0);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+  18%, 82% {
+    transform: translateY(-6px);
+    box-shadow:
+      0 0 32px 8px rgba(255, 255, 255, 0.75),     /* 內層白光（柔化）*/
+      0 0 56px 18px rgba(255, 255, 255, 0.5),     /* 外層擴散白光 */
+      0 18px 40px rgba(140, 100, 50, 0.18),        /* 暖色懸浮陰影 */
+      0 6px 16px rgba(140, 100, 50, 0.10);
+  }
+  100% {
+    transform: translateY(0);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  }
+}
+
+/* CSV 還沒載到時的 skeleton 卡片佔位 */
+.skeleton-card {
+  height: 240px;
+}
+
+@media (min-width: 768px) {
+  .skeleton-card { height: 300px; }
+}
+
+@media (min-width: 1024px) {
+  .skeleton-card { height: 360px; }
+}
+
+/* 文字行數限制 */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 平滑滾動 */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 觸控回饋（僅手機） */
+@media (max-width: 767px) {
+
+  /* 拿掉 iOS 預設灰色 tap highlight，避免跟自訂 feedback 互相打架 */
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button:active,
+  a:active {
+    transform: scale(0.95);
+    filter: brightness(0.9);
+    transition: transform 0.12s ease, filter 0.12s ease;
+  }
+}
+
+/* ============================================
+   無障礙優化
+   ============================================ */
+
+/* 鍵盤焦點樣式 */
+.masonry-card:focus-within,
+.coupon-card:focus-within {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* 高對比模式支援 */
+@media (prefers-contrast: high) {
+
+  .masonry-card,
+  .coupon-card {
+    border-width: 2px;
+  }
+
+  .masonry-card-title,
+  .coupon-card-title {
+    font-weight: 800;
+  }
+}
+
+/* 減少動畫（尊重用戶偏好） */
+@media (prefers-reduced-motion: reduce) {
+
+  .masonry-card,
+  .coupon-card,
+  .masonry-card-image,
+  button,
+  a {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ============================================
+   列印樣式
+   ============================================ */
+@media print {
+
+  .masonry-grid,
+  .coupon-grid {
+    display: block;
+  }
+
+  .masonry-card,
+  .coupon-card {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 20px;
+    border: 1px solid #000;
+  }
+
+  button {
+    display: none;
+  }
+}
+
+/* ============================================
+   康先生的書 — 套用 .masonry-card 外觀，內部放 Linktree buttons
+   ============================================ */
+
+/* 沒書封圖時的 placeholder（emoji + 漸層底） */
+.kang-cover-empty {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .kang-cover-empty { font-size: 4rem; }
+}
+
+.kang-paperback .kang-cover-empty {
+  background: linear-gradient(135deg, #fef3c7, #ffedd5);
+}
+
+.kang-ebook .kang-cover-empty {
+  background: linear-gradient(135deg, #f1f5f9, #dbeafe);
+}
+
+/* Linktree buttons 區塊 — 通用：書 / 一般卡片都用同一套 */
+.retailer-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.retailer-buttons a {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #ffffff;
+  text-decoration: none;
+  background: #b45309;       /* 預設 amber-700（非書卡片用這色）*/
+  transition: background-color 0.2s ease, transform 0.12s ease;
+}
+
+@media (min-width: 768px) {
+  .retailer-buttons a { padding: 12px; font-size: 1rem; }
+}
+
+.retailer-buttons a:hover { background: #92400e; }
+
+.retailer-buttons a:active {
+  transform: scale(0.97);
+}
+
+/* 書本卡片變體 */
+.kang-paperback .retailer-buttons a { background: #b45309; }
+.kang-paperback .retailer-buttons a:hover { background: #92400e; }
+
+.kang-ebook .retailer-buttons a { background: #334155; }
+.kang-ebook .retailer-buttons a:hover { background: #1e293b; }
+
+/* ============================================
+   Header logo（手寫鷹家買物社）— 取代「🦅 + 文字」
+   ============================================ */
+.header-logo-wrap {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+}
+
+.header-logo {
+  height: 72px;          /* 手機版高度 — 比之前 42px 放大 71%，視覺等於/大於原本字體 */
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+  user-select: none;
+  -webkit-user-select: none;
+  margin: -8px 0;          /* 透明 PNG 上下還是有 padding，用 negative margin 收緊行距 */
+}
+
+@media (min-width: 768px) {
+  .header-logo { height: 84px; }
+}
+
+@media (min-width: 1024px) {
+  .header-logo { height: 96px; }
+}
+
+/* SW v8.9 收合時 logo 自動淡出（跟原本標題一樣行為）*/
+header.header-compact .header-logo-wrap {
+  max-height: 0 !important;
+  opacity: 0 !important;
+  overflow: hidden;
+  transition: max-height 0.25s ease, opacity 0.2s ease;
+}
+
+/* 横向 filter 滾動 affordance：右邊淡出暗示「還可以滑」*/
+#categoryFilters,
+#countryFilters {
+  -webkit-mask-image: linear-gradient(to right, black calc(100% - 20px), transparent);
+  mask-image: linear-gradient(to right, black calc(100% - 20px), transparent);
+}
+
+/* ============================================
+   區塊導航 Tab — 手機 3×2 網格 / 桌面橫排，統一色系
+   ============================================ */
+
+/* Toggle 箭頭 — 手機/桌面共用 base */
+#navToggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 26px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  color: #92400e;       /* amber-900 */
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#navToggle svg {
+  transition: transform 0.3s ease;
+}
+
+#navToggle.expanded svg {
+  transform: rotate(180deg);
+}
+
+#navToggle:hover {
+  background: rgba(120, 53, 15, 0.04);
+}
+
+#navToggle:active {
+  background: rgba(120, 53, 15, 0.08);
+}
+
+/* 載入後抖動提示「這裡可以點」*/
+#navToggle.hint svg {
+  animation: navHintBounce 0.85s ease-in-out 7;
+}
+
+@keyframes navHintBounce {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(5px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #navToggle.hint svg { animation: none; }
+}
+
+/* 手機：3 欄 2 列網格，預設收合，點箭頭展開 */
+@media (max-width: 767px) {
+  #sectionButtons {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px !important;
+    padding: 0 12px !important;
+    overflow: hidden !important;
+    max-height: 0;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  #sectionButtons.expanded {
+    max-height: 220px;
+    padding: 8px 12px !important;
+  }
+}
+
+/* 桌面/平板：橫排但同樣支援收合 */
+@media (min-width: 768px) {
+  #sectionButtons {
+    overflow: hidden;
+    max-height: 0;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  #sectionButtons.expanded {
+    max-height: 80px;
+    padding: 8px 16px !important;
+  }
+}
+
+.section-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.04);
+  color: #57534e;       /* stone-600 */
+  border: 1px solid transparent;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+  font-family: inherit;
+}
+
+@media (min-width: 768px) {
+  .section-nav-btn {
+    padding: 9px 16px;
+    font-size: 13px;
+    gap: 6px;
+  }
+}
+
+.section-nav-btn:hover {
+  background: #fef3c7;     /* amber-100 */
+  color: #78350f;          /* amber-900 */
+  border-color: rgba(120, 53, 15, 0.2);
+}
+
+.section-nav-btn:active {
+  transform: scale(0.96);
+  background: #fde68a;     /* amber-200 */
+}
+
+/* 預留：滾動到對應 section 時可加 .active class（之後做 scroll-spy）*/
+.section-nav-btn.active {
+  background: #92400e;     /* amber-800 — 強調當前區塊 */
+  color: #ffffff;
+  border-color: #92400e;
+}
+
+/* ============================================
+   卡片內可點分類/國家標籤 — 中性灰底 + amber hover，跟 section nav 同一套色系
+   ============================================ */
+
+.card-filter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.04);
+  color: #57534e;          /* stone-600 */
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+  font-family: inherit;
+}
+
+.card-filter-tag:hover {
+  background: #fef3c7;     /* amber-100 */
+  color: #78350f;          /* amber-900 */
+  border-color: rgba(120, 53, 15, 0.2);
+}
+
+.card-filter-tag:active {
+  transform: scale(0.95);
+  background: #fde68a;     /* amber-200 */
+}
+
+/* SEO 專用：螢幕閱讀器可見，一般使用者不可見 */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+
+/* ============================================
+   倒數計時樣式
+   ============================================ */
+
+/* 倒數計時脈動動畫 */
+@keyframes pulse-subtle {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* 倒數計時數字樣式 */
+#countdownTime {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.05em;
+}
+
+/* ============================================
+   清除篩選按鈕動畫
+   ============================================ */
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.filter-clear-btn {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* ============================================
+   響應式優化
+   ============================================ */
+
+/* 平板和手機適配 */
+@media (max-width: 1023px) {
+  header.header-compact {
+    padding-top: 0.375rem !important;
+    padding-bottom: 0.375rem !important;
+  }
+
+  /* 標題列預設可見 + 加 transition */
+  header .lg\:hidden.text-center {
+    max-height: 80px;
+    overflow: hidden;
+    opacity: 1;
+    transition: max-height 0.25s ease, opacity 0.2s ease, margin 0.25s ease;
+  }
+
+  /* .header-compact 啟動：整個標題列收掉，只剩搜尋列 + 箭頭 */
+  header.header-compact .lg\:hidden.text-center {
+    max-height: 0 !important;
+    opacity: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* 標題收掉後，搜尋列上方的 mt-3 (12px) gap 也吃掉，讓搜尋列緊貼上緣 */
+  header.header-compact .max-w-7xl > .mt-3 {
+    margin-top: 0 !important;
+  }
+
+  /* 倒數計時手機版優化 */
+  #todayCountdown .flex-wrap {
+    justify-content: center;
+  }
+
+  #todayCountdown .text-sm {
+    font-size: 0.75rem;
+  }
+}
+
+/* 手機版 */
+@media (max-width: 767px) {
+
+  /* 倒數計時更緊湊 */
+  #todayCountdown {
+    padding: 0.5rem;
+  }
+
+  #countdownTime {
+    font-size: 1.125rem;
+    /* 手機版時間字體稍小，更緊湊 */
+  }
+
+  #todayCountdown .text-2xl {
+    font-size: 1.5rem;
+  }
+
+  /* 確保手機版時間在第一排 */
+  #todayCountdown .flex.flex-col {
+    gap: 0.5rem;
+  }
+}
+
+/* ============================================
+   無障礙優化
+   ============================================ */
+
+/* 動畫優化 - 尊重用戶偏好 */
+@media (prefers-reduced-motion: reduce) {
+
+  header,
+  header.header-compact,
+  header.header-compact .hidden.lg\:flex,
+  header.header-compact .lg\:hidden.text-center,
+  header.header-compact #bannerSlot,
+  .filter-clear-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .animate-pulse-subtle {
+    animation: none !important;
+  }
+}
+
+/* 高對比模式 */
+@media (prefers-contrast: high) {
+  #todayCountdown {
+    border-width: 3px;
+  }
+
+  .filter-clear-btn {
+    border: 2px solid currentColor;
+  }
+}
+
+/* ============================================
+   列印樣式
+   ============================================ */
+
+@media print {
+  header.header-compact {
+    padding: 1rem !important;
+  }
+
+  header.header-compact .hidden.lg\:flex,
+  header.header-compact .lg\:hidden.text-center {
+    max-height: none;
+    opacity: 1;
+  }
+
+  #todayCountdown,
+  .filter-clear-btn {
+    display: none;
+  }
+}
+
+/* ============================================
+   Blog Modal (Google Docs 介紹彈窗)
+   所有選擇器都限定在 #blogModal 內，不影響其他元素
+   ============================================ */
+
+/* Modal 淡入動畫 */
+#blogModal {
+  animation: blogModalFadeIn 0.2s ease-out;
+}
+
+@keyframes blogModalFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Modal 容器動畫 */
+#blogModal .blog-modal-container {
+  animation: blogModalSlideUp 0.3s ease-out;
+}
+
+@keyframes blogModalSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Modal Header */
+#blogModal .blog-modal-header {
+  flex-shrink: 0;
+}
+
+/* Modal Content */
+#blogModal .blog-modal-content {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* iframe 外層容器 (✅ 已修正：使用負邊距隱藏 Google 工具列) */
+#blogModal .blog-iframe-wrapper {
+  width: 100%;
+  height: calc(100% + 65px);
+  /* 增加高度以補償裁切 */
+  margin-top: -65px;
+  /* 關鍵：上移以隱藏工具列 */
+  overflow-y: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* iframe 本身 */
+#blogModal .blog-iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 60vh;
+  border: none;
+  background: white;
+  /* 避免載入時閃爍 */
+}
+
+/* Modal Footer */
+#blogModal .blog-modal-footer {
+  flex-shrink: 0;
+}
+
+/* Loading spinner */
+#blogModal #blogLoadingSpinner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: white;
+  z-index: 10;
+}
+
+/* 手機版 Blog Modal */
+@media (max-width: 767px) {
+  #blogModal .blog-modal-container {
+    max-width: 100%;
+    max-height: 100vh;
+    /* ✅ 已修正：增加高度提升閱讀體驗 */
+    margin: 0;
+    border-radius: 16px 16px 0 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  #blogModal .blog-modal-content {
+    min-height: 70vh;
+  }
+
+  #blogModal .blog-iframe-wrapper {
+    margin-top: -65px;
+    /* ✅ 確保手機版也隱藏工具列 */
+    overflow-x: hidden;
+  }
+
+  #blogModal .blog-iframe {
+    min-height: 75vh;
+  }
+
+  /* 手機版動畫 */
+  @keyframes blogModalSlideUp {
+    from {
+      opacity: 0;
+      transform: translateY(100%);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* 平板和桌面版 Blog Modal */
+@media (min-width: 768px) {
+  #blogModal .blog-modal-container {
+    max-height: 95vh;
+    border-radius: 16px;
+  }
+
+  #blogModal .blog-iframe {
+    min-height: 70vh;
+  }
+}
+
+/* 減少動畫（尊重用戶偏好） */
+@media (prefers-reduced-motion: reduce) {
+
+  #blogModal,
+  #blogModal .blog-modal-container {
+    animation: none !important;
+  }
+}
+
+/* 列印時隱藏 Modal */
+@media print {
+  #blogModal {
+    display: none !important;
+  }
+}
+
+/* ============================================
+   原本散落在 index.html <style> 區段（Phase 2A 整合移入）
+   ============================================ */
+
+/* 隱藏滾動條但保持可滾動 */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* 側邊欄樣式 */
+#desktopSidebar {
+  scrollbar-width: thin;
+  scrollbar-color: #d4a88f #f1f1f1;
+}
+#desktopSidebar::-webkit-scrollbar {
+  width: 6px;
+}
+#desktopSidebar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+#desktopSidebar::-webkit-scrollbar-thumb {
+  background: #d4a88f;
+  border-radius: 3px;
+}
+
+/* 側邊欄展開狀態 */
+#desktopSidebar.open {
+  transform: translateX(0);
+}
+#sidebarOverlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* 桌面版持久側邊欄：body padding-left 把所有內容（含 header / footer / hero）一起推右
+   sidebar 用 fixed 不參與 layout，只是在 padding 區域上覆蓋顯示 */
+@media (min-width: 1024px) {
+  body {
+    transition: padding-left 0.3s ease;
+  }
+  body.lg-sidebar-open {
+    padding-left: 256px;
+  }
+}
+
+
+/* 按鈕展開動畫 */
+.filter-expand {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+.filter-expand.active {
+  max-height: 500px;
+}
+
+/* ============================================
+   Header bar — 桌面單行 / 手機兩行
+   桌面：[漢堡 + logo] [搜尋(限寬置中)] [分享]
+   手機：[logo 置中] / [搜尋 + 篩選 + 分享]
+   ============================================ */
+
+.header-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.header-bar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-bar-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .header-bar {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-bar-logo {
+    flex-shrink: 0;
+    justify-content: flex-start;
+  }
+  .header-bar-logo #sidebarToggle {
+    margin-right: 8px;
+  }
+  /* 桌面 logo：single-row 平衡大小（原 96px 為 hero 風格、太大撐爆 header） */
+  .header-bar-logo .header-logo {
+    height: 64px;
+  }
+  .header-bar-search {
+    flex: 1 1 auto;
+    max-width: 560px;
+    margin: 0 auto;
+  }
+  .header-bar-share {
+    flex-shrink: 0;
+  }
+}
+
+/* 手機 compact 折疊：scroll 後收掉 logo 列，只剩搜尋列 + 區塊導航 */
+@media (max-width: 1023px) {
+  header .header-bar-logo {
+    max-height: 100px;
+    overflow: hidden;
+    opacity: 1;
+    transition: max-height 0.25s ease, opacity 0.2s ease, margin 0.25s ease;
+  }
+  header.header-compact .header-bar-logo {
+    max-height: 0 !important;
+    opacity: 0 !important;
+    margin: 0 !important;
+  }
+  header.header-compact .header-bar {
+    gap: 0 !important;
+  }
+}
+
+/* ============================================
+   搜尋框 — Apple 風格細邊框、subtle focus ring
+   ============================================ */
+.search-input {
+  height: 36px;
+  padding-top: 0;
+  padding-bottom: 0;
+  border: 1px solid rgba(120, 53, 15, 0.18);   /* amber-900 alpha — 比 amber-200 細很多 */
+  background: rgba(255, 255, 255, 0.72);
+  color: #1f2937;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.search-input::placeholder {
+  color: rgba(120, 53, 15, 0.42);
+}
+
+.search-input:hover {
+  border-color: rgba(120, 53, 15, 0.32);
+  background: rgba(255, 255, 255, 0.88);
+}
+
+.search-input:focus {
+  border-color: rgba(245, 158, 11, 0.55);      /* amber-500 alpha */
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.14);
+}
+
+@media (min-width: 1024px) {
+  .search-input { height: 38px; }
+}
+
+/* ============================================
+   E3 搜尋自動完成 dropdown
+   ============================================ */
+.search-autocomplete {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 4px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  border: 1px solid rgba(120, 53, 15, 0.12);
+  max-height: 360px;
+  overflow-y: auto;
+  z-index: 100;
+  padding: 6px 0;
+}
+.search-autocomplete.hidden {
+  display: none;
+}
+.search-autocomplete-section {
+  padding: 8px 14px 4px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #92400e;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+.search-autocomplete-item {
+  padding: 9px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #1f2937;
+  transition: background 0.1s ease, color 0.1s ease;
+}
+.search-autocomplete-item:hover,
+.search-autocomplete-item:focus {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ============================================
+   E5 Pull-to-refresh 指示器（standalone PWA only）
+   ============================================ */
+#ptrIndicator {
+  position: fixed;
+  top: -60px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  width: 44px;
+  height: 44px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  font-size: 22px;
+  color: #b45309;
+  pointer-events: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+#ptrIndicator.ptr-ready {
+  background: #fef3c7;  /* amber-100 */
+  color: #92400e;       /* amber-800 */
+}
+#ptrIndicator.ptr-loading .ptr-spinner {
+  display: inline-block;
+  animation: ptr-spin 0.8s linear infinite;
+}
+@keyframes ptr-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   卡片倒數（B2 軟版脈衝）
+   - 預設：琥珀色純資訊
+   - is-urgent：剩 2 天內，深琥珀 + 柔和脈衝
+   - is-expired：灰色
+   尊重 prefers-reduced-motion，無障礙友善
+   ============================================ */
+.card-countdown {
+  color: #b45309;            /* amber-700 */
+  transition: color 0.2s ease;
+}
+.card-countdown.is-expired {
+  color: #6b7280;            /* gray-500 */
+}
+.card-countdown.is-urgent {
+  color: #d97706;            /* amber-600，比預設深一階 */
+  font-weight: 600;
+  animation: card-countdown-pulse 1.8s ease-in-out infinite;
+}
+@keyframes card-countdown-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-countdown.is-urgent { animation: none; }
+}
+
+/* ============================================
+   NEW 標籤（v3）：Apple Cafe 暖駝色系
+   米白底、espresso 咖啡文字、暖駝邊、金駝漸層小點
+   ============================================ */
+.card-badge-new-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px 2px 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #6B4423;                                 /* 深 espresso 咖啡 */
+  background: rgba(243, 239, 221, 0.6);           /* 半透明米白（呼應 --color-bg-surface）*/
+  border: 1px solid rgba(184, 154, 117, 0.4);     /* 暖駝細邊（呼應 --color-price-gold-dark）*/
+  border-radius: 999px;
+  line-height: 1.4;
+}
+.card-badge-new-inline::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #D4A88F 0%, #B89A75 100%);  /* 暖駝→深金駝漸層 */
+  flex-shrink: 0;
+}
+
+/* ============================================
+   PWA 環境引導 Banner（.pwa-guide）
+   ① App 內建瀏覽器導去外部瀏覽器　② 加到主畫面提示
+   暖駝色系、可關、會自動收；只在手機顯示（出現條件由 JS 控制）
+   ============================================ */
+.pwa-guide {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  z-index: 45;
+  max-width: 460px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 38px 14px 14px;            /* 右側留位給 × */
+  background: #ffffff;
+  border: 1.5px solid var(--color-promo-border);
+  border-radius: 16px;
+  box-shadow: 0 10px 34px rgba(80, 60, 40, 0.20);
+  font-family: inherit;
+  transform: translateY(150%);
+  opacity: 0;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.42s ease;
+}
+.pwa-guide.is-visible { transform: translateY(0); opacity: 1; }
+
+.pwa-guide__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: var(--color-bg-surface);
+}
+
+.pwa-guide__body { flex: 1; min-width: 0; }
+
+.pwa-guide__title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--color-text-title-dark);
+  margin: 0 0 3px;
+}
+
+.pwa-guide__text {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+.pwa-guide__text strong { color: var(--color-accent-promo-alt); font-weight: 700; }
+
+.pwa-guide__actions { display: flex; gap: 8px; margin-top: 10px; }
+
+.pwa-guide__btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, var(--color-price-gold) 0%, var(--color-accent-promo-alt) 100%);
+  color: #ffffff;
+  transition: transform 0.12s ease, opacity 0.18s ease;
+}
+.pwa-guide__btn:active { transform: scale(0.97); }
+.pwa-guide__btn--ghost {
+  background: #ffffff;
+  border: 1.5px solid var(--color-border-muted);
+  color: var(--color-text-title-dark);
+}
+
+.pwa-guide__close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 19px;
+  line-height: 1;
+  transition: background 0.15s ease;
+}
+.pwa-guide__close:hover { background: var(--color-bg-page); }
+
+/* ============================================
+   LINE 入群 CTA（共用：社群分隔鉤子 + 即將開團卡）
+   暖駝色填充、白字、LINE 官方 icon —— 不用螢光綠、不搶主 CTA
+   ============================================ */
+.line-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #C9A88A 0%, #B38D72 100%);
+  box-shadow: 0 2px 8px rgba(120, 90, 60, 0.18);
+  transition: transform 0.12s ease, box-shadow 0.18s ease, filter 0.18s ease;
+}
+.line-cta:hover { filter: brightness(1.04); box-shadow: 0 4px 12px rgba(120, 90, 60, 0.24); }
+.line-cta:active { transform: scale(0.98); }
+.line-cta--block { display: flex; width: 100%; }
+
+/* 限時／常駐之間的入群分隔鉤子 */
+.community-hook {
+  margin: 0 0 2rem;
+  padding: 24px 20px;
+  border-radius: 18px;
+  text-align: center;
+  background: var(--color-promo-bg);            /* 淡駝色 tint，淡度同右上角「加入社群」鈕，不搶視覺 */
+  border: 1.5px solid var(--color-promo-border);
+}
+.community-hook__text {
+  margin: 0 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--color-text-title-dark);
+}
+
+/* 本週即將開團 —— 一欄列表區塊（不做卡片，輕量，導去行事曆總表） */
+.upcoming-list {
+  max-width: 560px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1.5px solid var(--color-promo-border);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+.upcoming-list__group {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-accent-promo-alt);
+  margin: 12px 0 4px;
+}
+.upcoming-list__group:first-child { margin-top: 0; }
+.upcoming-list__row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 8px 2px;
+  border-bottom: 1px solid var(--color-border-muted-lighter);
+}
+.upcoming-list__date {
+  flex-shrink: 0;
+  min-width: 46px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+.upcoming-list__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text-title-dark);
+}
+.upcoming-list__hint {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+.upcoming-list__cal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--color-promo-border);
+  background: #ffffff;
+  color: var(--color-accent-promo-alt);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.upcoming-list__cal-btn:hover {
+  background: var(--color-promo-bg);
+  border-color: var(--color-text-muted);
+}
+
+/* 購物須知 modal 內的 Q&A */
+.notice-qa {
+  border: 1px solid var(--color-border-muted);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--color-bg-surface);
+}
+.notice-qa + .notice-qa { margin-top: 8px; }
+.notice-qa > summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text-title-dark);
+  list-style: none;
+}
+.notice-qa > summary::-webkit-details-marker { display: none; }
+.notice-qa > summary::before { content: '＋'; color: var(--color-accent-promo-alt); font-weight: 700; margin-right: 8px; }
+.notice-qa[open] > summary::before { content: '－'; }
+.notice-qa > p {
+  margin: 10px 0 2px;
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--color-text-body);
+}
+.notice-qa strong { color: var(--color-accent-promo-alt); }
+
+/* 貼心說明：桌機直接顯示全文；手機預設精簡並提供明確的展開／收合。 */
+.card-note__text {
+  white-space: pre-wrap;
+}
+
+.card-note__toggle {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  /* 覆蓋手機卡片對所有 p 套用的三行截斷，避免標籤也被誤傷。 */
+  .masonry-card-content .card-note__label {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+    -webkit-box-orient: initial;
+  }
+
+  .masonry-card-content .card-note__text {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    color: var(--color-text-body);
+  }
+
+  .masonry-card-content .card-note.is-expanded .card-note__text {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: unset;
+    -webkit-box-orient: initial;
+  }
+
+  .card-note__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    min-height: 44px;
+    margin-top: 6px;
+    padding: 8px 6px;
+    border-top: 1px solid var(--color-info-border);
+    color: var(--color-info-dark);
+    font-size: 13px;
+    font-weight: 700;
+    white-space: normal;
+  }
+
+  .card-note__chevron {
+    display: inline-block;
+    font-size: 16px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+  }
+
+  .card-note.is-expanded .card-note__chevron {
+    transform: rotate(180deg);
+  }
+
+  .card-note__toggle:focus-visible {
+    outline: 3px solid var(--color-info-dark);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+}

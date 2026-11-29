@@ -1,0 +1,887 @@
+{
+  "teach-english-baby-bottle": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "fcf4b875a4eea2cf308146691355e9b32c260b547f2437e0e912fa9eaf9f9d87",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "how-to-pick-english-name": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "82884edf82119af017ea8c9dbea5dd83bc535ab674eca165bfded21f4b5d06e7",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "6-kids-ytchannel": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "cd52065cfc8c4af9fb8bc59cee2b13a08fa96f4e2caf77e4b32296127d009424",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "cubo-ai-baby-monitor": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "ae35967ee0ba574ae30fe6b62eb6c16a7bda387ed79ec333114ad1ceb3f5876b",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "luk": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "sobble-mat": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "c4e1cda99bc329bc62657091ea8752a93e937a4d8287d2a19dfa4bc7fff9c5f2",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）；左右分欄避免標題卡蓋到寶寶"
+  },
+  "eat-by-self": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "60bac56467c2915a4081a568eddaf1630f0f3218249a8b2f085c3a3d0bcc2241",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "english-reading-learning": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "9dad48b69ed8dd8fe9c2ba40ce9f23877a6f398c3c56d52567fb08fac128ac6e",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+  },
+  "baby-bottles": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "d8c28c3d6537862bbd326f3554d27209785ab48db79600d90ccea5966255c335",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "baby-talk-talk": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "45fff9e0246d68d644eed8a180cc311c49446bb1c21f11588306e8815b2432cd",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "bible-for-kids": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "52c10ae716fbf6a6a9273a4390f60adbd5712272a4b5d3ae2b66d11a7ce38b0f",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "breast-pump": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "ab1545b8514235fc9d7697550332df60df29960fed1eae274e2c6b843d39a565",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "confinement-center": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "0c8a9b62a7fb2574e0f3d821ddd277f1254cf694e5aad6c155031c884135f4b1",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "diaper-rash": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "6a6feba68988c285235a97a6e3eebf1e1a1d8ba0a7df3c6933be37ea97f42d1b",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "dirty-but-healthy": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "86b391a8cb6ef8f7d757c6267bcec5712b52467f8958f701eca5758a4f62092b",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "early-education": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "0a74745a2da233006f9c287a7f9ce010391f1ba943f36f1a9788f9f25ea9ffba",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "first-birthday-party": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "3b6ab2650b6cf7891ab48547707bc40022664d625343c15a7dadfe94212cd3da",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "jews-education": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "a5b87e300ff9d1fe23c279bb950c8cd41c976fdd0b0483ba3e5ccdcf56c666c1",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "kid-cal": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "d66f627158ca468ba17f3879a80ef762f66b36d55dd36d1cd22ff87cb217f32a",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "wealthy-or-poor-education": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "6fac0613833c8595838d60095d116c1defbdd48c5c82333b43b87234958fcb20",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "when-to-have-solid-food": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "296583fd7272cb70451f61dc6eefb1e15ff88ff11f288987f5a5cef24988a257",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "win-win": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "cd770631e4a112810efde96c069edb7d5b5294ff7c9c477b611b052b9e48871f",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "alzipmat": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "fccf733f749a2cd00f7b2451d29f672f6624566d0d4f072c3157d3624a2c1c16",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "bonson": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "5f4edb744249a9690f4e917b697f63397b0cb578fc744a6edd46dfba51f3522e",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "bruno-iron": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "795018569d2f6f93ea6430b1c42f3e91fb825b2952dc38a0b2c6e36fd6a16db2",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "buddyphones": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "f52818f45abf025f8764a3740087e2542de3f98a5f8291cbda0478eb542db0da",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "camelbak-eddy": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "f57f05495383b2a525788cbd49c89629712ea392255b2d292496c9ea9d4cc80b",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "dust-mite-vacuum": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "8a83a0c5c4aab896580229b10624857b8a98c0c6f7d92ded1ef2a5b11a833315",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "eton-photo": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "785e04e2c503e550950ea8d12c37a96f6437cb4a7a0e30b4e730a6375d813bbe",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "kids-books": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "cf7a566a434e1bc2d72f1b2d98244320307c218f46ef9eb916026908a9a70086",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "kids-crayons": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "8a774e211b9cf9b9cc7e5ccd9d7ddfe24143a0b86bfed83c7b5b0255a544a5e9",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "lapo": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "56d59480dbaaaffc399d5123996dc8093a5f89730921ffbfd7bf20989b55eebc",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "magnetic-tiles": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "3eaf1376e4eab52c231091f459f0ea6f8b67c23483ade278b82a960ff1666335",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "mamayo-clay": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "d1fee1b2a54e8bf0d57ba93a216461c2a7126c73f135a0c4b148bbca0d44dff3",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "melissa-doug": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "e643539fc74b1bd36acf25db3e041c85eb3a1500354e5b4c5b0d2e3a0ad492cf",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "mr-living": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "7f4591a19f4e171ce9fc453724ce87a813b0dbe07f3671e7eb78948b5fd82c9d",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "osmo": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "puzzle": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "763ee8f10da4d5a386fb20ee738b21f3fd3e997216c3438db28613515ae02c78",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "qbi": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "46c6bcb9649a0a91b11a55287368a248e2d795c1b47b06969a2892eb05252b16",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "rollybike": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "5ca63c848592920a0c4505fdad49af2996948073117e76abe09e4e383296cbfd",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "smart-games": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "e372404bde0566b17027b3134964bd6546b9d084ddad7459c516157cc6780907",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "storytime-toys": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "584320d07e489255a39471bb4ee6863b304fa4cbb86213ecdaf5568524ff7e8c",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "unilove-feed-me": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "f5415e0403d2e8eb4b102b59f5c11e6bbb928600e0f3c21f4ec08e33a4f59e5c",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "vilac": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "c21a503e1761c183d3f0f3671aff50f9f7924af40f66c953717259fb8b83cbae",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖；11/29 授權搬完直接上線）"
+  },
+  "flying-with-baby": {
+    "identityVisible": true,
+    "imageSha256": "bacbededaee49d8739cd7b3e39abc3f15e40ee986feebfd23913bd97e4512790",
+    "mobileCardLegible": true,
+    "note": "左側機上家庭自拍完整保留，右側卡片「嬰兒搭飛機」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "cpc-museum": {
+    "identityVisible": true,
+    "imageSha256": "a432334d9c49ab56398877c7ff4d28aadc559e785e908208773ffea4a69b0484",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「石油探索館」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "fuxing-park": {
+    "identityVisible": true,
+    "imageSha256": "36aef2e4e3dc39b2eafb8ad1d029a67f9797b705c29b6f1328da7cc2679507ee",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「福星公園」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "futian-farm": {
+    "identityVisible": true,
+    "imageSha256": "d38d2e79c13d7f2b782d0226cbd874a4188f041dfbd3f7bf7673c6a639d0e321",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「富田農場」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "window-on-world": {
+    "identityVisible": true,
+    "imageSha256": "f6cb09243e802a5009b565d34338aff8ed1cad13423cc3109fc79f5d085911bb",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「小人國」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "kaohsiung-jingyuan": {
+    "identityVisible": true,
+    "imageSha256": "a95817408c98013a04ad5aff1568e613a35151d6235001192e62d970e2bd11ef",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「淨園農場」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "feed-deer-tree": {
+    "identityVisible": true,
+    "imageSha256": "5eae61a2f7daa7d160909d8ca49cde4ad5c48385376bad92540046f4c4323c3f",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「鹿羽松牧場」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "laomei": {
+    "identityVisible": true,
+    "imageSha256": "2c2320b1b3a5437d9d4ffac71342d2d400a58f94508ffa3811c351d2f93d8073",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「老梅」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "qbdays": {
+    "identityVisible": true,
+    "imageSha256": "db48f91e889e68e8cd165357c6cfbf864d712b0ce7e7a910b73292f6b0edd616",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「Q.B.Days」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "yehliu-ocean-world": {
+    "identityVisible": true,
+    "imageSha256": "ee3d59033c203e42c00101b378a1bf467320ce1aa595b81fb204eb8415922ff1",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「野柳海洋世界」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "bambiland": {
+    "identityVisible": true,
+    "imageSha256": "f1d323781fe373f73a83b7d00445033908c110613d225bc979be3933e91a34bd",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「斑比山丘」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "e-long-farm": {
+    "identityVisible": true,
+    "imageSha256": "e3beb471823bcb7eee8deb0584061d76b06f607688e9c2a3b46aacb318de42f5",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「宜農牧場」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "yilan-walden-hotel": {
+    "identityVisible": true,
+    "imageSha256": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「悅川酒店」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "hualien-lakehouse": {
+    "identityVisible": true,
+    "imageSha256": "f4043d2ac67e485c80101833fc2feeceea45c9e60740a692bbdc43b33a6ff2f6",
+    "mobileCardLegible": true,
+    "note": "舊站自拍實景完整保留在左側，右側卡片「黑屋camp」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "pusin-ranch": {
+    "identityVisible": true,
+    "imageSha256": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
+    "mobileCardLegible": true,
+    "note": "在恩隔鐵網餵羊的舊站實拍完整保留；背景大人失焦戴口罩、無法辨識。右側卡片「埔心牧場」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-29",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  }
+}

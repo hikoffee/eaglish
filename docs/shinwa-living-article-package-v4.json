@@ -1,0 +1,514 @@
+{
+  "schema": "eaglish.article-package/v4",
+  "createdAt": "2026-10-15T04:20:41.568Z",
+  "editorialStatus": "ready",
+  "publicationAuthorized": false,
+  "identity": {
+    "productId": "shinwa-living",
+    "productName": "心窪生活",
+    "categoryModule": "household_goods",
+    "slug": "shinwa-living",
+    "scope": {
+      "includedFamilies": [
+        "手工木作",
+        "親子積木",
+        "兒童桌椅",
+        "遊戲桌面",
+        "訂製紀念禮物",
+        "貓咪日用木作"
+      ],
+      "includedModels": [],
+      "variantsKeptTogether": [
+        "森呼吸積木濃郁款與清香款",
+        "兒童桌椅換板套件與完整組"
+      ],
+      "excludedSiblings": [
+        "未核實露營車故事"
+      ],
+      "legacyOnly": []
+    }
+  },
+  "brief": {
+    "intent": "commercial_investigation",
+    "primaryQuery": "心窪生活手工木作推薦",
+    "readerJob": "從家中使用位置、收納、送禮與日常用途，挑一件會常常拿起來用的木作。",
+    "angle": "從多年朋友關係、親子木工體驗與真實商品照片，看手作如何走進家庭日常。",
+    "title": "心窪生活手工木作推薦｜台灣檜木積木、兒童桌椅與木製禮物",
+    "h1": "心窪生活手工木作推薦｜台灣檜木積木、兒童桌椅與木製禮物",
+    "metaDescription": "認識心窪生活的手工木作：含台灣檜木的森呼吸積木、兒童桌椅、折疊遊戲桌面與訂製木盒。從我們的開箱與木工體驗，了解積木香氣、換板套件和完整桌椅組的差別，按親子共玩、居家日用或送禮需求挑選。",
+    "openingAnswer": "心窪生活的手工木作可以先按家中用途挑選：親子共玩看森呼吸積木，閱讀角落看兒童桌椅，桌遊與收納看折疊桌面，送禮看訂製記憶盒，日常工具則看貓咪不求人與鞋拔。",
+    "relatedQuestions": [
+      "已有桌椅怎麼選？",
+      "貓咪不求人和黑貓鞋拔怎麼挑？",
+      "訂製禮物要先確認什麼？"
+    ]
+  },
+  "sources": [
+    {
+      "id": "official-product-page",
+      "authority": "心窪生活官方商品頁",
+      "url": "https://www.shinwaliving.com/"
+    },
+    {
+      "id": "reviewed-product-photo",
+      "authority": "Hiram／Root 採用的真實商品照片",
+      "locator": "assets/shinwa-living/media-manifest.json"
+    },
+    {
+      "id": "first-party-video",
+      "authority": "鷹式一家第一方影片與採用畫格",
+      "url": "https://www.youtube.com/@eaglishfamily"
+    },
+    {
+      "id": "hiram-offer",
+      "authority": "Hiram 直接提供的優惠碼來源",
+      "locator": "config/permanent-offers.json"
+    },
+    {
+      "id": "human-context",
+      "authority": "Hiram 直接確認的朋友關係與家庭背景"
+    }
+  ],
+  "claims": [
+    {
+      "id": "friendship",
+      "text": "和心窪生活的朋友在教會認識多年，也常到宜蘭住朋友家。",
+      "sourceIds": [
+        "human-context"
+      ]
+    },
+    {
+      "id": "blocks",
+      "text": "森呼吸積木現售規格、木種組合與價格。",
+      "sourceIds": [
+        "official-product-page"
+      ]
+    },
+    {
+      "id": "chair",
+      "text": "兒童桌椅換板套件與完整組的內容和價格不同。",
+      "sourceIds": [
+        "official-product-page"
+      ]
+    },
+    {
+      "id": "woodwork-story",
+      "text": "陪孩子做木車三個半小時、兩台仍未完成。",
+      "sourceIds": [
+        "first-party-video"
+      ]
+    },
+    {
+      "id": "offer",
+      "text": "推薦折扣碼 eaglish 現折 NT$200。",
+      "sourceIds": [
+        "hiram-offer"
+      ]
+    },
+    {
+      "id": "daily-use",
+      "text": "遊戲桌面、記憶盒、不求人與鞋拔按日常用途挑選。",
+      "sourceIds": [
+        "official-product-page",
+        "reviewed-product-photo"
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "factId": "friendship",
+      "summary": "多年朋友與宜蘭留宿背景",
+      "disposition": "body"
+    },
+    {
+      "factId": "blocks",
+      "summary": "積木規格、木種、玩法與價格",
+      "disposition": "body"
+    },
+    {
+      "factId": "chair",
+      "summary": "換板套件與完整組差異",
+      "disposition": "body"
+    },
+    {
+      "factId": "woodwork-story",
+      "summary": "木車製作與手作時間",
+      "disposition": "body"
+    },
+    {
+      "factId": "offer",
+      "summary": "推薦碼、折扣與分潤揭露",
+      "disposition": "body"
+    },
+    {
+      "factId": "daily-use",
+      "summary": "其他木作的用途與選購方式",
+      "disposition": "body"
+    }
+  ],
+  "media": [
+    {
+      "id": "cover",
+      "path": "/assets/shinwa-living/cover.webp",
+      "purpose": "cover",
+      "identityStatus": "confirmed",
+      "shows": "森呼吸積木在森林背景前疊成高塔，可見不同色澤的木紋",
+      "alt": "森呼吸積木在森林背景前疊成高塔，可見不同色澤的木紋",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "blocks-forest",
+      "path": "/assets/shinwa-living/blocks-forest.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "木塊塔與散落積木放在森林中的石面上",
+      "alt": "木塊塔與散落積木放在森林中的石面上",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "cypress-child-table-chairs",
+      "path": "/assets/shinwa-living/cypress-child-table-chairs.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "沙發前的一張木桌與兩張椅子，桌面和椅面可見方格木紋",
+      "alt": "沙發前的一張木桌與兩張椅子，桌面和椅面可見方格木紋",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "official-product-page"
+    },
+    {
+      "id": "fold-table-mahjong",
+      "path": "/assets/shinwa-living/fold-table-mahjong.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "繃布木框桌面放在圓餐桌上，桌面排有麻將",
+      "alt": "繃布木框桌面放在圓餐桌上，桌面排有麻將",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "fold-table-detail",
+      "path": "/assets/shinwa-living/fold-table-detail.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "雙手扶著桌框邊緣，可見木紋與扣環",
+      "alt": "雙手扶著桌框邊緣，可見木紋與扣環",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "memory-box-dog",
+      "path": "/assets/shinwa-living/memory-box-dog.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "圓角木框內是彩色狗狗刺繡，擺在桌燈旁",
+      "alt": "圓角木框內是彩色狗狗刺繡，擺在桌燈旁",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "cat-scratcher",
+      "path": "/assets/shinwa-living/cat-scratcher.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "長柄木製抓背器掛在木件旁，可見貓臉與末端雙叉造型",
+      "alt": "長柄木製抓背器掛在木件旁，可見貓臉與末端雙叉造型",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "cat-shoehorn-whole",
+      "path": "/assets/shinwa-living/cat-shoehorn-whole.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "長柄木製鞋拔斜靠樹幹，柄身與貓臉完整可見",
+      "alt": "長柄木製鞋拔斜靠樹幹，柄身與貓臉完整可見",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "cat-shoehorn-detail",
+      "path": "/assets/shinwa-living/cat-shoehorn-detail.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "深色木製鞋拔上的貓臉近拍，可見圓眼和木紋",
+      "alt": "深色木製鞋拔上的貓臉近拍，可見圓眼和木紋",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "cat-shoehorn-use",
+      "path": "/assets/shinwa-living/cat-shoehorn-use.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "畫面中的雙腳正在穿鞋，長柄鞋拔放在鞋後跟",
+      "alt": "畫面中的雙腳正在穿鞋，長柄鞋拔放在鞋後跟",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    },
+    {
+      "id": "video-woodwork",
+      "path": "/assets/shinwa-living/video-woodwork.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "工作室裡，大人在木板上畫車形，孩子在一旁看",
+      "alt": "工作室裡，大人在木板上畫車形，孩子在一旁看",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "video-blocks",
+      "path": "/assets/shinwa-living/video-blocks.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "桌前拿著木塊交談，旁邊疊著一座木塊塔",
+      "alt": "桌前拿著木塊交談，旁邊疊著一座木塊塔",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "video-bed",
+      "path": "/assets/shinwa-living/video-bed.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "手指著床邊山形木擋上的小樹裝飾",
+      "alt": "手指著床邊山形木擋上的小樹裝飾",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "video-visit",
+      "path": "/assets/shinwa-living/video-visit.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "兩人在木工工作室交談，旁邊可見工作檯與工具",
+      "alt": "兩人在木工工作室交談，旁邊可見工作檯與工具",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "video-market",
+      "path": "/assets/shinwa-living/video-market.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "站在植栽旁介紹夜市擺攤前的準備",
+      "alt": "站在植栽旁介紹夜市擺攤前的準備",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "video-outing",
+      "path": "/assets/shinwa-living/video-outing.webp",
+      "purpose": "editorial_scene",
+      "identityStatus": "confirmed",
+      "shows": "一家人在車內聊起前一晚回朋友家留宿",
+      "alt": "一家人在車內聊起前一晚回朋友家留宿",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "first-party-video"
+    },
+    {
+      "id": "product-card",
+      "path": "/assets/shinwa-living/product-card.webp",
+      "purpose": "product_evidence",
+      "identityStatus": "confirmed",
+      "shows": "森林中的森呼吸積木塔與心窪生活文章標題",
+      "alt": "森林中的森呼吸積木塔與心窪生活文章標題",
+      "caption": "",
+      "basis": "Root-adopted genuine source bound by media-manifest hash",
+      "sourceId": "reviewed-product-photo"
+    }
+  ],
+  "mediaCoverage": [
+    {
+      "productId": "forest-blocks",
+      "publicName": "森呼吸積木",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "blocks-forest",
+        "cover",
+        "video-blocks"
+      ]
+    },
+    {
+      "productId": "child-table",
+      "publicName": "檜木兒童桌椅",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "cypress-child-table-chairs"
+      ]
+    },
+    {
+      "productId": "fold-table",
+      "publicName": "折疊遊戲桌面",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "fold-table-mahjong",
+        "fold-table-detail"
+      ]
+    },
+    {
+      "productId": "memory-box",
+      "publicName": "時光記憶盒",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "memory-box-dog"
+      ]
+    },
+    {
+      "productId": "cat-scratcher",
+      "publicName": "貓咪不求人",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "cat-scratcher"
+      ]
+    },
+    {
+      "productId": "cat-shoehorn",
+      "publicName": "黑貓鞋拔",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "cat-shoehorn-whole",
+        "cat-shoehorn-detail",
+        "cat-shoehorn-use"
+      ]
+    },
+    {
+      "productId": "family-videos",
+      "publicName": "朋友與木作影片",
+      "disposition": "matched_media",
+      "mediaIds": [
+        "video-woodwork",
+        "video-bed",
+        "video-visit",
+        "video-market",
+        "video-outing"
+      ]
+    }
+  ],
+  "releaseCandidate": {
+    "articleRoute": "/blog/shinwa-living/",
+    "surfaces": [
+      "article",
+      "blog_index",
+      "product_card",
+      "sitemap",
+      "robots"
+    ],
+    "productLookupKey": "shinwaLiving",
+    "assetPaths": [
+      "/assets/shinwa-living/cover.webp",
+      "/assets/shinwa-living/blocks-forest.webp",
+      "/assets/shinwa-living/cypress-child-table-chairs.webp",
+      "/assets/shinwa-living/fold-table-mahjong.webp",
+      "/assets/shinwa-living/fold-table-detail.webp",
+      "/assets/shinwa-living/memory-box-dog.webp",
+      "/assets/shinwa-living/cat-scratcher.webp",
+      "/assets/shinwa-living/cat-shoehorn-whole.webp",
+      "/assets/shinwa-living/cat-shoehorn-detail.webp",
+      "/assets/shinwa-living/cat-shoehorn-use.webp",
+      "/assets/shinwa-living/video-woodwork.webp",
+      "/assets/shinwa-living/video-blocks.webp",
+      "/assets/shinwa-living/video-bed.webp",
+      "/assets/shinwa-living/video-visit.webp",
+      "/assets/shinwa-living/video-market.webp",
+      "/assets/shinwa-living/video-outing.webp",
+      "/assets/shinwa-living/product-card.webp"
+    ]
+  },
+  "technicalSeo": {
+    "author": {
+      "type": "Organization",
+      "name": "鷹式一家",
+      "url": "https://www.eaglish.store/"
+    },
+    "datePublished": "2026-10-14",
+    "dateModified": "2026-10-14",
+    "social": {
+      "ogImage": "https://www.eaglish.store/assets/shinwa-living/cover.webp",
+      "ogImageAlt": "森呼吸積木在森林背景前疊成高塔，可見不同色澤的木紋",
+      "width": 1600,
+      "height": 1000,
+      "twitterCard": "summary_large_image"
+    },
+    "structuredData": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "crawlableOfferFallback": "/"
+  },
+  "bodyText": "生活選物 ／ 宜蘭手工木作 心窪生活 手工木作推薦 ｜ 台灣檜木積木、 兒童桌椅與木製禮物 鷹式一家 · 2026.10.14 我們和心窪生活的朋友，在教會認識很多年了，也常去宜蘭住他們家。這次想介紹他們的手工木作：孩子玩的積木、閱讀用的桌椅、一起玩的桌面，以及可以訂製的紀念禮物。挑選時，先想想家裡哪個地方會用到，比一次把整套搬回家更實在。 現在 AI 能很快做出文字和影像，資訊多了，有時也得花力氣分辨真假。我們更珍惜孩子能拿在手裡、摸到紋路、聞到木香的物件。台灣檜木濃郁的香氣，是我們喜歡森呼吸積木的一個原因；而親手做過木工之後，對一件作品花的時間，也有了更具體的感受。 做木車的那一天 積木與兒童桌椅 折疊遊戲桌面 訂製紀念禮物 貓咪日常小工具 一起出遊與做木作 選購與折扣碼 01 做了三個半小時， 兩台木車還沒完成 有次到朋友的工作室，我們陪孩子做木車。從鋸切、鑽孔，到磨整、上蠟，一個步驟接著一個步驟。到了下午四點半，已經花了三個半小時，兩台車還沒做完。 那次體驗讓「手工需要時間」變得很具體。看起來小小的木車，動手做才知道有多少細節要處理。磨邊、接合與表面整理，都在那段製作過程裡。拿到一件木作時，摸摸邊緣、看看木紋，也就多了欣賞它的角度。 ▶ 看我們陪孩子做木車 在 YouTube 觀看 ↗ 02 孩子的遊戲角落， 從積木和一張小桌開始 森呼吸積木：先聞木香，再一起疊高 第一次開箱時，我們把木塊拿近聞，一家人輪流分享那個味道，也一起玩疊疊樂。朋友聊起逐塊打磨邊緣的過程，孩子就在旁邊繼續玩。木紋、香氣和手摸得到的表面，都是這盒積木有趣的地方。 現在官網的森呼吸積木是 42 塊、每塊 2×3×9 公分，附帆布袋和木材介紹卡，NT$1,880 。濃郁款搭配樟木、檜木與杉木；清香款是香杉、檜木與杉木。喜歡較鮮明的木香，先看濃郁款；偏好清甜香氣，再比較清香款。 除了輪流疊塔，也可以攤開排形狀，拿木材卡比比顏色與紋路。玩完收進帆布袋，下次取出接著玩。 ▶ 看積木開箱與聞木香 在 YouTube 觀看 ↗ · 聽朋友聊逐塊磨邊 ↗ 檜木兒童桌椅：換板套件和完整組怎麼選 想替孩子留個看書、畫畫或吃點心的位置，可以看看老檜木桌椅。桌板與椅板表層是台灣老檜木，底下搭配樺木合板；像花磚一樣的拼接，把不同木紋排在一起。 NT$6,800 是一張桌板、兩張椅板的升級套件，不含木架；NT$8,800 的完整組，才含 IKEA 一桌二椅主體與升級板。 完整組木架已上護木油，收到後需組裝。 家裡已有桌椅，先向品牌確認型號是否相容，再選換板套件；想一次準備齊全，就看完整組。日常用乾布或微濕布擦拭，避免化學清潔劑。 輸入推薦折扣碼 eaglish ，現折 NT$200 。 逛心窪生活官網 ↗ 03 一起玩桌遊， 也替收納留個位置 折疊遊戲桌面展開是 80×80 公分，收起來是 80×40 公分。照片裡把它放在原有餐桌上，就多出一個打牌、玩桌遊的空間，結束後再收起來。 它用樺木合板搭配雲檜邊框，表面繃布，採磁吸收折與傘繩提把，官網價格為 NT$3,280。整體約 5 公斤，挑選時先量好使用位置與收納角落，也想想每次要搬多遠。經常在同一層樓使用，和每次得搬上搬下，適合的安排會不同。 04 把想留下的回憶， 收進時光記憶盒 時光記憶盒用櫸木製作，刺繡盒蓋可以訂製。照片中的狗狗，是彩色訂製盒蓋的例子；官網另有寶寶超音波影像刺繡款，盒內可收小襪子、手環等紀念物。 官網展示價為 NT$3,880，彩色特別款需另外討論。如果想送給新生兒家庭，或留下心愛寵物的模樣，先和品牌談圖稿、尺寸與收禮日期。想每天看見的圖像，和想好好收起來的小東西，可以一起放進這份禮物裡。 05 喜歡貓，也可以從 每天用得到的小物挑起 貓咪不求人用胡桃木與梣木製作，可以抓背、搥背，也能掛起來作擺飾，官網價格為 NT$2,680。長柄配上貓咪造型，是喜歡木製小物的人可以留意的一件。 同樣是 NT$2,680 的黑貓鞋拔，則用胡桃木搭配黃銅眼睛，把穿鞋工具做成貓的輪廓。想在玄關放一件每天拿得到的物品，就可以從它看起。 兩件挑一件，直接按用途選：抓背用不求人，穿鞋用鞋拔。天然木材的紋理和色澤每件不同，也讓日常的小工具各有樣子。 06 一起出遊與做木作的影片 一起準備冬山夜市的氣球攤、到朋友家吃飯，再看看他們的木工空間，都是宜蘭旅行裡留下的回憶。有次朋友帶我們去清水地熱，玩完太累，又回他們家住一晚，順便聊天。 我們也曾請朋友訂製山形床擋，搭配磁吸的小樹，可以移動、換位置。那是配合我們房間做的小細節。這些小地方，也是我們一直喜歡手作的原因。 做木車與玩積木 山形床擋與磁吸小樹 到朋友家看工作室 一起準備夜市擺攤 清水地熱與留宿聊天 ▶ 看山形床擋與磁吸小樹 在 YouTube 觀看 ↗ ▶ 到朋友家看工作室 在 YouTube 觀看 ↗ ▶ 一起準備夜市擺攤 在 YouTube 觀看 ↗ ▶ 清水地熱與留宿聊天 在 YouTube 觀看 ↗ · 跳到留宿聊天 ↗ 07 選一件會常常拿起來用的木作 一起玩，從積木或遊戲桌面開始；整理閱讀角落，就看桌椅。想送一份有個人記憶的禮物，可以討論刺繡記憶盒；喜歡貓咪造型，則挑每天用得上的小工具。 若有送禮日期，選好款式後先確認出貨安排。希望大家找到的，是一件真的想留在家裡、願意常常拿起來用的作品。 已有桌椅？ 先確認型號相容。 挑貓小物？ 抓背選不求人；穿鞋選鞋拔。 訂製送禮？ 先談圖稿、尺寸與收禮日期。 推薦折扣碼 eaglish 現折 NT$200 複製折扣碼 到心窪生活挑選木作 回到買物社查看最新入口 文中價格整理於 2026 年 10 月 14 日，當期售價與選項請看官網。 心窪生活是我們認識多年的朋友；使用本文推薦折扣碼購買，我們可能獲得分潤。 接著，從你的需要繼續挑 把居家問題拆小 · 我們怎麼選物 · 回到心窪生活商品介紹 ARTISAN浴室清潔＆小腿按摩器｜浴室真正難刷的，通常不是最髒的那一塊。 Atojet 濾芯蓮蓬頭｜洗澡的水，看起來很乾淨。直到我們拆開了濾芯。",
+  "answerBlocks": [
+    {
+      "question": "心窪生活的木作先從哪一類選？",
+      "answer": "一起玩可以先看積木或遊戲桌面；整理閱讀角落看桌椅；送禮看刺繡記憶盒；日常工具則看不求人或鞋拔。",
+      "claimIds": [
+        "blocks",
+        "chair",
+        "daily-use"
+      ]
+    },
+    {
+      "question": "兒童桌椅換板套件和完整組差在哪裡？",
+      "answer": "NT$6,800 是一張桌板、兩張椅板的升級套件，不含木架；NT$8,800 的完整組才含 IKEA 一桌二椅主體與升級板。",
+      "claimIds": [
+        "chair"
+      ]
+    },
+    {
+      "question": "推薦折扣碼是什麼？",
+      "answer": "在心窪生活官網輸入推薦折扣碼 eaglish，現折 NT$200；未知低消、效期、疊加與適用品項保持省略。",
+      "claimIds": [
+        "offer"
+      ]
+    }
+  ],
+  "categoryCoverage": [
+    {
+      "question": "產品與品牌是什麼？",
+      "disposition": "body"
+    },
+    {
+      "question": "規格與款式如何比較？",
+      "disposition": "body"
+    },
+    {
+      "question": "如何按使用情境挑選？",
+      "disposition": "body"
+    },
+    {
+      "question": "有哪些真實照片與影片？",
+      "disposition": "body"
+    },
+    {
+      "question": "價格、折扣與揭露是什麼？",
+      "disposition": "body"
+    },
+    {
+      "question": "有哪些未知條件？",
+      "disposition": "omitted",
+      "reason": "低消、效期、疊加與適用品項未獲確認，不在公開文補寫。"
+    }
+  ],
+  "engineering": {
+    "mediaManifest": "assets/shinwa-living/media-manifest.json",
+    "candidatePath": "/candidates/shinwa-living-blog-20261014/working-v5/",
+    "released": false
+  }
+}

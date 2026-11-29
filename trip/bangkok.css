@@ -1,0 +1,106 @@
+.bkk-header h1 span{font-size:.64em;display:block;margin-top:12px;line-height:1.6}.bkk-header .article-lead{max-width:880px}.bkk-hero{display:grid;grid-template-columns:1.65fr 1fr;grid-template-rows:1fr 1fr;gap:12px;max-height:520px}.bkk-hero figure{position:relative;min-height:0;overflow:hidden;border-radius:8px;margin:0}.bkk-hero-main{grid-row:1/3}.bkk-hero img{width:100%;height:100%;object-fit:cover}.bkk-hero figcaption{position:absolute;bottom:0;left:0;right:0;margin:0;padding:30px 18px 12px;color:white;background:linear-gradient(transparent,#092540dd);font-size:12px;letter-spacing:.07em}.bkk-overview{display:grid;gap:12px;margin:24px 0}.bkk-overview a{padding:18px 22px;background:var(--sky);border:1px solid var(--line);border-radius:6px;text-decoration:none}.bkk-overview strong,.bkk-overview small,.bkk-overview span{display:block}.bkk-overview strong{color:var(--blue)}.bkk-overview small{color:var(--muted);font-size:12px}.prose .place-english{font-size:13px;color:var(--muted);margin-top:-14px}.prose h3{font-size:21px;margin:26px 0 13px}.bkk-facts{background:#f3f7fd;border:1px solid var(--line);border-radius:7px;margin:26px 0;padding:8px 20px}.bkk-facts>div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:14px}.bkk-facts>div:last-child{border-bottom:0}.bkk-facts dt{font-weight:700}.bkk-facts dd{margin:0}.bkk-gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}.prose .bkk-gallery figure{margin:14px 0 24px}.bkk-gallery img{width:100%;aspect-ratio:16/10;object-fit:cover}.bkk-gallery.single{grid-template-columns:1fr}.bkk-gallery.single img{aspect-ratio:auto}.bkk-experience{background:#fff7e5;padding:20px 24px;border-left:3px solid #ebbe50;margin:24px 0}.prose .bkk-experience h3{font-size:17px;margin:0 0 10px}.prose .bkk-experience p{font-size:14px;margin:0}.prose .bkk-tip{font-size:14px}.bkk-booking{background:var(--sky);padding:24px;border-radius:7px;margin-top:24px}.prose .bkk-booking h3{margin-top:0}.prose .bkk-booking p{font-size:14px}.prose .affiliate-note{font-size:12px;color:var(--muted);margin:18px 0 0}.bkk-sources summary{font-size:13px}.bkk-day{border:1px solid var(--line);padding:22px 25px;border-radius:8px;margin-bottom:22px}.prose .bkk-day h3{margin:0 0 20px}.bkk-day ol{list-style:none;padding:0;margin:0}.bkk-day li{display:grid;grid-template-columns:62px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}.bkk-day time{font-weight:700;color:var(--signal);font-size:14px}.prose .bkk-day p{font-size:14px;color:var(--muted);margin:5px 0 0}.bkk-rain{border-left:3px solid var(--blue);padding:18px 24px;background:var(--sky)}.prose .bkk-rain h3{margin-top:0}.prose .bkk-rain p{margin-bottom:0}@media(max-width:700px){.bkk-header h1{font-size:32px}.bkk-header h1 span{font-size:23px}.bkk-hero{grid-template-columns:1fr 1fr;grid-template-rows:225px 145px;max-height:none;gap:8px}.bkk-hero-main{grid-row:1;grid-column:1/3}.bkk-hero figcaption{font-size:10px;padding:25px 10px 10px;letter-spacing:0}.bkk-facts>div{grid-template-columns:1fr;gap:3px}.bkk-gallery{grid-template-columns:1fr}.bkk-day{padding:18px 16px}.bkk-day li{grid-template-columns:52px 1fr;gap:10px}.bkk-booking{padding:20px}.bkk-booking .actions{align-items:stretch;flex-direction:column}.bkk-booking .button{font-size:13px}.prose .bkk-gallery img{aspect-ratio:auto}}
+.bkk-header .breadcrumbs{margin-bottom:24px}.bkk-header>.eyebrow{margin-bottom:12px}.bkk-header h1{font-size:clamp(32px,3.2vw,44px)}.bkk-header .byline{margin-bottom:20px}.bkk-header .article-lead{margin:16px 0}
+.bkk-guide .prose section>.eyebrow{align-items:baseline;letter-spacing:.08em}.bkk-guide .prose section>.eyebrow b{flex:none}.bkk-guide .prose section>.eyebrow span{min-width:0;overflow-wrap:anywhere}
+/* Reuse the shop journal's opt-in drawer; only the Bangkok surface is restyled. */
+.bkk-guide .reading-nav{--green:#493b32;--rust:var(--signal)}
+.bkk-guide .reading-nav__tab{background:#fffefa;box-shadow:0 2px 12px #493b3229;border:1px solid #e0d8cd;border-left:0}
+.bkk-guide .reading-nav__panel{background:#fffefa;box-shadow:3px 3px 20px #493b321c}
+.bkk-guide .reading-nav__list a:before{display:none}
+.bkk-guide .reading-nav__list a[aria-current="location"]{background:#f5eee5;border-radius:5px}
+.bkk-guide .reading-nav__shade{background:#30271f26}
+.bkk-guide .reading-nav__flight{background:#fffefa}
+.bkk-guide .toc a[aria-current="location"]{color:var(--signal);font-weight:700}
+.bkk-guide .reading-nav__panel{transition:none}
+
+/* Cream sandstone: warm paper and quiet rules drawn from the shop journal. */
+.bkk-combinations{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 32px}.bkk-combinations article{border:1px solid #dcd5c9;padding:20px;background:#faf7f0}.prose .bkk-combinations h3{margin:10px 0;font-size:19px}.prose .bkk-combinations p{font-size:14px}.bkk-combinations .actions{display:grid;gap:8px}.prose .bkk-day .route-description{margin:0 0 18px}.bkk-day[id]{scroll-margin-top:24px}@media(max-width:700px){.bkk-combinations{grid-template-columns:1fr}}
+.bkk-guide{--bkk-sand:#f2eee5;--bkk-cream:#faf7f0;--bkk-paper:#fcfaf5;--bkk-cocoa:#494139;--bkk-rule:#dcd5c9}
+.bkk-guide .bkk-overview a{background:var(--bkk-sand);border-color:var(--bkk-rule);border-radius:3px;color:var(--bkk-cocoa)}
+.bkk-guide .bkk-overview a:hover,.bkk-guide .bkk-overview a:focus-visible{background:#e9e3d8}
+.bkk-guide .bkk-overview strong{color:var(--bkk-cocoa)}
+.bkk-guide .bkk-overview small{color:#6a6259}
+.bkk-guide .bkk-facts,.bkk-guide .bkk-rain,.bkk-guide .quick-note,.bkk-guide .video-end{background:var(--bkk-cream);color:var(--bkk-cocoa)}
+.bkk-guide .bkk-facts{border-color:var(--bkk-rule);border-radius:3px}
+.bkk-guide .bkk-facts>div{border-bottom-color:var(--bkk-rule)}
+.bkk-guide .bkk-facts>div:last-child{border-bottom:0}
+.bkk-guide .bkk-booking{background:var(--bkk-sand);border-radius:3px;color:var(--bkk-cocoa)}
+.bkk-guide .bkk-rain,.bkk-guide .quick-note{border-left-color:var(--signal)}
+.bkk-guide .bkk-experience{background:var(--bkk-cream);border-left-color:#c4af91;color:var(--bkk-cocoa)}
+.bkk-guide .bkk-day{border-color:var(--bkk-rule)}
+.bkk-guide .bkk-day li,.bkk-guide .toc a,.bkk-guide .prose details{border-color:var(--bkk-rule)}
+.bkk-guide .toc{border-top-color:var(--bkk-cocoa)}
+@media(min-width:1200px){.bkk-guide .toc{max-height:calc(100vh - 60px);overflow-y:auto;scrollbar-width:thin}}
+.bkk-guide .reading-nav__tab,.bkk-guide .reading-nav__list a[aria-current="location"]{background:var(--bkk-sand)}
+.bkk-guide .reading-nav__panel,.bkk-guide .reading-nav__flight{background:var(--bkk-paper)}
+@media(max-width:1199px){
+  .bkk-guide .reading-nav__tab{width:24px;padding-left:5px;padding-right:2px;align-items:flex-start}
+  .bkk-guide .reading-nav__chevron{display:none}
+}
+
+/* Visual overview: short photo-led cards, not full-width navigation rows. */
+.bkk-guide .bkk-overview{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.bkk-guide .bkk-overview a{padding:0;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.bkk-overview img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.bkk-overview-copy{padding:12px;flex:1}
+.bkk-overview strong{font-size:16px;line-height:1.45;margin-bottom:6px;overflow-wrap:anywhere}
+.bkk-overview-copy>span{font-size:13px;line-height:1.6}
+.bkk-overview-copy>small{margin-top:4px;line-height:1.6}
+.bkk-guide .bkk-overview a:focus-visible,.bkk-planner :is(select,button,summary,a):focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.bkk-guide .prose section > h3{color:#784b39;font-weight:700;border-left:3px solid #bb7658;padding-left:12px;margin-top:32px;line-height:1.55}
+.bkk-guide .bkk-planner{border-top:2px solid var(--bkk-rule);padding-top:30px}
+.bkk-planner [hidden]{display:none!important}
+.bkk-planner-controls{background:var(--bkk-sand);color:var(--bkk-cocoa);border:1px solid var(--bkk-rule);padding:20px;border-radius:3px;margin:24px 0 16px}
+.bkk-planner label,.prose .bkk-control-label{display:block;font-weight:700;font-size:16px;margin:0 0 10px}
+.bkk-planner select{display:block;width:100%;min-height:48px;padding:10px 12px;font:inherit;font-size:16px;color:var(--bkk-cocoa);background:var(--bkk-paper);border:1px solid #a79b8a;border-radius:3px;cursor:pointer}
+.bkk-pace{border:0;padding:0;margin:0 0 4px;min-width:0}
+.bkk-pace legend{font-size:16px;font-weight:700;padding:0;margin-bottom:10px}
+.bkk-pace-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.bkk-planner .bkk-pace-option{display:flex;align-items:flex-start;gap:10px;min-height:72px;padding:13px;margin:0;border:1px solid #b8ac9a;border-radius:3px;background:var(--bkk-paper);cursor:pointer;touch-action:manipulation}
+.bkk-pace-option:has(input:checked){border:2px solid var(--signal);padding:12px;background:#fffaf2}
+.bkk-pace-option input{width:18px;height:18px;flex:none;margin:4px 0 0;accent-color:var(--signal)}
+.bkk-pace-option strong,.bkk-pace-option small{display:block;line-height:1.5}.bkk-pace-option small{font-weight:400;font-size:12px;color:#645c52;margin-top:3px}
+.bkk-pace-option:focus-within{outline:3px solid var(--signal);outline-offset:3px}
+.prose .bkk-control-help{font-size:13px;line-height:1.7;margin:8px 0 22px;color:#645c52}
+.bkk-day-switcher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 24px}
+.bkk-day-switcher button{font:inherit;font-size:14px;line-height:1.6;text-align:left;padding:12px;min-height:48px;cursor:pointer;color:var(--bkk-cocoa);background:var(--bkk-paper);border:1px solid #b8ac9a;border-radius:3px;touch-action:manipulation}
+.bkk-day-switcher button:hover{background:#e9e3d8}
+.bkk-day-switcher button[aria-pressed="true"]{border:2px solid var(--signal);padding:11px;font-weight:700;background:#fffaf2;box-shadow:inset 4px 0 var(--signal)}
+.prose .bkk-planner-status{font-size:14px;margin:0;font-weight:700;color:var(--bkk-cocoa)}
+.prose .bkk-planner-status:empty{display:none}
+.bkk-guide .prose .bkk-day{padding:0;border:1px solid var(--bkk-rule);border-radius:3px;background:var(--bkk-paper)}
+.bkk-day summary{padding:16px 20px;min-height:48px;font-weight:700;color:var(--bkk-cocoa);cursor:pointer}
+.bkk-day[open]>summary{border-bottom:1px solid var(--bkk-rule);background:var(--bkk-sand)}
+.bkk-guide .prose .bkk-day>.eyebrow{margin:18px 20px 8px}
+.bkk-guide .prose .bkk-day>.route-description{margin:0 20px 18px;color:var(--bkk-cocoa)}
+.bkk-day ol{padding:0 20px}
+.bkk-compact-variant{margin:0 20px 20px;padding:0;border-top:1px solid var(--bkk-rule)}
+.bkk-compact-variant[hidden],.bkk-pace-schedule[hidden]{display:none!important}
+.bkk-compact-variant>summary{font-weight:700;color:#784b39;cursor:pointer;min-height:44px;padding:10px 0}
+.bkk-guide .prose .bkk-compact-note{color:var(--bkk-cocoa);font-size:14px;line-height:1.8;margin:6px 0 12px}
+.bkk-compact-variant ol{padding:0}
+.bkk-stop-meta{display:flex;flex-wrap:wrap;column-gap:10px;row-gap:2px;margin-top:4px;font-size:12px;line-height:1.6;color:var(--bkk-cocoa)}
+.bkk-stop-meta span{flex-basis:100%}
+.bkk-stop-meta a{color:#784b39;text-underline-offset:3px}
+.prose .bkk-plan-notes{font-size:14px}
+.bkk-plan-notes summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+@media(max-width:900px){.bkk-guide .bkk-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .bkk-guide .bkk-overview{gap:10px}.bkk-overview-copy{padding:10px}.bkk-overview strong{font-size:15px}
+ .bkk-planner-controls{padding:16px}.bkk-day-switcher{grid-template-columns:1fr}
+ .bkk-pace-options{grid-template-columns:1fr 1fr}.bkk-planner .bkk-pace-option{padding:10px;min-height:76px}.bkk-pace-option:has(input:checked){padding:9px}
+ .bkk-day summary{padding:16px}.bkk-day ol{padding:0 16px}
+ .bkk-compact-variant{margin:0 16px 16px}.bkk-compact-variant ol{padding:0}
+ .bkk-guide .prose .bkk-day>.route-description{margin-left:16px;margin-right:16px}
+}
+@media(max-width:340px){.bkk-overview strong{font-size:14px}.bkk-overview-copy>span{font-size:12px}}
+/* Family photographs keep their full portrait composition, including children's faces. */
+.bkk-guide .bkk-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:250px 250px}
+.bkk-guide .bkk-hero-main img{object-fit:contain;background:#f2eee5}
+.bkk-guide .prose .bkk-portrait-lead{max-width:360px;margin:24px auto}
+.bkk-guide .prose .bkk-portrait-lead img{width:100%;height:auto;aspect-ratio:var(--photo-ratio)}
+.bkk-guide .prose .bkk-photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.bkk-guide .prose .bkk-photo-gallery img{width:100%;height:auto;aspect-ratio:var(--photo-ratio);object-fit:contain}
+.bkk-guide .prose .bkk-photo-gallery.single{grid-template-columns:1fr;max-width:360px;margin-inline:auto}
+.bkk-practical-photo{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:start}
+.bkk-guide .bkk-practical-photo img{width:100%;height:auto;aspect-ratio:var(--photo-ratio)}
+@media(max-width:700px){.bkk-guide .bkk-hero{grid-template-columns:1fr 1fr;grid-template-rows:340px 130px}.bkk-practical-photo{grid-template-columns:1fr}.bkk-practical-photo figure{max-width:300px;margin-inline:auto}.bkk-guide .prose .bkk-photo-gallery figcaption{font-size:12px;line-height:1.6}}
