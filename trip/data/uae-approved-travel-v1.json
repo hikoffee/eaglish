@@ -1,0 +1,3479 @@
+{
+  "schema": "eaglish.approved-travel-package/v1",
+  "approved": true,
+  "sources": [
+    {
+      "id": "ae-v-all",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=GunzJqXG08s",
+      "label": "杜拜親子旅遊總整理（完整版）",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-v-abu",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY",
+      "label": "清真寺、羅浮宮兒童博物館與法拉利樂園",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-v-zoo",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA",
+      "label": "艾因動物園 Al Ain Zoo",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-v-bab",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc",
+      "label": "沙漠度假村 Bab Al Shams 與樂高樂園",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-v-burj",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU",
+      "label": "哈里發塔、杜拜相框、舊城與水族館",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-drive",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=17s",
+      "label": "清晨從杜拜開車往阿布達比，約 1.5 小時",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-dress",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=92s",
+      "label": "進清真寺前到服飾店挑頭巾",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-mosque",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=155s",
+      "label": "謝赫扎耶德大清真寺：入口提醒與迴廊",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-lunch",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=271s",
+      "label": "阿布達比的地毯座位餐廳",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-louvre",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=362s",
+      "label": "阿布達比羅浮宮：接駁車與穹頂",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-kids",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=448s",
+      "label": "羅浮宮兒童博物館的互動關卡",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-louvre-wrap",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=607s",
+      "label": "羅浮宮心得：只看建築和兒童博物館",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-yas",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=657s",
+      "label": "Yas Island 的飯店與贈票",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-ferrari",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=741s",
+      "label": "法拉利樂園：訂房贈票與入園",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-rides",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=851s",
+      "label": "法拉利樂園的兒童設施",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-pizza",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=1010s",
+      "label": "法拉利樂園園內的披薩",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-ferrari-wrap",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=1198s",
+      "label": "法拉利樂園心得：120 公分以上更好玩",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-radisson",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=43s",
+      "label": "艾因的 Radisson Blu 飯店",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-heat",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=164s",
+      "label": "往動物園的路上：最熱的時段",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-ticket",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=203s",
+      "label": "艾因動物園售票與 Safari 車種",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-safari",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=387s",
+      "label": "Safari：放養區的動物",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-giraffe",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=661s",
+      "label": "Safari：餵長頸鹿",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-tram",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=724s",
+      "label": "Safari 結束後坐遊園車逛動物園",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-hot",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=919s",
+      "label": "離開動物園時 45 度",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-bab-room",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=29s",
+      "label": "抵達 Bab Al Shams 與升等的房間",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-camel",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=155s",
+      "label": "Bab Al Shams：騎駱駝與獵鷹",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-pool",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=218s",
+      "label": "Bab Al Shams 的泳池",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-dinner",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=256s",
+      "label": "Bab Al Shams 的沙漠晚餐",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-kids-club",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=420s",
+      "label": "早餐與兒童俱樂部",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-lapita",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=523s",
+      "label": "開往 Dubai Parks、入住 Lapita",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-lego",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=694s",
+      "label": "杜拜樂高樂園",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-lego-wrap",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=975s",
+      "label": "樂高樂園的飲水與停留時間",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-mall",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=48s",
+      "label": "Dubai Mall 裡找哈里發塔入口",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-burj",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=89s",
+      "label": "哈里發塔：換票與 148 樓",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-burj-down",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=321s",
+      "label": "哈里發塔：孩子不舒服，提早下樓",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-fountain",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=355s",
+      "label": "塔前的水舞與走回停車場",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-frame",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=476s",
+      "label": "杜拜相框",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-souk",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=748s",
+      "label": "杜拜舊城的香料與椰棗",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-aquarium",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=860s",
+      "label": "Dubai Aquarium 與玻璃底船",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-chinatown",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=1156s",
+      "label": "Dubai Mall 的唐人街",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-c-visa",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=GunzJqXG08s&t=76s",
+      "label": "總整理：2024 年辦簽證的經驗",
+      "rights": "鷹式一家自有影片。"
+    },
+    {
+      "id": "ae-o-szgmc-booking",
+      "kind": "official",
+      "url": "https://www.szgmc.gov.ae/en/individual-booking",
+      "label": "謝赫扎耶德大清真寺個人預約",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-louvre-ticket",
+      "kind": "official",
+      "url": "https://www.louvreabudhabi.ae/en/buy-ticket",
+      "label": "阿布達比羅浮宮購票",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-louvre-visit",
+      "kind": "official",
+      "url": "https://www.louvreabudhabi.ae/en/visit-us",
+      "label": "阿布達比羅浮宮參觀資訊",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-louvre-hours",
+      "kind": "official",
+      "url": "https://www.louvreabudhabi.ae/en/visit/plan-your-visit/opening-times",
+      "label": "阿布達比羅浮宮開放時間",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-louvre-explore",
+      "kind": "official",
+      "url": "https://www.louvreabudhabi.ae/en/explore",
+      "label": "阿布達比羅浮宮展覽與兒童博物館",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-ferrari-hours",
+      "kind": "official",
+      "url": "https://www.ferrariworldabudhabi.com/en/park-overview/opening-hours",
+      "label": "法拉利樂園營業日曆",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-alainzoo-faq",
+      "kind": "official",
+      "url": "https://www.alainzoo.com/en/plan-your-visit/faq",
+      "label": "艾因動物園常見問題",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-alainzoo-hours",
+      "kind": "official",
+      "url": "https://www.alainzoo.com/en/plan-your-visit/opening-hours",
+      "label": "艾因動物園開放日曆",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-bab-kids-club",
+      "kind": "official",
+      "url": "https://www.babalshams.com/experiences/kids-club",
+      "label": "Bab Al Shams 兒童俱樂部",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-bab-kids-programme",
+      "kind": "official",
+      "url": "https://damstatic.kerzner.com/v1/static/BAS-KidsClub-Programme-pdf",
+      "label": "Bab Al Shams 兒童俱樂部活動表",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-bab-about",
+      "kind": "official",
+      "url": "https://www.babalshams.com/about-us",
+      "label": "Bab Al Shams 介紹",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-burj-silver",
+      "kind": "official",
+      "url": "https://ticket.atthetop.ae/experiences/at-the-top-burj-khalifa/",
+      "label": "哈里發塔 At the Top 介紹",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-burj-tickets",
+      "kind": "official",
+      "url": "https://ticket.atthetop.ae/tickets/",
+      "label": "哈里發塔觀景台票種",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-burj-silver-date",
+      "kind": "official",
+      "url": "https://ticket.atthetop.ae/make-your-ticket/?id=1053",
+      "label": "哈里發塔 Silver 選日訂票",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-burj-gold-date",
+      "kind": "official",
+      "url": "https://ticket.atthetop.ae/make-your-ticket/?id=798",
+      "label": "哈里發塔 Gold 選日訂票",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-burj-platinum-date",
+      "kind": "official",
+      "url": "https://ticket.atthetop.ae/make-your-ticket/?id=512",
+      "label": "哈里發塔 Platinum 選日訂票",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-rta-children",
+      "kind": "official",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/home/rta-services/service-details?lang=en&serviceId=647",
+      "label": "杜拜道路交通局：兒童搭乘大眾運輸",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-uae-tourist-visa",
+      "kind": "official",
+      "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/tourist-visa",
+      "label": "阿聯政府入口網：觀光簽證",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-o-uae-fact-sheet",
+      "kind": "official",
+      "url": "https://u.ae/en/about-the-uae/fact-sheet",
+      "label": "阿聯政府入口網：國家概況",
+      "checkedOn": "2026-11-29",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
+      "id": "ae-frame-l-183",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=183s",
+      "label": "清真寺的迴廊很長，柱子上都是花卉鑲嵌。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-243",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=243s",
+      "label": "禮拜大廳的水晶吊燈和整片地毯。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-120",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=120s",
+      "label": "進清真寺前，媽媽先在服飾店挑頭巾。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-439",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=439s",
+      "label": "羅浮宮的穹頂像一張網，光從縫隙灑下來。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-400",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=400s",
+      "label": "建築有一部分蓋在水上。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-448",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=448s",
+      "label": "兒童博物館第一步：孩子自己拼名字。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-808",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=808s",
+      "label": "法拉利樂園裡的 Racing Zone 入口。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-851",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=851s",
+      "label": "大屋頂底下的兒童雲霄飛車。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-1012",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=1012s",
+      "label": "園內的披薩，一整個我們吃不完。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-w-862",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=862s",
+      "label": "孩子拿棕櫚葉餵羊駝。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-w-677",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=677s",
+      "label": "Safari 車開到長頸鹿附近，準備餵食。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-w-493",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=493s",
+      "label": "斑馬就站在車子旁邊。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-173",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=173s",
+      "label": "準備騎駱駝，爸爸先跨上去。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-113",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=113s",
+      "label": "房間外的露台就看得到沙漠。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-473",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=473s",
+      "label": "早餐後去兒童俱樂部，兩兄弟玩到不想走。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-228",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=228s",
+      "label": "上到哈里發塔的觀景台。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-297",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=297s",
+      "label": "148 樓的互動地板，畫面像往下看。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-362",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=362s",
+      "label": "晚上下樓，塔身打上了燈光。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-297",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=297s",
+      "label": "坐在地毯上吃午餐，孩子自己拿餅。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-w-149",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=149s",
+      "label": "爸爸說來中東一定要吃鷹嘴豆泥。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-783",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=783s",
+      "label": "在舊城市集挑一盒椰棗帶回去送人。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-l-669",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=_L4X51p4GoY&t=669s",
+      "label": "Yas Island 的飯店，床先被孩子拿來跳。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-w-83",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=0WGuVfI_sxA&t=83s",
+      "label": "艾因的 Radisson Blu，花園走過去就是泳池。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-647",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=647s",
+      "label": "Lapita 的房間有兩張大床。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-768",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=768s",
+      "label": "走進杜拜樂高樂園。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-718",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=718s",
+      "label": "第一次來樂高樂園的兩兄弟。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-m-778",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=MCbu4vQY7Qc&t=778s",
+      "label": "Miniland 的樂高高樓，孩子喊出「101！」",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-899",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=899s",
+      "label": "Dubai Mall 裡的水族館。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-989",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=989s",
+      "label": "搭玻璃底船沿著水道往前開。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-485",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=485s",
+      "label": "杜拜相框，近看很壯觀。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-588",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=588s",
+      "label": "頂樓的空中走廊，兩邊看得到新舊城區。",
+      "rights": "鷹式一家自有影片畫格。"
+    },
+    {
+      "id": "ae-frame-x-1158",
+      "kind": "youtube",
+      "url": "https://www.youtube.com/watch?v=Xbc16UlCbvU&t=1158s",
+      "label": "這趟的最後一站：Dubai Mall 的唐人街。",
+      "rights": "鷹式一家自有影片畫格。"
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "ae24-l-183",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽牽著孩子走在清真寺的白色迴廊，柱子上有彩色花卉圖案，另一個孩子跟在後面。",
+      "caption": "清真寺的迴廊很長，柱子上都是花卉鑲嵌。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-183"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-183-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 25098,
+          "sha256": "ecd46a0e0c2fd09cc54daf2ab3f01eb9079655f10534106f28d96f433d9d8a2b"
+        },
+        {
+          "url": "/trip/assets/ae24-l-183-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 43782,
+          "sha256": "d855d35fc219daa38f2386c6fc83d755914371222bf1f500376008ee51f00c88"
+        },
+        {
+          "url": "/trip/assets/ae24-l-183-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 74914,
+          "sha256": "74c90a3368b8bd72ae9d627a792231371808a772539d4bd878fccd12bb5189d6"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "a660c8a145a66f63f86550480eb8de9ffa0b9f89a6a197a799728e69d77e2616",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 16471455,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-243",
+      "width": 1440,
+      "height": 810,
+      "alt": "清真寺禮拜大廳，一排排白色柱子，中間掛著水晶吊燈，地上鋪滿花紋地毯。",
+      "caption": "禮拜大廳的水晶吊燈和整片地毯。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-243"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-243-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 50444,
+          "sha256": "12614e46af0e9239c5b0418a328bd6acf53d28b15449fe01ed5e90ebb7e2831d"
+        },
+        {
+          "url": "/trip/assets/ae24-l-243-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 103880,
+          "sha256": "c2800e45093c07d9165cb34d1cac20c18af7f31c2502fdd7f2db8abb27042d81"
+        },
+        {
+          "url": "/trip/assets/ae24-l-243-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 210702,
+          "sha256": "62eb43dcc674d85a44d4cb157bb1c86c066b166ebf0f9ff339856c0926ddc08e"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "185c1a932f8a0fe3115046aab03f1d378c74b8bc75e1a7b0668c9b2bda33036e",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 21870849,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-120",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽在服飾店裡試戴咖啡色頭巾，身後掛滿各色長袍和頭巾。",
+      "caption": "進清真寺前，媽媽先在服飾店挑頭巾。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-120"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-120-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 54340,
+          "sha256": "268ff7b7051b607111b19ca7e743b2d5813517ba4d86e5fc9e014d2dae3435fc"
+        },
+        {
+          "url": "/trip/assets/ae24-l-120-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 94164,
+          "sha256": "a2ccf51f50186ddccc37d7378d72c737201329f3e11728f55971dba869458fcb"
+        },
+        {
+          "url": "/trip/assets/ae24-l-120-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 160732,
+          "sha256": "6c7fd656c65d1cc36e3ab2e738b755b77c9b7c3757b32ae26a6a164fbc950605"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "75ce9531bddf2915edc3e34d05f2a0305afe6489973b5beca54920693dbd6cdb",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 10800290,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-439",
+      "width": 1440,
+      "height": 810,
+      "alt": "羅浮宮鏤空的大穹頂下，陽光從縫隙灑進白色的建築之間。",
+      "caption": "羅浮宮的穹頂像一張網，光從縫隙灑下來。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-439"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-439-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 49486,
+          "sha256": "732f0a6b656e07df8eaa5d2846682b3a48880fb5fd629eb003064857f9f4093e"
+        },
+        {
+          "url": "/trip/assets/ae24-l-439-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 91894,
+          "sha256": "dd2390017757b5d367778bc25532b7fec518314f2475da54c5021ec8bdf437a5"
+        },
+        {
+          "url": "/trip/assets/ae24-l-439-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 170644,
+          "sha256": "251e20579daf1ef422607b9e3e1b6d716ac56bfa431bdaf7e7c98ca4d7f30202"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "a79dab254e0785645ee0849e746c56073be025f338b872aeb55349943878c235",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 39510471,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-400",
+      "width": 1440,
+      "height": 810,
+      "alt": "羅浮宮的白色方形建築立在水面上，左邊是階梯和阿聯國旗。",
+      "caption": "建築有一部分蓋在水上。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-400"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-400-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 24288,
+          "sha256": "57092276f0ffc1d704fb13dcbe5cc89a44225a33100a15d4388b452d2980ce7d"
+        },
+        {
+          "url": "/trip/assets/ae24-l-400-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 51012,
+          "sha256": "9f239e2f7c2be8aad8aba1c5018d64eab6e6195a4bbc2cf14230ac08587b427d"
+        },
+        {
+          "url": "/trip/assets/ae24-l-400-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 100948,
+          "sha256": "ac88d2d10bf69fc2879f79e4942305e036438c9d964e342e1f76e57ab41c240d"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "901deddf2d5a202c87da161097f4427a904f33017326d9ea01dbaae74876ee42",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 36001465,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-448",
+      "width": 1440,
+      "height": 810,
+      "alt": "孩子在兒童博物館的觸控螢幕上輸入自己的名字。",
+      "caption": "兒童博物館第一步：孩子自己拼名字。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-448"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-448-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 19332,
+          "sha256": "1ee6e185de59f915e75406d005ef7c7684a6936e7c7cffb0a4d91629e16ddd0d"
+        },
+        {
+          "url": "/trip/assets/ae24-l-448-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 32984,
+          "sha256": "b39a27385af566b533aec780f5ecf36a6110db33c6301ea36c57c84e93447fa5"
+        },
+        {
+          "url": "/trip/assets/ae24-l-448-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 54522,
+          "sha256": "464335fecb8c9f20e6ad28b890268f4ce2c5709e73b53b07cfc19b6c561c40c1"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "be741037459c4db1b481d184ca9c3bb72ce454e74f960d2bc4e18a185a571bae",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 40321281,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-808",
+      "width": 1440,
+      "height": 810,
+      "alt": "法拉利樂園室內的 Racing Zone 拱門入口，地面空曠。",
+      "caption": "法拉利樂園裡的 Racing Zone 入口。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-808"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-808-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 47656,
+          "sha256": "5a4619b33fa5637fe24cc5b77ebc24a6292be5e95d41f1b33deea18e24b56434"
+        },
+        {
+          "url": "/trip/assets/ae24-l-808-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 90136,
+          "sha256": "206504b9feb9ceeb9faddd0e1ec25b9af8500fe6640e62e6851106af01052287"
+        },
+        {
+          "url": "/trip/assets/ae24-l-808-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 170526,
+          "sha256": "a4b2ff1d4199839951f7bbc0d13e9dcd8a36ed9bfebe4447880c4d103cf730ed"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "c84630ef752b22b0acc603416cef0fe2407ae22bdb82cf01b50178d4894edb24",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 72720648,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-851",
+      "width": 1440,
+      "height": 810,
+      "alt": "法拉利樂園大屋頂鋼架下的紅色兒童雲霄飛車軌道。",
+      "caption": "大屋頂底下的兒童雲霄飛車。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-851"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-851-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 97826,
+          "sha256": "bac77a8367e4e210ea1d8e33afbca1ad665133f7e2e9a376fa2ff72c22a56195"
+        },
+        {
+          "url": "/trip/assets/ae24-l-851-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 209140,
+          "sha256": "0bdecae777571f6e81fb19a158d619610a6f7a4e4306e8eca39b8b01e5fcde29"
+        },
+        {
+          "url": "/trip/assets/ae24-l-851-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 366112,
+          "sha256": "ec8e97aa7f3f3c25ae13a760ee54610c52782f97eadb13a595287294e5b14fdd"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "a4516e3985082f56a7b311cd985e1c8104ad8c0289e6983d8aef30c9538df01b",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 76590014,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-1012",
+      "width": 1440,
+      "height": 810,
+      "alt": "爸爸在法拉利樂園的餐廳切一整個披薩。",
+      "caption": "園內的披薩，一整個我們吃不完。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-1012"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-1012-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 48954,
+          "sha256": "7b62cec25d3f002a06d4862065889d164ab522409eb03df1c317247be137cbc6"
+        },
+        {
+          "url": "/trip/assets/ae24-l-1012-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 82450,
+          "sha256": "87b0c58ef63687d82cf3e8f90ea6b6f885015cd06aa610d38c53dbd042b85703"
+        },
+        {
+          "url": "/trip/assets/ae24-l-1012-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 140414,
+          "sha256": "ee89de4a28a3ea3d8c5a59de2a251e8bd52319493a8070e9e2156e3233580a0b"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "b99633a61255c15798f7626791233b71e0a1953c68b5bee2793efda41c6a00df",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 91080990,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-w-862",
+      "width": 1440,
+      "height": 810,
+      "alt": "戴帽子的孩子隔著圍欄，拿棕櫚葉餵羊駝。",
+      "caption": "孩子拿棕櫚葉餵羊駝。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-w-862"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-w-862-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 69814,
+          "sha256": "a9c2eab3acd3744ef06f95bb8c38e4c8332827e66f00425ff97f8c06a4989cda"
+        },
+        {
+          "url": "/trip/assets/ae24-w-862-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 141014,
+          "sha256": "3897e67b072fdb4c1d37e87489fd28a8e459b4a26d489460986d9dc39f87923c"
+        },
+        {
+          "url": "/trip/assets/ae24-w-862-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 267730,
+          "sha256": "b9d5cacb6f3b7bcc0910cd11d8a727f2c22f9bb1a0fcb59d436b9145420d9256"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "3a2764cdb0fd74ca8315108cb0dc3187e4d8ce2898ed4c6eefc2fa1bb024fdb7",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 77581004,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-w-677",
+      "width": 1440,
+      "height": 810,
+      "alt": "從 Safari 車窗伸出橘色的餵食棒，遠處樹下站著兩隻長頸鹿。",
+      "caption": "Safari 車開到長頸鹿附近，準備餵食。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-w-677"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-w-677-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 53208,
+          "sha256": "becdab0f5a73ce8cf73dee9730d3d581de8d90a09f3aed73964ef259a2711e80"
+        },
+        {
+          "url": "/trip/assets/ae24-w-677-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 111384,
+          "sha256": "e30ca4f9a665e296f9e0df7dc736b74f58aebc3f07845f4783ea9f4fefb7828a"
+        },
+        {
+          "url": "/trip/assets/ae24-w-677-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 216478,
+          "sha256": "419e8aff3594f59a0abf9130458da9a0412ddb4400c4fd7ed5d21f0d5c60940f"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "310d6eb1b647e3a3cde70f13ee6a5c2ccffc312a5fd0829062f80d6a180e27ac",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 60930870,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-w-493",
+      "width": 1440,
+      "height": 810,
+      "alt": "Safari 放養區裡，一隻斑馬站在車旁的沙地上。",
+      "caption": "斑馬就站在車子旁邊。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-w-493"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-w-493-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 46366,
+          "sha256": "69c0b1494aa592bc49c800c52c3ecca8a0f21f70802c6b0ce36924604b7b3239"
+        },
+        {
+          "url": "/trip/assets/ae24-w-493-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 95428,
+          "sha256": "07af1fc7e452d61acdc092fdeab6a76425d5aca8b69be766cde11c4cd31fdd78"
+        },
+        {
+          "url": "/trip/assets/ae24-w-493-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 191592,
+          "sha256": "5bdd9146b579e857447c8b59a09c6f0d53fd690dd3415d342e700f8d9f416c27"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "36b47b59434c8101c3feb9f0248d7f14b9b79f6baa10a48f9cbf8bbfb316ea01",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 44370826,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-173",
+      "width": 1440,
+      "height": 960,
+      "alt": "爸爸正跨上趴在沙地上的駱駝，孩子站在旁邊，遠處是沙丘和棕櫚樹。",
+      "caption": "準備騎駱駝，爸爸先跨上去。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-173"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-173-640.webp",
+          "width": 640,
+          "height": 427,
+          "bytes": 40760,
+          "sha256": "acb60d8bd69148ca19726a02770facb41fa4f7e997f447e6f5f39f1c864b2286"
+        },
+        {
+          "url": "/trip/assets/ae24-m-173-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 82750,
+          "sha256": "9f304d1b10cda88043616cd66071a9fad48fcc5facddd7fc1c4a6d735d30557f"
+        },
+        {
+          "url": "/trip/assets/ae24-m-173-1440.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 162776,
+          "sha256": "d2122ef2c4fc8ecd730637db3bba9d9ab86c2b9538b54b7223fe33c4e41b0b6d"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "9409c947965a6af4b3db3777e4f21411a7dfa6b1b7f8bf5a2778c18062687245",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 80,
+          "width": 1500,
+          "height": 1000
+        },
+        "pts": 15570555,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-113",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽站在房間外的露台，伸手指向遠方的沙漠。",
+      "caption": "房間外的露台就看得到沙漠。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-113"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-113-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 35594,
+          "sha256": "d8cc59cf450fc9674bc48a62c03eeaed22ca04e5afddd4f82ac3d9ee2d8731f1"
+        },
+        {
+          "url": "/trip/assets/ae24-m-113-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 71224,
+          "sha256": "50dfa58c4148dd6194bbb71a69cda8552348dd35a75fe4dbfeaa9fb96be6eda9"
+        },
+        {
+          "url": "/trip/assets/ae24-m-113-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 137810,
+          "sha256": "548e7e536ef971950b6208f8aabbfa0718dd4c8c38f8910813be591ac6971d21"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "c9dc7b86117d520b2ac080fa642716c195950581197d9019799dec11aedf54f0",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 10171161,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-473",
+      "width": 1440,
+      "height": 810,
+      "alt": "兒童俱樂部裡，媽媽和兩個孩子在矮桌旁玩棋盤遊戲，牆邊擺滿桌遊。",
+      "caption": "早餐後去兒童俱樂部，兩兄弟玩到不想走。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-473"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-473-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 36830,
+          "sha256": "82e8d9019b78773bcad3d1665718790e4739abb019dfb1ed374e2607e5962bea"
+        },
+        {
+          "url": "/trip/assets/ae24-m-473-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 65652,
+          "sha256": "b794715a3a068f9636caa3ef5e8d177d271bed343a36b604df727129a96d8f73"
+        },
+        {
+          "url": "/trip/assets/ae24-m-473-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 118584,
+          "sha256": "a4e45bac70b4ba68986c19f67e6a5dd1de004e550421e113ca6a4ba1fa1427fc"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "6efa9b76c57b25747d5f7a04b506327ce4188eab2a3f80cecda44306d6950d16",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 42570528,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-228",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽在哈里發塔觀景台自拍，兩個孩子站在旁邊的玻璃牆邊。",
+      "caption": "上到哈里發塔的觀景台。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-228"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-228-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 36550,
+          "sha256": "48ef3cabbc2cf1d1c30c9b3a8114d29de6e844fc810c42d3169a718d23b7e495"
+        },
+        {
+          "url": "/trip/assets/ae24-x-228-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 60766,
+          "sha256": "c3e93134b26340daf9f33b2643d7a2a1983a8b86f596434c475856cad870cac3"
+        },
+        {
+          "url": "/trip/assets/ae24-x-228-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 98294,
+          "sha256": "4dacedcce5b7b5270593fbf759a7cc9392ebe20f4231b0b6c871d069d7cf7a16"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "d4a657ccda74cbfa6f0915d31206ad3491e782af75f46774c3cbe73b940c2e0f",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 20522502,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-297",
+      "width": 1440,
+      "height": 810,
+      "alt": "觀景台地板上的互動螢幕，畫面是從高空往下看的水池和建築，旁邊露出孩子的腳。",
+      "caption": "148 樓的互動地板，畫面像往下看。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-297"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-297-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 30134,
+          "sha256": "0cc4c78eae57dd410b1bf50ee0bdd069df2e108347914db1a887b87fa9f79b38"
+        },
+        {
+          "url": "/trip/assets/ae24-x-297-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 48830,
+          "sha256": "edd320deb66820c969c609a16546ae5002f262da5888ba4d1cc90831307213b5"
+        },
+        {
+          "url": "/trip/assets/ae24-x-297-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 77652,
+          "sha256": "b1e695dc4d3ffdd2628569f28f3be05b0204145f9c64a4feaa731babfb3c18ca"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "572db4a843f3c402d345b83a04160944667d77cd096b2cefc35b8436e6141181",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 26732706,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-362",
+      "width": 1440,
+      "height": 810,
+      "alt": "夜晚的哈里發塔，塔身打上彩色燈光。",
+      "caption": "晚上下樓，塔身打上了燈光。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-362"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-362-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 23340,
+          "sha256": "78273c36c07df2b4bb76389e4f31d366f702571ced02d47478f6d60307d5ce35"
+        },
+        {
+          "url": "/trip/assets/ae24-x-362-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 43656,
+          "sha256": "c46843083f32b235fc7182ab7bac6075d2a2a3ca78c842858b3198ca6af5068c"
+        },
+        {
+          "url": "/trip/assets/ae24-x-362-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 77594,
+          "sha256": "919ed1924aa593d44fcf8dee620a2791ad31cb0f17f0e5064ae42fb28a5bd965"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "3f73fb399ad9bfb5e5cae0fee24328e783dfab523bb47165a31b94c1cc35e9a6",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 32582550,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-297",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽和孩子坐在地毯座位上吃午餐，孩子拿起一片餅。",
+      "caption": "坐在地毯上吃午餐，孩子自己拿餅。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-297"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-297-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 35796,
+          "sha256": "b7dc33983a89058e221eb4b5adf3769f2239cf6c7730894c71beefc6e19a700f"
+        },
+        {
+          "url": "/trip/assets/ae24-l-297-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 62626,
+          "sha256": "fbe04cd0325f37cca699038a70909e982bb26da728ae0d7ed24566e8ace3daa0"
+        },
+        {
+          "url": "/trip/assets/ae24-l-297-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 110974,
+          "sha256": "a136fb7d8578bade916d3f1e8752ac6a31137df8c3ef74bb8b3512cef80a9c41"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "84fe418abdf61a5b6ee7985bfad22475c34a9725ddd11489b18587c3aed3151c",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 26731204,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-w-149",
+      "width": 1440,
+      "height": 810,
+      "alt": "爸爸在飯店餐廳拿著一盤沙拉和鷹嘴豆泥。",
+      "caption": "爸爸說來中東一定要吃鷹嘴豆泥。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-w-149"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-w-149-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 42858,
+          "sha256": "ab36cc887941da75a4a026cd6b2b1fc55663b4014a09b3c138d8870027fea97e"
+        },
+        {
+          "url": "/trip/assets/ae24-w-149-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 75600,
+          "sha256": "6114f6f6ff73ea224c10e955c49ba06fb7834b0227831462fcdca807bd280d50"
+        },
+        {
+          "url": "/trip/assets/ae24-w-149-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 126594,
+          "sha256": "7251e2688ae15c8cab0eb27add90ef4161ea3572d4ee77b1260a5f8804da720c"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "86f48a243192cca642cd6dc96b36b883d73537ad43583344f1c78d8cfe8fca00",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 13411398,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-783",
+      "width": 1440,
+      "height": 810,
+      "alt": "市集店裡的貨架擺滿椰棗禮盒和茶包，爸爸伸手拿一盒。",
+      "caption": "在舊城市集挑一盒椰棗帶回去送人。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-783"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-783-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 54556,
+          "sha256": "34924d8153df38cc03d7ff49e5d36831093fd90744b36df4379355d8972d28a1"
+        },
+        {
+          "url": "/trip/assets/ae24-x-783-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 94608,
+          "sha256": "45d9cc319536454cdf1243c0b8e8f21e16a45db08c7549e78593c6f13bb3b4d7"
+        },
+        {
+          "url": "/trip/assets/ae24-x-783-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 158768,
+          "sha256": "0718dfb03bd623c436f718b639765806ed3c5748bd8b2e3edfbd69710d95893a"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "ed83bc8eb83f6de632da65795715699eed49de827f6891d55dbe7ecfa01c3768",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 70471401,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-l-669",
+      "width": 1440,
+      "height": 810,
+      "alt": "兩個孩子在飯店房間的兩張床上跳來跳去。",
+      "caption": "Yas Island 的飯店，床先被孩子拿來跳。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-l-669"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-l-669-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 24468,
+          "sha256": "978c0f6b044612bdb01a773f4c3f7dbee8f10bd3dfbcca7ef14827d8d4e59491"
+        },
+        {
+          "url": "/trip/assets/ae24-l-669-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 41264,
+          "sha256": "4691393f6b6cbf88be8be03f4c0636b58d03e21e275eb9337a50e64a83d2e991"
+        },
+        {
+          "url": "/trip/assets/ae24-l-669-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 67988,
+          "sha256": "30e7783837152e6431366c902751c6f4389a101d85840f5730aa3a9ed48fda35"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "784998035001396078d201381e2b0cef52b0d29b0e3e2c5e7c59d247d3ba95db",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 60210150,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-w-83",
+      "width": 1440,
+      "height": 960,
+      "alt": "媽媽和孩子走在飯店花園的步道上，前方是棕櫚樹和泳池。",
+      "caption": "艾因的 Radisson Blu，花園走過去就是泳池。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-w-83"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-w-83-640.webp",
+          "width": 640,
+          "height": 427,
+          "bytes": 62500,
+          "sha256": "dea9839b8d5a6e439c54765acff486f85196e1b4b1603ffeae8fad08c90cdad1"
+        },
+        {
+          "url": "/trip/assets/ae24-w-83-960.webp",
+          "width": 960,
+          "height": 640,
+          "bytes": 115380,
+          "sha256": "09bfb45629f4c6385dd95cc909bbae24ca14f3fdb7e91135eda29006f080dcff"
+        },
+        {
+          "url": "/trip/assets/ae24-w-83-1440.webp",
+          "width": 1440,
+          "height": 960,
+          "bytes": 202202,
+          "sha256": "cff4dec733a8fd1c93af208ba172a83fca770b902ba7a5f2d6b37f6e502d69fd"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "a84c72a8e15e503ce6294a7353310174464efc889911ad5ead68773bf23f7280",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1620,
+          "height": 1080
+        },
+        "pts": 7471464,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-647",
+      "width": 1440,
+      "height": 810,
+      "alt": "Lapita 飯店房間裡的兩張大床和床頭燈。",
+      "caption": "Lapita 的房間有兩張大床。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-647"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-647-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 39198,
+          "sha256": "7829f4f385ed792ca7876c2c37c141ea2bde8d8d23aa3adf79b318167af6a2b5"
+        },
+        {
+          "url": "/trip/assets/ae24-m-647-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 72540,
+          "sha256": "58676f323b3327f1f1e49f6d5f3a135a56fa4e15ff38670217a4b426a279e7c4"
+        },
+        {
+          "url": "/trip/assets/ae24-m-647-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 137832,
+          "sha256": "793f92c16078dd4ca99e2c90b134280f45b6d632a66becd6f82e4284eba0e796"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "fcf35099a0df4b7f9efefe276a466a3a546cb25bf3bd837e6a44a13979dbc1a9",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 58231173,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-768",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽牽著兩個孩子走進樂高樂園，兩旁是樂高積木造型的建築。",
+      "caption": "走進杜拜樂高樂園。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-768"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-768-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 46586,
+          "sha256": "9465fd5209784a0cf42f4385de647cc04ac094fe7748614ed4f549afbf9fcbe7"
+        },
+        {
+          "url": "/trip/assets/ae24-m-768-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 87520,
+          "sha256": "59ca43483b8f86c4e16244e8b54e1ac27b05b3702dac586e843b44b40dd6d094"
+        },
+        {
+          "url": "/trip/assets/ae24-m-768-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 162832,
+          "sha256": "3ef223ff59a6f8d4541c7eb253ad0a9e0a4bbb07241e29c9f929d398d669f2ca"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "907c6f97770d80964de83e69191f56db7cf7db7e589a003d3de16f8308c29963",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 69120051,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-718",
+      "width": 1440,
+      "height": 810,
+      "alt": "兩個戴帽子的孩子站在樂高樂園的入口廣場，後方是樂高積木拼成的拱門。",
+      "caption": "第一次來樂高樂園的兩兄弟。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-718"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-718-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 39352,
+          "sha256": "b91de3f3ca830a571d1dcab60d90a9acaeef777a9ff9065847bb0ec29bff5a84"
+        },
+        {
+          "url": "/trip/assets/ae24-m-718-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 75066,
+          "sha256": "39c2b892345127c611cb71367ae4358f8f6b0cbb7d93fe84e164b66c8faf7178"
+        },
+        {
+          "url": "/trip/assets/ae24-m-718-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 139102,
+          "sha256": "c07b1de277b62e2d22d1526f2effe3e77f5e6cd2259e1b9508e4ce43484a3c32"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "b318f8817f0ed560225321176d65dee0a8a6c736a5e05e2b20064de4ae7c3efd",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 64621557,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-m-778",
+      "width": 1440,
+      "height": 810,
+      "alt": "孩子拿著地圖站在 Miniland 前，後面是用樂高拼成的高樓群。",
+      "caption": "Miniland 的樂高高樓，孩子喊出「101！」",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-m-778"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-m-778-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 52918,
+          "sha256": "e6b2d80af3e82a18affba05e4fce76efdbc75ce0638bb26e35ac0ca4fd6515e8"
+        },
+        {
+          "url": "/trip/assets/ae24-m-778-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 99386,
+          "sha256": "2877eef1af853c1a1e0c8125ee65b11d7010252d74cb255d5b300455ec1b3674"
+        },
+        {
+          "url": "/trip/assets/ae24-m-778-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 179310,
+          "sha256": "b2e00ccc2ce8ef46026231f0910256e43a63304685c1bab3e672f2085ab5b9d4"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "615c70f4842eb29eb17bc3780dbcec4402f54af0d2ff818793dcfd7517323de6",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 70020951,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-899",
+      "width": 1440,
+      "height": 810,
+      "alt": "牆上的 Dubai Aquarium & Underwater Zoo 鯊魚標誌。",
+      "caption": "Dubai Mall 裡的水族館。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-899"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-899-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 16650,
+          "sha256": "1151c7b3474f0a14216643273ab46b3944c8acbf8cb526da43fc4ae55553ef55"
+        },
+        {
+          "url": "/trip/assets/ae24-x-899-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 25800,
+          "sha256": "5f445903ccb50a22488952e8bda4d0946c3a36cc585e3fe61052a5c5fd74c2bc"
+        },
+        {
+          "url": "/trip/assets/ae24-x-899-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 39496,
+          "sha256": "25a68d43ba99b4b775a3a49072dae71bce87a17d4eec2a6ab670d5e184fb87d7"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "1d097871e9deb4bccec95a0c548706fc81c4fb730142fe430b747af619bd9232",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 80912832,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-989",
+      "width": 1440,
+      "height": 810,
+      "alt": "從玻璃底船上看出去，一條長長的藍色水道和上方的走道。",
+      "caption": "搭玻璃底船沿著水道往前開。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-989"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-989-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 41642,
+          "sha256": "756d50c3d7716d8b7674a4c9bcb1409fc13d3e60724a19040d613983688aadc7"
+        },
+        {
+          "url": "/trip/assets/ae24-x-989-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 74066,
+          "sha256": "1d8f9ae1a43f2ca7613e35d845e01bae897611f15856e28cb95b2b0703693e47"
+        },
+        {
+          "url": "/trip/assets/ae24-x-989-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 125178,
+          "sha256": "4e1086b4e99f6858cb3368cac03fd9df261dd4c45b4f4652dfe53bf695a4258e"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "536542e50a1d04d3acaf94a54f22cc600b44dc0d57f80572886ebf1c39eea7f6",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 89011923,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-485",
+      "width": 1440,
+      "height": 810,
+      "alt": "從棕櫚葉之間仰望金色的杜拜相框。",
+      "caption": "杜拜相框，近看很壯觀。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-485"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-485-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 50368,
+          "sha256": "a889a57497ea1b5ba50d7b7417eeb9a7dfb7391cfa97ef0452d4089dcc37a550"
+        },
+        {
+          "url": "/trip/assets/ae24-x-485-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 87068,
+          "sha256": "cc0201ebcbd8dd0c5a02b4420d489011da1511bf9e99eedf5fb273e18c72b10c"
+        },
+        {
+          "url": "/trip/assets/ae24-x-485-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 140124,
+          "sha256": "c2601ecc60463a0b66a669e401e28f22f131737904abc0406a908f81c95c33ad"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "cc177b4341ddb19a67003e0259e7c3c7e4b6c64d8dd81f031d8946167e424c98",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 43651608,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-588",
+      "width": 1440,
+      "height": 810,
+      "alt": "杜拜相框頂樓的空中走廊，白色鏤空結構和落地窗，爸爸背著背包走過。",
+      "caption": "頂樓的空中走廊，兩邊看得到新舊城區。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-588"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-588-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 40396,
+          "sha256": "5c0feeba0553660af4110d8406960d1ccdcb2bf0a5fe32780d2dd242851f8a06"
+        },
+        {
+          "url": "/trip/assets/ae24-x-588-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 67730,
+          "sha256": "c8bc7fdc2196597fa8f0ebce1ec643347e49b4e25fbbe6b9afa94e952c429e18"
+        },
+        {
+          "url": "/trip/assets/ae24-x-588-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 106380,
+          "sha256": "6d16e214f00c3c97ef8336e1a5f3f83b7dd74e6df72360f0fa6209e075159bc0"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "745f0af875c92add60e039052875a3bb90b6af30ac99e4a3d0bdb63648ec432c",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 52921869,
+        "timebase": "1/90000"
+      }
+    },
+    {
+      "assetId": "ae24-x-1158",
+      "width": 1440,
+      "height": 810,
+      "alt": "媽媽在 Dubai Mall 的唐人街自拍，頭上掛滿中文霓虹招牌。",
+      "caption": "這趟的最後一站：Dubai Mall 的唐人街。",
+      "focalPoint": [
+        50,
+        50
+      ],
+      "sourceIds": [
+        "ae-frame-x-1158"
+      ],
+      "variants": [
+        {
+          "url": "/trip/assets/ae24-x-1158-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 54506,
+          "sha256": "872cc9eabc3073b0c0d92205d9b16a46d5b989eb58653df07f93569f91b3ea36"
+        },
+        {
+          "url": "/trip/assets/ae24-x-1158-960.webp",
+          "width": 960,
+          "height": 540,
+          "bytes": 87546,
+          "sha256": "359e961648b9d1ee51e51836534ca26f55b4ca7ccd814a915f4dad80dc9b4585"
+        },
+        {
+          "url": "/trip/assets/ae24-x-1158-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "bytes": 138662,
+          "sha256": "bfececf5d797f3d0d71f1397da2fba1877cb4884d9556bf30236dfce8e97b83e"
+        }
+      ],
+      "lineage": {
+        "sourceSha256": "2e30ddc3ae789a29e26fc5e38f18b21cc496a73fc26b987cf0c2c26b55e90f0d",
+        "sourceWidth": 1920,
+        "sourceHeight": 1080,
+        "kind": "video-frame",
+        "activePicture": {
+          "x": 0,
+          "y": 0,
+          "width": 1920,
+          "height": 1080
+        },
+        "pts": 104222118,
+        "timebase": "1/90000"
+      }
+    }
+  ],
+  "countries": [
+    {
+      "id": "uae",
+      "path": "/trip/guides/dubai-with-kids/",
+      "singleDestination": true,
+      "name": "阿聯酋",
+      "englishName": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "title": "杜拜與阿布達比親子攻略：法拉利樂園、艾因動物園、沙漠度假村",
+      "description": "鷹式一家帶兩個孩子自駕阿聯：阿布達比清真寺、羅浮宮兒童博物館、法拉利樂園、艾因動物園 Safari、Bab Al Shams 沙漠度假村與哈里發塔，附實訪照片、2026 年官網票價、住宿和行程。",
+      "intro": [
+        "很多人只在杜拜轉機，很少人帶孩子專程來玩。我們聽過「育兒天堂的天花板」這個說法，2024 年 5 月底帶著在恩、在熙飛到杜拜，在機場租車，一路開到阿布達比、艾因，再回到杜拜。",
+        "阿聯由七個酋長國組成，杜拜和首都阿布達比是其中兩個，開車相距約 1.5 小時。這趟最讓我們意外的，是清真寺、羅浮宮、樂園的工作人員都很主動跟孩子互動；也真的很熱，什麼都不便宜。"
+      ],
+      "author": "鷹式一家",
+      "updatedOn": "2026-11-29",
+      "sourceIds": [
+        "ae-v-all",
+        "ae-c-drive",
+        "ae-o-uae-fact-sheet"
+      ],
+      "cityIds": [
+        "dubai"
+      ],
+      "image": "ae24-l-183",
+      "faq": [
+        {
+          "question": "杜拜和阿布達比要分開住嗎？",
+          "answer": "我們是分開住：阿布達比住 Yas Island，玩清真寺、羅浮宮和法拉利樂園；艾因住一晚看動物園；回杜拜再住沙漠度假村和樂高樂園旁。兩地開車約 1.5 小時，當天來回也行，只是帶孩子會比較累。",
+          "sourceIds": [
+            "ae-c-drive",
+            "ae-c-yas",
+            "ae-c-radisson",
+            "ae-c-bab-room",
+            "ae-c-lapita"
+          ]
+        },
+        {
+          "question": "什麼時候去比較好？",
+          "answer": "我們 2024 年 5 月底去，白天常常 40 幾度，離開艾因動物園時手機顯示 45 度。媽媽的建議是冬天再去；夏天去就把戶外排在早上，下午改去室內。",
+          "sourceIds": [
+            "ae-c-hot",
+            "ae-c-heat"
+          ]
+        }
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "id": "dubai",
+      "countryId": "uae",
+      "path": "/trip/guides/dubai-with-kids/",
+      "name": "杜拜與阿布達比",
+      "englishName": "Dubai & Abu Dhabi",
+      "destinationKind": "region",
+      "title": "杜拜與阿布達比親子攻略：法拉利樂園、艾因動物園、沙漠度假村",
+      "metadataTitle": "杜拜親子旅遊攻略｜阿布達比清真寺、羅浮宮、法拉利樂園、艾因動物園、哈里發塔｜鷹家遠行所",
+      "description": "鷹式一家帶兩個孩子自駕阿聯：阿布達比清真寺、羅浮宮兒童博物館、法拉利樂園、艾因動物園 Safari、Bab Al Shams 沙漠度假村與哈里發塔，附實訪照片、2026 年官網票價、住宿和行程。",
+      "leadFormat": "longform-context/v1",
+      "intro": [
+        "很多人只在杜拜轉機，很少人帶孩子專程來玩。我們聽過「育兒天堂的天花板」這個說法，2024 年 5 月底帶著在恩、在熙飛到杜拜，在機場租車，一路開到阿布達比、艾因，再回到杜拜。",
+        "阿聯由七個酋長國組成，杜拜和首都阿布達比是其中兩個，開車相距約 1.5 小時。這趟最讓我們意外的，是清真寺、羅浮宮、樂園的工作人員都很主動跟孩子互動；也真的很熱，什麼都不便宜。",
+        "這篇照我們走的順序分成阿布達比、艾因和杜拜三段，每站寫玩什麼、怎麼去、留多久，以及現在的開放時間和票價；吃飯、住宿和太熱時的室內行程放在後面。"
+      ],
+      "author": "鷹式一家",
+      "updatedOn": "2026-11-29",
+      "sourceIds": [
+        "ae-v-all",
+        "ae-c-drive",
+        "ae-o-uae-fact-sheet"
+      ],
+      "hero": [
+        "ae24-l-183",
+        "ae24-w-862",
+        "ae24-x-228"
+      ],
+      "chapters": [
+        {
+          "id": "abu-dhabi",
+          "title": "阿布達比：清真寺、羅浮宮與法拉利樂園",
+          "paragraphs": [
+            "阿布達比是阿聯的首都，從杜拜開車過去約 1.5 小時。我們第一天看清真寺和羅浮宮，晚上住 Yas Island；第二天整天留給法拉利樂園。"
+          ],
+          "sourceIds": [
+            "ae-c-drive",
+            "ae-c-yas"
+          ],
+          "placeIds": [
+            "sheikh-zayed-mosque",
+            "louvre-abu-dhabi",
+            "ferrari-world"
+          ]
+        },
+        {
+          "id": "al-ain",
+          "title": "艾因：動物園與 Safari",
+          "paragraphs": [
+            "艾因在阿布達比的內陸。我們玩完法拉利樂園開車過去住一晚，隔天一早進動物園。"
+          ],
+          "sourceIds": [
+            "ae-c-radisson",
+            "ae-c-heat"
+          ],
+          "placeIds": [
+            "al-ain-zoo"
+          ]
+        },
+        {
+          "id": "dubai",
+          "title": "杜拜：沙漠度假村與哈里發塔",
+          "paragraphs": [
+            "回到杜拜，我們先在郊區的沙漠度假村住一晚，再住樂高樂園旁的飯店，最後幾天在市區。樂高樂園寫在住宿段落，杜拜相框、水族館和唐人街寫在雨天替換段落。"
+          ],
+          "sourceIds": [
+            "ae-c-bab-room",
+            "ae-c-lapita",
+            "ae-c-burj"
+          ],
+          "placeIds": [
+            "bab-al-shams",
+            "burj-khalifa"
+          ]
+        }
+      ],
+      "places": [
+        {
+          "id": "sheikh-zayed-mosque",
+          "stableId": "ae-abu-dhabi-sheikh-zayed-mosque",
+          "title": "謝赫扎耶德大清真寺：白色圓頂與花卉迴廊",
+          "sectionTitle": "謝赫扎耶德大清真寺：白色圓頂與花卉迴廊",
+          "locality": "阿布達比",
+          "paragraphs": [
+            "謝赫扎耶德大清真寺是阿布達比的大清真寺，整座建築是白色的，有好幾個圓頂和高高的叫拜塔。外圍是一整排柱子的迴廊，柱子上鑲著彩色花卉；禮拜大廳裡掛著巨大的水晶吊燈，地上鋪著整片花紋地毯。",
+            "這裡是正在使用的清真寺，參觀前要先在官網預約，服裝也要包好。我們那次媽媽還差頭巾，先在附近的服飾店挑了一條才進去。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "阿布達比的大清真寺，迴廊、庭院和禮拜大廳都能參觀。",
+              "sourceIds": [
+                "ae-c-mosque"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "沿著迴廊走、看白色圓頂和柱子上的花卉，再進禮拜大廳看水晶吊燈。",
+              "sourceIds": [
+                "ae-c-mosque"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "我們從杜拜租車開過去，路上約 1.5 小時。",
+              "sourceIds": [
+                "ae-c-drive"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "我們上午逛完迴廊和禮拜大廳，中午就去吃午餐。",
+              "sourceIds": [
+                "ae-c-mosque",
+                "ae-c-lunch"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "先在官網個人預約頁選日期和人數；預約表上觀光客 4–18 歲 AED 10，0–3 歲 AED 0。",
+              "sourceIds": [
+                "ae-o-szgmc-booking"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "庭院太陽很大，上午就很熱。女生要包頭巾；我們入口被告知不能裝麥克風、不能用補光燈。",
+              "sourceIds": [
+                "ae-c-mosque",
+                "ae-c-dress"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "那天不到早上 7 點，我們就從杜拜開車出發，一路開了約 1.5 小時。媽媽以為自己穿得夠保守，結果還差頭巾要包起來，就先到清真寺附近的服飾店挑頭巾；店員還跟孩子聊天，問我們是從台北還是台中來的。進去前工作人員提醒我們不能裝麥克風、也不能用補光燈。迴廊很長，庭院的太陽很大，走一圈下來大家都很熱；逛完禮拜大廳，直接去找午餐。",
+            "paragraphs": [
+              "那天不到早上 7 點，我們就從杜拜開車出發，一路開了約 1.5 小時。媽媽以為自己穿得夠保守，結果還差頭巾要包起來，就先到清真寺附近的服飾店挑頭巾；店員還跟孩子聊天，問我們是從台北還是台中來的。",
+              "進去前工作人員提醒我們不能裝麥克風、也不能用補光燈。迴廊很長，庭院的太陽很大，走一圈下來大家都很熱；逛完禮拜大廳，直接去找午餐。"
+            ],
+            "sourceIds": [
+              "ae-c-drive",
+              "ae-c-dress",
+              "ae-c-mosque"
+            ]
+          },
+          "links": [
+            {
+              "label": "清真寺個人預約",
+              "url": "https://www.szgmc.gov.ae/en/individual-booking"
+            }
+          ],
+          "images": [
+            "ae24-l-183",
+            "ae24-l-243",
+            "ae24-l-120"
+          ],
+          "sourceIds": [
+            "ae-c-mosque",
+            "ae-c-drive",
+            "ae-c-lunch",
+            "ae-o-szgmc-booking",
+            "ae-c-dress"
+          ]
+        },
+        {
+          "id": "louvre-abu-dhabi",
+          "stableId": "ae-abu-dhabi-louvre",
+          "title": "阿布達比羅浮宮：海邊的穹頂與兒童博物館",
+          "sectionTitle": "阿布達比羅浮宮：海邊的穹頂與兒童博物館",
+          "locality": "阿布達比",
+          "paragraphs": [
+            "阿布達比羅浮宮蓋在海邊，有一部分建築直接立在水上，上面罩著一個鏤空的大穹頂，陽光從縫隙灑下來。",
+            "館裡有專門給孩子的兒童博物館，是互動展：孩子先在螢幕上輸入自己的名字，再一關一關用觸控螢幕和身體動作解題。我們 2024 年去時是太空主題，現在官網兒童博物館列的展覽是 A Board Game Adventure。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "海邊的美術館，館內有給孩子的兒童博物館。",
+              "sourceIds": [
+                "ae-c-louvre",
+                "ae-o-louvre-explore"
+              ],
+              "kind": "source_based_and_experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "看穹頂和水上的建築，帶孩子到兒童博物館玩互動關卡。",
+              "sourceIds": [
+                "ae-c-louvre",
+                "ae-c-kids"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "我們開車到停車場，再坐園區的接駁車到入口。",
+              "sourceIds": [
+                "ae-c-louvre"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "我們吃完午餐去，只看建築和兒童博物館，展廳完全沒進去；想看展廳要多留時間。",
+              "sourceIds": [
+                "ae-c-louvre-wrap"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "官網寫展廳週一至週四 10:00–18:30、週五至週日 10:00–20:30，最後入場是閉館前 30 分鐘；穹頂開到午夜，最後入場 23:00。門票 18 歲以上 AED 70，未滿 18 歲免費。",
+              "sourceIds": [
+                "ae-o-louvre-visit",
+                "ae-o-louvre-ticket",
+                "ae-o-louvre-hours"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "兒童博物館在室內，大熱天也能玩；展覽主題會換，現在是 A Board Game Adventure。",
+              "sourceIds": [
+                "ae-o-louvre-explore",
+                "ae-c-kids"
+              ],
+              "kind": "source_based_and_experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "兒童博物館的第一關，是孩子自己在螢幕上一個字母一個字母拼名字。接下來每一關都要自己找答案，媽媽在旁邊忍不住想給提示，工作人員請她「Give the kids some moments.」，讓孩子自己想一下。這次我們其實只看了建築和兒童博物館，展廳一間都沒進去。最讓我們印象深刻的是工作人員：他們不只打個招呼，是真的主動跟孩子聊天、陪他們玩。",
+            "paragraphs": [
+              "兒童博物館的第一關，是孩子自己在螢幕上一個字母一個字母拼名字。接下來每一關都要自己找答案，媽媽在旁邊忍不住想給提示，工作人員請她「Give the kids some moments.」，讓孩子自己想一下。",
+              "這次我們其實只看了建築和兒童博物館，展廳一間都沒進去。最讓我們印象深刻的是工作人員：他們不只打個招呼，是真的主動跟孩子聊天、陪他們玩。"
+            ],
+            "sourceIds": [
+              "ae-c-kids",
+              "ae-c-louvre-wrap"
+            ]
+          },
+          "links": [
+            {
+              "label": "羅浮宮參觀資訊",
+              "url": "https://www.louvreabudhabi.ae/en/visit-us"
+            },
+            {
+              "label": "羅浮宮購票",
+              "url": "https://www.louvreabudhabi.ae/en/buy-ticket"
+            }
+          ],
+          "images": [
+            "ae24-l-439",
+            "ae24-l-400",
+            "ae24-l-448"
+          ],
+          "sourceIds": [
+            "ae-c-louvre",
+            "ae-o-louvre-explore",
+            "ae-c-kids",
+            "ae-c-louvre-wrap",
+            "ae-o-louvre-visit",
+            "ae-o-louvre-ticket",
+            "ae-o-louvre-hours"
+          ]
+        },
+        {
+          "id": "ferrari-world",
+          "stableId": "ae-abu-dhabi-ferrari-world",
+          "title": "法拉利樂園：大屋頂下的賽車主題樂園",
+          "sectionTitle": "法拉利樂園：大屋頂下的賽車主題樂園",
+          "locality": "阿布達比 Yas Island",
+          "paragraphs": [
+            "法拉利樂園在阿布達比的 Yas Island，整個樂園在一個大屋頂底下，裡面是以法拉利和賽車為主題的遊樂設施，白天再熱也不用曬太陽。",
+            "刺激的大型雲霄飛車和高塔要身高夠才能玩；年紀小的孩子可以玩兒童雲霄飛車、自己開的小船、兒童碰碰車，還有像童話故事場景的室內設施。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "Yas Island 上的法拉利主題樂園，設施都在室內。",
+              "sourceIds": [
+                "ae-c-ferrari"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "兒童雲霄飛車、孩子自己開的小船、兒童碰碰車和故事場景設施。",
+              "sourceIds": [
+                "ae-c-rides"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "我們前一晚住 Yas Island 的飯店，早上直接過去。",
+              "sourceIds": [
+                "ae-c-yas",
+                "ae-c-ferrari"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "我們整個白天都在園內，中午在裡面吃披薩，玩完再開車去艾因。",
+              "sourceIds": [
+                "ae-c-pizza",
+                "ae-c-ferrari-wrap"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "官網營業日曆上，2026 年 11 月底是 10:00–19:00。",
+              "sourceIds": [
+                "ae-o-ferrari-hours"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "全室內，熱天也能玩。很多刺激設施有身高限制，我們覺得 120 公分以上的孩子會玩得最盡興。",
+              "sourceIds": [
+                "ae-c-ferrari-wrap"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "我們在 Yas Island 官網訂了一晚飯店，訂房送了三張樂園門票。我們 2024 年那次，一張門票大約台幣 2,500 元，等於住宿把門票錢省下來了。進去先挑孩子能玩的：兒童雲霄飛車、兒童碰碰車，還有孩子自己握方向盤開的小船。中午吃披薩，一片 AED 32、一整個 AED 65，一整個我們根本吃不完。",
+            "paragraphs": [
+              "我們在 Yas Island 官網訂了一晚飯店，訂房送了三張樂園門票。我們 2024 年那次，一張門票大約台幣 2,500 元，等於住宿把門票錢省下來了。",
+              "進去先挑孩子能玩的：兒童雲霄飛車、兒童碰碰車，還有孩子自己握方向盤開的小船。中午吃披薩，一片 AED 32、一整個 AED 65，一整個我們根本吃不完。"
+            ],
+            "sourceIds": [
+              "ae-c-ferrari",
+              "ae-c-rides",
+              "ae-c-pizza"
+            ]
+          },
+          "links": [
+            {
+              "label": "法拉利樂園營業日曆",
+              "url": "https://www.ferrariworldabudhabi.com/en/park-overview/opening-hours"
+            }
+          ],
+          "images": [
+            "ae24-l-808",
+            "ae24-l-851",
+            "ae24-l-1012"
+          ],
+          "sourceIds": [
+            "ae-c-ferrari",
+            "ae-c-rides",
+            "ae-c-yas",
+            "ae-c-pizza",
+            "ae-c-ferrari-wrap",
+            "ae-o-ferrari-hours"
+          ]
+        },
+        {
+          "id": "al-ain-zoo",
+          "stableId": "ae-al-ain-zoo",
+          "title": "艾因動物園：坐 Safari 車看長頸鹿",
+          "sectionTitle": "艾因動物園：坐 Safari 車看長頸鹿",
+          "locality": "艾因",
+          "paragraphs": [
+            "艾因動物園分成一般動物園和 Safari 兩區。一般動物園可以自己走，看羊駝、猴子和蜥蜴；Safari 要另外付費，坐車開進放養區，看旋角羚、牛羚、斑馬、鴕鳥和獅子，還能餵長頸鹿。",
+            "Safari 可以選大巴士，或包一台 SUV。我們包 SUV，司機會自己找動物、停在旁邊讓我們看。園區大部分在戶外，一般動物園也有遊園車可以坐。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "艾因的大型動物園，分成一般動物園和要另外付費的 Safari 區。",
+              "sourceIds": [
+                "ae-c-ticket"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "坐 Safari 車看放養動物、餵長頸鹿；一般動物園區看羊駝、猴子和蜥蜴。",
+              "sourceIds": [
+                "ae-c-safari",
+                "ae-c-giraffe",
+                "ae-c-tram"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "我們前一晚住艾因的飯店，早上開車過去。",
+              "sourceIds": [
+                "ae-c-radisson",
+                "ae-c-heat"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "Safari 我們坐了大約一小時，之後再坐遊園車逛一般動物園。",
+              "sourceIds": [
+                "ae-c-tram"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "官網日曆 2026 年 11 月 29 日開放 09:00–19:00，閉園時間隨季節調整。門票成人 AED 31.50、3–12 歲 AED 10.50，未滿 3 歲免費。",
+              "sourceIds": [
+                "ae-o-alainzoo-hours",
+                "ae-o-alainzoo-faq"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "大部分在戶外，我們離開時手機顯示 45 度。我們 2024 年那次，Safari SUV 要 3 歲以上，大巴士要 5 歲以上。",
+              "sourceIds": [
+                "ae-c-hot",
+                "ae-c-ticket"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "到售票處時，爸爸一度把 SUV 的價錢聽錯，跟工作人員確認後反而拿到折扣。我們 2024 年那次包的 Safari SUV，收據上實付 AED 682.50。開進放養區後，經過鴕鳥時大人被嚇了一大跳。Safari 的最後是餵長頸鹿；問在恩開不開心，他說：「開心。」下車後爸爸又花了台幣一千多元，讓全家坐遊園車逛一般動物園。",
+            "paragraphs": [
+              "到售票處時，爸爸一度把 SUV 的價錢聽錯，跟工作人員確認後反而拿到折扣。我們 2024 年那次包的 Safari SUV，收據上實付 AED 682.50。",
+              "開進放養區後，經過鴕鳥時大人被嚇了一大跳。Safari 的最後是餵長頸鹿；問在恩開不開心，他說：「開心。」下車後爸爸又花了台幣一千多元，讓全家坐遊園車逛一般動物園。"
+            ],
+            "sourceIds": [
+              "ae-c-ticket",
+              "ae-c-safari",
+              "ae-c-giraffe",
+              "ae-c-tram"
+            ]
+          },
+          "links": [
+            {
+              "label": "艾因動物園開放日曆",
+              "url": "https://www.alainzoo.com/en/plan-your-visit/opening-hours"
+            },
+            {
+              "label": "艾因動物園常見問題",
+              "url": "https://www.alainzoo.com/en/plan-your-visit/faq"
+            }
+          ],
+          "images": [
+            "ae24-w-862",
+            "ae24-w-677",
+            "ae24-w-493"
+          ],
+          "sourceIds": [
+            "ae-c-ticket",
+            "ae-c-safari",
+            "ae-c-giraffe",
+            "ae-c-tram",
+            "ae-c-radisson",
+            "ae-c-heat",
+            "ae-o-alainzoo-hours",
+            "ae-o-alainzoo-faq",
+            "ae-c-hot"
+          ]
+        },
+        {
+          "id": "bab-al-shams",
+          "stableId": "ae-dubai-bab-al-shams",
+          "title": "Bab Al Shams：住進沙漠度假村騎駱駝",
+          "sectionTitle": "Bab Al Shams：住進沙漠度假村騎駱駝",
+          "locality": "杜拜郊區沙漠",
+          "paragraphs": [
+            "Bab Al Shams 是杜拜郊區沙漠裡的度假村，房間外的露台就看得到沙漠。度假村裡可以騎駱駝、看獵鷹，有泳池和兒童俱樂部，晚上有沙漠晚餐和表演。",
+            "我們選這裡，是因為孩子還小，網路上的沙漠套裝行程很多項目都不能參加。住一晚沙漠飯店，孩子一樣看得到沙、騎得到駱駝。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "杜拜郊區沙漠裡的度假村，有駱駝、獵鷹、泳池和兒童俱樂部。",
+              "sourceIds": [
+                "ae-c-bab-room",
+                "ae-c-camel"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "騎駱駝、看獵鷹、泳池戲水、吃沙漠晚餐看表演，早上去兒童俱樂部。",
+              "sourceIds": [
+                "ae-c-camel",
+                "ae-c-pool",
+                "ae-c-dinner",
+                "ae-c-kids-club"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "官網寫離杜拜市區約 45 分鐘、離杜拜國際機場約 60 分鐘車程。我們從艾因動物園直接開過去。",
+              "sourceIds": [
+                "ae-o-bab-about",
+                "ae-c-hot"
+              ],
+              "kind": "source_based_and_experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "我們住一晚：下午騎駱駝、游泳，晚上吃沙漠晚餐，隔天早餐後去兒童俱樂部再退房。",
+              "sourceIds": [
+                "ae-c-camel",
+                "ae-c-dinner",
+                "ae-c-kids-club"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "兒童俱樂部每天 09:00–18:00。",
+              "sourceIds": [
+                "ae-o-bab-kids-club",
+                "ae-o-bab-kids-programme"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "駱駝和獵鷹在戶外，最熱的時段改去泳池或兒童俱樂部。沙漠晚餐我們 2024 年那次是每人 AED 299，4 歲以上兒童五折、住客七折。",
+              "sourceIds": [
+                "ae-c-camel",
+                "ae-c-dinner"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "從艾因開到 Bab Al Shams，房間被升等了。我們 2024 年那次的房價大約 AED 1,122，約台幣 9,900 元。下午去騎駱駝，駱駝站起來那一下，大家都喊在恩抓好；爸爸什麼都想試，還讓獵鷹停在手上。隔天早餐後我們帶兩兄弟去兒童俱樂部，坐下來就玩起桌遊，在恩說：「我要在這裡。」",
+            "paragraphs": [
+              "從艾因開到 Bab Al Shams，房間被升等了。我們 2024 年那次的房價大約 AED 1,122，約台幣 9,900 元。",
+              "下午去騎駱駝，駱駝站起來那一下，大家都喊在恩抓好；爸爸什麼都想試，還讓獵鷹停在手上。隔天早餐後我們帶兩兄弟去兒童俱樂部，坐下來就玩起桌遊，在恩說：「我要在這裡。」"
+            ],
+            "sourceIds": [
+              "ae-c-bab-room",
+              "ae-c-camel",
+              "ae-c-kids-club"
+            ]
+          },
+          "links": [
+            {
+              "label": "Bab Al Shams 兒童俱樂部",
+              "url": "https://www.babalshams.com/experiences/kids-club"
+            }
+          ],
+          "images": [
+            "ae24-m-173",
+            "ae24-m-113",
+            "ae24-m-473"
+          ],
+          "sourceIds": [
+            "ae-c-bab-room",
+            "ae-c-camel",
+            "ae-c-pool",
+            "ae-c-dinner",
+            "ae-c-kids-club",
+            "ae-o-bab-about",
+            "ae-c-hot",
+            "ae-o-bab-kids-club",
+            "ae-o-bab-kids-programme"
+          ]
+        },
+        {
+          "id": "burj-khalifa",
+          "stableId": "ae-dubai-burj-khalifa",
+          "title": "哈里發塔：上到 148 樓看杜拜",
+          "sectionTitle": "哈里發塔：上到 148 樓看杜拜",
+          "locality": "杜拜市區",
+          "paragraphs": [
+            "哈里發塔是世界最高的建築，觀景台入口在 Dubai Mall 的 LG 樓層。觀景台有好幾種票：Silver 最便宜；Gold 包含 124、125 和 148 樓；Platinum 是 152 到 154 樓。",
+            "晚上下樓後，塔前的廣場有水舞表演，塔身也會打上燈光。我們把上塔和看水舞排在同一個晚上。"
+          ],
+          "facts": {
+            "what": {
+              "label": "是什麼",
+              "value": "世界最高的建築，在 Dubai Mall 旁邊，可以上觀景台。",
+              "sourceIds": [
+                "ae-c-mall",
+                "ae-o-burj-silver"
+              ],
+              "kind": "source_based_and_experience",
+              "checkedOn": "2026-11-29"
+            },
+            "play": {
+              "label": "玩什麼",
+              "value": "上觀景台看城市；我們到了 148 樓的戶外觀景區。晚上在塔前看水舞。",
+              "sourceIds": [
+                "ae-c-burj",
+                "ae-c-fountain"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "arrival": {
+              "label": "怎麼去",
+              "value": "入口在 Dubai Mall 的 LG 樓層，搭地鐵紅線到 Burj Khalifa 站。我們開車停在 Dubai Mall，回停車場走了大約 15 分鐘。",
+              "sourceIds": [
+                "ae-o-burj-silver",
+                "ae-c-fountain"
+              ],
+              "kind": "source_based_and_experience",
+              "checkedOn": "2026-11-29"
+            },
+            "duration": {
+              "label": "留多久",
+              "value": "在上面沒待多久，孩子不舒服就先下樓；看完水舞，晚上 8 點半回到停車場。",
+              "sourceIds": [
+                "ae-c-burj-down",
+                "ae-c-fountain"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            },
+            "availability": {
+              "label": "何時能去",
+              "value": "訂票要選日期和入場時段，同一天不同時段價格不同。以 2026 年 11 月 29 日為例：Silver 10:00 成人 AED 189、3–7 歲 AED 149，17:00 成人 AED 219、3–7 歲 AED 165；Gold 17:00 成人和兒童都是 AED 399；Platinum AED 769。未滿 3 歲免費。",
+              "sourceIds": [
+                "ae-o-burj-silver",
+                "ae-o-burj-tickets",
+                "ae-o-burj-silver-date",
+                "ae-o-burj-gold-date",
+                "ae-o-burj-platinum-date"
+              ],
+              "kind": "source_based",
+              "checkedOn": "2026-11-29"
+            },
+            "conditions": {
+              "label": "炎熱或特殊情況",
+              "value": "148 樓有戶外觀景區，往下看非常高，怕高的孩子可以留在室內窗邊；孩子不舒服就提早下樓，我們那次就是這樣。",
+              "sourceIds": [
+                "ae-c-burj",
+                "ae-c-burj-down"
+              ],
+              "kind": "experience",
+              "checkedOn": "2026-11-29"
+            }
+          },
+          "story": {
+            "title": "我們這次怎麼玩",
+            "text": "我們 2024 年買的是到 148 樓的票。上到 148 樓的戶外觀景區，連大人都不太敢往下看；地板還有一塊互動螢幕，踩上去像站在城市上空。媽媽的心得是：很值得上去，但票不用買到最貴，真的會心痛。在上面沒多久，在恩開始咳嗽、說不太舒服，我們就提早下樓。到樓下他說比較好一點，全家又在塔前看了一場水舞才回去。",
+            "paragraphs": [
+              "我們 2024 年買的是到 148 樓的票。上到 148 樓的戶外觀景區，連大人都不太敢往下看；地板還有一塊互動螢幕，踩上去像站在城市上空。媽媽的心得是：很值得上去，但票不用買到最貴，真的會心痛。",
+              "在上面沒多久，在恩開始咳嗽、說不太舒服，我們就提早下樓。到樓下他說比較好一點，全家又在塔前看了一場水舞才回去。"
+            ],
+            "sourceIds": [
+              "ae-c-burj",
+              "ae-c-burj-down",
+              "ae-c-fountain"
+            ]
+          },
+          "links": [
+            {
+              "label": "哈里發塔觀景台票種",
+              "url": "https://ticket.atthetop.ae/tickets/"
+            }
+          ],
+          "images": [
+            "ae24-x-228",
+            "ae24-x-297",
+            "ae24-x-362"
+          ],
+          "sourceIds": [
+            "ae-c-mall",
+            "ae-o-burj-silver",
+            "ae-c-burj",
+            "ae-c-fountain",
+            "ae-c-burj-down",
+            "ae-o-burj-tickets",
+            "ae-o-burj-silver-date",
+            "ae-o-burj-gold-date",
+            "ae-o-burj-platinum-date"
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "target": "sheikh-zayed-mosque",
+          "assetId": "ae24-l-183",
+          "title": "謝赫扎耶德大清真寺",
+          "play": "白色迴廊與禮拜大廳",
+          "time": "上午",
+          "focalPoint": [
+            50,
+            50
+          ]
+        },
+        {
+          "target": "louvre-abu-dhabi",
+          "assetId": "ae24-l-439",
+          "title": "阿布達比羅浮宮",
+          "play": "穹頂與兒童博物館",
+          "time": "半天",
+          "focalPoint": [
+            50,
+            50
+          ]
+        },
+        {
+          "target": "ferrari-world",
+          "assetId": "ae24-l-808",
+          "title": "法拉利樂園",
+          "play": "室內賽車主題樂園",
+          "time": "一整天",
+          "focalPoint": [
+            50,
+            50
+          ]
+        },
+        {
+          "target": "al-ain-zoo",
+          "assetId": "ae24-w-862",
+          "title": "艾因動物園",
+          "play": "坐 Safari 車餵長頸鹿",
+          "time": "半天",
+          "focalPoint": [
+            50,
+            50
+          ]
+        },
+        {
+          "target": "bab-al-shams",
+          "assetId": "ae24-m-173",
+          "title": "Bab Al Shams 沙漠度假村",
+          "play": "騎駱駝、兒童俱樂部",
+          "time": "住一晚",
+          "focalPoint": [
+            50,
+            50
+          ]
+        },
+        {
+          "target": "burj-khalifa",
+          "assetId": "ae24-x-228",
+          "title": "哈里發塔",
+          "play": "148 樓觀景與水舞",
+          "time": "一個晚上",
+          "focalPoint": [
+            50,
+            50
+          ]
+        }
+      ],
+      "food": {
+        "title": "吃什麼：鷹嘴豆泥、披薩與椰棗",
+        "paragraphs": [
+          "第一天逛完清真寺，我們在阿布達比找了一間要脫鞋、坐在地毯上的餐廳，點了鷹嘴豆泥、炸鷹嘴豆餅和茶。孩子自己拿餅，一口接一口說超好吃。",
+          "爸爸說來中東一定要吃鷹嘴豆泥，在艾因的飯店吃飯也夾了一大盤。法拉利樂園裡我們吃披薩；Bab Al Shams 的沙漠晚餐是自助餐，邊吃邊看表演。",
+          "哈里發塔上的伴手禮店就有賣椰棗；後來到杜拜舊城的市集，藏紅花、椰棗一整排，我們買了一盒椰棗回去送人。"
+        ],
+        "sourceIds": [
+          "ae-c-lunch",
+          "ae-c-radisson",
+          "ae-c-pizza",
+          "ae-c-dinner",
+          "ae-c-burj",
+          "ae-c-souk"
+        ],
+        "links": [],
+        "images": [
+          "ae24-l-297",
+          "ae24-w-149",
+          "ae24-x-783"
+        ]
+      },
+      "stay": {
+        "title": "住宿：Yas Island、艾因、沙漠與樂高樂園旁",
+        "paragraphs": [
+          "這趟我們每到一區就換一間飯店：阿布達比住 Yas Island，艾因住 Radisson Blu，回杜拜先住沙漠度假村 Bab Al Shams（寫在上方），再住樂高樂園旁的 Lapita。杜拜很多樂園和飯店合作，Yas Island 的飯店訂房送樂園門票，Lapita 則是住宿加價含樂高樂園門票。"
+        ],
+        "sourceIds": [
+          "ae-c-yas",
+          "ae-c-radisson",
+          "ae-c-bab-room",
+          "ae-c-lapita"
+        ],
+        "links": [],
+        "subsections": [
+          {
+            "id": "stay-yas",
+            "title": "Yas Island：訂房送法拉利樂園門票",
+            "paragraphs": [
+              "我們住 Park Inn by Radisson Abu Dhabi, Yas Island，房間不大，兩張床一進門就被孩子拿來跳。我們 2024 年 5 月底那次，一晚大約台幣 11,000 到 12,000 元，含早餐和泳池，訂房送了三張樂園門票。"
+            ],
+            "sourceIds": [
+              "ae-c-yas"
+            ],
+            "links": [],
+            "images": [
+              "ae24-l-669"
+            ]
+          },
+          {
+            "id": "stay-al-ain",
+            "title": "艾因：Radisson Blu 的溜滑梯泳池",
+            "paragraphs": [
+              "艾因住 Radisson Blu Hotel & Resort, Al Ain。花園走過去就是泳池，泳池有溜滑梯，孩子在水裡玩得很開心；隔天早上從這裡開車去動物園。"
+            ],
+            "sourceIds": [
+              "ae-c-radisson"
+            ],
+            "links": [],
+            "images": [
+              "ae24-w-83"
+            ]
+          },
+          {
+            "id": "stay-lapita",
+            "title": "Lapita：住宿含樂高樂園門票",
+            "paragraphs": [
+              "從 Bab Al Shams 開車到 Dubai Parks 大約 50 分鐘。我們住 Lapita，入住時就領樂園門票，飯店有接駁車。我們 2024 年那次住宿大約台幣 9,900 元，樂高樂園門票一人 AED 190、約台幣 2,000 元，含門票算起來很划算。",
+              "Dubai Parks 裡有好幾個樂園，我們這次只進了樂高樂園；旁邊的樂高水上樂園只有經過門口。"
+            ],
+            "sourceIds": [
+              "ae-c-lapita"
+            ],
+            "links": [],
+            "images": [
+              "ae24-m-647"
+            ]
+          },
+          {
+            "id": "stay-legoland",
+            "title": "樂高樂園：Miniland 和兒童駕訓場",
+            "paragraphs": [
+              "我們大約下午 1 點半進園、5 點半離開。Miniland 用樂高拼出一整排高樓，孩子看到其中一棟就喊「101！」；兩兄弟還戴著帽子自己開小車繞駕訓場。園區大多在戶外，很熱，我們在裡面買水，一瓶 AED 10，紀念杯 AED 79。"
+            ],
+            "sourceIds": [
+              "ae-c-lego",
+              "ae-c-lego-wrap"
+            ],
+            "links": [],
+            "images": [
+              "ae24-m-768",
+              "ae24-m-718",
+              "ae24-m-778"
+            ]
+          }
+        ]
+      },
+      "arrival": {
+        "title": "交通：租車串起杜拜、阿布達比和艾因",
+        "paragraphs": [
+          "我們在杜拜機場租車，第一天一早開往阿布達比，約 1.5 小時；之後從 Yas Island 開去艾因，再從艾因回到杜拜郊區的沙漠度假村，最後到 Dubai Parks 和市區。景點分散、白天又熱，帶孩子自駕最省力。",
+          "不開車的話，杜拜市區可以搭地鐵，哈里發塔有地鐵紅線的 Burj Khalifa 站。杜拜道路交通局寫，未滿 5 歲搭地鐵、電車和公車免費，也不用辦 nol 卡。"
+        ],
+        "sourceIds": [
+          "ae-c-drive",
+          "ae-c-radisson",
+          "ae-c-hot",
+          "ae-c-lapita",
+          "ae-o-burj-silver",
+          "ae-o-rta-children"
+        ],
+        "links": []
+      },
+      "rain": {
+        "title": "太熱或下雨時：Dubai Mall、水族館與杜拜相框",
+        "paragraphs": [
+          "我們去的時候白天常常 40 幾度，戶外行程盡量排在早上，中午到下午改去室內。杜拜市區這幾個地方都在室內，孩子比較撐得住。"
+        ],
+        "sourceIds": [
+          "ae-c-hot",
+          "ae-c-aquarium",
+          "ae-c-frame",
+          "ae-c-chinatown"
+        ],
+        "links": [],
+        "subsections": [
+          {
+            "id": "rain-aquarium",
+            "title": "Dubai Mall 的水族館",
+            "paragraphs": [
+              "Dubai Aquarium & Underwater Zoo 就在 Dubai Mall 裡，有海底隧道，我們另外搭了玻璃底船，從船上往下看魚。館內很多體驗都要另外加費；我們 2024 年那次，兩歲以上就要買票，沒有兒童票。"
+            ],
+            "sourceIds": [
+              "ae-c-aquarium"
+            ],
+            "links": [],
+            "images": [
+              "ae24-x-899",
+              "ae24-x-989"
+            ]
+          },
+          {
+            "id": "rain-frame",
+            "title": "杜拜相框：一邊舊城、一邊新城",
+            "paragraphs": [
+              "杜拜相框是一座像畫框的高塔。樓下展示杜拜以前靠捕魚維生的舊漁村，搭電梯上到頂樓的空中走廊，一邊看得到舊城區、一邊是新市區，地板還有一段是透明的；最後是想像未來杜拜的展廳。我們覺得票價比哈里發塔便宜，也是室內行程。"
+            ],
+            "sourceIds": [
+              "ae-c-frame"
+            ],
+            "links": [],
+            "images": [
+              "ae24-x-485",
+              "ae24-x-588"
+            ]
+          },
+          {
+            "id": "rain-chinatown",
+            "title": "Dubai Mall 的唐人街",
+            "paragraphs": [
+              "這趟的最後一站，我們在 Dubai Mall 的唐人街拍了結尾，頭上掛滿中文霓虹招牌。逛累了在商場裡吹冷氣，也是熱天的好去處。"
+            ],
+            "sourceIds": [
+              "ae-c-chinatown"
+            ],
+            "links": [],
+            "images": [
+              "ae24-x-1158"
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "杜拜和阿布達比要分開住嗎？",
+          "answer": "我們是分開住：阿布達比住 Yas Island，玩清真寺、羅浮宮和法拉利樂園；艾因住一晚看動物園；回杜拜再住沙漠度假村和樂高樂園旁。兩地開車約 1.5 小時，當天來回也行，只是帶孩子會比較累。",
+          "sourceIds": [
+            "ae-c-drive",
+            "ae-c-yas",
+            "ae-c-radisson",
+            "ae-c-bab-room",
+            "ae-c-lapita"
+          ]
+        },
+        {
+          "question": "什麼時候去比較好？",
+          "answer": "我們 2024 年 5 月底去，白天常常 40 幾度，離開艾因動物園時手機顯示 45 度。媽媽的建議是冬天再去；夏天去就把戶外排在早上，下午改去室內。",
+          "sourceIds": [
+            "ae-c-hot",
+            "ae-c-heat"
+          ]
+        },
+        {
+          "question": "樂園門票怎麼省？",
+          "answer": "住樂園合作的飯店。我們在 Yas Island 官網訂飯店，送了三張法拉利樂園門票；住 Lapita 則是住宿加價含樂高樂園門票。",
+          "sourceIds": [
+            "ae-c-ferrari",
+            "ae-c-lapita"
+          ]
+        },
+        {
+          "question": "簽證怎麼辦？",
+          "answer": "我們 2024 年來回都搭阿聯酋航空，用訂位代號在航空公司官網申請簽證。阿聯政府網站寫，觀光簽證可以線上向 ICP 或 GDRFA 申請，也可以透過航空公司、旅行社或飯店辦理。",
+          "sourceIds": [
+            "ae-c-visa",
+            "ae-o-uae-tourist-visa"
+          ]
+        },
+        {
+          "question": "阿聯用什麼錢？",
+          "answer": "阿聯用迪拉姆（AED），1 迪拉姆是 100 費爾；從 2002 年起，匯率固定在 1 美元兌 3.6725 迪拉姆。",
+          "sourceIds": [
+            "ae-o-uae-fact-sheet"
+          ]
+        }
+      ],
+      "videoSourceIds": [
+        "ae-v-all",
+        "ae-v-abu",
+        "ae-v-zoo",
+        "ae-v-bab",
+        "ae-v-burj"
+      ],
+      "planner": {
+        "title": "杜拜、阿布達比怎麼排",
+        "paragraphs": [
+          "下面是我們實際走的順序，也可以只挑阿布達比和杜拜市區。文中的門票與開放時間是 2026 年 11 月 29 日對照各官網寫的。"
+        ],
+        "sourceIds": [
+          "ae-c-drive",
+          "ae-c-ferrari",
+          "ae-c-ticket",
+          "ae-c-bab-room",
+          "ae-c-burj",
+          "ae-o-ferrari-hours",
+          "ae-o-alainzoo-hours"
+        ],
+        "routes": [
+          {
+            "id": "uae-5-days",
+            "label": "五天：阿布達比、艾因到杜拜",
+            "sightseeingDays": 5,
+            "pace": "leisure",
+            "note": "我們一路自駕；跨區那幾天另外預留 1 到 2 小時車程。",
+            "sourceIds": [
+              "ae-c-drive",
+              "ae-c-radisson",
+              "ae-c-lapita"
+            ],
+            "days": [
+              {
+                "title": "阿布達比：清真寺與羅浮宮",
+                "description": "一早從杜拜開往阿布達比，上午逛清真寺，午餐後去羅浮宮兒童博物館，晚上住 Yas Island。",
+                "stops": [
+                  "sheikh-zayed-mosque",
+                  "louvre-abu-dhabi"
+                ]
+              },
+              {
+                "title": "Yas Island：法拉利樂園",
+                "description": "整個白天在法拉利樂園，中午在園內吃飯，玩完開車到艾因住。",
+                "stops": [
+                  "ferrari-world"
+                ]
+              },
+              {
+                "title": "艾因動物園，傍晚到沙漠",
+                "description": "早上坐 Safari 看動物、餵長頸鹿，再開回杜拜郊區住 Bab Al Shams，下午騎駱駝、晚上吃沙漠晚餐。",
+                "stops": [
+                  "al-ain-zoo",
+                  "bab-al-shams"
+                ]
+              },
+              {
+                "title": "兒童俱樂部與樂高樂園",
+                "description": "早餐後去兒童俱樂部，退房後開到 Dubai Parks，住 Lapita，下午進樂高樂園。",
+                "stops": [
+                  "bab-al-shams"
+                ]
+              },
+              {
+                "title": "杜拜市區：哈里發塔",
+                "description": "白天去杜拜相框或 Dubai Mall 的水族館，晚上上哈里發塔、看塔前水舞。",
+                "stops": [
+                  "burj-khalifa"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "uae-3-days",
+            "label": "三天：阿布達比與杜拜市區",
+            "sightseeingDays": 3,
+            "pace": "compact",
+            "note": "住杜拜市區的話，前兩天往返阿布達比各要約 1.5 小時車程。",
+            "sourceIds": [
+              "ae-c-drive",
+              "ae-c-ferrari",
+              "ae-c-burj"
+            ],
+            "days": [
+              {
+                "title": "阿布達比：清真寺與羅浮宮",
+                "description": "上午清真寺，下午羅浮宮兒童博物館。",
+                "stops": [
+                  "sheikh-zayed-mosque",
+                  "louvre-abu-dhabi"
+                ]
+              },
+              {
+                "title": "Yas Island：法拉利樂園",
+                "description": "整天在室內的法拉利樂園。",
+                "stops": [
+                  "ferrari-world"
+                ]
+              },
+              {
+                "title": "杜拜市區：哈里發塔",
+                "description": "白天去室內的水族館或杜拜相框，晚上上哈里發塔、看水舞。",
+                "stops": [
+                  "burj-khalifa"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "routes": [],
+  "coverage": {
+    "countryIds": [
+      "uae"
+    ],
+    "cityIds": [
+      "dubai"
+    ]
+  }
+}
