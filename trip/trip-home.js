@@ -74,14 +74,22 @@
     return lines.join('\n');
   };
   async function copy(text, done) {
-    try { await navigator.clipboard.writeText(text); statusLine.textContent = done; }
+    try { await navigator.clipboard.writeText(text); statusLine.textContent = done; return true; }
     catch {
       statusLine.textContent = '';
       const label = document.createElement('label'); label.textContent = '按住全選後複製';
       const area = document.createElement('textarea'); area.readOnly = true; area.rows = 6; area.value = text;
-      label.append(area); statusLine.append(label); area.focus(); area.select();
+      label.append(area); statusLine.append(label); area.focus(); area.select(); return false;
     }
   }
+  // 複製成功：按鈕文字短暫換成「已複製」。
+  let doneTimer = 0;
+  const flash = (button, text) => {
+    const label = button.querySelector('span'); if (!label) return;
+    const original = label.dataset.label || label.textContent; label.dataset.label = original;
+    button.classList.add('is-done'); label.textContent = text;
+    clearTimeout(doneTimer); doneTimer = setTimeout(() => { button.classList.remove('is-done'); label.textContent = original; }, 2400);
+  };
   function move(id, delta) {
     const arr = [...current()], i = arr.indexOf(id), j = i + delta;
     if (i < 0 || j < 0 || j >= arr.length) return;
@@ -92,30 +100,47 @@
     items.querySelector(`[data-move="${delta < 0 ? 'up' : 'down'}"][data-id="${CSS.escape(id)}"]`)?.focus();
   }
 
+  // 線條圖示（裝飾用，按鈕都有 aria-label）。
+  const ICON = { up: '<path d="m6 15 6-6 6 6"/>', down: '<path d="m6 9 6 6 6-6"/>', remove: '<path d="M6 6l12 12M18 6 6 18"/>' };
+  const iconButton = (kind, label) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'plan-icon-button'; b.setAttribute('aria-label', label); b.title = label;
+    b.innerHTML = `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">${ICON[kind]}</svg>`;
+    return b;
+  };
+
   function render() {
     items.textContent = '';
     const arr = current();
     arr.forEach((id, index) => {
-      const [name, href] = places[id];
+      const [name, href, , category, county] = places[id];
       const li = document.createElement('li');
+      const num = document.createElement('span');
+      num.className = 'plan-stop-number'; num.setAttribute('aria-hidden', 'true'); num.textContent = String(index + 1);
+      const body = document.createElement('span');
+      body.className = 'plan-stop-body';
       const a = document.createElement('a');
       a.href = href;
       a.textContent = name;
       if (/^https?:/.test(href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      body.append(a);
+      if (county || category) {
+        const meta = document.createElement('span');
+        meta.className = 'plan-stop-meta';
+        meta.textContent = [county, category].filter(Boolean).join('　');
+        body.append(meta);
+      }
       const tools = document.createElement('span');
       tools.className = 'plan-saved-tools';
-      for (const [dir, label, delta] of [['up', '↑', -1], ['down', '↓', 1]]) {
-        const b = document.createElement('button');
-        b.type = 'button'; b.textContent = label; b.dataset.move = dir; b.dataset.id = id;
-        b.setAttribute('aria-label', `${name} ${dir === 'up' ? '往前移' : '往後移'}`);
+      for (const [dir, delta] of [['up', -1], ['down', 1]]) {
+        const b = iconButton(dir, `${name} ${dir === 'up' ? '往前移' : '往後移'}`);
+        b.dataset.move = dir; b.dataset.id = id;
         b.disabled = dir === 'up' ? index === 0 : index === arr.length - 1;
         b.addEventListener('click', () => move(id, delta));
         tools.append(b);
       }
-      const remove = document.createElement('button');
-      remove.type = 'button';
-      remove.textContent = '移除';
-      remove.setAttribute('aria-label', `從清單移除 ${name}`);
+      const remove = iconButton('remove', `從清單移除 ${name}`);
+      remove.dataset.remove = id;
       remove.addEventListener('click', () => {
         setCurrent(current().filter(other => other !== id));
         if (feedback) feedback.textContent = `已移除 ${name}`;
@@ -123,7 +148,7 @@
         (items.querySelector('button') || list.querySelector('.plan-link'))?.focus();
       });
       tools.append(remove);
-      li.append(a, tools);
+      li.append(num, body, tools);
       items.append(li);
     });
     count.textContent = arr.length ? (shared ? `這份清單有 ${arr.length} 個台灣地點。` : `存在這個瀏覽器的 ${arr.length} 個台灣地點，可以調整順序。`) : '清單已清空。';
@@ -132,6 +157,8 @@
       const route = actions.querySelector('[data-list-action="route"]'), url = routeUrl();
       route.hidden = !url; if (url) route.href = url;
       actions.querySelector('[data-list-action="save"]').hidden = !shared;
+      // 分享來的清單：主動作是「存成我的清單」，路線退成文字動作；自己的清單：主動作是路線。
+      route.classList.toggle('is-primary', !shared);
     }
     if (sharedLine) {
       sharedLine.hidden = !shared;
@@ -141,10 +168,10 @@
   actions?.addEventListener('click', async event => {
     const target = event.target.closest('button[data-list-action]'); if (!target) return;
     const kind = target.dataset.listAction;
-    if (kind === 'copy') await copy(listText(), '已複製，可以直接貼到 LINE、備忘錄或 Google 文件。');
+    if (kind === 'copy' && await copy(listText(), '已複製，可以直接貼到 LINE、備忘錄或 Google 文件。')) flash(target, '已複製');
     if (kind === 'share') {
       if (navigator.share) { try { await navigator.share({ title: '台灣旅程清單', text: listText() }); statusLine.textContent = ''; } catch (e) { if (e && e.name !== 'AbortError') await copy(listUrl(), '已複製清單連結，家人打開就看到同一份清單。'); } }
-      else await copy(listUrl(), '已複製清單連結，家人打開就看到同一份清單。');
+      else if (await copy(listUrl(), '已複製清單連結，家人打開就看到同一份清單。')) flash(target, '已複製連結');
     }
     if (kind === 'save' && shared) {
       ids = shared; shared = null; persist();
