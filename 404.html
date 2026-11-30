@@ -6,6 +6,7 @@
   <title>找不到頁面 - 鷹家買物社</title>
   <meta http-equiv="refresh" content="5;url=/">
   <link rel="canonical" href="https://www.eaglish.store/">
+  <script src="/site-runtime.js?v=e2e6406db0e8"></script>
   
   <style>
     * {
@@ -147,14 +148,12 @@
       }
     }, 1000);
     
-    // GA4 追蹤（如果可用）
-    if (typeof gtag !== 'undefined') {
-      gtag('event', 'page_not_found', {
-        'page_path': window.location.pathname,
-        'referrer': document.referrer,
-        'event_category': 'errors'
-      });
-    }
+    // GA4：site-runtime.js 載入 gtag（只在正式網域送出），記下失效連結。
+    window.SiteAnalytics?.track('page_not_found', {
+      page_path: window.location.pathname,
+      referrer: document.referrer,
+      event_category: 'errors'
+    });
   </script>
 </body>
 </html>

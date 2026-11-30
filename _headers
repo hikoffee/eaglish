@@ -1,0 +1,6 @@
+# Cloudflare Pages：預覽網域不給搜尋引擎收錄（正式網域 www.eaglish.store 不受影響）。
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
