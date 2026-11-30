@@ -1273,6 +1273,25 @@
       "datePublished": "2026-11-29",
       "dateModified": "2026-11-29",
       "datePrepared": "2026-11-29"
+    },
+    "yilan-kids-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 宜蘭親子兩天一夜, 宜蘭親子行程, 宜蘭兩天一夜",
+      "title": "宜蘭親子兩天一夜：冬山餵鹿餵羊、住悅川親子館的排法",
+      "description": "宜蘭親子兩天一夜怎麼排：第一天下午入住宜蘭悅川酒店玩綠野仙蹤親子館、晚上逛冬山夜市；第二天玩到退房，再到冬山斑比山丘餵梅花鹿、宜農牧場餵小羊小豬。附時間表、下雨怎麼改、周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/yilan-kids-2d1n/cover.webp",
+      "alt": "宜蘭親子兩天一夜：冬山餵鹿餵羊、住悅川親子館",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-walden-hotel",
+        "bambiland",
+        "e-long-farm"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "datePrepared": "2026-12-01"
     }
   }
 }
