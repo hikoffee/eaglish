@@ -53,7 +53,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 75014
+      "index": 78103
     },
     {
       "level": "warn",
@@ -298,14 +298,14 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 37767
+      "index": 40856
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/thailand/index.html",
-      "index": 36736
+      "index": 39825
     }
   ]
 }

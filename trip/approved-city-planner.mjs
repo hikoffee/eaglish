@@ -1,5 +1,5 @@
 import {matchingApprovedRoutes,assessApprovedCityRoute,feasibleApprovedDates,approvedPlanParameters,approvedPlanShareUrl} from './approved-plan-model.mjs';
-import {mountPlanExport,placeForExport} from './approved-plan-export.mjs';
+import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton} from './approved-plan-export.mjs';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
 export const renderPlanIssues=items=>items.length?`<ul class="approved-plan-warnings">${items.map(i=>`<li>${esc(i.message)} ${link(i.url,i.linkLabel||'查官方日期與條件')}</li>`).join('')}</ul>`:'';
@@ -52,10 +52,10 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
     const shortened=days.filter(d=>d.shortened).length;
     host.querySelector('[data-plan-summary]').textContent=`預留 ${chosen.sightseeingDays} 個遊玩日${state.startDate?'，從 '+state.startDate+' 開始':''}。${shortened?shortened+' 天改成半日或住宿休息。':''}`;
    }
-   host.querySelector('[data-plan-days]').innerHTML=days.map(d=>`<button type="button" data-plan-day-index="${d.index}" aria-pressed="${d.index===activeDay}">第 ${d.index+1} 天${d.date?' · '+d.date.slice(5):''}${d.assessment.blocked.length?'（需改排）':''}</button>`).join('');
-   host.querySelector('[data-plan-days]').hidden=showAll;
-   host.querySelector('[data-plan-day]').innerHTML=showAll?days.map(d=>`<h3 class="approved-plan-all-heading">第 ${d.index+1} 天${d.date?' · '+d.date.slice(5):''}</h3>${renderApprovedPlanDay(city,d,d.assessment)}`).join(''):renderApprovedPlanDay(city,tab,tab.assessment);
-   lastModel=exportModel(chosen,state,days);exporter?.refresh();
+   host.querySelector('[data-plan-days]').innerHTML=days.map(d=>`<button type="button" data-plan-day-index="${d.index}" aria-pressed="${!showAll&&d.index===activeDay}">第 ${d.index+1} 天${d.date?' · '+d.date.slice(5):''}${d.assessment.blocked.length?'（需改排）':''}</button>`).join('')+(days.length>1?allDaysButton(showAll):'');
+   lastModel=exportModel(chosen,state,days);
+   host.querySelector('[data-plan-day]').innerHTML=showAll?days.map((d,i)=>`<h3 class="approved-plan-all-heading">第 ${d.index+1} 天${d.date?' · '+d.date.slice(5):''}</h3>${renderApprovedPlanDay(city,d,d.assessment)}${dayRouteLink(lastModel.days[i],`在 Google 地圖開第 ${d.index+1} 天的路線`)}`).join(''):renderApprovedPlanDay(city,tab,tab.assessment)+dayRouteLink(lastModel.days[days.indexOf(tab)]);
+   exporter?.refresh();
    const dates=conflicts.length?feasibleApprovedDates(city,chosen,state):[];
    const other=matches.filter(r=>r.id!==chosen.id&&assessApprovedCityRoute(city,r,state).every(d=>d.assessment.status==='within-reviewed-rules'));
    host.querySelector('[data-plan-alternatives]').innerHTML=conflicts.length?`<h3>重新選擇</h3>${dates.length?'<p>可符合目前日期與年齡規則的改日：</p>'+dates.map(date=>`<button type="button" data-plan-date="${date}">${date}</button>`).join(''):''}${other.map(r=>`<button type="button" data-plan-route="${esc(r.id)}">改用 ${esc(r.label)}</button>`).join('')}<p>請改選日期、調整活動，並向官方確認場次。</p>`:'';
@@ -64,7 +64,8 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
  form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('change',()=>{activeDay=0;render();syncUrl();});
  host.addEventListener('click',async event=>{
   const target=event.target.closest('button');if(!target)return;
-  if(target.dataset.planDayIndex!==undefined){activeDay=Number(target.dataset.planDayIndex);render();syncUrl();host.querySelector(`[data-plan-day-index="${activeDay}"]`)?.focus({preventScroll:true});}
+  if(target.hasAttribute('data-plan-all')){showAll=!showAll;render();host.querySelector('[data-plan-all]')?.focus({preventScroll:true});}
+  if(target.dataset.planDayIndex!==undefined){activeDay=Number(target.dataset.planDayIndex);showAll=false;render();syncUrl();host.querySelector(`[data-plan-day-index="${activeDay}"]`)?.focus({preventScroll:true});}
   if(target.dataset.planDate){fields.namedItem('startDate').value=target.dataset.planDate;activeDay=0;render();syncUrl();}
   if(target.dataset.planRoute){fields.namedItem('routeId').value=target.dataset.planRoute;activeDay=0;render();syncUrl();}
   if(target.hasAttribute('data-plan-share')){
@@ -73,7 +74,7 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
   }
  });
  host.hidden=false;doc.querySelector('[data-plan-fallback]')?.setAttribute('hidden','');
- exporter=mountPlanExport(host,host.querySelector('[data-plan-summary]'),{getModel:()=>lastModel,getActiveDay:()=>activeDay,onShowAll:on=>{showAll=on;render();},fileName:`${city.id}-trip`});
+ exporter=mountPlanExport(host,host.querySelector('[data-plan-alternatives]'),{getModel:()=>lastModel,fileName:`${city.id}-trip`});
  render();
 }
 if(typeof document!=='undefined')bindApprovedCityPlanner();

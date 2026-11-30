@@ -1,5 +1,5 @@
 // 遠行所行程匯出（Hiram 2026-11-30：排好的行程要能複製、分享、存起來）。
-// 純函式（文字、行事曆、地圖路線）不碰 DOM，方便測試；mountPlanExport 只負責按鈕。
+// 純函式（文字、行事曆、地圖路線、預覽）不碰 DOM，方便測試；mountPlanExport 只負責匯出區。
 // 一份「匯出模型」：{title, subtitle, url, days:[{heading, date, title, description,
 //   items:[{start,end,text,places:[{title,mapUrl,query}]}], stops:[{title,mapUrl,query}], notes:[]}]}
 
@@ -134,27 +134,58 @@ function printModel(model) {
   document.body.append(frame);
 }
 
-// host：規劃器容器；after：按鈕列插在這個元素後面；getModel()：目前的匯出模型（null＝目前沒有可匯出的行程）。
-export function mountPlanExport(host, after, {getModel, getActiveDay = () => 0, onShowAll, fileName = 'trip'}) {
+// 圖示：線條 SVG，跟著文字顏色；只做裝飾，按鈕本身有文字。
+const ICON = {
+  copy: '<path d="M8 8h11v11H8z"/><path d="M5 15H4V4h11v1"/>',
+  done: '<path d="m5 12 5 5 9-10"/>',
+  share: '<path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v7h14v-7"/>',
+  calendar: '<path d="M4 6h16v14H4z"/><path d="M4 10h16M9 3v5M15 3v5"/>',
+  print: '<path d="M7 9V3h10v6"/><path d="M5 9h14v8H5z"/><path d="M8 14h8v7H8z"/>',
+  route: '<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/>'
+};
+export const icon = name => `<svg class="approved-plan-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">${ICON[name]}</svg>`;
+
+// 這天的地圖路線：放在當天行程最後一行，跟著那一天走。
+export function dayRouteLink(day, label = '在 Google 地圖開這天的路線') {
+  const url = day && dayRouteUrl(day);
+  if (!url) return '';
+  return `<p class="approved-plan-route"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon('route')}<span>${esc(label)}</span></a></p>`;
+}
+
+// 「全部天數」放在選天的那一排，跟第 1 天、第 2 天並排。
+export const allDaysButton = on => `<button type="button" data-plan-all aria-pressed="${on}">全部天數</button>`;
+
+// 預覽：貼到 LINE 之後看得到的前幾行（不含網址，網址在真正複製的文字裡）。
+export function planPreview(model, lines = 8) {
+  const all = planText(model).split('\n').filter(line => !/https?:\/\//.test(line) && !line.startsWith('鷹家遠行所'));
+  return all.length > lines ? [...all.slice(0, lines - 1), '……'].join('\n') : all.join('\n');
+}
+
+// host：規劃器容器；after：匯出區插在這個元素後面；getModel()：目前的匯出模型（null＝目前沒有可匯出的行程）。
+export function mountPlanExport(host, after, {getModel, fileName = 'trip'}) {
   if (!host || !after || host.querySelector('[data-plan-export]')) return null;
-  const bar = document.createElement('div');
-  bar.className = 'approved-plan-export'; bar.setAttribute('data-plan-export', '');
-  bar.innerHTML = `<p class="approved-plan-export-title">排好了，把行程帶走</p><div class="approved-plan-export-actions"><button type="button" data-export="text">複製行程文字</button><button type="button" data-export="share">傳給家人</button><button type="button" data-export="ics">加到手機行事曆</button><button type="button" data-export="print">列印／存成 PDF</button><a data-export="route" target="_blank" rel="noopener noreferrer" hidden>這天的 Google 地圖路線</a>${onShowAll ? '<button type="button" data-export="all" aria-pressed="false">一次看全部天數</button>' : ''}</div><p class="approved-plan-export-status" data-export-status role="status" aria-live="polite"></p>`;
+  const bar = document.createElement('section');
+  bar.className = 'approved-plan-export'; bar.setAttribute('data-plan-export', ''); bar.setAttribute('aria-label', '帶走這份行程');
+  bar.innerHTML = `<h3 class="approved-plan-export-title">帶走這份行程</h3><p class="approved-plan-export-lead">複製後貼到 LINE 或備忘錄，會是下面這樣，每個地點都附 Google 地圖。</p><div class="approved-plan-export-slip" data-export-preview aria-hidden="true"></div><div class="approved-plan-export-actions"><button type="button" class="approved-plan-export-primary" data-export="text">${icon('copy')}<span>複製整份行程</span></button><div class="approved-plan-export-more"><button type="button" data-export="share">${icon('share')}<span>傳給家人</span></button><button type="button" data-export="ics">${icon('calendar')}<span>加到行事曆</span></button><button type="button" data-export="print">${icon('print')}<span>列印或存 PDF</span></button></div></div><p class="approved-plan-export-status" data-export-status role="status" aria-live="polite"></p>`;
   after.after(bar);
-  const status = bar.querySelector('[data-export-status]'), route = bar.querySelector('[data-export="route"]'), ics = bar.querySelector('[data-export="ics"]');
+  const status = bar.querySelector('[data-export-status]'), preview = bar.querySelector('[data-export-preview]'), ics = bar.querySelector('[data-export="ics"]'), primary = bar.querySelector('[data-export="text"]');
+  let doneTimer = 0;
+  const markDone = () => {
+    primary.classList.add('is-done'); primary.innerHTML = `${icon('done')}<span>已複製</span>`;
+    clearTimeout(doneTimer); doneTimer = setTimeout(() => { primary.classList.remove('is-done'); primary.innerHTML = `${icon('copy')}<span>複製整份行程</span>`; }, 2400);
+  };
   const refresh = () => {
     const model = getModel();
     bar.hidden = !model?.days?.length;
-    if (!model) return;
-    const day = model.days[Math.min(getActiveDay(), model.days.length - 1)], url = day && dayRouteUrl(day);
-    route.hidden = !url; if (url) route.href = url;
+    if (!model?.days?.length) return;
+    preview.textContent = planPreview(model);
     ics.title = model.days.some(d => d.date) ? '' : '先選第一個遊玩日（出發日期），才能放進行事曆';
   };
   bar.addEventListener('click', async event => {
     const button = event.target.closest('button[data-export]'); if (!button) return;
     const model = getModel(); if (!model) return;
     const kind = button.dataset.export;
-    if (kind === 'text') await copyText(planText(model), status);
+    if (kind === 'text' && await copyText(planText(model), status)) markDone();
     if (kind === 'share') {
       const text = planText(model);
       if (navigator.share) { try { await navigator.share({title: model.title, text}); status.textContent = ''; } catch (e) { if (e?.name !== 'AbortError') await copyText(text, status); } }
@@ -167,7 +198,6 @@ export function mountPlanExport(host, after, {getModel, getActiveDay = () => 0, 
       status.textContent = '已下載行事曆檔，打開後選擇加入行事曆。時間以當地時間為準。';
     }
     if (kind === 'print') { printModel(model); status.textContent = ''; }
-    if (kind === 'all') { const on = button.getAttribute('aria-pressed') !== 'true'; button.setAttribute('aria-pressed', String(on)); button.textContent = on ? '回到單日檢視' : '一次看全部天數'; onShowAll(on); }
   });
   refresh();
   return {refresh};

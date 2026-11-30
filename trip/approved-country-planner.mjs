@@ -1,6 +1,6 @@
 import {countryPlanWithRules,approvedPlanParameters,approvedPlanShareUrl} from './approved-plan-model.mjs';
 import {renderApprovedPlanDay} from './approved-city-planner.mjs';
-import {mountPlanExport,placeForExport} from './approved-plan-export.mjs';
+import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton} from './approved-plan-export.mjs';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reasons={'unsupported-route':'請改選目的地組合，或開啟各城市攻略。','unsupported-days':'請選表單內支援的天數。','unsupported-pace':'請選擇支援的步調。','local-start-date-required':'請先選擇出發日期。','outside-reviewed-route-dates':'日期超出這條路線的公告涵蓋期間，請先查官方日期。','insufficient-days':'請增加天數，為抵達、移動與離境保留時間。'};
 export function bindApprovedCountryPlanner(doc=document,location=window.location){
@@ -39,8 +39,9 @@ export function bindApprovedCountryPlanner(doc=document,location=window.location
   const body=day.kind==='stay'?day.unsupported?`<h3>${esc(city.name)}</h3><p>請改選停留天數或步調，或開啟城市攻略調整活動。</p><a href="${esc(city.path)}#plan">看城市行程</a>`:day.flexible?`<h3>${esc(city.name)} · 彈性休息日</h3><p>這天留作休息與天氣調整。</p><a href="${esc(city.path)}#plan">看城市行程</a>`:renderApprovedPlanDay(city,day.day,day.assessment,{page:city.path}):`<h3>${esc(labels[day.kind])}</h3><p>這一天保留給交通、緩衝與休息。請向交通業者確認班次。</p>`;
   const dayBody=d=>{const c=d.city,l={arrival:'抵達與休息',departure:'離境與交通',transfer:`移動日：${cityName(d.from)} → ${cityName(d.to)}`};return d.kind==='stay'?d.unsupported?`<h3>${esc(c.name)}</h3><p>請改選停留天數或步調，或開啟城市攻略調整活動。</p><a href="${esc(c.path)}#plan">看城市行程</a>`:d.flexible?`<h3>${esc(c.name)} · 彈性休息日</h3><p>這天留作休息與天氣調整。</p><a href="${esc(c.path)}#plan">看城市行程</a>`:renderApprovedPlanDay(c,d.day,d.assessment,{page:c.path}):`<h3>${esc(l[d.kind])}</h3><p>這一天保留給交通、緩衝與休息。請向交通業者確認班次。</p>`;};
   lastModel={title:`${country.name}親子行程｜${route.label}`,subtitle:`${args.days} 天・${args.startDate} 至 ${plan.endDate}`,url:approvedPlanShareUrl(location.href,{...args,day:activeDay}),days:plan.days.map(exportDay)};
-  if(showAll){result.innerHTML=plan.days.map((d,i)=>`<p class="approved-plan-all-heading">第 ${i+1} 天 · ${esc(d.date)}</p>${dayBody(d)}`).join('')+(conflicts.length?'<p>請調整目的地或日期，並確認活動的旅客年齡要求。</p>':'');}
-  else result.innerHTML=`<nav class="approved-plan-tabs" aria-label="選擇單日">${plan.days.map((d,i)=>`<button type="button" data-country-day="${i}" aria-pressed="${i===activeDay}">第 ${i+1} 天${d.assessment?.blocked.length?' ⚠':''}</button>`).join('')}</nav><p>第 ${activeDay+1} 天 · ${esc(day.date)}</p>${body}${conflicts.length?'<p>請調整目的地或日期，並確認活動的旅客年齡要求。</p>':''}`;
+  const tabs=`<nav class="approved-plan-tabs" aria-label="選擇單日">${plan.days.map((d,i)=>`<button type="button" data-country-day="${i}" aria-pressed="${!showAll&&i===activeDay}">第 ${i+1} 天${d.assessment?.blocked.length?' ⚠':''}</button>`).join('')}${plan.days.length>1?allDaysButton(showAll):''}</nav>`;
+  if(showAll){result.innerHTML=tabs+plan.days.map((d,i)=>`<p class="approved-plan-all-heading">第 ${i+1} 天 · ${esc(d.date)}</p>${dayBody(d)}${dayRouteLink(lastModel.days[i],`在 Google 地圖開第 ${i+1} 天的路線`)}`).join('')+(conflicts.length?'<p>請調整目的地或日期，並確認活動的旅客年齡要求。</p>':'');}
+  else result.innerHTML=`${tabs}<p>第 ${activeDay+1} 天 · ${esc(day.date)}</p>${body}${dayRouteLink(lastModel.days[activeDay])}${conflicts.length?'<p>請調整目的地或日期，並確認活動的旅客年齡要求。</p>':''}`;
   exporter?.refresh();
   // Other routes stay visible but known impossible combinations are disabled.
   for(const option of f.namedItem('routeId').options){const r=country.allocation.routes.find(r=>r.id===option.value);if(r.id===route.id){option.disabled=false;continue;}const p=countryPlanWithRules(country,cities,{...args,routeId:r.id});option.disabled=!p.valid||p.days.some(d=>d.assessment?.blocked.length);}
@@ -48,9 +49,9 @@ export function bindApprovedCountryPlanner(doc=document,location=window.location
  form.addEventListener('submit',e=>{e.preventDefault();activeDay=0;render();syncUrl();});
  form.addEventListener('change',e=>{if(e.target.name==='routeId')applyRoute(e.target.value);if(e.target.hasAttribute('data-country-destination')){const route=country.allocation.routes.find(r=>same(r.cityIds,checked()));if(route)f.namedItem('routeId').value=route.id;}activeDay=0;render();syncUrl();});
  doc.addEventListener('approved:country-preset',e=>{applyRoute(e.detail.routeId);activeDay=0;render();});
- host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.countryDay!==undefined){activeDay=Number(b.dataset.countryDay);render();syncUrl();result.querySelector(`[data-country-day="${activeDay}"]`)?.focus({preventScroll:true});}if(b.hasAttribute('data-country-share')){const url=approvedPlanShareUrl(location.href,{...get(),day:activeDay}),s=host.querySelector('[data-country-share-status]');try{await navigator.clipboard.writeText(url);s.textContent='已複製行程連結。';}catch{s.innerHTML=`<label>複製連結<input readonly value="${esc(url)}"></label>`;s.querySelector('input').select();}}});
+ host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-plan-all')){showAll=!showAll;render();result.querySelector('[data-plan-all]')?.focus({preventScroll:true});}if(b.dataset.countryDay!==undefined){activeDay=Number(b.dataset.countryDay);showAll=false;render();syncUrl();result.querySelector(`[data-country-day="${activeDay}"]`)?.focus({preventScroll:true});}if(b.hasAttribute('data-country-share')){const url=approvedPlanShareUrl(location.href,{...get(),day:activeDay}),s=host.querySelector('[data-country-share-status]');try{await navigator.clipboard.writeText(url);s.textContent='已複製行程連結。';}catch{s.innerHTML=`<label>複製連結<input readonly value="${esc(url)}"></label>`;s.querySelector('input').select();}}});
  host.hidden=false;doc.querySelector('[data-country-plan-fallback]').hidden=true;
- exporter=mountPlanExport(host,status,{getModel:()=>lastModel,getActiveDay:()=>activeDay,onShowAll:on=>{showAll=on;render();},fileName:`${country.id}-trip`});
+ exporter=mountPlanExport(host,result,{getModel:()=>lastModel,fileName:`${country.id}-trip`});
  render();
 }
 if(typeof document!=='undefined')bindApprovedCountryPlanner();

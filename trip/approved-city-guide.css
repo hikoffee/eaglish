@@ -1,3 +1,5 @@
+/* Hallmark · component: plan-export toolbar + day route + all-days tab · genre: editorial · theme: brand (鷹家遠行所 cream-sandstone, rust #784b39) · states: 8 · contrast: pass · redesign: full (component) · v2.0.0 */
+/* Hallmark critique · was: a tinted box of six equal bordered buttons; now: one primary (copy) + three text actions under a preview of the pasted text; route sits with its day; all-days joins the day tabs */
 /* New pages opt in. Existing SG/Thai styles and reader output are unchanged. */
 .approved-city-guide .city-attraction-gallery figure,.approved-city-guide .city-module-gallery figure{margin:0;min-width:0;background:none}
 .approved-city-guide .city-attraction-gallery img,.approved-city-guide .city-module-gallery img{display:block;width:100%;height:auto;aspect-ratio:var(--photo-ratio);background:none}
@@ -27,15 +29,38 @@
    approved-editorial-navigation.mjs where loaded), so its first entry stays clickable. */
 .approved-city-guide .toc{top:calc(var(--approved-chrome-height,110px) + 16px);max-height:calc(100vh - var(--approved-chrome-height,110px) - 32px)}
 .approved-city-guide .approved-anchor-alias{display:block;height:0;scroll-margin-top:145px}
-/* 行程匯出（approved-plan-export.mjs）：複製文字、傳給家人、行事曆、列印、地圖路線。 */
-.approved-plan-export{margin:18px 0 6px;padding:16px 18px;background:#f4efe5;border:1px solid #dcd5c9;border-radius:4px}
-.approved-plan-export-title{margin:0 0 10px;font-size:15px;font-weight:600;color:#494139}
-.approved-plan-export-actions{display:flex;flex-wrap:wrap;gap:8px}
-.approved-plan-export-actions a{display:inline-flex;align-items:center;min-height:44px;border:1px solid #c4bba9;padding:9px 13px;background:#fcfaf5;color:#494139;font-size:inherit;text-decoration:none}
-.approved-plan-export-actions button[data-export=text]{background:#784b39;border-color:#784b39;color:#fff}
-.approved-plan-export-status{margin:10px 0 0;font-size:14px;line-height:1.8}
+/* 行程匯出（approved-plan-export.mjs）。Hallmark 元件改版 2026-11-30：不用底色框、不用六顆一樣的按鈕；
+   一個主動作（複製整份行程）＋三個文字動作，上方先給「貼到 LINE 會長怎樣」的預覽。路線跟著每一天，「全部天數」併入選天。 */
+:root{--plan-ink:#494139;--plan-muted:#6c6257;--plan-rust:#784b39;--plan-rust-deep:#5f3a2c;--plan-line:#dcd5c9;--plan-paper:#fcfaf5;--plan-sand:#f4efe5;--plan-on-rust:#fdf8f1;--plan-ok:#2f5d46}
+.approved-plan-export{margin:28px 0 8px;color:var(--plan-ink)}
+.approved-plan-export-title{margin:0;font-size:20px;line-height:1.4;font-weight:600;color:var(--plan-ink)}
+.approved-plan-export-lead{margin:8px 0 16px;font-size:14px;line-height:1.8;color:var(--plan-muted)}
+.approved-plan-export-slip{max-height:14em;overflow:hidden;margin:0 0 20px;padding:16px 20px;background:var(--plan-paper);border:1px solid var(--plan-line);border-left:4px solid var(--plan-rust);white-space:pre-line;font-size:14px;line-height:1.6;color:var(--plan-ink)}
+.approved-plan-export-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.approved-plan-export button{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0;font:inherit;font-size:15px;cursor:pointer;transition:background-color .15s ease,color .15s ease,transform .1s ease}
+.approved-plan-export .approved-plan-export-primary{padding:12px 20px;border:0;border-radius:4px;background:var(--plan-rust);color:var(--plan-on-rust);font-weight:600}
+.approved-plan-export .approved-plan-export-primary:hover{background:var(--plan-rust-deep)}
+.approved-plan-export .approved-plan-export-primary.is-done{background:var(--plan-ok)}
+.approved-plan-export-more{display:flex;flex-wrap:wrap;gap:4px 20px}
+.approved-plan-export-more button{padding:8px 2px;border:0;border-radius:0;background:none;color:var(--plan-rust)}
+.approved-plan-export-more button span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .15s ease}
+.approved-plan-export-more button:hover span{text-decoration-color:currentColor}
+.approved-plan-export button:active{transform:translateY(1px)}
+.approved-plan-export button:focus-visible,.approved-plan-route a:focus-visible,.approved-planner [data-plan-all]:focus-visible{outline:3px solid var(--plan-rust);outline-offset:3px;transition:none}
+.approved-plan-icon{flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.approved-plan-export-status{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--plan-muted)}
 .approved-plan-export-status:empty{display:none}
-.approved-plan-export-status textarea{display:block;width:100%;margin-top:6px;font:13px/1.6 ui-monospace,Menlo,monospace}
-.approved-plan-all-heading{margin:26px 0 6px;padding-top:14px;border-top:2px solid #784b39;font-size:15px;font-weight:600;color:#784b39}
-@media(max-width:700px){.approved-plan-export-actions>*{flex:1 1 calc(50% - 8px);justify-content:center;text-align:center}}
+.approved-plan-export-status textarea{display:block;width:100%;margin-top:8px;font:inherit;font-size:14px;line-height:1.6}
+.approved-plan-route{margin:4px 0 20px}
+.approved-plan-route a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--plan-rust);font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.approved-plan-all-heading{margin:24px 0 8px;padding-top:16px;border-top:2px solid var(--plan-rust);font-size:15px;font-weight:600;color:var(--plan-rust)}
 .approved-plan-export [hidden]{display:none!important}
+.th-planner>.approved-plan-export{grid-column:-2/-1;margin-top:8px}
+@media(max-width:700px){
+ .approved-plan-export-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+ .approved-plan-export .approved-plan-export-primary{justify-content:center;width:100%;min-height:48px}
+ .approved-plan-export-more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid var(--plan-line);border-radius:4px;background:var(--plan-paper)}
+ .approved-plan-export-more button{flex-direction:column;justify-content:center;gap:4px;min-height:64px;padding:8px 4px;font-size:14px;text-align:center}
+ .approved-plan-export-more button+button{border-left:1px solid var(--plan-line)}
+}
+@media(prefers-reduced-motion:reduce){.approved-plan-export button,.approved-plan-export-more button span{transition:none}}

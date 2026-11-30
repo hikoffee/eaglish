@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {planText, planIcs, dayRouteUrl, placeForExport, dateLabel, printHtml} from '../trip/approved-plan-export.mjs';
+import {planText, planIcs, dayRouteUrl, placeForExport, dateLabel, printHtml, planPreview, dayRouteLink, allDaysButton} from '../trip/approved-plan-export.mjs';
 
 const place = (title, query) => placeForExport({title, links: [{label: 'Google 地圖', url: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query)}]}, '清邁');
 const model = {
@@ -62,5 +62,25 @@ test('city and country planners mount the shared export toolbar', () => {
     const src = readFileSync(new URL('../' + file, import.meta.url), 'utf8');
     assert.ok(src.includes("from './approved-plan-export.mjs'") && src.includes('mountPlanExport('), file);
     assert.ok(src.includes('history.replaceState'), `${file} remembers choices in the URL`);
+  }
+});
+
+test('preview shows the first lines people will paste, without links', () => {
+  const preview = planPreview(model);
+  assert.ok(preview.startsWith('清邁親子行程\n2 天・2026-12-19 出發'));
+  assert.ok(preview.includes('逛 Jing Jai'));
+  assert.ok(!/https?:\/\//.test(preview) && !preview.includes('鷹家遠行所'));
+  assert.ok(preview.split('\n').length <= 8);
+});
+
+test('each day carries its own map route link; all-days lives with the day tabs', () => {
+  const html = dayRouteLink(model.days[0], '在 Google 地圖開第 1 天的路線');
+  assert.ok(html.includes('class="approved-plan-route"') && html.includes('maps/dir/') && html.includes('rel="noopener noreferrer"'));
+  assert.ok(html.includes('aria-hidden="true"'), 'route icon is decorative');
+  assert.equal(dayRouteLink({heading: '第 3 天', items: [], stops: []}), '');
+  assert.ok(allDaysButton(true).includes('aria-pressed="true"') && allDaysButton(false).includes('data-plan-all'));
+  for (const file of ['trip/approved-city-planner.mjs', 'trip/approved-country-planner.mjs']) {
+    const src = readFileSync(new URL('../' + file, import.meta.url), 'utf8');
+    assert.ok(src.includes('allDaysButton(') && src.includes('dayRouteLink('), file);
   }
 });
