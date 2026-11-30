@@ -137,14 +137,42 @@ body.kidsread-series{--kr-soft:#f2f0e8;--kr-green-soft:#e6ece6;--kr-rust-deep:#7
 .kidsread-series .kr-bundle-foot{font-size:14px;color:var(--muted)}
 /* 新書實拍（2026-11-29） */
 .kidsread-series .kr-newbooks{display:grid;gap:28px 24px;margin:12px 0 8px}
-@media(min-width:760px){.kidsread-series .kr-newbooks{grid-template-columns:1fr 1fr}.kidsread-series .kr-newbook.is-lead{grid-column:1/-1}.kidsread-series .kr-newbook.is-lead .kr-newbook-main{aspect-ratio:16/10}.kidsread-series .kr-newbook.is-lead .kr-newbook-more{grid-template-columns:repeat(4,minmax(0,1fr))}.kidsread-series .kr-newbook.is-lead .kr-newbook-name{font-size:22px}}
+@media(min-width:760px){.kidsread-series .kr-newbooks{grid-template-columns:1fr 1fr}.kidsread-series .kr-newbook.is-lead{grid-column:1/-1}.kidsread-series .kr-newbook.is-lead .kr-photos-track{aspect-ratio:16/10}.kidsread-series .kr-newbook.is-lead .kr-newbook-name{font-size:22px}}
 .kidsread-series .kr-newbook{display:flex;flex-direction:column;min-width:0;scroll-margin-top:120px}
-.kidsread-series .kr-newbook figure{margin:0}
 .kidsread-series .kr-newbook img{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px;background:#efe9dc}
-.kidsread-series .kr-newbook-main{aspect-ratio:4/3;overflow:hidden;border-radius:14px}
-.kidsread-series .kr-newbook-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}
-.kidsread-series .kr-newbook-more figure{aspect-ratio:4/3;overflow:hidden;border-radius:10px}
-.kidsread-series .kr-newbook-more img{border-radius:10px}
+/* 新書照片：大圖左右滑（scroll-snap），縮圖點選切換，點大圖全螢幕看（kidsread.js） */
+.kidsread-series .kr-newbook figure{margin:0}
+.kidsread-series .kr-photos{position:relative;min-width:0}
+.kidsread-series .kr-photos-track{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;border-radius:14px;background:#efe9dc}
+.kidsread-series .kr-photos-track::-webkit-scrollbar{display:none}
+.kidsread-series .kr-photos-track:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.kidsread-series .kr-photos-slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.kidsread-series .kr-photos-zoom{display:block;width:100%;height:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.kidsread-series .kr-photos-zoom:focus-visible{outline:2px solid var(--green);outline-offset:-4px;border-radius:14px}
+.kidsread-series .kr-photos-count{position:absolute;top:10px;right:10px;margin:0;padding:3px 10px;border-radius:999px;background:rgba(43,38,33,.72);color:#fff;font-size:12px;line-height:1.6;font-variant-numeric:tabular-nums;pointer-events:none}
+.kidsread-series .kr-photos-thumbs{display:flex;gap:6px;margin-top:6px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}
+.kidsread-series .kr-photos-thumbs::-webkit-scrollbar{display:none}
+.kidsread-series .kr-photos-thumbs button{flex:0 0 calc((100% - 24px) / 5);min-width:56px;display:block;aspect-ratio:4/3;min-height:44px;padding:0;border:0;border-radius:10px;background:#efe9dc;overflow:hidden;cursor:pointer;opacity:.62;outline:2px solid transparent;outline-offset:-2px;transition:opacity .15s ease,outline-color .15s ease}
+.kidsread-series .kr-photos-thumbs button:hover{opacity:.9}
+.kidsread-series .kr-photos-thumbs button[aria-current="true"]{opacity:1;outline-color:var(--rust)}
+.kidsread-series .kr-photos-thumbs button:focus-visible{outline:2px solid var(--green);opacity:1}
+.kidsread-series .kr-photos-thumbs img{border-radius:10px}
+/* 全螢幕看照片 */
+.kr-lightbox{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;padding:0;border:0;background:#181512;color:#fff}
+.kr-lightbox::backdrop{background:#181512}
+.kr-lightbox-track{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.kr-lightbox-track::-webkit-scrollbar{display:none}
+.kr-lightbox-slide{flex:0 0 100%;display:flex;align-items:center;justify-content:center;padding:56px 12px 72px;scroll-snap-align:start;scroll-snap-stop:always;margin:0}
+.kr-lightbox-slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px}
+.kr-lightbox-bar{position:fixed;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+.kr-lightbox button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:15px;cursor:pointer}
+.kr-lightbox button:hover{background:rgba(255,255,255,.18)}
+.kr-lightbox button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.kr-lightbox button:disabled{opacity:.35;cursor:default}
+.kr-lightbox-close{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px}
+.kr-lightbox-count{min-width:4.5em;text-align:center;font-size:14px;font-variant-numeric:tabular-nums}
+.kr-lightbox-caption{position:fixed;top:calc(18px + env(safe-area-inset-top));left:16px;right:72px;margin:0;font-size:14px;line-height:1.5;color:rgba(255,255,255,.85)}
+@media(prefers-reduced-motion:reduce){.kidsread-series .kr-photos-thumbs button{transition:none}}
 .kidsread-series .kr-newbook-body{padding-top:12px;min-width:0}
 .kidsread-series .kr-newbook-hook{margin:0;font-size:14px;font-weight:700;color:var(--rust,#8a4f36)}
 .kidsread-series .kr-newbook-name{margin:4px 0 6px;font-size:19px;line-height:1.45;font-weight:700}
