@@ -1,3 +1,5 @@
+/* Hallmark · component: plan-export toolbar + day route + all-days tab · genre: editorial · theme: brand (鷹家遠行所 cream-sandstone, rust #784b39) · states: 8 · contrast: pass · redesign: full (component) · v2.0.0 */
+/* Hallmark critique · was: a tinted box of six equal bordered buttons; now: one primary (copy) + three text actions under a preview of the pasted text; route sits with its day; all-days joins the day tabs; placed under the plan summary (Hiram 2026-11-30 E) */
 /* New pages opt in. Existing SG/Thai styles and reader output are unchanged. */
 .approved-city-guide .city-attraction-gallery figure,.approved-city-guide .city-module-gallery figure{margin:0;min-width:0;background:none}
 .approved-city-guide .city-attraction-gallery img,.approved-city-guide .city-module-gallery img{display:block;width:100%;height:auto;aspect-ratio:var(--photo-ratio);background:none}
@@ -27,3 +29,58 @@
    approved-editorial-navigation.mjs where loaded), so its first entry stays clickable. */
 .approved-city-guide .toc{top:calc(var(--approved-chrome-height,110px) + 16px);max-height:calc(100vh - var(--approved-chrome-height,110px) - 32px)}
 .approved-city-guide .approved-anchor-alias{display:block;height:0;scroll-margin-top:145px}
+/* 國家規劃器（泰國、紐西蘭、荷蘭、挪威）：沒有 .approved-planner，按鈕原本是瀏覽器預設樣式；對齊城市規劃器（2026-11-30 Hiram：按鈕跑掉）。
+   放在匯出區規則之前，匯出區自己的按鈕規則同權重時以後者為準。 */
+[data-country-planner] nav[aria-label="各城市行程"]{display:flex;flex-wrap:wrap;gap:0 20px;margin:4px 0 20px;font-size:0}
+[data-country-planner] nav[aria-label="各城市行程"] a{display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+.th-planner[data-country-planner] :is(form>button,.approved-plan-tabs>button){min-height:44px;margin:0;padding:8px 16px;border:1px solid var(--plan-line-strong);border-radius:4px;background:var(--plan-paper);color:var(--plan-ink);font:inherit;font-size:15px;line-height:1.4;cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}
+.th-planner[data-country-planner] :is(form>button,.approved-plan-tabs>button):hover{border-color:var(--plan-rust)}
+.th-planner[data-country-planner] form>.th-share{border-color:var(--plan-rust);background:var(--plan-rust);color:var(--plan-on-rust);font-weight:600}
+.th-planner[data-country-planner] form>.th-share:hover{background:var(--plan-rust-deep)}
+.th-planner[data-country-planner] .th-share+[data-country-share]{margin-left:8px}
+.th-planner[data-country-planner] .approved-plan-tabs>button[aria-pressed=true]{border-color:var(--plan-rust);background:var(--plan-rust);color:var(--plan-on-rust)}
+.th-planner[data-country-planner] :is(form>button,.approved-plan-tabs>button):focus-visible{outline:3px solid var(--plan-rust);outline-offset:3px;transition:none}
+.th-planner[data-country-planner] form>p:not([role=status]){margin:0 0 16px}
+.th-planner[data-country-planner] form>p[data-country-plan-status]{margin:12px 0 0;font-size:15px;line-height:1.8}
+.th-planner[data-country-planner] .th-plan-result:empty{display:grid;place-items:center;color:var(--plan-muted);font-size:15px;text-align:center}
+.th-planner[data-country-planner] .th-plan-result:empty::before{content:"選好路線、天數和出發日期，每天的行程會出現在這裡。"}
+.approved-plan-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.th-planner[data-country-planner] .approved-plan-tabs>button{padding:8px 12px}
+/* 行程匯出（approved-plan-export.mjs）。Hallmark 元件改版 2026-11-30：不用底色框、不用六顆一樣的按鈕；
+   一個主動作（複製整份行程）＋三個文字動作，上方先給「貼到 LINE 會長怎樣」的預覽。路線跟著每一天，「全部天數」併入選天。 */
+:root{--plan-ink:#494139;--plan-muted:#6c6257;--plan-rust:#784b39;--plan-rust-deep:#5f3a2c;--plan-line:#dcd5c9;--plan-line-strong:#c4bba9;--plan-paper:#fcfaf5;--plan-sand:#f4efe5;--plan-on-rust:#fdf8f1;--plan-ok:#2f5d46}
+.approved-plan-export{margin:20px 0 28px;color:var(--plan-ink)}
+.approved-plan-export-title{margin:0;font-size:20px;line-height:1.4;font-weight:600;color:var(--plan-ink)}
+.approved-plan-export-lead{margin:8px 0 16px;font-size:14px;line-height:1.8;color:var(--plan-muted)}
+.approved-plan-export-slip{max-height:14em;overflow:hidden;margin:0 0 20px;padding:16px 20px;background:var(--plan-paper);border:1px solid var(--plan-line);border-left:4px solid var(--plan-rust);white-space:pre-line;font-size:14px;line-height:1.6;color:var(--plan-ink)}
+.approved-plan-export-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px}
+.approved-plan-export .approved-plan-export-actions button{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0;font:inherit;font-size:15px;cursor:pointer;transition:background-color .15s ease,color .15s ease,transform .1s ease}
+.approved-plan-export .approved-plan-export-primary{padding:12px 20px;border:0;border-radius:4px;background:var(--plan-rust);color:var(--plan-on-rust);font-weight:600}
+.approved-plan-export .approved-plan-export-primary:hover{background:var(--plan-rust-deep)}
+.approved-plan-export .approved-plan-export-primary.is-done{background:var(--plan-ok)}
+.approved-plan-export-more{display:flex;flex-wrap:wrap;gap:4px 20px}
+.approved-plan-export .approved-plan-export-more button{padding:8px 2px;border:0;border-radius:0;background:none;color:var(--plan-rust)}
+.approved-plan-export-more button span{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:4px;transition:text-decoration-color .15s ease}
+.approved-plan-export-more button:hover span{text-decoration-color:currentColor}
+.approved-plan-export button:active{transform:translateY(1px)}
+.approved-plan-export button:focus-visible,.approved-plan-route a:focus-visible,.approved-planner [data-plan-all]:focus-visible{outline:3px solid var(--plan-rust);outline-offset:3px;transition:none}
+.approved-plan-icon{flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.approved-plan-export-status{margin:12px 0 0;font-size:14px;line-height:1.8;color:var(--plan-muted)}
+.approved-plan-export-status:empty{display:none}
+.approved-plan-export-status textarea{display:block;width:100%;margin-top:8px;font:inherit;font-size:14px;line-height:1.6}
+.approved-plan-route{margin:4px 0 20px}
+.approved-plan-route a{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--plan-rust);font-size:15px;text-decoration:underline;text-underline-offset:4px}
+.approved-plan-all-heading{margin:24px 0 8px;padding-top:16px;border-top:2px solid var(--plan-rust);font-size:15px;font-weight:600;color:var(--plan-rust)}
+.approved-plan-export [hidden]{display:none!important}
+@media(max-width:700px){
+ .approved-plan-export-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+ .approved-plan-export .approved-plan-export-primary{justify-content:center;width:100%;min-height:48px}
+ .approved-plan-export-more{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--plan-line)}
+ .approved-plan-export .approved-plan-export-more button{justify-content:flex-start;width:100%;min-height:48px;padding:12px 4px;border-bottom:1px solid var(--plan-line);font-size:15px;text-align:left}
+}
+/* 國家頁的匯出區在窄的左欄，桌機也用直排 */
+.th-planner .approved-plan-export-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.th-planner .approved-plan-export .approved-plan-export-primary{justify-content:center;width:100%;min-height:48px}
+.th-planner .approved-plan-export-more{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--plan-line)}
+.th-planner .approved-plan-export .approved-plan-export-more button{justify-content:flex-start;width:100%;min-height:48px;padding:12px 4px;border-bottom:1px solid var(--plan-line);font-size:15px;text-align:left}
+@media(prefers-reduced-motion:reduce){.approved-plan-export button,.approved-plan-export-more button span{transition:none}}
