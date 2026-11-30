@@ -27,3 +27,14 @@
    approved-editorial-navigation.mjs where loaded), so its first entry stays clickable. */
 .approved-city-guide .toc{top:calc(var(--approved-chrome-height,110px) + 16px);max-height:calc(100vh - var(--approved-chrome-height,110px) - 32px)}
 .approved-city-guide .approved-anchor-alias{display:block;height:0;scroll-margin-top:145px}
+/* 行程匯出（approved-plan-export.mjs）：複製文字、傳給家人、行事曆、列印、地圖路線。 */
+.approved-plan-export{margin:18px 0 6px;padding:16px 18px;background:#f4efe5;border:1px solid #dcd5c9;border-radius:4px}
+.approved-plan-export-title{margin:0 0 10px;font-size:15px;font-weight:600;color:#494139}
+.approved-plan-export-actions{display:flex;flex-wrap:wrap;gap:8px}
+.approved-plan-export-actions a{display:inline-flex;align-items:center;min-height:44px;border:1px solid #c4bba9;padding:9px 13px;background:#fcfaf5;color:#494139;font-size:inherit;text-decoration:none}
+.approved-plan-export-actions button[data-export=text]{background:#784b39;border-color:#784b39;color:#fff}
+.approved-plan-export-status{margin:10px 0 0;font-size:14px;line-height:1.8}
+.approved-plan-export-status:empty{display:none}
+.approved-plan-export-status textarea{display:block;width:100%;margin-top:6px;font:13px/1.6 ui-monospace,Menlo,monospace}
+.approved-plan-all-heading{margin:26px 0 6px;padding-top:14px;border-top:2px solid #784b39;font-size:15px;font-weight:600;color:#784b39}
+@media(max-width:700px){.approved-plan-export-actions>*{flex:1 1 calc(50% - 8px);justify-content:center;text-align:center}}
