@@ -38,3 +38,4 @@
 .approved-plan-export-status textarea{display:block;width:100%;margin-top:6px;font:13px/1.6 ui-monospace,Menlo,monospace}
 .approved-plan-all-heading{margin:26px 0 6px;padding-top:14px;border-top:2px solid #784b39;font-size:15px;font-weight:600;color:#784b39}
 @media(max-width:700px){.approved-plan-export-actions>*{flex:1 1 calc(50% - 8px);justify-content:center;text-align:center}}
+.approved-plan-export [hidden]{display:none!important}
