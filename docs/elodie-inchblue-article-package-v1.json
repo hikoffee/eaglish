@@ -1,0 +1,118 @@
+{
+ "schema": "eaglish.article-package/v1",
+ "editorialStatus": "Grace 撰寫；Kingdom GB-070（Bingo 經 Hugo）；Hiram 2026-11-30 SOP：先寫文、直接用廠商圖（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）",
+ "identity": {
+  "slug": "elodie-inchblue",
+  "title": "inch blue 學步鞋怎麼挑尺寸、選鞋底？加上 Elodie 口袋圍兜，學走路和學吃飯一起準備"
+ },
+ "sources": [
+  {
+   "kind": "brand-official-site",
+   "url": "https://www.inchblue.com/about-inch-blue",
+   "readAt": "2026-11-30",
+   "facts": [
+    "1999 年起於南威爾斯山谷手工製作、接單生產",
+    "寬楦頭、薄軟鞋底（麂皮或 Gripz 橡膠）、鬆緊鞋口、皮革與麂皮鞋面透氣"
+   ]
+  },
+  {
+   "kind": "brand-official-site",
+   "url": "https://www.inchblue.com/size-guide",
+   "readAt": "2026-11-30",
+   "facts": [
+    "尺寸表：Small 0–6M 10.5cm … Child XL 5–6Y 20cm（鞋內長）",
+    "腳趾前留 8–14mm，少於 8mm 太小"
+   ]
+  },
+  {
+   "kind": "brand-official-site",
+   "url": "https://www.elodiedetails.com/en/aboutus",
+   "readAt": "2026-11-30",
+   "facts": [
+    "2005 年斯德哥爾摩，創辦人 Linda Sätterström，第一個產品是奶嘴鍊"
+   ]
+  },
+  {
+   "kind": "brand-official-site",
+   "url": "https://www.elodiedetails.com/en/eat/baby-bibs/baby-bib-vanilla-white",
+   "readAt": "2026-11-30",
+   "facts": [
+    "寬版蓋雙肩與胸前、前口袋可裝一整杯液體、大片軟魔鬼氈可調頸圍",
+    "防水快乾、OEKO-TEX Standard 100 Class 1、不含鄰苯二甲酸鹽與 PVC、40 度機洗、可折小"
+   ]
+  },
+  {
+   "kind": "hiram-faq",
+   "url": "mykingdom library/groupbuy/qa.csv FAQ-elodie-inchblue-51/52",
+   "readAt": "2026-11-30",
+   "facts": [
+    "麂皮底適合室內、外出跑跳選橡膠底",
+    "手工輕微溢膠為正常現象"
+   ]
+  },
+  {
+   "kind": "groupbuy-sheet",
+   "url": "Sheet 即將開團 Elodie圍兜＋inchblue童鞋",
+   "readAt": "2026-11-30",
+   "facts": [
+    "檔期 2026-12-03～2026-12-09，類型 即將開團，連結尚未公布"
+   ]
+  },
+  {
+   "kind": "hiram",
+   "url": "Hiram 2026-11-30 字母題回 A（Claude 城對話）",
+   "readAt": "2026-11-30",
+   "facts": [
+    "舟夏學走路穿的是 inch blue，可寫進文章"
+   ]
+  }
+ ],
+ "notStated": [
+  "本團品項、款式、團購價、運費與出貨（賣場未公布，開團後補）"
+ ],
+ "media": "鞋款圖取自 inchblue.com 商品圖、圍兜圖取自 elodiedetails.com 商品與形象圖（Hiram 2026-11-30 授權用廠商圖）；舊團 groupbuy.tomali.com.tw/lv9zs 的文字與圖片未使用",
+ "technicalSeo": {
+  "author": {
+   "type": "Organization",
+   "name": "鷹式一家",
+   "url": "https://www.eaglish.store/"
+  },
+  "datePublished": "2026-11-30",
+  "dateModified": "2026-11-30",
+  "social": {
+   "ogImage": "https://www.eaglish.store/assets/elodie-inchblue/cover.webp",
+   "width": 1600,
+   "height": 1000
+  },
+  "structuredData": [
+   "Article",
+   "BreadcrumbList"
+  ],
+  "crawlableOfferFallback": "/#catalog"
+ },
+ "siteIntegration": {
+  "brand": "Elodie圍兜＋inchblue童鞋",
+  "category": "學步鞋與圍兜",
+  "journalCategory": "母嬰",
+  "excerpt": "英國威爾斯 inch blue 手工皮革學步鞋怎麼量尺寸、麂皮底和橡膠底怎麼選；瑞典 Elodie 口袋圍兜防水快乾、可機洗。學走路和學吃飯一起準備。",
+  "readLabel": "量好腳長再挑 →",
+  "cover": "/assets/elodie-inchblue/cover.webp",
+  "card": "/assets/elodie-inchblue/product-card.webp",
+  "coverSource": "/assets/elodie-inchblue/cover-source.html",
+  "coverIdentity": "inch blue",
+  "coverReview": {
+   "identityVisible": true,
+   "realPhotoPreserved": true,
+   "mobileCardLegible": true,
+   "viewportWidths": [
+    320,
+    390,
+    768,
+    1440
+   ],
+   "reviewer": "Grace",
+   "reviewScope": "Grace 2026-11-30 看過 cover.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Elodie × inch blue 字樣與標題可讀；右側為品牌官網商品圖與形象圖，未修改。"
+  },
+  "catalogKey": "elodieInchblue"
+ }
+}
