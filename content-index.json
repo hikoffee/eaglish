@@ -150,7 +150,7 @@
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "1914d97e672d769aa3ad046d4853ef0c0d2e6bd138bab409377bec89f9f2f2ca"
+      "sourceHash": "7befeda43b314e9c2c6d85be5a98baaf18b3efd6f7851f358069e77ed67625bb"
     },
     {
       "slug": "baby-bottles",
@@ -271,7 +271,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "dfccfa7d907afdb874f3629881822da70de1911352e3dec10f54c8a912736438"
+      "sourceHash": "beda7387453c278f4a22dee6b1b1d1428f27926e72efc78b9d936ffdc7952acf"
     },
     {
       "slug": "bible-for-kids",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "345bae8809bb1f24068aacf44f14e08c57ba43f1a3f6941f9d32b03c0191e61f"
+      "sourceHash": "28b8758b4da8ffe7e94197f5e2541f79b070b283a8fd70f6fce9f7524908ba0f"
     },
     {
       "slug": "breast-pump",
@@ -467,7 +467,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-11-13",
-      "sourceHash": "1888da7a9ae5d7ff30b67d32f5311d62080f92a2b053d93c4620a035397b5c7c"
+      "sourceHash": "019df1412560b8dfa4d37f7f9083f8bd381f64d50df417fd797db654c03ddbf4"
     },
     {
       "slug": "buddyphones",
@@ -578,7 +578,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "f720eca2cbec8706034f286a99b0165e24337ec09f852f88553904d7c178f039"
+      "sourceHash": "431cb210dfdc8e901b7b61b6f93ba43ae732d54347082e1077a5158c409b5d9e"
     },
     {
       "slug": "confinement-center",
@@ -764,7 +764,7 @@
       "cluster": null,
       "published": "2026-10-22",
       "modified": "2026-10-22",
-      "sourceHash": "89a28a18106299561f2183305914ef390a382c7d4e30f739563d5a6a63469828"
+      "sourceHash": "ae2b3adbea62d19575c0c432f2d2896ea69ab99d22ae84b6eca9cd3620b1e7f2"
     },
     {
       "slug": "dust-mite-vacuum",
@@ -916,7 +916,7 @@
       "cluster": null,
       "published": "2026-09-29",
       "modified": "2026-09-29",
-      "sourceHash": "035fc53257fbc66cabf97ab3b039de58fff76994cd0e72fd93863f14b635e424"
+      "sourceHash": "3e0a9fe5850a0f0fe86bf4977090b4845e02643d95e23a5eca4583b3ef02d965"
     },
     {
       "slug": "elodie-inchblue",
@@ -1130,7 +1130,7 @@
       "cluster": "table",
       "published": "2026-09-12",
       "modified": "2026-09-12",
-      "sourceHash": "25b73db47b3068e5e280f6b0d7d36abe591b67c42adb22a18a60b5c174f629d1"
+      "sourceHash": "cb7b18ab6731cae85d3e114e1527c9580f1769c9c508409e5d0196ab5befe211"
     },
     {
       "slug": "futian-farm",
@@ -1355,7 +1355,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-10-13",
-      "sourceHash": "e683330d7e4ba53ee1d5584a63563544f0d691ee4200462fa6b087ab832b0505"
+      "sourceHash": "40ed256cb4201a486df0a88d4696590f1a351af9add41d8e591819d23ad29b1a"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1431,7 +1431,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "e5e83492059723eca351932d0228c9bf8d2211797fcb387185851b908f283866"
+      "sourceHash": "05315158f2fa1f7ccf6bf2e6eee6f01b914c4268a8e33d26f60f0e186911b966"
     },
     {
       "slug": "jews-education",
@@ -1897,7 +1897,7 @@
       "cluster": null,
       "published": "2026-10-13",
       "modified": "2026-10-14",
-      "sourceHash": "068cae01ecca3f8fce00fc52d64ebf6386f27edfaf565a2168b95d84dd15a9bf"
+      "sourceHash": "69444946573e5ee8ef2a02da8f23fbb0e7c5415fe5d85a0acad8f49bf81fcb7b"
     },
     {
       "slug": "lange",
@@ -2031,7 +2031,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "9fb2478276b88ec51d98f003d448762a9949c70b7c89bc00b6046be102a5901d"
+      "sourceHash": "8350d167dd53fa1d101662c412d135e9142587756d8648049dbebb88b701ff48"
     },
     {
       "slug": "luk",
