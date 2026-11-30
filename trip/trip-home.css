@@ -148,14 +148,14 @@ p.dest-meta{display:flex;align-items:center;min-height:44px}
 /* 我的旅程清單（Hallmark 元件改版 2026-11-30）：清單是一條路線，編號站點連成一線；
    一個主動作（自己的清單＝開地圖路線，分享來的＝存成我的清單），複製與分享是文字動作。 */
 .plan-saved{margin-top:12px!important;counter-reset:none}
-.plan-saved li{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr) auto;align-items:start;gap:12px;padding:8px 0}
+.plan-saved li{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;column-gap:12px;padding:8px 0}
 .plan-saved li:not(:last-child)::before{content:"";position:absolute;left:15px;top:40px;bottom:-8px;width:2px;background:var(--th-line)}
 .plan-stop-number{position:relative;display:grid;place-items:center;width:32px;height:32px;border:2px solid var(--th-navy);border-radius:50%;background:var(--th-paper);color:var(--th-navy);font-family:var(--th-serif);font-size:15px;line-height:1}
 .plan-stop-body{display:flex;flex-direction:column;min-width:0}
 .plan-saved a{display:inline-flex;align-items:center;min-height:32px;font-size:16px;color:var(--th-ink);overflow-wrap:anywhere}
 .plan-saved a:hover{color:var(--th-navy);text-decoration:underline;text-underline-offset:4px}
 .plan-stop-meta{font-size:13px;line-height:1.5;color:var(--th-muted)}
-.plan-saved-tools{display:flex;align-items:center;margin-top:-8px}
+.plan-saved-tools{grid-column:2;display:flex;align-items:center;margin:0 0 0 -12px}
 .plan-icon-button{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--th-muted);cursor:pointer;transition:background-color .15s ease,color .15s ease}
 .plan-icon-button svg,.plan-list-actions svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .plan-icon-button:hover{background:var(--th-paper-2);color:var(--th-navy)}
@@ -238,4 +238,5 @@ p.dest-meta{display:flex;align-items:center;min-height:44px}
 .plan-list-status:empty{display:none}
 .plan-list-status textarea{display:block;width:100%;margin-top:8px;font:inherit;font-size:14px;line-height:1.6}
 .plan-list-actions [hidden]{display:none!important}
-@media (max-width:600px){.plan-list-actions{display:grid;grid-template-columns:minmax(0,1fr)}.plan-list-actions .is-primary{justify-content:center}.plan-list-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
+.plan-list-actions span{white-space:nowrap}
+@media (max-width:600px){.plan-list-actions{display:grid;grid-template-columns:minmax(0,1fr)}.plan-list-actions .is-primary{justify-content:center}}
