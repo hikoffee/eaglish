@@ -18,8 +18,8 @@ const attr = v => String(v ?? '').replaceAll('&', '&amp;').replaceAll('"', '&quo
 const ORIGIN = 'https://www.eaglish.store';
 const PUBLISHED = '2026-11-23';
 const MODIFIED = '2026-11-25';
-const SERIES_CSS = '/blog/kidsread/kidsread.css?v=20261129-newbooks2';
-const SERIES_JS = '/blog/kidsread/kidsread.js?v=20261123';
+const SERIES_CSS = '/blog/kidsread/kidsread.css?v=20261130-gallery';
+const SERIES_JS = '/blog/kidsread/kidsread.js?v=20261130-gallery';
 
 const C = JSON.parse(read('data/kidsread/catalog.json'));
 const items = C.items.filter(i => i.status === 'active');
@@ -164,8 +164,11 @@ function newBooksHtml() {
   const inBundle = id => BUNDLES.sets.filter(b => b.items.some(([x]) => x === id)).map(b => b.key);
   const pic = (ph, sizes, lazy = true) => `<img src="${attr(ph.f640)}" srcset="${attr(ph.f640)} 640w, ${attr(ph.f)} 1280w" sizes="${sizes}" width="${ph.w}" height="${ph.h}" alt="${attr(ph.alt)}"${lazy ? ' loading="lazy"' : ''} decoding="async">`;
   return `<p>${esc(`這次 KidsRead 有 ${items.filter(i => i.isNew).length} 套新書，下面是我們家已經拿到、實際讀過的 ${NEWBOOKS.books.length} 套。每張照片都是孩子在家讀的樣子；點書名可以看完整介紹，喜歡就加進選購清單。`)}</p><div class="kr-newbooks">${NEWBOOKS.books.map((b, i) => {
-    const it = byId[b.id], keys = inBundle(b.id), [main, ...more] = b.photos;
-    return `<article class="kr-newbook${i === 0 ? ' is-lead' : ''}" data-book="${attr(it.id)}"><figure class="kr-newbook-main">${pic(main, i === 0 ? '(min-width:900px) 680px, 100vw' : '(min-width:760px) 340px, 100vw', i !== 0)}</figure>${more.length ? `<div class="kr-newbook-more">${more.map(ph => `<figure>${pic(ph, '(min-width:760px) 170px, 25vw')}</figure>`).join('')}</div>` : ''}<div class="kr-newbook-body"><p class="kr-newbook-hook">${esc(b.hook)}</p><p class="kr-newbook-name" role="heading" aria-level="3"><a href="${attr(bookHref(it))}">${esc(it.name)}</a></p>${badges(it)}<p class="kr-newbook-text">${esc(b.text)}</p><p class="kr-newbook-actions"><a href="${attr(bookHref(it))}">看完整介紹 →</a>${keys.length ? `<a href="#bundle-${keys[keys.length - 1].toLowerCase()}">在 ${keys.join('、')} 套組裡</a>` : ''}</p></div></article>`;
+    const it = byId[b.id], keys = inBundle(b.id);
+    const photos = b.photos, n = photos.length, mainSizes = i === 0 ? '(min-width:900px) 680px, 100vw' : '(min-width:760px) 340px, 100vw';
+    // 照片區：大圖可左右滑（CSS scroll-snap，不開 JS 也能滑）；縮圖、計數與全螢幕放大由 kidsread.js 疊上去。
+    const gallery = `<div class="kr-photos" data-kr-gallery data-count="${n}"><div class="kr-photos-track" data-kr-track${n > 1 ? ` tabindex="0" role="region" aria-roledescription="照片輪播" aria-label="${attr(it.name)}的照片，共 ${n} 張，可左右滑動"` : ''}>${photos.map((ph, k) => `<figure class="kr-photos-slide" data-kr-slide="${k}"><button type="button" class="kr-photos-zoom" data-kr-zoom="${k}" aria-label="放大看第 ${k + 1} 張照片：${attr(ph.alt)}">${pic(ph, mainSizes, i !== 0 || k > 0)}</button></figure>`).join('')}</div>${n > 1 ? `<p class="kr-photos-count" data-kr-count-label aria-hidden="true"><span data-kr-now>1</span> / ${n}</p><div class="kr-photos-thumbs" role="group" aria-label="選擇照片">${photos.map((ph, k) => `<button type="button" data-kr-thumb="${k}" aria-label="看第 ${k + 1} 張，共 ${n} 張"${k === 0 ? ' aria-current="true"' : ''}>${pic(ph, '(min-width:760px) 120px, 20vw')}</button>`).join('')}</div>` : ''}</div>`;
+    return `<article class="kr-newbook${i === 0 ? ' is-lead' : ''}" data-book="${attr(it.id)}">${gallery}<div class="kr-newbook-body"><p class="kr-newbook-hook">${esc(b.hook)}</p><p class="kr-newbook-name" role="heading" aria-level="3"><a href="${attr(bookHref(it))}">${esc(it.name)}</a></p>${badges(it)}<p class="kr-newbook-text">${esc(b.text)}</p><p class="kr-newbook-actions"><a href="${attr(bookHref(it))}">看完整介紹 →</a>${keys.length ? `<a href="#bundle-${keys[keys.length - 1].toLowerCase()}">在 ${keys.join('、')} 套組裡</a>` : ''}</p></div></article>`;
   }).join('')}</div>`;
 }
 function bookSection(it) {
