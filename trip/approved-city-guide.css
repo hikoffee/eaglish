@@ -14,13 +14,14 @@
 .approved-planner form{padding:20px;background:#faf7f0;border:1px solid #dcd5c9}
 .approved-plan-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .approved-plan-fields label{display:flex;flex-direction:column;gap:7px;font-size:14px}
-.approved-planner select,.approved-planner input{max-width:100%;min-width:0;min-height:44px;border:1px solid #c4bba9;padding:9px;background:#fcfaf5;color:#494139;font:inherit}
+.approved-planner select,.approved-planner input{max-width:100%;min-width:0;min-height:44px;border:1px solid #c4bba9;padding:9px;background:#fcfaf5;color:#494139;font:inherit;font-size:16px}
 .approved-planner button{min-height:44px;border:1px solid #c4bba9;padding:9px 13px;background:#fcfaf5;color:#494139;font:inherit;cursor:pointer}
 .approved-planner button[aria-pressed=true]{background:#784b39;color:#fff}
 .approved-planner [data-plan-days]{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .approved-plan-note,.approved-planner [data-plan-summary]{font-size:14px;line-height:1.8}
 .approved-plan-warnings{padding:16px 16px 16px 32px;background:#f2eee5;border-left:3px solid #bb7658;font-size:14px;line-height:1.8}
 .approved-plan-timeline{list-style:none;margin:16px 0;padding:0}
+.approved-plan-timeline li>strong{font-variant-numeric:tabular-nums}
 .approved-plan-timeline li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;border-top:1px solid #dcd5c9;padding:16px 0}
 .approved-plan-timeline p{margin:0 0 8px}
 .approved-planner :focus-visible{outline:3px solid #784b39;outline-offset:3px}
@@ -84,3 +85,13 @@
 .th-planner .approved-plan-export-more{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--plan-line)}
 .th-planner .approved-plan-export .approved-plan-export-more button{justify-content:flex-start;width:100%;min-height:48px;padding:12px 4px;border-bottom:1px solid var(--plan-line);font-size:15px;text-align:left}
 @media(prefers-reduced-motion:reduce){.approved-plan-export button,.approved-plan-export-more button span{transition:none}}
+/* Interface Skills 試用（2026-11-30，Hiram「ＡＣＥ」A）：better-interface 審一頁城市攻略後的修正。
+   1 iOS 輸入框小於 16px 會整頁放大（better-typography「Inputs at 16px」）：規劃器下拉與日期欄 16px，國家規劃器同。
+   2 字級下限 12px（better-typography「Size floors」）：小標、作者列、首圖說明。
+   3 時刻欄用等寬數字（better-typography「Tabular numbers」）。
+   4 手機浮動「行程規劃」鈕不再蓋住鍵盤聚焦的卡片（WCAG 2.4.12，better-accessibility）。
+   5 麵包屑連結點擊範圍加高，不影響排版（better-accessibility「Minimum hit area」建議）。 */
+.th-planner[data-country-planner] :is(select,input){font-size:16px}
+.approved-city-guide .eyebrow{font-size:12px}
+.approved-city-guide .breadcrumbs a{padding-block:8px}
+@media(max-width:700px){.approved-city-guide .byline{font-size:12px}html:has(.trip-plan-entry){scroll-padding-bottom:140px}}
