@@ -2037,6 +2037,27 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-11-30 看過 cover.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Elodie × inch blue 字樣與標題可讀；右側為品牌官網商品圖與形象圖，未修改。"
       }
+    },
+    "/blog/aisenuo-scissors/": {
+      "identity": "愛森諾",
+      "image": "/assets/aisenuo-scissors/cover.webp",
+      "imageSha256": "7465b6803c7029292a8e902b285498bfa8292a75a1c44cb871054d53aeb2b5e5",
+      "source": "/assets/aisenuo-scissors/cover-source.html",
+      "sourceSha256": "ba09a3b68823da0af7826cdea29c16ef997e33647adb603552cb1eea8029eeac",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "7465b6803c7029292a8e902b285498bfa8292a75a1c44cb871054d53aeb2b5e5",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-11-30 看過 cover.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：愛森諾字樣與標題可讀；右側為團購 Sheet 圖片，未修改。"
+      }
     }
   }
 }
