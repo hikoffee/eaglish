@@ -1,5 +1,6 @@
 import {matchingApprovedRoutes,assessApprovedCityRoute,feasibleApprovedDates,approvedPlanParameters,approvedPlanShareUrl} from './approved-plan-model.mjs';
 import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton} from './approved-plan-export.mjs';
+import {renderDayLine} from './approved-day-line.mjs';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
 export const renderPlanIssues=items=>items.length?`<ul class="approved-plan-warnings">${items.map(i=>`<li>${esc(i.message)} ${link(i.url,i.linkLabel||'查官方日期與條件')}</li>`).join('')}</ul>`:'';
@@ -7,7 +8,7 @@ export const renderPlanShareLink=url=>`<label>行程連結<input readonly value=
 export function renderApprovedPlanDay(city,day,assessment,{page='' }={}){
  if(city.planner.executionProfile?.kind==='malaysia-constraints/v1')assessment={...assessment,...Object.fromEntries(['blocked','unknown','reminders'].map(key=>[key,assessment[key].filter(i=>i.kind!=='date-required').map(i=>({...i,linkLabel:'查看相關資料'}))]))};
  const places=new Map(city.places.map(p=>[p.id,p]));
- return `<article class="approved-plan-day"><h3>${esc(day.title)}</h3><p>${esc(day.description)}</p>${renderPlanIssues(assessment.blocked)}${renderPlanIssues(assessment.unknown)}${day.blocks?.length?`<ol class="approved-plan-timeline">${day.blocks.map(b=>`<li><strong>${esc(b.start)}–${esc(b.end)}</strong><div><p>${esc(b.description)}</p>${b.placeIds.map(id=>`<a href="${esc(page)}#${esc(id)}">${esc(places.get(id).title)}</a>`).join(' · ')}</div></li>`).join('')}</ol>`:day.stops.length?`<p>${day.stops.map(id=>`<a href="${esc(page)}#${esc(id)}">${esc(places.get(id).title)}</a>`).join(' → ')}</p>`:''}${renderPlanIssues(assessment.reminders)}</article>`;
+ return `<article class="approved-plan-day"><h3>${esc(day.title)}</h3><p>${esc(day.description)}</p>${renderPlanIssues(assessment.blocked)}${renderPlanIssues(assessment.unknown)}${renderDayLine(day,places)}${day.blocks?.length?`<ol class="approved-plan-timeline">${day.blocks.map(b=>`<li><strong>${esc(b.start)}–${esc(b.end)}</strong><div><p>${esc(b.description)}</p>${b.placeIds.map(id=>`<a href="${esc(page)}#${esc(id)}">${esc(places.get(id).title)}</a>`).join(' · ')}</div></li>`).join('')}</ol>`:day.stops.length?`<p>${day.stops.map(id=>`<a href="${esc(page)}#${esc(id)}">${esc(places.get(id).title)}</a>`).join(' → ')}</p>`:''}${renderPlanIssues(assessment.reminders)}</article>`;
 }
 
 export function bindApprovedCityPlanner(doc=document,location=window.location){
