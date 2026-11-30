@@ -16,5 +16,5 @@
  .city-guide .city-guide-hero,.city-guide .city-guide-hero[data-hero-layout="landscapes"]{display:grid;grid-template-columns:var(--hero-support-columns);grid-template-rows:auto auto;gap:12px 8px;padding:0;scroll-snap-type:none}
  .city-guide .city-guide-hero [data-hero-slot="main"],.city-guide .city-guide-hero[data-hero-layout="landscapes"] [data-hero-slot="main"]{grid-column:1/3;grid-row:1}
  .city-guide .city-guide-hero figure{margin:0;flex:none}
- .city-guide .city-guide-hero figcaption{font-size:11px;padding:0;letter-spacing:0}
+ .city-guide .city-guide-hero figcaption{font-size:12px;padding:0;letter-spacing:0}
 }
