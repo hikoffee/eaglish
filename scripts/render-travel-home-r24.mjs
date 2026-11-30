@@ -200,16 +200,18 @@ function renderPlanning(model){
  const offers=travelHomeCommerce.offers.map(o=>`<li class="offer" data-offer-country="${escape(o.countryId)}"><a class="offer-guide" href="${escape(o.guideHref)}">${escape(o.title)}</a><span class="offer-links">${o.providers.map(p=>`<a href="${escape(p.url)}" target="_blank" rel="sponsored noopener">${escape(p.label.split('：')[0])} ${arrow}<span class="sr-only">：${escape(p.label)}（另開新分頁）</span></a>`).join('')}</span></li>`).join('');
  // The saved Taiwan list lives in this browser only (the atlas used the same key);
  // the card appears only when a reader has saved places.
- const listData=Object.fromEntries(taiwan.places.map(p=>{const link=placeLink(p);return [p.id,[p.name,link.href]];}));
+ // [名稱, 連結, Google 地圖查詢字, 類別, 縣市]：清單可以複製成文字、串成地圖路線（Hiram 2026-11-30：行程要能匯出、複製貼上）。
+ const categoryLabel={attraction:'景點',restaurant:'餐廳',hotel:'住宿'};
+ const listData=Object.fromEntries(taiwan.places.map(p=>{const link=placeLink(p);return [p.id,[p.name,link.href,p.maps.query,categoryLabel[p.category]||'',taiwan.countyById.get(p.countyIds[0])?.name||'']];}));
  return `<section class="home-block" id="planning" aria-labelledby="planning-title"><div class="wrap">
 <div class="block-head"><h2 id="planning-title">把旅程排好</h2></div>
 <div class="plan-grid">
-<article class="plan-card plan-list" id="atlas-planning" aria-labelledby="plan-title" data-trip-list hidden><h3 id="plan-title">我的旅程清單</h3><p class="plan-text" data-trip-list-count></p><ol class="plan-saved" data-trip-list-items></ol><p class="sr-only" id="trip-list-feedback" role="status" aria-live="polite"></p><a class="plan-link" href="/trip/taiwan/">看台灣全部地點</a></article>
+<article class="plan-card plan-list" id="atlas-planning" aria-labelledby="plan-title" data-trip-list hidden><h3 id="plan-title">我的旅程清單</h3><p class="plan-text" data-trip-list-count></p><p class="plan-shared" data-trip-list-shared hidden></p><ol class="plan-saved" data-trip-list-items></ol><div class="plan-list-actions" data-trip-list-actions hidden><button type="button" data-list-action="save" hidden>存成我的清單</button><button type="button" data-list-action="copy">複製清單文字</button><a data-list-action="route" target="_blank" rel="noopener noreferrer">在 Google 地圖看路線</a><button type="button" data-list-action="share">分享清單連結</button></div><p class="plan-list-status" data-trip-list-status role="status" aria-live="polite"></p><p class="sr-only" id="trip-list-feedback" role="status" aria-live="polite"></p><a class="plan-link" href="/trip/taiwan/">看台灣全部地點</a></article>
 <article class="plan-card"><h3>住在哪一區</h3><p class="plan-text">先看每天想去哪裡，再選落腳的區域，少搬一次行李。各地指南都有我們住過的地方。</p><a class="plan-link" href="#guides">從當地指南找住宿區域</a></article>
 <article class="plan-card plan-paused"><h3>便宜機票雷達</h3><p class="plan-status">暫停更新</p><p class="plan-text">機票雷達目前暫停更新。出發日期確定後，再向航空公司或訂票平台核對票價、行李與退改條件。</p><a class="plan-link" href="#destinations">先看看想去的地方</a></article>
 <article class="plan-card"><h3>活動與票券</h3><p class="plan-text">先看實訪指南，再比較適合自己日期的票券。</p><p class="plan-note home-affiliate-note">${escape(travelHomeCommerce.disclosure)}</p><ul class="offers">${offers}</ul></article>
 </div>
-<script type="application/json" id="trip-list-places" data-storage-key="${planStorageKey}">${json(listData)}</script>
+<script type="application/json" id="trip-list-places" data-storage-key="${planStorageKey}" data-maps-search="https://www.google.com/maps/search/?api=1&amp;query=" data-maps-dir="https://www.google.com/maps/dir/?api=1">${json(listData)}</script>
 </div></section>`;
 }
 

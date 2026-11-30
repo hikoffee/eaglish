@@ -207,3 +207,15 @@ p.dest-meta{display:flex;align-items:center;min-height:44px}
  .trip-home *{transition:none!important;scroll-behavior:auto!important}
  .dest-link:hover img{transform:none}
 }
+/* 我的旅程清單：排序、複製文字、地圖路線、分享連結（Hiram 2026-11-30） */
+.plan-saved-tools{display:flex;flex:none;align-items:center}
+.plan-saved button:disabled{opacity:.35;cursor:default}
+.plan-shared{margin-top:8px!important;padding:10px 12px;border-radius:8px;background:var(--th-paper-2);font-size:14px;line-height:1.7}
+.plan-list-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.plan-list-actions button,.plan-list-actions a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--th-line);border-radius:999px;background:transparent;font:inherit;font-size:14px;color:var(--th-navy);cursor:pointer;text-decoration:none}
+.plan-list-actions button:hover,.plan-list-actions a:hover{border-color:var(--th-navy)}
+.plan-list-actions [data-list-action=save]{border-color:var(--th-navy);background:var(--th-navy);color:var(--th-white)}
+.plan-list-status{margin-top:8px!important;font-size:13.5px;line-height:1.7;color:var(--th-muted)}
+.plan-list-status:empty{display:none}
+.plan-list-status textarea{display:block;width:100%;margin-top:6px;font-size:13px;line-height:1.6}
+.plan-list-actions [hidden]{display:none!important}
