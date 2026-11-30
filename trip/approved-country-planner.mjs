@@ -51,7 +51,7 @@ export function bindApprovedCountryPlanner(doc=document,location=window.location
  doc.addEventListener('approved:country-preset',e=>{applyRoute(e.detail.routeId);activeDay=0;render();});
  host.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-plan-all')){showAll=!showAll;render();result.querySelector('[data-plan-all]')?.focus({preventScroll:true});}if(b.dataset.countryDay!==undefined){activeDay=Number(b.dataset.countryDay);showAll=false;render();syncUrl();result.querySelector(`[data-country-day="${activeDay}"]`)?.focus({preventScroll:true});}if(b.hasAttribute('data-country-share')){const url=approvedPlanShareUrl(location.href,{...get(),day:activeDay}),s=host.querySelector('[data-country-share-status]');try{await navigator.clipboard.writeText(url);s.textContent='已複製行程連結。';}catch{s.innerHTML=`<label>複製連結<input readonly value="${esc(url)}"></label>`;s.querySelector('input').select();}}});
  host.hidden=false;doc.querySelector('[data-country-plan-fallback]').hidden=true;
- exporter=mountPlanExport(host,result,{getModel:()=>lastModel,fileName:`${country.id}-trip`});
+ exporter=mountPlanExport(host,status,{getModel:()=>lastModel,fileName:`${country.id}-trip`});
  render();
 }
 if(typeof document!=='undefined')bindApprovedCountryPlanner();

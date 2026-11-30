@@ -74,7 +74,7 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
   }
  });
  host.hidden=false;doc.querySelector('[data-plan-fallback]')?.setAttribute('hidden','');
- exporter=mountPlanExport(host,host.querySelector('[data-plan-alternatives]'),{getModel:()=>lastModel,fileName:`${city.id}-trip`});
+ exporter=mountPlanExport(host,host.querySelector('[data-plan-summary]'),{getModel:()=>lastModel,fileName:`${city.id}-trip`});
  render();
 }
 if(typeof document!=='undefined')bindApprovedCityPlanner();
