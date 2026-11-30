@@ -15,6 +15,22 @@
     "source": "e9d342e965e1d44588f25c85be8ee5eea0f58479804cfe8a1eb5630156764719",
     "variant": "6065c6663461df18dda641f41769f3b0dc5cb5b8878297dd56405c7f6da51452"
   },
+  "/assets/aisenuo-scissors/cover-480.webp": {
+    "source": "7465b6803c7029292a8e902b285498bfa8292a75a1c44cb871054d53aeb2b5e5",
+    "variant": "21af6328ea2298eb9f25e5dd97815752bba634e23989a15e85649169caca8ba3"
+  },
+  "/assets/aisenuo-scissors/cover-960.webp": {
+    "source": "7465b6803c7029292a8e902b285498bfa8292a75a1c44cb871054d53aeb2b5e5",
+    "variant": "93d65d9698f849553ddc2e7f8d7766eab9cb730c2313c7e6d587462ce4acf5ae"
+  },
+  "/assets/aisenuo-scissors/product-card-480.webp": {
+    "source": "e41644b07ac06387159be4416f5be4afd01533438e62901d356ddcada5169248",
+    "variant": "a9e80ab4bc96ea8b28cba79efd5989d3377923c6f097d2c29d811ebdc1cbe6b6"
+  },
+  "/assets/aisenuo-scissors/product-card-960.webp": {
+    "source": "e41644b07ac06387159be4416f5be4afd01533438e62901d356ddcada5169248",
+    "variant": "f833c61b0fcdea3aaab251523b808459c2ec78bedb57a1ed3029adc421226e7e"
+  },
   "/assets/artisan-cb301/blog-cover-v2-480.webp": {
     "source": "a9aae1fbe3f47360a002a1c4cb6da576cf7a4d6972589948dbf4a9656b3b6fb1",
     "variant": "20ca8b2992e8b5778cb871a0bcc4e2258093c3748917606d508fc8cd33bedfb1"
@@ -162,6 +178,22 @@
   "/assets/eben/cover-480.webp": {
     "source": "960f1bd3f6217e95d70cd068a39a8b13ddfddca5e46f50a8295c1a1353c7a214",
     "variant": "e6a863b9aeb2caafa7680408c287bbf766924af401e1c9815328ecd5718c77e0"
+  },
+  "/assets/elodie-inchblue/cover-480.webp": {
+    "source": "5ec139b271c6b701bc8547fe00b80233f0da55baa07a68d0b08a517b98548f64",
+    "variant": "60d64ec6048cf7df6b912adde9c5a5cf20e1fd9cca081569e9967a4e5421d23e"
+  },
+  "/assets/elodie-inchblue/cover-960.webp": {
+    "source": "5ec139b271c6b701bc8547fe00b80233f0da55baa07a68d0b08a517b98548f64",
+    "variant": "5374b34ae8265070d4d24d94154dfbcde18b4f3ab40c2dbef085acd1b8ce3b32"
+  },
+  "/assets/elodie-inchblue/product-card-480.webp": {
+    "source": "acdbbf5043ab09e1d202aab4033233731285dbbaf31990772acbd121b7f6a2c5",
+    "variant": "6b98703fad2a733c302beb3f5b470735e51432690a6b1af3fba51620c486b91f"
+  },
+  "/assets/elodie-inchblue/product-card-960.webp": {
+    "source": "acdbbf5043ab09e1d202aab4033233731285dbbaf31990772acbd121b7f6a2c5",
+    "variant": "99bd337f68faab091a5f25029e4867dab9a380c35f160616001a7c875765cca4"
   },
   "/assets/fushan-frozen/product-card-480.webp": {
     "source": "043be688e155f4220f288428e652e3f9900d4d2ae273b321418da2a1329cdf64",
@@ -674,6 +706,22 @@
   "/assets/guides/yilan-walden-hotel/cover-960.webp": {
     "source": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
     "variant": "7636fae5feb2d6c92ab87ec706817f302bac2193d8cb7d714be91354507f0cb7"
+  },
+  "/assets/guxon/cover-480.webp": {
+    "source": "1cbf962292f5b62a53045bdd35764c477e5cd5634ed678cfe9f628e6be2526b5",
+    "variant": "12f576f328e2b13bdcd10481a32b8ab1bbcb609d1d474b4325eb002f0b61e190"
+  },
+  "/assets/guxon/cover-960.webp": {
+    "source": "1cbf962292f5b62a53045bdd35764c477e5cd5634ed678cfe9f628e6be2526b5",
+    "variant": "567eab4b972b6bf41031803305f52d226a5bc9f652a538faa182e345d7dbc308"
+  },
+  "/assets/guxon/product-card-480.webp": {
+    "source": "309aba6147631f2a5132bfb2705350d2778f7db390727da11078b268c2b3859d",
+    "variant": "201483b6ff0ca5c0a2544200b0f4d5bf5c14f0b2e66d58a28448d0f6bce41f13"
+  },
+  "/assets/guxon/product-card-960.webp": {
+    "source": "309aba6147631f2a5132bfb2705350d2778f7db390727da11078b268c2b3859d",
+    "variant": "497951e8839d1cc9d9977b520aee4eed922ac85550b0cadba647dc0be4881acd"
   },
   "/assets/hereu-tag/cover-480.webp": {
     "source": "99a70f19ea673c9190d8007b8f7966c137b2f95801107b8465b3085d60da1011",

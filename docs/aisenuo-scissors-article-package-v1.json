@@ -1,0 +1,28 @@
+{
+ "schema": "eaglish.article-package/v1",
+ "editorialStatus": "Grace 撰寫；Kingdom GB-071（Bingo 經 Hugo）；Hiram 2026-11-30 SOP：先寫文、圖片之後補（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）",
+ "identity": {"slug": "aisenuo-scissors", "title": "愛森諾可拆式萬用剪刀：剪食物、開蟹殼、拆包裹，刀身拆開好清洗"},
+ "sources": [
+  {"kind": "retail-listing", "url": "https://www.momoshop.com.tw/product/11549473", "readAt": "2026-11-30", "facts": ["品名：ARSENAL 愛森諾可拆式多功能萬用剪刀-附保護套（嚴選日本不鏽鋼／台灣製造）", "材質 不鏽鋼、PP＋TPR；全長 206mm；淨重 140g；不鏽鋼產地日本；製造產地台灣", "粗、細齒刀刃設計剪時不打滑；可拆式刀身便利清潔；加大止滑手柄（搜尋摘要）"]},
+  {"kind": "media-review", "url": "https://www.cool3c.com/article/244205", "readAt": "2026-11-30", "facts": ["鋸齒夾能開秋蟹、側面刀能拆包裹；握把可放四根手指；軸心可拆開清洗（搜尋摘要）"]},
+  {"kind": "retail-listing", "url": "https://en.pinkoi.com/product/5xGd6Ave", "readAt": "2026-11-30", "facts": ["Arsenal 為台灣手工具品牌，20 年國際品牌代工與加工經驗（搜尋摘要）"]},
+  {"kind": "groupbuy-sheet", "url": "Sheet 即將開團 愛森諾剪刀", "readAt": "2026-11-30", "facts": ["檔期 2026-12-07～2026-12-13；描述「輕鬆俐落、舒適省力、讓你勤剪持家」；image 欄圖（紅綠黑三色、可拆式設計方便清洗）"]},
+  {"kind": "community", "url": "mykingdom library/groupbuy/qa.csv CQA-aisenuo-scissors-91", "readAt": "2026-11-30", "facts": ["社群問「舟夏用的食物剪刀什麼時候開？」小編回 12/7"]}
+ ],
+ "notStated": ["團購價、組合、運費、出貨（賣場未公布）", "是否可用洗碗機、煮沸", "保固"],
+ "media": "封面與內文圖為團購 Sheet image 欄（Hiram Drive 愛森諾剪刀.png，500×375）；Hiram 之後提供高解析圖再替換",
+ "technicalSeo": {"author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "social": {"ogImage": "https://www.eaglish.store/assets/aisenuo-scissors/cover.webp", "width": 1600, "height": 1000}, "structuredData": ["Article", "BreadcrumbList"], "crawlableOfferFallback": "/#catalog"},
+ "siteIntegration": {
+  "brand": "愛森諾剪刀",
+  "category": "廚房剪刀",
+  "journalCategory": "居家",
+  "excerpt": "日本不鏽鋼刀刃、台灣製造的可拆式萬用剪刀：剪肉剪蝦殼不打滑、鋸齒夾開蟹殼、側刀拆包裹，刀身拆開連軸心都洗得到。",
+  "readLabel": "看它能剪什麼 →",
+  "cover": "/assets/aisenuo-scissors/cover.webp",
+  "card": "/assets/aisenuo-scissors/product-card.webp",
+  "coverSource": "/assets/aisenuo-scissors/cover-source.html",
+  "coverIdentity": "愛森諾",
+  "coverReview": {"identityVisible": true, "realPhotoPreserved": true, "mobileCardLegible": true, "viewportWidths": [320, 390, 768, 1440], "reviewer": "Grace", "reviewScope": "Grace 2026-11-30 看過 cover.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：愛森諾字樣與標題可讀；右側為團購 Sheet 圖片，未修改。"},
+  "catalogKey": "aisenuoScissors"
+ }
+}
