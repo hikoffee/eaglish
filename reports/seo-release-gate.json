@@ -1,17 +1,38 @@
 {
   "counts": {
-    "pages": 142,
+    "pages": 145,
     "blocking": 0,
-    "warnings": 40,
-    "total": 40
+    "warnings": 43,
+    "total": 43
   },
   "findings": [
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
+      "file": "blog/aisenuo-scissors/index.html",
+      "index": 7707
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
+      "file": "blog/elodie-inchblue/index.html",
+      "index": 11239
+    },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
       "index": 10483
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-guxon",
+      "file": "blog/guxon/index.html",
+      "index": 11196
     },
     {
       "level": "warn",
@@ -214,49 +235,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9063
+      "index": 9087
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9177
+      "index": 9201
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9291
+      "index": 9315
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9404
+      "index": 9428
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9518
+      "index": 9542
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 59829
+      "index": 59853
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 59829
+      "index": 59853
     },
     {
       "level": "warn",
