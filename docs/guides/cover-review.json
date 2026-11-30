@@ -898,5 +898,20 @@
       768,
       1440
     ]
+  },
+  "play-mat-guide": {
+    "identityVisible": true,
+    "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+    "mobileCardLegible": true,
+    "note": "客廳 Alzipmat 小山屋自家實拍（兩兄弟坐在平鋪地墊上）完整保留在左側，右側卡片「遊戲地墊怎麼選」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-30",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
