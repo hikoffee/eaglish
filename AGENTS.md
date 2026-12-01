@@ -42,6 +42,7 @@ Every new or revised `/blog/` journal article (product, coupon or explainer) mus
 - Never keep a previous or closed campaign's dates, links, banners or rules.
 - Never pad with disclaimer phrases such as 「以賣場為準」「請以開團後為準」「價格依某日整理」「僅供參考」「不保證」. If a fact can't be found, leave it out.
 - Own family photos and experience may stay, framed as experience.
+- In-article TOC (目錄, Hiram 2026-12-01): one shared template `/blog/article-toc.css` (the KidsRead style: hairlines, 「這篇目錄」, plain green chapter names at least 24px apart). Article CSS never restyles the TOC; `tests/article-toc-everywhere.test.mjs` enforces it.
 
 ### One-line city request: current canonical section 八
 
