@@ -2,7 +2,7 @@ import {matchingApprovedRoutes,assessApprovedCityRoute,feasibleApprovedDates,app
 import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton,timeZoneFor} from './approved-plan-export.mjs';
 import {renderDayLine} from './approved-day-line.mjs';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
+const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="${/^https:\/\/www\.(klook|kkday|agoda)\.com\/.*[?&](aid|cid)=/.test(url)?'sponsored nofollow noopener':'noopener noreferrer'}">${esc(label)}</a>`:'';
 export const renderPlanIssues=items=>items.length?`<ul class="approved-plan-warnings">${items.map(i=>`<li>${esc(i.message)} ${link(i.url,i.linkLabel||'查官方日期與條件')}</li>`).join('')}</ul>`:'';
 export const renderPlanShareLink=url=>`<label>行程連結<input readonly value="${esc(url)}"></label>`;
 export function renderApprovedPlanDay(city,day,assessment,{page='' }={}){

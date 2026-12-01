@@ -79,7 +79,8 @@ test('affiliate offers resolve to existing guide anchors and unchanged source tr
   for(const provider of offer.providers){
    const escaped=provider.url.replaceAll('&','&amp;');
    assert.ok(source.includes(provider.url)||page.includes(`href="${escaped}"`),provider.url);
-   assert.ok(['affiliate.klook.com','www.kkday.com'].includes(new URL(provider.url).hostname));
+   // 2026-12-02 起 Klook 改用繁中商品頁直連帶 aid（AFF-LINKS-TRAVEL-V1），不再經 affiliate.klook.com 轉址。
+   assert.ok(['www.klook.com','www.kkday.com'].includes(new URL(provider.url).hostname));
    assert.ok(html.includes(`href="${provider.url.replaceAll('&','&amp;')}" target="_blank" rel="sponsored noopener"`));
   }
  }

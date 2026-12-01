@@ -104,8 +104,8 @@
       ],
       "bookingIntro": "基本入場、玻璃底船和 4D 電影可能分開販售。比較相同日期與旅客條件，再確認套票包含的活動。",
       "booking": [
-        {"provider": "Klook", "label": "Klook：查看入場與套票", "url": "https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F357-sea-life-bangkok-ocean-world-bangkok%2F", "affiliate": true},
-        {"provider": "KKday", "label": "KKday：查看入場與套票", "url": "https://www.kkday.com/zh-tw/product/2735?cid=22159", "affiliate": true}
+        {"provider": "Klook", "label": "Klook：查看入場與套票", "url": "https://www.klook.com/zh-TW/activity/357-sea-life-bangkok/?aid=43858", "affiliate": true},
+        {"provider": "KKday", "label": "KKday：海洋世界＋杜莎套票", "url": "https://www.kkday.com/zh-tw/product/2735?cid=22159", "affiliate": true}
       ]
     },
     {
@@ -136,7 +136,7 @@
       "videoSeconds":161,
       "sources":[{"label":"Safari World 官方票務與開園日","url":"https://ticket.safariworld.com/"},{"label":"泰國觀光局：Safari World 園區介紹","url":"https://www.tourismthailand.org/Attraction/safari-world"}],
       "bookingIntro":"先選 Safari Park、Marine Park 或雙園方案，再檢查車遊、接送、午餐與餵食是否包含。市區接送車不代表一定含園內車。",
-      "booking":[{"provider":"Klook","label":"Klook：比較雙園與接送方案","url":"https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F365-safari-world-bangkok%2F","affiliate":true}]
+      "booking":[{"provider":"Klook","label":"Klook：比較雙園與接送方案","url":"https://www.klook.com/zh-TW/activity/365-safari-world-bangkok/?aid=43858","affiliate":true}]
     },
     {
       "id":"th-bangkok-jurassic-world-experience",
@@ -174,7 +174,7 @@
       "videoSeconds":1548,
       "sources":[{"label":"Jurassic World 官方：場次、交通與參觀規則","url":"https://jurassicworldexperience.com/th/en/"}],
       "bookingIntro":"挑好日期與入場時段，確認兒童票、陪同規定和退改條款。餐點套票並非每個方案都有，依實際包含項目選擇。",
-      "booking":[{"provider":"Klook","label":"Klook：查看侏羅紀體驗場次","url":"https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F187815-jurassic-world-the-experience-bangkok-at-asiatique-the-riverfront%2F","affiliate":true}]
+      "booking":[{"provider":"Klook","label":"Klook：查看侏羅紀體驗場次","url":"https://www.klook.com/zh-TW/activity/187815-jurassic-world/?aid=43858","affiliate":true}]
     },
     {
       "id":"th-bangkok-asiatique-riverfront",
