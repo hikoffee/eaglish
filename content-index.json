@@ -251,7 +251,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0b92c411ee999718273b52dab518552010b0d7f75ada9f0ed0097b66aad0ac59"
+      "sourceHash": "000350b4cbbd1453c472cc32559bc05cca35852a161fa60e6d3ed02156b4812b"
     },
     {
       "slug": "bernie",
@@ -523,7 +523,7 @@
       "cluster": "travel",
       "published": "2026-09-13",
       "modified": "2026-09-14",
-      "sourceHash": "7d22197f9c8d8c71e25c80ff988e79594e9b78f89c5472077dc75d2b42b352ce"
+      "sourceHash": "41ed705911df8693b759f93905817bef7a2a580278fb63e69536ac590caadf93"
     },
     {
       "slug": "camelbak-eddy",
@@ -643,7 +643,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "73300ad48f92127c2f53b9854407c4289097eec0d8391f12f8e8c1e4345c9dcc"
+      "sourceHash": "0310b5ca27d2608525e764b9b52c6fe4cd7c9a5af91f544882334682d685599b"
     },
     {
       "slug": "cubo-ai-baby-monitor",
@@ -830,7 +830,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "cc1ba1934e8f4a7e880deab263ba0290ffb3296c0e809aa3e3a43f8b6ce49777"
+      "sourceHash": "0904983a340156f6db2bf1232aee8a62ba0b08b9e96f319057dc2c9c9941a12b"
     },
     {
       "slug": "early-education",
@@ -1063,7 +1063,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a77fbdf680fac3e47c7a830a516dd481e00ef95b4943df183bd321fdd8035427"
+      "sourceHash": "dc84b5017d9f842413a54bf1f30b80c58a3137994929f346ce0ffdf56b056525"
     },
     {
       "slug": "first-birthday-party",
@@ -1186,7 +1186,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d7ab8436e11b39156299e2021174932dbc1239642b2c1625302fb86d2e029497"
+      "sourceHash": "f9994f34c58afc0f6f23d45ced72c72113e95f94bd54cc4806805ca35245d9a4"
     },
     {
       "slug": "fuxing-park",
@@ -1218,7 +1218,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "72cd5d0342d62e5f541b79e5286fd0ca3b3b6dec9edb17ec9e986f575d8ae264"
+      "sourceHash": "ee2fe5b2ff4a1a04de6b7be0bf87d26fb660fd65ede243dac5bc2a56b8c443d1"
     },
     {
       "slug": "giaretti",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "32f5158cc96cfe0dd0a43674e7fa80fa953c07b218d07e54fa8748c451eb3221"
+      "sourceHash": "f4cef406500de98584a28ca05eaeb91db4bfe58b1a024065f30b5b5a84957e20"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1374,7 +1374,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "5ea1d223b3450ab65a15827f0750f0b20244ffd519cd4a84e6816381834b1859"
+      "sourceHash": "7071b3bc24638caf190cbe103270a8a0ee4158eee7418db8c0cc1bf7bdf1ff2c"
     },
     {
       "slug": "hummus-guide",
@@ -1455,7 +1455,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-11-17",
-      "sourceHash": "4390e865536b1af0f46ef2f497d0b3f4c9ea15f55e853da05c683f365b853a43"
+      "sourceHash": "98552b7d2fa4b30c161ee011d195f477bf2eb259d2b14a8c1fcb5d7282d0ebad"
     },
     {
       "slug": "jan-jul-winter",
@@ -1589,7 +1589,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b9890acb4a6f8226f84cee9554204c5ab7827f31b7850133f8f9a39e287b0483"
+      "sourceHash": "70a51c8bc10d2f78df7337fed7d6910588e18769ef72cf995f6106f0653e23ef"
     },
     {
       "slug": "kid-cal",
@@ -1948,7 +1948,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "eb80e5cea0021fb41510b265e4db19df55ad696b48e89845c73b9c66c113e11f"
+      "sourceHash": "688dcc6768c89ec689311ef7c6a16c11b5635973e949c2fa6f640f646921659e"
     },
     {
       "slug": "kinyo",
@@ -2045,7 +2045,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "481355a341f24a20fa95adfe8a648d287b7b351ce1529b257ad2072ebcd701b8"
+      "sourceHash": "ce7db8fd0940a17313e633ddb6de06a10b1c2a6db0da50f197b6aeea77b64ae7"
     },
     {
       "slug": "lapo",
@@ -2103,7 +2103,7 @@
       "cluster": "travel",
       "published": "2026-10-02",
       "modified": "2026-10-02",
-      "sourceHash": "a7808caf6282a8e01ef80e66fc4faf701d6a1988ebfe9d4c882e7a1d916e9d33"
+      "sourceHash": "b9483bc339930c87d65ecea3aaaa45cb0d12452c631a93a5b2d09fd94e392e8b"
     },
     {
       "slug": "locknlock",
@@ -2298,7 +2298,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "5c3a307d97581f44ebbc6ff1d86412fc762655f2fd7ff9d7283e0caf8e99dfa2"
+      "sourceHash": "90d337c22d33fa2922c489efe7de2fd3efaadfdda0025d92fc3f5974db59a778"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2519,7 +2519,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b43478701b148c36d49ab680acef23c5939790f718ced729a2a52918d9b2714d"
+      "sourceHash": "f2cc762455044a3422558e79ce01cb4c949f4a86b94288bbcda447cf9403bc66"
     },
     {
       "slug": "puzzle",
@@ -2587,7 +2587,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "57b2a2ac9bbbb8c75c1159e317a456dd41f1bffb5031b6d0f64b75926fde3838"
+      "sourceHash": "7d7fb28c92ee25eb3e768f30d9ebeb39cf189d206b7307f488210c292199a1ff"
     },
     {
       "slug": "qbi",
@@ -2677,7 +2677,7 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "d78930e8ae7d1eccb199909c35d2a0747fdf275d4d9c8ef5afaff40b76c36368"
+      "sourceHash": "5aead7777ac180cdee0134d3ff2b1c18827e8012139b79b27ff89abf63b05405"
     },
     {
       "slug": "shinwa-living",
@@ -2720,7 +2720,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "8b8f267f06613f379ae328a5f3fc956f9f1a8bfd3d35fc997c9aba7a54c4c9c2"
+      "sourceHash": "a9e04ad1b187e78501f8d4ea20f1db61d17c2963206b5d5eed56c28d70afd497"
     },
     {
       "slug": "smart-games",
@@ -3074,7 +3074,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a848fdc309c3355abd074c3294e43779e2fb2201c878a3287da7d8afbbc8a9c3"
+      "sourceHash": "afe5002cea63c8805598451c47ec5238801381e78ec8eb89688b2e04543b6968"
     },
     {
       "slug": "yehliu-ocean-world",
@@ -3107,7 +3107,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e0aaf3cc479a9d32869269c017b5dd8aa9c58eddfb7463e2f217fba0c14a2a87"
+      "sourceHash": "01750e1743db108441f0aee7e4c00226dedd1df33513a239a5d0823b8e36a433"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -3141,7 +3141,44 @@
       "prepared": "2026-12-01",
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "3678531ebcaf6460e8526836c003fdca3eb0fbe139d4c58b73e15a772bd2fb24"
+      "sourceHash": "2cedb6ee5aec39946812408ba62e27c0f6b9d65c05df714258a00cc1a47930f7"
+    },
+    {
+      "slug": "yilan-kids-3d2n",
+      "url": "https://www.eaglish.store/blog/yilan-kids-3d2n/",
+      "title": "宜蘭親子三天兩夜：礁溪、員山、冬山一次玩，DIY 和動物都排進去",
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 宜蘭親子三天兩夜, 宜蘭三天兩夜, 宜蘭親子行程",
+      "productNames": [],
+      "productId": null,
+      "description": "宜蘭親子三天兩夜怎麼排：第一天住礁溪品文旅的小閣樓房；第二天到員山勝洋做水草 DIY、三星清水地熱煮蛋，晚上逛週六冬山夜市；第三天去冬山斑比山丘餵鹿或宜農牧場餵羊。第二晚住悅川或三富怎麼選，附時間表、下雨怎麼改和票券住宿怎麼訂。",
+      "image": "/assets/guides/yilan-kids-3d2n/cover.webp",
+      "alt": "宜蘭親子三天兩夜：礁溪、員山、冬山，DIY 和動物都排進去",
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-kids-2d1n",
+        "sanfufarm",
+        "yilan-walden-hotel",
+        "bambiland",
+        "e-long-farm"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "宜蘭親子三天兩夜",
+        "宜蘭三天兩夜",
+        "宜蘭親子行程",
+        "品文旅礁溪",
+        "勝洋水草",
+        "清水地熱",
+        "斑比山丘"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "21dc58dc2902f8bb8292d18347d87d67c2a4caae1b9d5e05aa036c55a52f3c89"
     },
     {
       "slug": "yilan-walden-hotel",
@@ -3173,7 +3210,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d034634f2d0c92e495cf4253a81513b595c195591636249eeaca2a4c03955cef"
+      "sourceHash": "d3d71d7c763b9983ae8afdcaf2c99721addc5a8c1413cb084be757e31802370c"
     },
     {
       "slug": "zoofamily-kids-camera",
