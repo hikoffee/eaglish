@@ -4,8 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>找不到頁面 - 鷹家買物社</title>
-  <meta http-equiv="refresh" content="5;url=/">
-  <link rel="canonical" href="https://www.eaglish.store/">
+  <meta name="robots" content="noindex,follow">
   <script src="/site-runtime.js?v=e2e6406db0e8"></script>
   
   <style>
@@ -71,24 +70,18 @@
       line-height: 1.6;
     }
     
-    .countdown {
-      font-size: 18px;
-      color: #7BA9A0;
-      font-weight: 600;
-      margin-bottom: 25px;
-    }
-    
-    .countdown span {
-      font-size: 32px;
-      color: #5A8580;
-      font-weight: 700;
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
     }
     
     .button {
       display: inline-block;
       background: linear-gradient(90deg, #7BA9A0 0%, #5A8580 100%);
       color: white;
-      padding: 14px 40px;
+      padding: 14px 24px;
       border-radius: 10px;
       text-decoration: none;
       font-weight: 600;
@@ -104,6 +97,14 @@
     
     .button:active {
       transform: translateY(0);
+    }
+    
+    .button.secondary {
+      background: #fff;
+      color: #4A5656;
+      border: 1px solid #c9d2d0;
+      box-shadow: none;
+      padding: 13px 24px;
     }
     
     @media (max-width: 480px) {
@@ -129,25 +130,15 @@
   <div class="container">
     <div class="emoji">🦅❓</div>
     <h1>找不到這個頁面</h1>
-    <p>抱歉，您訪問的頁面不存在或已被移除。<br>我們將在 <span class="countdown"><span id="countdown">5</span> 秒</span>後自動返回首頁。</p>
-    <a href="/" class="button">🏠 立即返回首頁</a>
+    <p>這個網址沒有頁面，可能打錯了，或文章已經搬家。可以從這裡繼續逛：</p>
+    <nav class="links" aria-label="鷹式一家三站">
+      <a href="/" class="button">鷹家買物社</a>
+      <a href="/blog/" class="button secondary">鷹家選物誌</a>
+      <a href="/trip/" class="button secondary">鷹家遠行所</a>
+    </nav>
   </div>
   
   <script>
-    // 倒數計時
-    let seconds = 5;
-    const countdownEl = document.getElementById('countdown');
-    
-    const timer = setInterval(() => {
-      seconds--;
-      if (seconds <= 0) {
-        clearInterval(timer);
-        window.location.href = '/';
-      } else {
-        countdownEl.textContent = seconds;
-      }
-    }, 1000);
-    
     // GA4：site-runtime.js 載入 gtag（只在正式網域送出），記下失效連結。
     window.SiteAnalytics?.track('page_not_found', {
       page_path: window.location.pathname,
