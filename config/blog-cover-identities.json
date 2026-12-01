@@ -2058,6 +2058,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-11-30 看過 cover.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：愛森諾字樣與標題可讀；右側為團購 Sheet 圖片，未修改。"
       }
+    },
+    "/blog/yilan-kids-2d1n/": {
+      "identity": "宜蘭",
+      "image": "/assets/guides/yilan-kids-2d1n/cover.webp",
+      "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+      "source": "/assets/guides/yilan-kids-2d1n/cover-source.html",
+      "sourceSha256": "fb967ac8d069e1a190f55f427c17ca20ee6f85b2dc71963de934485d4dcbb0c1",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+        "mobileCardLegible": true,
+        "note": "斑比山丘自家實拍（媽媽抱在恩餵鹿）完整保留在左側，右側卡片「宜蘭親子兩天一夜」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-30",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }

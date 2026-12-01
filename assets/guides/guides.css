@@ -27,3 +27,16 @@
 .guide-article .guide-plan-links{display:flex;flex-wrap:wrap;gap:10px 18px;margin:14px 0 4px}
 .guide-article .guide-plan-links a{font-weight:600}
 @media (max-width:420px){.guide-article .guide-facts div{grid-template-columns:1fr;gap:2px}}
+.guide-article .itinerary-day{margin:18px 0 8px}
+.guide-article .itinerary-day h3{margin:0 0 8px;font-size:20px}
+.guide-article .itinerary-timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--green,#36594f)}
+.guide-article .itinerary-timeline li{display:grid;grid-template-columns:6.8em 1fr;gap:10px;padding:7px 0;position:relative}
+.guide-article .itinerary-timeline li::before{content:"";position:absolute;left:-20px;top:15px;width:10px;height:10px;border-radius:50%;background:var(--green,#36594f)}
+.guide-article .itinerary-time{font-weight:600;color:var(--rust,#8a4f36);font-variant-numeric:tabular-nums}
+.guide-article .itinerary-nearby,.guide-article .itinerary-book{list-style:none;margin:14px 0;padding:0;border-top:1px solid var(--line,#e2dccf)}
+.guide-article .itinerary-nearby li,.guide-article .itinerary-book li{display:grid;gap:2px;padding:11px 0;border-bottom:1px solid var(--line,#e2dccf)}
+.guide-article .itinerary-nearby span,.guide-article .itinerary-book span{font-size:15px;color:var(--muted,#6c6257)}
+.guide-article .itinerary-book a{font-weight:600}
+.guide-article .itinerary-codes{margin:14px 0;padding:14px 16px;border-radius:12px;background:#f4efe5}
+.guide-article .itinerary-codes p{margin:4px 0}.guide-article .itinerary-codes strong{margin-right:10px;font-family:ui-monospace,Menlo,monospace;letter-spacing:.04em}
+.guide-article .itinerary-disclosure{margin:28px 0 8px;font-size:13px;color:var(--muted,#6c6257)}

@@ -883,5 +883,20 @@
       768,
       1440
     ]
+  },
+  "yilan-kids-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+    "mobileCardLegible": true,
+    "note": "斑比山丘自家實拍（媽媽抱在恩餵鹿）完整保留在左側，右側卡片「宜蘭親子兩天一夜」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-30",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
