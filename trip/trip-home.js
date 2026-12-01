@@ -76,8 +76,12 @@
       const map = mapUrl(id); if (map) lines.push(`   地圖 ${map}`);
       if (href && href.charAt(0) === '/') lines.push(`   介紹 ${window.location.origin}${href}`);
     });
-    const route = routeUrl();
-    if (route && current().length > 1) lines.push('', `Google 地圖路線：${route}${current().length > 10 ? '（前 10 站）' : ''}`);
+    const segments = routeSegments();
+    if (segments.length && current().length > 1) {
+      lines.push('');
+      if (segments.length === 1) lines.push(`Google 地圖路線：${segments[0].url}`);
+      else segments.forEach(seg => lines.push(`Google 地圖路線（第 ${seg.from}–${seg.to} 站）：${seg.url}`));
+    }
     lines.push('', `清單連結：${listUrl()}`, '鷹家遠行所 www.eaglish.store/trip/');
     return lines.join('\n');
   };
