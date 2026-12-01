@@ -43,7 +43,9 @@ test('Playzu Morocco shipping threshold arithmetic is correct',()=>{
   assert.ok(total>=3000);
 });
 test('Playzu version builder is deterministic and preserves the complete original',()=>{
-  assert.equal(renderVintage(legacy,config.versions.morocco,read(config.versions.morocco.source)),html);
+  // The related-reading shelf and its stylesheet version belong to build-content-hubs, which rewrites them after this builder.
+  const withoutSharedReading=x=>x.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'').replace(/content-hubs\.css\?v=[^"]+/g,'content-hubs.css');
+  assert.equal(withoutSharedReading(renderVintage(legacy,config.versions.morocco,read(config.versions.morocco.source))),withoutSharedReading(html));
   assert.ok(legacy.html.includes('20 款花色'));
   assert.ok(legacy.html.includes('/assets/playzu/family-1.webp'));
   assert.ok(legacy.html.includes('花園系列'));
