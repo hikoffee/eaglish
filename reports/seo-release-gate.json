@@ -11,42 +11,42 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 7707
+      "index": 7722
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 11239
+      "index": 11254
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 10483
+      "index": 10498
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 11196
+      "index": 11211
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 12530
+      "index": 12545
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 12181
+      "index": 12196
     },
     {
       "level": "warn",
@@ -88,133 +88,133 @@
       "category": "images",
       "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/branden/index.html",
-      "index": 7059
+      "index": 7053
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (375KB): /assets/caesar-kenting/journal/pool-detail.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/caesar-kenting/index.html",
-      "index": 18352
+      "index": 18346
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (357KB): /assets/kids-active-toys/scoot-ride-sit.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kids-active-toys/index.html",
-      "index": 8540
+      "index": 8555
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "blog/kidsread/index.html",
-      "index": 6348
+      "index": 6363
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread/index.html",
-      "index": 49107
+      "index": 49122
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 12746
+      "index": 12761
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 39331
+      "index": 39346
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (443KB): /assets/kidsread/2026-07-IMG_9537.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 51814
+      "index": 51829
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6364
+      "index": 6379
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6514
+      "index": 6529
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6664
+      "index": 6679
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-classic.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6826
+      "index": 6841
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7563
+      "index": 7578
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7718
+      "index": 7733
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7873
+      "index": 7888
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (554KB): /assets/shinwa-living/fold-table-mahjong.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 9300
+      "index": 9294
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (495KB): /assets/shinwa-living/cat-shoehorn-whole.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 10776
+      "index": 10770
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (474KB): /assets/shinwa-living/cat-shoehorn-use.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 11063
+      "index": 11057
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/zoofamily-kids-camera/index.html",
-      "index": 6834
+      "index": 6849
     },
     {
       "level": "warn",

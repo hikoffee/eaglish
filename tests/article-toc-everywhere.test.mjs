@@ -12,7 +12,7 @@ test('every blog article with an in-article TOC loads the shared article-toc.css
   for (const d of pages) {
     const html = readFileSync(new URL(`blog/${d}/index.html`, root), 'utf8');
     const hasToc = /<nav[^>]*(data-reading-nav|class="[^"]*\b(choice-links|guide-nav|age-links|pattern-links|article-toc)\b)/.test(html);
-    if (hasToc && !html.includes('href="/blog/article-toc.css"')) missing.push(d);
+    if (hasToc && !/href="\/blog\/article-toc\.css(\?v=[^"]*)?"/.test(html)) missing.push(d);
   }
   assert.deepEqual(missing, []);
 });
