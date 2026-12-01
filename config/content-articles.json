@@ -1311,27 +1311,6 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
-    },
-    "yilan-kids-3d2n": {
-      "mode": "explainer",
-      "intent": "Migrated guide (組合行程): 宜蘭親子三天兩夜, 宜蘭三天兩夜, 宜蘭親子行程",
-      "title": "宜蘭親子三天兩夜：礁溪、員山、冬山一次玩，DIY 和動物都排進去",
-      "description": "宜蘭親子三天兩夜怎麼排：第一天住礁溪品文旅的小閣樓房；第二天到員山勝洋做水草 DIY、三星清水地熱煮蛋，晚上逛週六冬山夜市；第三天去冬山斑比山丘餵鹿或宜農牧場餵羊。第二晚住悅川或三富怎麼選，附時間表、下雨怎麼改和票券住宿怎麼訂。",
-      "image": "/assets/guides/yilan-kids-3d2n/cover.webp",
-      "alt": "宜蘭親子三天兩夜：礁溪、員山、冬山，DIY 和動物都排進去",
-      "productNames": [],
-      "cluster": "travel",
-      "relatedArticles": [
-        "yilan-kids-2d1n",
-        "sanfufarm",
-        "yilan-walden-hotel",
-        "bambiland",
-        "e-long-farm"
-      ],
-      "publicationState": "published",
-      "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "datePrepared": "2026-12-03"
     }
   }
 }
