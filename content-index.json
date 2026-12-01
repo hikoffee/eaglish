@@ -466,8 +466,8 @@
       ],
       "cluster": null,
       "published": "2026-11-13",
-      "modified": "2026-11-13",
-      "sourceHash": "d8e48ae05e6c253f076fc5e3ac8de05ca8dc72761c191048d96c756bfd9b056d"
+      "modified": "2026-12-01",
+      "sourceHash": "355443268d44ecf42880797151f0964d6104d474bbbfe07e5e2938b7be6cf02f"
     },
     {
       "slug": "buddyphones",
@@ -1557,7 +1557,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "9aaef65f80dd48c6a71d45005ec96312c39801c5308260738522aae4945ba40d"
+      "sourceHash": "427dc7efb99c2eaa019bc2ac21485ac8ba9508d966cada4ab2d91f42806f64c5"
     },
     {
       "slug": "kaohsiung-jingyuan",
