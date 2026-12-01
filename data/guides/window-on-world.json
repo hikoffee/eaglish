@@ -181,6 +181,33 @@
       ]
     ]
   },
+  "book": {
+    "label": "怎麼訂",
+    "h2": "門票怎麼買",
+    "intro": "<p>門票可以先在線上買好，到現場兌換入園。</p>",
+    "links": [
+      [
+        "Klook 小人國門票",
+        "https://www.klook.com/zh-TW/activity/30864-window-china-theme-park-ticket-taoyuan/?aid=43858",
+        "主題樂園門票，到現場兌換"
+      ],
+      [
+        "KKday 小人國門票",
+        "https://www.kkday.com/zh-tw/product/27980-window-on-world-theme-park-tickets-taoyuan?cid=22159",
+        "主題樂園門票，到現場兌換"
+      ]
+    ],
+    "codes": [
+      [
+        "ZZKLOOK",
+        "部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準。"
+      ],
+      [
+        "KKDAYZZ",
+        "部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+      ]
+    ]
+  },
   "faq": [
     [
       "小人國幾公分可以玩？",

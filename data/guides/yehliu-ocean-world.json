@@ -184,6 +184,43 @@
       ]
     ]
   },
+  "book": {
+    "label": "怎麼訂",
+    "h2": "門票怎麼買",
+    "intro": "<p>一般入場券和室內親子樂園「童樂趴」是分開賣的，買之前看清楚是哪一種。</p>",
+    "links": [
+      [
+        "Klook 野柳海洋世界門票",
+        "https://www.klook.com/zh-TW/activity/3639-yehliu-ocean-world-ticket-taipei/?aid=43858",
+        "一般入場"
+      ],
+      [
+        "KKday 野柳海洋世界門票",
+        "https://www.kkday.com/zh-tw/product/105284?cid=22159",
+        "一般入場"
+      ],
+      [
+        "Klook 童樂趴體驗館單場券",
+        "https://www.klook.com/zh-TW/activity/65221-yehliu-ocean-world-children-party-ticket-newtaipei/?aid=43858",
+        "室內親子樂園單場，不是園區門票"
+      ],
+      [
+        "KKday 童樂趴體驗館門票",
+        "https://www.kkday.com/zh-tw/product/125698?cid=22159",
+        "室內親子樂園，不是園區門票"
+      ]
+    ],
+    "codes": [
+      [
+        "ZZKLOOK",
+        "部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準。"
+      ],
+      [
+        "KKDAYZZ",
+        "部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+      ]
+    ]
+  },
   "faq": [
     [
       "野柳海洋世界還有海豚表演嗎？",
