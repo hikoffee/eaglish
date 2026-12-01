@@ -571,6 +571,14 @@
     "source": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
     "variant": "808256853372e5e2bdc98232de065a00c4c1622eda97f991daf1a5c0c3349cf6"
   },
+  "/assets/guides/play-mat-guide/cover-480.webp": {
+    "source": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+    "variant": "6c14ec55ed1ae1f7a7cd08eb86808f062c505e00c0ef0f9684eb627c58026ded"
+  },
+  "/assets/guides/play-mat-guide/cover-960.webp": {
+    "source": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+    "variant": "139cf947aa913ac9aff72015e7116c46cba17d51dc13c9b1df2ad12e5ee179eb"
+  },
   "/assets/guides/pusin-ranch/cover-480.webp": {
     "source": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
     "variant": "e833f36c4f1937070b982d545e066df4500f8ce96537cc171797669aa32e617a"
@@ -698,6 +706,14 @@
   "/assets/guides/yehliu-ocean-world/cover-960.webp": {
     "source": "ee3d59033c203e42c00101b378a1bf467320ce1aa595b81fb204eb8415922ff1",
     "variant": "a657fc71beca2c52e66fbcb56bcfd8a09ae8c52af45f94823debaf8ce63e7fb4"
+  },
+  "/assets/guides/yilan-kids-2d1n/cover-480.webp": {
+    "source": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+    "variant": "e1b10cc0ae6f33b47859aed2c8f65a22e9bf06b3f6a2c8099cb0ff4d716f37cf"
+  },
+  "/assets/guides/yilan-kids-2d1n/cover-960.webp": {
+    "source": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+    "variant": "a2fefb89592a14a102079c08aa8864b14c8aff560d8df09da01d265ae516f443"
   },
   "/assets/guides/yilan-walden-hotel/cover-480.webp": {
     "source": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",

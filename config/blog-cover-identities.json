@@ -2058,6 +2058,50 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-11-30 看過 cover.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：愛森諾字樣與標題可讀；右側為團購 Sheet 圖片，未修改。"
       }
+    },
+    "/blog/yilan-kids-2d1n/": {
+      "identity": "宜蘭",
+      "image": "/assets/guides/yilan-kids-2d1n/cover.webp",
+      "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+      "source": "/assets/guides/yilan-kids-2d1n/cover-source.html",
+      "sourceSha256": "fb967ac8d069e1a190f55f427c17ca20ee6f85b2dc71963de934485d4dcbb0c1",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+        "mobileCardLegible": true,
+        "note": "斑比山丘自家實拍（媽媽抱在恩餵鹿）完整保留在左側，右側卡片「宜蘭親子兩天一夜」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-30",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/play-mat-guide/": {
+      "identity": "遊戲地墊",
+      "image": "/assets/guides/play-mat-guide/cover.webp",
+      "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+      "source": "/assets/guides/play-mat-guide/cover-source.html",
+      "sourceSha256": "aafb01c6b32379f390d6eeb3344853f21664b32443a9017f99aa62f317327202",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+        "mobileCardLegible": true,
+        "note": "客廳 Alzipmat 小山屋自家實拍（兩兄弟坐在平鋪地墊上）完整保留在左側，右側卡片「遊戲地墊怎麼選」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-30",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
