@@ -13,7 +13,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "packageSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "packageSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "publication": true
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "dataPath": "trip/data/uae-approved-travel-v1.json",
-      "packageSha256": "61f0287af9963937e5733081e8c0c16a8dcfa691a4efd06e5e435812b92b8e47",
+      "packageSha256": "1cee2b3e3448a7a966d9583469cc3d9ffb43616247d99f153e142b9021fc69ba",
       "publication": true
     }
   ],
@@ -481,7 +481,7 @@
     },
     {
       "path": "/trip/thailand/",
-      "packageSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "packageSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "title": "泰國親子旅行：曼谷、清邁、清萊",
       "description": "看實訪照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
       "updatedOn": "2026-09-27",
@@ -490,11 +490,11 @@
         "v-youtube-com-watch-v-droh1lm7dmo",
         "v-instagram-com-reel-ctrl60vqjsw"
       ],
-      "sha256": "1dcdfc0bc2100d408cc47ad26958d6f55793977fe87c24b9531957e39ddbec51"
+      "sha256": "6ae3f3e1c0731465294c1a7fcfe0237ab3b443457e3941f0eb71c211f8de5112"
     },
     {
       "path": "/trip/guides/bangkok-with-kids/",
-      "packageSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "packageSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "title": "曼谷親子景點與行程：市集、搭船、動物園與侏羅紀體驗",
       "description": "曼谷親子自由行去哪玩？整理恰圖恰、兒童館、SEA LIFE、Safari World、侏羅紀體驗、河濱夜市、暹羅蛇園、老屋餐廳與空邦龍運河搭船，附實訪照片、地圖、交通、雨備與 2～5 日區域行程。",
       "updatedOn": "2026-09-27",
@@ -511,11 +511,11 @@
         "o-tattpe-org-tw-uploads-content-files-e-brochure-20bangkok-28e",
         "v-youtube-com-watch-v-f5h0ggdax2c-t-742s"
       ],
-      "sha256": "e2e0db5c7ea45b4e8cbc6ba144660edda650958e8e04a564591855942595b969"
+      "sha256": "4bf817ac12ac0b5c8fa425c9e54941dba4848e16560e13abd3b5b3a7fea72e86"
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
-      "packageSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "packageSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "title": "清邁親子自由行：穿泰服逛古城、動手造紙，走進飛機咖啡廳",
       "description": "清邁親子自由行去哪玩？古城泰服、Elefin 大象咖啡廳、Jing Jai、週日市集、大象紙園、飛機咖啡廳、One Nimman 與動物園，附實景照片、Google Maps、營業提醒、雨備及可依星期調整的行程試排。",
       "updatedOn": "2026-09-27",
@@ -528,11 +528,11 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "62f30584f4b599997f774035ccbad42b82f2bc23d166440185175a3f08443f52"
+      "sha256": "13fe6bf889c4250e64f49ff7750828a91baf8a8406cd3cd4b9830af3c155c747"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
-      "packageSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "packageSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "title": "清萊親子自由行：花園、農場與夜市，白廟黑屋分兩區玩",
       "description": "清萊親子自由行怎麼排？Singha Park、Lalitta 花園、Akha FarmVille 山景與羊群、村落文化參訪和夜市，搭配白廟、黑屋的分區路線。附實景照片、Google Maps、雨備與互動行程。",
       "updatedOn": "2026-09-27",
@@ -739,7 +739,7 @@
     },
     {
       "path": "/trip/guides/dubai-with-kids/",
-      "packageSha256": "61f0287af9963937e5733081e8c0c16a8dcfa691a4efd06e5e435812b92b8e47",
+      "packageSha256": "1cee2b3e3448a7a966d9583469cc3d9ffb43616247d99f153e142b9021fc69ba",
       "title": "杜拜與阿布達比親子攻略：法拉利樂園、艾因動物園、沙漠度假村",
       "description": "鷹式一家帶兩個孩子自駕阿聯：阿布達比清真寺、羅浮宮兒童博物館、法拉利樂園、艾因動物園 Safari、Bab Al Shams 沙漠度假村與哈里發塔，附實訪照片、2026 年官網票價、住宿和行程。",
       "updatedOn": "2026-11-29",
@@ -748,7 +748,7 @@
         "ae-c-drive",
         "ae-o-uae-fact-sheet"
       ],
-      "sha256": "975e54693c4086f62a2daaa8b979975d0a605bb31002db93b88e108afe232e85"
+      "sha256": "1a2918c5eecf29c8631912665d968a7fbb086e0f6038ef0db3cccf34af8abc18"
     }
   ]
 }

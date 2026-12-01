@@ -197,7 +197,7 @@ function renderFilms(model){
 
 function renderPlanning(model){
  const {taiwan}=model;
- const offers=travelHomeCommerce.offers.map(o=>`<li class="offer" data-offer-country="${escape(o.countryId)}"><a class="offer-guide" href="${escape(o.guideHref)}">${escape(o.title)}</a><span class="offer-links">${o.providers.map(p=>`<a href="${escape(p.url)}" target="_blank" rel="sponsored noopener">${escape(p.label.split('：')[0])} ${arrow}<span class="sr-only">：${escape(p.label)}（另開新分頁）</span></a>`).join('')}</span></li>`).join('');
+ const offers=travelHomeCommerce.offers.map(o=>`<li class="offer" data-offer-country="${escape(o.countryId)}"><a class="offer-guide" href="${escape(o.guideHref)}">${escape(o.title)}</a><span class="offer-links">${o.providers.map(p=>`<a href="${escape(p.url)}" target="_blank" rel="sponsored nofollow noopener">${escape(p.label.split('：')[0])} ${arrow}<span class="sr-only">：${escape(p.label)}（另開新分頁）</span></a>`).join('')}</span></li>`).join('');
  // The saved Taiwan list lives in this browser only (the atlas used the same key);
  // the card appears only when a reader has saved places.
  // [名稱, 連結, Google 地圖查詢字, 類別, 縣市]：清單可以複製成文字、串成地圖路線（Hiram 2026-11-30：行程要能匯出、複製貼上）。
