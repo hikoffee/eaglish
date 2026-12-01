@@ -81,35 +81,35 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 85673
+      "index": 85757
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#north",
       "file": "trip/index.html",
-      "index": 94332
+      "index": 94563
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#central",
       "file": "trip/index.html",
-      "index": 94507
+      "index": 94738
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#south",
       "file": "trip/index.html",
-      "index": 94663
+      "index": 94894
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
       "file": "trip/index.html",
-      "index": 94975
+      "index": 95206
     },
     {
       "level": "warn",
@@ -319,21 +319,21 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
-      "index": 86860
+      "index": 87091
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 46423
+      "index": 46507
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/thailand/index.html",
-      "index": 45392
+      "index": 45476
     }
   ]
 }

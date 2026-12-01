@@ -240,3 +240,7 @@ p.dest-meta{display:flex;align-items:center;min-height:44px}
 .plan-list-actions [hidden]{display:none!important}
 .plan-list-actions span{white-space:nowrap}
 @media (max-width:600px){.plan-list-actions{display:grid;grid-template-columns:minmax(0,1fr)}.plan-list-actions .is-primary{justify-content:center}}
+
+.plan-list-route-more{display:flex;flex-wrap:wrap;gap:4px 16px;width:100%}
+.plan-list-route-more[hidden]{display:none}
+.plan-list-actions .plan-list-route-more a{font-size:14px;text-decoration:underline;text-underline-offset:4px}
