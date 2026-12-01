@@ -48,6 +48,39 @@
       "article": "/blog/caesar-kenting/",
       "notify": { "url": "https://line.me/ti/g2/WcewqAFHz9CZ4zQRMCeiMNilA281HRQvfH71yg", "label": "加入 LINE 社群，開團第一時間通知" },
       "utm": { "source": "line", "medium": "social", "campaign": "calendar-{yyyymm}" }
+    },
+    {
+      "slug": "kamee",
+      "title": "Kamee 咖米客製化保健食品｜先免費評估再組一天一包，ZZ100 每月滿 1,000 折 100",
+      "description": "先做 3 分鐘、免註冊的免費評估，再把建議的保健食品裝成一天一包，每月配送 30 包；從鷹式連結進去帶入折扣碼 ZZ100。",
+      "image": "https://www.eaglish.store/assets/kamee/cover.webp",
+      "imageAlt": "Kamee 咖米客製化保健食品：先做免費評估，再組一天一包，鷹式連結帶入折扣碼 ZZ100",
+      "destination": "/blog/kamee/",
+      "anchor": "offer",
+      "label": "Kamee 客製化保健食品選物誌",
+      "utm": { "source": "line", "medium": "social", "campaign": "kamee" }
+    },
+    {
+      "slug": "kinyo",
+      "title": "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭：兩款小鍋、三款轉接頭怎麼挑",
+      "description": "出國住飯店想煮碗麵、插頭又對不上：KINYO 雙電壓旅行小圓鍋 0.9L 與第二代 0.7L 怎麼選，三款萬國轉接頭差在 USB 孔數和大小。小圓鍋團購價 NT$899，轉接頭 NT$349 起，本島滿 NT$1,200 免運，團購到 12/31。",
+      "image": "https://www.eaglish.store/assets/kinyo/cover.webp",
+      "imageAlt": "KINYO 雙電壓旅行小圓鍋、雙插座萬國轉接頭 17W 與迷你萬國轉接頭；出國也能煮碗熱的",
+      "destination": "/blog/kinyo/",
+      "anchor": "offer",
+      "label": "KINYO 旅行小圓鍋與萬國轉接頭選物誌",
+      "utm": { "source": "line", "medium": "social", "campaign": "kinyo" }
+    },
+    {
+      "slug": "happymoon",
+      "title": "Happymoon 攀爬架怎麼挑：攀爬架＋溜滑梯組、拱形架、平衡木和配件一次看",
+      "description": "Happymoon 攀爬架常駐團購：攀爬架＋攀岩溜滑梯組 NT$21,510、五款組合，買就送引導手冊與造型圖卡；三合一拱形架、雙面挑戰平衡木、肋木架和吊環等配件怎麼加，依年紀和空間挑，出貨與運費一次看。",
+      "image": "https://www.eaglish.store/assets/happymoon/cover.webp",
+      "imageAlt": "Happymoon 攀爬架＋攀岩溜滑梯組與肋木架；在家也能爬、溜、掛的室內攀爬架",
+      "destination": "/blog/happymoon/",
+      "anchor": "offer",
+      "label": "Happymoon 攀爬架選物誌",
+      "utm": { "source": "line", "medium": "social", "campaign": "happymoon" }
     }
   ],
   "push": [

@@ -1,0 +1,36 @@
+{
+ "schema": "eaglish.article-package/v1",
+ "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-074（Bingo 經 Hugo，mykingdom requests/2026-12-01-GB-074-Grace-KINYO選物誌.md）；Hiram 2026-11-30：「你就先寫文，然後直接抓廠商的圖就可以用了因為我是幫他們開團，所以這些都是可以直接拿來用的圖片」（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）",
+ "identity": {"slug": "kinyo", "title": "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭：兩款小鍋、三款轉接頭怎麼挑"},
+ "sources": [
+  {"kind": "vendor-groupbuy-page", "url": "https://gbf.tw/rlmwe", "readAt": "2026-12-01", "facts": [
+   "檔期 12/1～12/31 PM23:59",
+   "3in1 雙電壓旅行小圓鍋 TRFP-051 團購價 NT$899（原價 1,080）：110V/220V、680W、0.9L、304 不鏽鋼內膽、12.5cm 口徑／12cm 深、鍋底可拆式食物碟、710g（含線 830g）、線長 75cm、收納後 148×115×132mm、附鍋蓋電源線收納袋；可選色深藍、淺藍綠（奶茶、黃、咖啡、粉已售完）",
+   "雙電壓旅行 3in1 小圓鍋 第二代 TRFP251 團購價 NT$899（原價 1,080）：三段開關快煮壺（100℃斷電）／美食鍋／泡麵碗、0.7L、500W、9.5cm 口徑／12cm 深、685g±10%、收納後 148×140×132mm、BSMI R4A106；可選色深藍、黃（咖啡、奶茶已售完）",
+   "小圓鍋專屬配件蒸架 NT$99（原價 119），適用 TRFP-051",
+   "多合一雙插座萬國轉接頭 17W MPP-3517 NT$499（原價 599）：100–250V、三種插頭（歐規、澳規、英規）、USB-A×2（12W max）＋USB-C×2（15W max）合計 17W、雙 AC、總功率 2500W、備用 10A 保險絲、94V0",
+   "多合一旅行萬國轉接頭 MPP-3456-1 NT$599（原價 749）：100–240V、2 USB＋1 Type-C、總輸出 5V3.4A、LED、總功率 880W(110V)／1840W(230V)、保險絲 8A",
+   "迷你萬國轉接頭 MPP-3500 NT$349（原價 449）：100–250V、三種插頭、雞蛋大小、雙 AC、總功率 2500W、備用 10A 保險絲",
+   "運費：本島滿 $1,200 免運，未達 $100；外島 $350；國外不寄送",
+   "出貨：付款完成後約 2–3 個工作天（不含例假日）；付款：信用卡、虛擬帳號，下單後 3 天內付款",
+   "保固：非人為因素之損壞，原廠保固一年"
+  ]},
+  {"kind": "groupbuy-sheet", "url": "Sheet 現正開團 KINYO 雙電壓旅行小圓鍋＋萬國轉接頭", "readAt": "2026-12-01", "facts": ["檔期 2026-12-01～2026-12-31", "類型 短期，分類 旅遊，連結 https://gbf.tw/rlmwe"]}
+ ],
+ "notStated": ["TRFP-051 是否有分段溫控（賣場文字未寫）", "退換貨細則（賣場只寫包裝與配件須完整）"],
+ "media": "文內商品圖取自廠商團購賣場（cdn.groupbuyforms.com），Hiram 2026-11-30 授權直接使用；封面右側與商品卡為本團推播圖（groupbuy-kb/push-library/assets/kinyo/kinyo-01.png），未修改",
+ "technicalSeo": {"author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"}, "datePublished": "2026-12-01", "dateModified": "2026-12-01", "social": {"ogImage": "https://www.eaglish.store/assets/kinyo/cover.webp", "width": 1600, "height": 1000}, "structuredData": ["Article", "BreadcrumbList"], "crawlableOfferFallback": "/#catalog"},
+ "siteIntegration": {
+  "brand": "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭",
+  "category": "旅遊用品",
+  "journalCategory": "旅遊",
+  "excerpt": "出國住飯店想煮碗麵、插頭又對不上：雙電壓旅行小圓鍋 0.9L 和第二代 0.7L 怎麼選，三款萬國轉接頭差在 USB 孔數和大小，還有怎麼湊滿 NT$1,200 免運。",
+  "readLabel": "看兩款小鍋與轉接頭比較 →",
+  "cover": "/assets/kinyo/cover.webp",
+  "card": "/assets/kinyo/product-card.webp",
+  "coverSource": "/assets/kinyo/cover-source.html",
+  "coverIdentity": "KINYO",
+  "coverReview": {"identityVisible": true, "realPhotoPreserved": true, "mobileCardLegible": true, "viewportWidths": [320, 390, 768, 1440], "reviewer": "Grace", "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章頁封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為本團推播圖，未修改。"},
+  "catalogKey": "kinyo"
+ }
+}
