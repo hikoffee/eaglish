@@ -44,7 +44,7 @@
 .th-planner[data-country-planner] form>p:not([role=status]){margin:0 0 16px}
 .th-planner[data-country-planner] form>p[data-country-plan-status]{margin:12px 0 0;font-size:15px;line-height:1.8}
 .th-planner[data-country-planner] .th-plan-result:empty{display:grid;place-items:center;color:var(--plan-muted);font-size:15px;text-align:center}
-.th-planner[data-country-planner] .th-plan-result:empty::before{content:"選好路線、天數和出發日期，每天的行程會出現在這裡。"}
+.th-planner[data-country-planner] .th-plan-result:empty::before{content:"這裡會顯示每天的行程。請先確認路線、天數與出發日期，並依表單提示調整。"}
 .approved-plan-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .th-planner[data-country-planner] .approved-plan-tabs>button{padding:8px 12px}
 /* 行程匯出（approved-plan-export.mjs）。Hallmark 元件改版 2026-11-30：不用底色框、不用六顆一樣的按鈕；
@@ -123,3 +123,5 @@ figure.approved-day-line{margin:18px 0 8px;padding:0;border:0;background:none}
 .approved-day-line .dl-key-move::before{border-top-width:2px}
 .approved-day-line .dl-key-rest::before{height:14px;border:0;border-radius:7px;background:#784b39}
 .approved-day-line .dl-key-gap::before{border-top:2px dashed #c4bba9}
+
+.approved-plan-route--segments{display:flex;flex-wrap:wrap;gap:4px 16px}

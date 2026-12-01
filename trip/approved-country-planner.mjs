@@ -1,6 +1,6 @@
 import {countryPlanWithRules,approvedPlanParameters,approvedPlanShareUrl} from './approved-plan-model.mjs';
 import {renderApprovedPlanDay} from './approved-city-planner.mjs';
-import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton} from './approved-plan-export.mjs';
+import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton,timeZoneFor} from './approved-plan-export.mjs';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const reasons={'unsupported-route':'請改選目的地組合，或開啟各城市攻略。','unsupported-days':'請選表單內支援的天數。','unsupported-pace':'請選擇支援的步調。','local-start-date-required':'請先選擇出發日期。','outside-reviewed-route-dates':'日期超出這條路線的公告涵蓋期間，請先查官方日期。','insufficient-days':'請增加天數，為抵達、移動與離境保留時間。'};
 export function bindApprovedCountryPlanner(doc=document,location=window.location){
@@ -17,7 +17,7 @@ export function bindApprovedCountryPlanner(doc=document,location=window.location
   if(d.unsupported)return {...base,title:city.name,description:'請改選停留天數或步調，或開啟城市攻略調整活動。'};
   if(d.flexible||!d.day)return {...base,title:`${city.name} · 彈性休息日`,description:'這天留作休息與天氣調整。'};
   const a=d.assessment||{blocked:[],unknown:[]};
-  return {...base,title:`${city.name}｜${d.day.title}`,description:d.day.description,items:(d.day.blocks||[]).map(b=>({start:b.start,end:b.end,text:b.description,places:b.placeIds.map(place).filter(Boolean)})),stops:d.day.blocks?.length?[]:d.day.stops.map(place).filter(Boolean),notes:[...a.blocked,...a.unknown].filter(x=>!['no-rule','date-required'].includes(x.kind)).map(x=>x.message)};
+  return {...base,timeZone:timeZoneFor(city.id),title:`${city.name}｜${d.day.title}`,description:d.day.description,items:(d.day.blocks||[]).map(b=>({start:b.start,end:b.end,text:b.description,places:b.placeIds.map(place).filter(Boolean)})),stops:d.day.blocks?.length?[]:d.day.stops.map(place).filter(Boolean),notes:[...a.blocked,...a.unknown].filter(x=>!['no-rule','date-required'].includes(x.kind)).map(x=>x.message)};
  };
  const syncUrl=()=>{try{history.replaceState(history.state,'',approvedPlanShareUrl(location.href,{...get(),day:activeDay}));}catch{}};
  for(const[k,v]of Object.entries(params)){if(k==='day'){if(/^\d+$/.test(v))activeDay=Number(v);}else if(f.namedItem(k))f.namedItem(k).value=v;}
