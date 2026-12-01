@@ -95,3 +95,31 @@
 .approved-city-guide .eyebrow{font-size:12px}
 .approved-city-guide .breadcrumbs a{padding-block:8px}
 @media(max-width:700px){.approved-city-guide .byline{font-size:12px}html:has(.trip-plan-entry){scroll-padding-bottom:140px}}
+
+/* 一天時間軸公版（approved-day-line.mjs）：寬畫面橫線、手機直線 */
+figure.approved-day-line{margin:18px 0 8px;padding:0;border:0;background:none}
+.approved-day-line svg{display:block;width:100%;height:auto;overflow:visible}
+.approved-day-line .approved-day-line-wide{display:none}
+.approved-day-line .approved-day-line-tall{max-width:420px}
+@media(min-width:700px){.approved-day-line .approved-day-line-wide{display:block}.approved-day-line .approved-day-line-tall{display:none}}
+.approved-day-line text{font-family:inherit}
+.approved-day-line .dl-label{font-size:13px;font-weight:700;fill:#494139}
+.approved-day-line .dl-label-rest,.approved-day-line .dl-dur-rest{fill:#784b39}
+.approved-day-line .dl-range,.approved-day-line .dl-time{font-size:11px;fill:#6c6257;font-variant-numeric:tabular-nums}
+.approved-day-line .dl-dur{font-size:13px;font-weight:700;fill:#494139;font-variant-numeric:tabular-nums}
+.approved-day-line .dl-dur-rest{fill:#784b39}
+.approved-day-line .dl-stay{stroke:#494139;stroke-width:6}
+.approved-day-line .dl-move{stroke:#494139;stroke-width:2}
+.approved-day-line .dl-rest-line{stroke:#784b39;stroke-width:6}
+.approved-day-line .dl-gap{stroke:#c4bba9;stroke-width:2;stroke-dasharray:3 5}
+.approved-day-line .dl-rest{fill:#784b39}
+.approved-day-line .dl-badge{fill:#fcfaf5;stroke:#494139;stroke-width:1.25}
+.approved-day-line .dl-icon{fill:none;stroke:#494139;stroke-linecap:round;stroke-linejoin:round}
+.approved-day-line .dl-icon-rest{stroke:#fdf8f1}
+.approved-day-line .dl-dot{fill:#fcfaf5;stroke:#494139;stroke-width:1.5}
+.approved-day-line .dl-leader{stroke:#6c6257;stroke-opacity:.5;stroke-width:1}
+.approved-day-line figcaption{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 0;padding:0;font-size:12px;line-height:1.5;color:#6c6257}
+.approved-day-line .dl-key::before{content:"";display:inline-block;width:22px;height:0;margin-right:6px;vertical-align:middle;border-top:6px solid #494139}
+.approved-day-line .dl-key-move::before{border-top-width:2px}
+.approved-day-line .dl-key-rest::before{height:14px;border:0;border-radius:7px;background:#784b39}
+.approved-day-line .dl-key-gap::before{border-top:2px dashed #c4bba9}
