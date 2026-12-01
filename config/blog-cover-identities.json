@@ -2080,6 +2080,28 @@
           1440
         ]
       }
+    },
+    "/blog/play-mat-guide/": {
+      "identity": "遊戲地墊",
+      "image": "/assets/guides/play-mat-guide/cover.webp",
+      "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+      "source": "/assets/guides/play-mat-guide/cover-source.html",
+      "sourceSha256": "aafb01c6b32379f390d6eeb3344853f21664b32443a9017f99aa62f317327202",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+        "mobileCardLegible": true,
+        "note": "客廳 Alzipmat 小山屋自家實拍（兩兄弟坐在平鋪地墊上）完整保留在左側，右側卡片「遊戲地墊怎麼選」整行可見。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-11-30",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }

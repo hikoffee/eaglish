@@ -1292,6 +1292,25 @@
       "datePublished": "2026-12-01",
       "dateModified": "2026-12-01",
       "datePrepared": "2026-12-01"
+    },
+    "play-mat-guide": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購比較): 遊戲地墊推薦, 遊戲地墊, 兒童地墊怎麼選",
+      "title": "遊戲地墊怎麼選？折疊、捲式、巧拼、圍欄四種比較，Alzipmat 和 Playzu 我們家怎麼用",
+      "description": "遊戲地墊推薦怎麼挑：先量客廳空間，再從折疊式、捲式、巧拼和圍欄組四種裡選。比較 Alzipmat 折疊地墊、捲式地墊、圍欄遊戲場的尺寸與團購價，Playzu 巧拼的拼接與清潔，加上我們家用帳篷小山屋、Sobble 折疊地墊和 Playzu 巧拼的心得。",
+      "image": "/assets/guides/play-mat-guide/cover.webp",
+      "alt": "遊戲地墊怎麼選：折疊、捲式、巧拼、圍欄",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "alzipmat",
+        "playzu",
+        "sobble-mat"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
