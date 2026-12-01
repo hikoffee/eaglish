@@ -72,12 +72,26 @@ html.switcher-tucked:has(.offer-bar.is-floating) .site-switcher-inner,html.switc
 @media(max-width:700px) and (display-mode:browser){
   .site-switcher::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(34px + env(safe-area-inset-bottom,0px));background:linear-gradient(to bottom,rgba(250,247,240,0),rgba(250,247,240,.72) 55%,rgba(250,247,240,.92));pointer-events:none;z-index:-1}
 }
-/* PWA（加到主畫面）：底部導覽離 iPhone 的主畫面指示條遠一點，避免誤觸、叫出系統手勢（Hiram 2026-11-25：往上約 5px）。 */
+/* PWA（加到主畫面）：底部導覽離 iPhone 的主畫面指示條遠一點，避免誤觸、叫出系統手勢（Hiram 2026-11-25：往上約 5px；2026-12-01 再往上 4px）。 */
 @media(display-mode:standalone){
-  .site-switcher{padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
-  body{padding-bottom:calc(var(--site-switcher-height) + 18px + env(safe-area-inset-bottom,0px))}
+  .site-switcher{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+  body{padding-bottom:calc(var(--site-switcher-height) + 22px + env(safe-area-inset-bottom,0px))}
 }
 @media(max-width:700px) and (display-mode:standalone){
-  html:has(.site-switcher) .offer-bar.is-floating{bottom:calc(14px + env(safe-area-inset-bottom,0px))!important}
-  html:has(.site-switcher) .trip-plan-entry:not([hidden]){bottom:calc(14px + env(safe-area-inset-bottom,0px))!important}
+  html:has(.site-switcher) .offer-bar.is-floating{bottom:calc(18px + env(safe-area-inset-bottom,0px))!important}
+  html:has(.site-switcher) .trip-plan-entry:not([hidden]){bottom:calc(18px + env(safe-area-inset-bottom,0px))!important}
 }
+
+/* 三站頁首字標統一（Hiram 2026-12-01：「三個頁面上方的標題都不統一、大小不一致」）。
+   以字跡高度為準：三個字標檔四周留白不同，用負邊距抵掉各自的留白，讓字跡本身一樣高、從同一條左邊線開始。
+   手機字高 26px、頁首 64px、左邊 20px；電腦字高 30px、頁首 72px。 */
+:root{--wordmark-ink:26px;--masthead-h:64px;--masthead-x:20px;--site-header-h:var(--masthead-h)}
+@media(min-width:701px){:root{--wordmark-ink:30px;--masthead-h:72px}}
+:is(header,.masthead) img[src*="logo-eaglish-text"]{display:block;width:auto!important;max-width:none!important;height:calc(var(--wordmark-ink)*308/112)!important;margin:calc(var(--wordmark-ink)*-96/112) 0 calc(var(--wordmark-ink)*-100/112) calc(var(--wordmark-ink)*-70/112)!important}
+:is(header,.masthead) img[src*="eaglish-journal-wordmark"]{display:block;width:auto!important;max-width:none!important;height:calc(var(--wordmark-ink)*100/69)!important;margin:calc(var(--wordmark-ink)*-15.45/69) 0 calc(var(--wordmark-ink)*-15.54/69) calc(var(--wordmark-ink)*-19.5/69)!important}
+:is(header,.masthead) :is(img[src*="faraway-wordmark"],svg.home-wordmark){display:block;width:auto!important;max-width:none!important;height:calc(var(--wordmark-ink)*968/908)!important;margin:calc(var(--wordmark-ink)*-30/908) 0 calc(var(--wordmark-ink)*-30/908) calc(var(--wordmark-ink)*-30/908)!important}
+header.site-header,.journal-chrome header.masthead,header.home-top .home-top-inner,header.masthead.wrap{box-sizing:border-box;min-height:var(--masthead-h)!important;height:var(--masthead-h)!important;padding-top:0!important;padding-bottom:0!important}
+@media(max-width:700px){header.site-header,.journal-chrome header.masthead,header.masthead.wrap{padding-left:var(--masthead-x)!important;padding-right:var(--masthead-x)!important}header.home-top .home-top-inner{width:calc(100% - var(--masthead-x)*2)!important;margin-left:var(--masthead-x)!important;margin-right:var(--masthead-x)!important}}
+
+/* 下方三站導覽列（Hiram 2026-12-01）：左右再往內收，不要貼邊；加到主畫面（PWA）時再往上提 4px（底部留白 14px → 18px，見上方 PWA 段落）。 */
+@media(max-width:700px){.site-switcher{padding-left:22px;padding-right:22px}}
