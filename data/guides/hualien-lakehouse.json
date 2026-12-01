@@ -161,6 +161,18 @@
       ]
     ]
   },
+  "book": {
+    "label": "怎麼訂",
+    "h2": "怎麼訂房",
+    "intro": "<p>現在的名字是黑屋camp（原在水一方湖畔小屋），露營車房型可以在 Agoda 看空房。</p>",
+    "links": [
+      [
+        "Agoda 黑屋camp",
+        "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1957330&hl=zh-tw&hid=968849",
+        "看露營車房型、空房和價格"
+      ]
+    ]
+  },
   "faq": [
     [
       "露營車裡有浴室嗎？",

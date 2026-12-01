@@ -166,6 +166,18 @@
       ]
     ]
   },
+  "book": {
+    "label": "怎麼訂",
+    "h2": "怎麼訂房",
+    "intro": "<p>週末家庭房比較搶手，日期確定就先看空房。</p>",
+    "links": [
+      [
+        "Agoda 宜蘭悅川酒店",
+        "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1957330&hl=zh-tw&hid=1623940",
+        "看家庭房空房和價格"
+      ]
+    ]
+  },
   "faq": [
     [
       "住悅川酒店可以免費用親子館嗎？",

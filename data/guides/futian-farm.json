@@ -183,6 +183,33 @@
       ]
     ]
   },
+  "book": {
+    "label": "怎麼訂",
+    "h2": "門票怎麼買",
+    "intro": "<p>入園體驗券可以先在線上買好，到現場兌換。</p>",
+    "links": [
+      [
+        "Klook 富田花園農場門票",
+        "https://www.klook.com/zh-TW/activity/60144-tomita-garden-farm-taoyuan/?aid=43858",
+        "到現場兌換"
+      ],
+      [
+        "KKday 富田花園農場門票",
+        "https://www.kkday.com/zh-tw/product/538463?cid=22159",
+        "到現場兌換"
+      ]
+    ],
+    "codes": [
+      [
+        "ZZKLOOK",
+        "部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準。"
+      ],
+      [
+        "KKDAYZZ",
+        "部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+      ]
+    ]
+  },
   "faq": [
     [
       "富田農場適合幾歲的孩子？",
