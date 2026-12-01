@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 147,
+    "pages": 151,
     "blocking": 0,
-    "warnings": 43,
-    "total": 43
+    "warnings": 47,
+    "total": 47
   },
   "findings": [
     {
@@ -23,6 +23,13 @@
     {
       "level": "warn",
       "category": "links",
+      "message": "Link fragment not found on destination page: /#product-elpheco",
+      "file": "blog/elpheco/index.html",
+      "index": 14260
+    },
+    {
+      "level": "warn",
+      "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
       "index": 10498
@@ -37,6 +44,13 @@
     {
       "level": "warn",
       "category": "links",
+      "message": "Link fragment not found on destination page: /#product-happymoon",
+      "file": "blog/happymoon/index.html",
+      "index": 12231
+    },
+    {
+      "level": "warn",
+      "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
       "index": 12545
@@ -47,6 +61,20 @@
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
       "index": 12196
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-kamee",
+      "file": "blog/kamee/index.html",
+      "index": 9364
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-kinyo",
+      "file": "blog/kinyo/index.html",
+      "index": 13100
     },
     {
       "level": "warn",
@@ -235,49 +263,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9087
+      "index": 9068
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9201
+      "index": 9182
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9315
+      "index": 9296
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9428
+      "index": 9409
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9542
+      "index": 9523
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 59853
+      "index": 60702
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 59853
+      "index": 60702
     },
     {
       "level": "warn",

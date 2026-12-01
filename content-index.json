@@ -943,6 +943,29 @@
       "sourceHash": "21a1c580ad00aa44fc0bc8fbe5bf750ef195bc17204fae328bd4593e13b820a2"
     },
     {
+      "slug": "elpheco",
+      "url": "https://www.eaglish.store/blog/elpheco/",
+      "title": "ELPHECO 感應垃圾桶怎麼挑：9L 到 50L、除臭和小夜燈款比一比｜鷹家選物誌",
+      "productNames": [
+        "美國 ELPHECO 感應垃圾桶"
+      ],
+      "productId": "elpheco",
+      "mode": "product",
+      "intent": "product:elpheco",
+      "topics": [
+        "ELPHECO",
+        "感應垃圾桶",
+        "除臭垃圾桶",
+        "小夜燈垃圾桶",
+        "不鏽鋼垃圾桶",
+        "洗衣籃"
+      ],
+      "cluster": null,
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "sourceHash": "00204f34d82ffe76dd3c079fcb71bbec829d1e025e02e9b7365ebfd50d4eebac"
+    },
+    {
       "slug": "english-reading-learning",
       "url": "https://www.eaglish.store/blog/english-reading-learning/",
       "title": "英文閱讀怎麼練？不背單字書的英文思維閱讀法：5 個循環步驟培養語感",
@@ -1244,6 +1267,30 @@
       "sourceHash": "f55e5a469ab2c22e6cfe371fbd4d54eab80c9ecea8163374976d8d7c19c82ec8"
     },
     {
+      "slug": "happymoon",
+      "url": "https://www.eaglish.store/blog/happymoon/",
+      "title": "Happymoon 攀爬架怎麼挑：攀爬架＋溜滑梯組、拱形架、平衡木和配件一次看｜鷹家選物誌",
+      "productNames": [
+        "Happymoon"
+      ],
+      "productId": "happymoon",
+      "mode": "product",
+      "intent": "product:happymoon",
+      "topics": [
+        "Happymoon",
+        "攀爬架",
+        "室內攀爬架",
+        "攀岩溜滑梯",
+        "拱形架",
+        "肋木架",
+        "平衡木"
+      ],
+      "cluster": null,
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "sourceHash": "dddab6a8932a9a9ed87ce226d674f597296fbecca1d4bf0b3a6d3a930f1df3cf"
+    },
+    {
       "slug": "hereu-tag",
       "url": "https://www.eaglish.store/blog/hereu-tag/",
       "title": "Hereu Tag 智慧定位器怎麼用？iPhone 設定、找鑰匙與行李指南｜鷹家選物誌",
@@ -1488,6 +1535,29 @@
       "published": "2026-11-16",
       "modified": "2026-11-16",
       "sourceHash": "09f28d4e62ec0f3d44fcba6bfc606c97ba98f391bc3a62bfc97cf4381d3155c8"
+    },
+    {
+      "slug": "kamee",
+      "url": "https://www.eaglish.store/blog/kamee/",
+      "title": "Kamee 咖米客製化保健食品：先做 3 分鐘免費評估，再組一天一包，鷹式連結帶入折扣碼 ZZ100｜鷹家選物誌",
+      "productNames": [
+        "Kamee"
+      ],
+      "productId": "kamee",
+      "mode": "product",
+      "intent": "product:kamee",
+      "topics": [
+        "Kamee",
+        "咖米",
+        "客製化保健食品",
+        "保健食品訂閱",
+        "一天一包",
+        "ZZ100"
+      ],
+      "cluster": null,
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "sourceHash": "63f7a471f3a4a204b98dc84a926ed4f5f319c701e6f1ac5510fbb9851e6cbeb3"
     },
     {
       "slug": "kaohsiung-jingyuan",
@@ -1879,6 +1949,29 @@
       "published": "2026-09-11",
       "modified": "2026-09-11",
       "sourceHash": "45d131b00038e67a14bcd21349e0dd5703d79386fa1dd792c518b75271f78b86"
+    },
+    {
+      "slug": "kinyo",
+      "url": "https://www.eaglish.store/blog/kinyo/",
+      "title": "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭：兩款小鍋、三款轉接頭怎麼挑｜鷹家選物誌",
+      "productNames": [
+        "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭"
+      ],
+      "productId": "kinyo",
+      "mode": "product",
+      "intent": "product:kinyo",
+      "topics": [
+        "KINYO",
+        "旅行小圓鍋",
+        "雙電壓快煮鍋",
+        "萬國轉接頭",
+        "出國電鍋",
+        "TRFP-051"
+      ],
+      "cluster": null,
+      "published": "2026-12-01",
+      "modified": "2026-12-01",
+      "sourceHash": "133164daacd6274f5d3b8414c1d9bea480428c41847afd5bf48a1048c8c5adfc"
     },
     {
       "slug": "knsh",

@@ -119,7 +119,8 @@ const fields = {id: slug, brands: [site.brand], article: `/blog/${slug}/`, title
 const entry = `    ${key}:{${Object.entries(fields).map(([k, v]) => `${k}:${Array.isArray(v) ? `[${v.map(x => `'${js(x)}'`).join(',')}]` : `'${js(v)}'`}`).join(',')}},`;
 let catalog = read('product-content.js');
 const existing = new RegExp(`^    ${key}:\\{.*\\},$`, 'm');
-catalog = existing.test(catalog) ? catalog.replace(existing, entry) : catalog.replace(/(\n  const catalog=\{\n)/, `$1${entry}\n`);
+// Function replacements: excerpts such as "NT$1,000" must not be read as $1 back-references.
+catalog = existing.test(catalog) ? catalog.replace(existing, () => entry) : catalog.replace(/(\n  const catalog=\{\n)/, (_, head) => `${head}${entry}\n`);
 if (!catalog.includes(entry)) fail('could not place the catalog entry in product-content.js');
 write('product-content.js', catalog);
 delete require.cache[require.resolve(root + 'product-content.js')];
@@ -133,7 +134,7 @@ const srcset = [480, 960].every(w => existsSync(root + `${coverBase.slice(1)}-${
 const card = `        <article class="article-card" data-article="${key}" data-category="${site.journalCategory}" data-published="${published}" data-state="checking"><a class="card-image" href="/blog/${slug}/"><img src="${site.cover}" width="1600" height="1000" loading="eager" fetchpriority="high" alt="${esc(coverAlt)}" decoding="async"${srcset}></a><div class="card-copy"><div class="card-meta"><span data-status>團購狀態待確認</span><span>${esc(site.category)}</span></div><h3><a href="/blog/${slug}/">${esc(fields.title)}</a></h3><p>${esc(site.excerpt)}</p><div class="card-actions"><a class="read" href="/blog/${slug}/">${esc(site.readLabel)}</a><a class="buy" data-buy hidden>查看當期團購 ↗</a></div></div></article>\n`;
 let journal = read('blog/index.html');
 const oldCard = new RegExp(`        <article class="article-card" data-article="${key}"[\\s\\S]*?</article>\\n`);
-journal = oldCard.test(journal) ? journal.replace(oldCard, card) : journal.replace(/(<div class="article-grid" data-shelf="journal">\n)/, `$1${card}`);
+journal = oldCard.test(journal) ? journal.replace(oldCard, () => card) : journal.replace(/(<div class="article-grid" data-shelf="journal">\n)/, (_, head) => `${head}${card}`);
 if (!journal.includes(card)) fail('could not place the journal card in blog/index.html');
 write('blog/index.html', journal);
 log('journal card placed');

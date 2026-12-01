@@ -135,7 +135,7 @@
       "id": "image-alt",
       "passed": true,
       "severity": "warning",
-      "detail": "0 of 54 static image(s) lack alt text."
+      "detail": "0 of 56 static image(s) lack alt text."
     },
     {
       "id": "iframe-title",
@@ -165,7 +165,7 @@
       "id": "sitemap-https",
       "passed": true,
       "severity": "blocking",
-      "detail": "147 sitemap URL(s) use the canonical HTTPS origin."
+      "detail": "151 sitemap URL(s) use the canonical HTTPS origin."
     },
     {
       "id": "sitemap-unique",

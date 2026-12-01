@@ -2102,6 +2102,90 @@
           1440
         ]
       }
+    },
+    "/blog/kamee/": {
+      "identity": "Kamee",
+      "image": "/assets/kamee/cover.webp",
+      "imageSha256": "532d8cdbefe454e278a5b05ca555453c0bf3e6174b57597f1f32d142f4cc7a05",
+      "source": "/assets/kamee/cover-source.html",
+      "sourceSha256": "2fffbe5077eefb476cbb952b2f2027a610e4515ccc643634a63b9f571fb3f85a",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "532d8cdbefe454e278a5b05ca555453c0bf3e6174b57597f1f32d142f4cc7a05",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、文章與選物誌卡片在 320/390/768/1440 的渲染：Kamee 字樣與標題可讀；右側為 12/03 推播圖，未修改。"
+      }
+    },
+    "/blog/kinyo/": {
+      "identity": "KINYO",
+      "image": "/assets/kinyo/cover.webp",
+      "imageSha256": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
+      "source": "/assets/kinyo/cover-source.html",
+      "sourceSha256": "ae7f3ffc3229e2e7dd996044109f5fe9685e03ed3e44e408ec3d7c98f38e0050",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章頁封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為本團推播圖，未修改。"
+      }
+    },
+    "/blog/happymoon/": {
+      "identity": "Happymoon",
+      "image": "/assets/happymoon/cover.webp",
+      "imageSha256": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
+      "source": "/assets/happymoon/cover-source.html",
+      "sourceSha256": "d9a15ae90cb603026808863bd652b5cd3c90477285788c481278887716819cfd",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖，以及文章頁在 320/390/768/1440 的渲染：左側「Happymoon 攀爬架」與標題可讀；右側為 GB-075 推播圖，未修改；商品卡用賣場攀爬架＋拱形架情境照（4:3）。"
+      }
+    },
+    "/blog/elpheco/": {
+      "identity": "ELPHECO",
+      "image": "/assets/elpheco/cover.webp",
+      "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+      "source": "/assets/elpheco/cover-source.html",
+      "sourceSha256": "05e9187ecbb61d73bbf73448fee14f8ac35c869c3082286bc51bba9365cca43d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀；右側為本團推播圖，未修改。"
+      }
     }
   }
 }

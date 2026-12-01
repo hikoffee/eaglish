@@ -2,6 +2,106 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "美國 ELPHECO 感應垃圾桶": [
+   {
+    "src": "/assets/elpheco/deodor-30l.webp",
+    "alt": "ELPHECO 30L 不鏽鋼雙開除臭感應垃圾桶放在客廳"
+   },
+   {
+    "src": "/assets/elpheco/side-table-15l.webp",
+    "alt": "ELPHECO 15L 邊桌除臭感應垃圾桶，鈦金和白色兩色"
+   },
+   {
+    "src": "/assets/elpheco/high-leg-20l.webp",
+    "alt": "ELPHECO 20L 高腳除臭感應垃圾桶，裝上木腳的樣子"
+   },
+   {
+    "src": "/assets/elpheco/nightlight-12l.webp",
+    "alt": "ELPHECO 12L 小夜燈感應垃圾桶在床邊亮起夜燈"
+   },
+   {
+    "src": "/assets/elpheco/lock-9l.webp",
+    "alt": "ELPHECO 9L 鎖扣式自動感應垃圾桶，白色窄身"
+   },
+   {
+    "src": "/assets/elpheco/laundry-double.webp",
+    "alt": "ELPHECO 雙格洗衣籃，白色和灰色"
+   }
+  ],
+  "Happymoon": [
+   {
+    "src": "/assets/happymoon/folded-size.webp",
+    "alt": "Happymoon 攀爬架折疊收合與攤開的樣子，收納大小約 78×55.5×40 公分"
+   },
+   {
+    "src": "/assets/happymoon/five-sets.webp",
+    "alt": "Happymoon 攀爬架＋攀岩溜滑梯五款組合：雲朵棉花糖色、森林色、漸層藍、木色配木色溜滑板、木色配彩色溜滑梯"
+   },
+   {
+    "src": "/assets/happymoon/climb-slide.webp",
+    "alt": "兩個孩子在 Happymoon 攀爬架和攀岩溜滑梯旁邊跑跳"
+   },
+   {
+    "src": "/assets/happymoon/two-sided-board.webp",
+    "alt": "Happymoon 雙面攀岩溜滑板：一面溜滑梯、另一面攀岩"
+   },
+   {
+    "src": "/assets/happymoon/arch-poses.webp",
+    "alt": "孩子站在 Happymoon 拱形架上和趴著爬過拱形架"
+   },
+   {
+    "src": "/assets/happymoon/arch-rocking.webp",
+    "alt": "Happymoon 拱形架翻過來當搖籃，三個孩子一起搖"
+   },
+   {
+    "src": "/assets/happymoon/peltes-disc.webp",
+    "alt": "Peltes 感覺統合平衡圓盤"
+   }
+  ],
+  "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭": [
+   {
+    "src": "/assets/kinyo/dual-voltage.webp",
+    "alt": "KINYO 雙電壓旅行小圓鍋，110V 與 220V 可切換，全球電壓通用"
+   },
+   {
+    "src": "/assets/kinyo/meals.webp",
+    "alt": "用 KINYO 旅行小圓鍋煮的泡麵、火鍋料、水餃等多種料理"
+   },
+   {
+    "src": "/assets/kinyo/details.webp",
+    "alt": "TRFP-051 的加熱指示燈、可當食物碟的底盤、防燙手柄與防塵防水電源蓋"
+   },
+   {
+    "src": "/assets/kinyo/steamer.webp",
+    "alt": "KINYO 小圓鍋專屬不鏽鋼蒸架，適用 TRFP-051"
+   },
+   {
+    "src": "/assets/kinyo/pack-small.webp",
+    "alt": "KINYO 旅行小圓鍋收納後體積小，可放進抽屜、行李箱，附收納袋"
+   },
+   {
+    "src": "/assets/kinyo/adapter-mini.webp",
+    "alt": "KINYO 迷你萬國轉接頭 MPP-3500，黑色，可切換歐規、澳規、英規插腳"
+   },
+   {
+    "src": "/assets/kinyo/adapter-17w.webp",
+    "alt": "KINYO 多合一雙插座萬國轉接頭 17W，兩個 USB-A 與兩個 Type-C 孔"
+   }
+  ],
+  "Kamee": [
+   {
+    "src": "/assets/kamee/daily-pack.webp",
+    "alt": "Kamee 一天份的透明小包，裡面裝著幾顆不同的保健食品"
+   },
+   {
+    "src": "/assets/kamee/box-packs.webp",
+    "alt": "Kamee 盒子底部可以抽出一天一包，旁邊散著幾顆膠囊"
+   },
+   {
+    "src": "/assets/kamee/one-pack-one-poke.webp",
+    "alt": "Kamee 盒子側面有 1 到 30 的格子，每吃一包就戳一格"
+   }
+  ],
   "愛森諾剪刀": [
    {
     "src": "/assets/aisenuo-scissors/lineup.webp",
