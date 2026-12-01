@@ -158,3 +158,9 @@ body.taiwan-hub{margin:0;overflow-x:clip;background:var(--hub-paper);color:var(-
  .taiwan-hub *{transition:none!important;scroll-behavior:auto!important}
  .hub-card:hover .hub-card-media img{transform:none}
 }
+
+/* 線上訂票／訂房（聯盟連結，Hiram 2026-12-02：沒團購照放聯盟連結） */
+.hub-card-book{display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;margin:2px 0 0;font-size:13px;line-height:1.4;color:var(--hub-muted)}
+.hub-card-book span{font-weight:600}
+.hub-card-book a{display:inline-flex;align-items:center;min-height:44px;color:var(--hub-rust);text-decoration:underline;text-underline-offset:3px}
+.hub-aff-note{margin:32px 0 0;padding-top:16px;border-top:1px solid var(--hub-line);font-size:13px;line-height:1.7;color:var(--hub-muted)}
