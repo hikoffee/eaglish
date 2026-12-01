@@ -81,9 +81,14 @@ test('affiliate offers resolve to existing guide anchors and unchanged source tr
    assert.ok(source.includes(provider.url)||page.includes(`href="${escaped}"`),provider.url);
    // 2026-12-02 起 Klook 改用繁中商品頁直連帶 aid（AFF-LINKS-TRAVEL-V1），不再經 affiliate.klook.com 轉址。
    assert.ok(['www.klook.com','www.kkday.com'].includes(new URL(provider.url).hostname));
-   assert.ok(html.includes(`href="${provider.url.replaceAll('&','&amp;')}" target="_blank" rel="sponsored noopener"`));
+   assert.ok(html.includes(`href="${provider.url.replaceAll('&','&amp;')}" target="_blank" rel="sponsored nofollow noopener"`));
   }
  }
+ // 首頁每一條聯盟連結都要有 sponsored nofollow（Elio 2026-12-02 複驗）。
+ const providerCount=travelHomeCommerce.offers.reduce((n,o)=>n+o.providers.length,0);
+ assert.ok(providerCount>=4);
+ assert.equal((html.match(/rel="sponsored nofollow noopener"/g)||[]).length,providerCount);
+ assert.doesNotMatch(html,/rel="sponsored noopener"/);
  assert.ok(html.includes(travelHomeCommerce.disclosure));
  assert.equal(travelHomeCommerce.capabilities.find(c=>c.id==='lodging').status,'needsLink');
  assert.equal(travelHomeCommerce.capabilities.find(c=>c.id==='flights').status,'paused');
