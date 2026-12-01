@@ -913,5 +913,20 @@
       768,
       1440
     ]
+  },
+  "yilan-kids-3d2n": {
+    "identityVisible": true,
+    "imageSha256": "1067fae939ecde4f16329528f5f9de2100fe770a93d07393b3346a6b18816380",
+    "mobileCardLegible": true,
+    "note": "宜農牧場餵小羊喝奶的站內實拍完整保留在左側，右側卡片「宜蘭親子三天兩夜」整行可見；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-01",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
