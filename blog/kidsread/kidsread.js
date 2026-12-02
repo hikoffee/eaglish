@@ -51,8 +51,8 @@
   function blocks(bs) {
     return (bs || []).map(b => {
       if (b.t === 'p') return b.html.trim() ? `<p>${b.html}</p>` : '';
-      if (b.t === 'img') return `<figure><img src="${esc(b.f)}" width="${b.w}" height="${b.h}" alt="${esc(b.alt || b.cap || '教材實拍')}" loading="lazy">${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ''}</figure>`;
-      if (b.t === 'gallery') return `<div class="kr-gallery">${b.items.map(i => `<figure><img src="${esc(i.f)}" width="${i.w}" height="${i.h}" alt="${esc(i.alt || i.cap || '教材實拍')}" loading="lazy"></figure>`).join('')}</div>`;
+      if (b.t === 'img') return `<figure><img src="${esc(b.f)}" width="${b.w}" height="${b.h}" alt="${esc(b.alt || b.cap || 'KidsRead 教材')}" loading="lazy">${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ''}</figure>`;
+      if (b.t === 'gallery') return `<div class="kr-gallery">${b.items.map(i => `<figure><img src="${esc(i.f)}" width="${i.w}" height="${i.h}" alt="${esc(i.alt || i.cap || 'KidsRead 教材')}" loading="lazy"></figure>`).join('')}</div>`;
       if (b.t === 'h2') return `<h4>${esc(b.text)}</h4>`;
       if (b.t === 'ul' || b.t === 'ol') return `<${b.t}>${b.items.map(x => `<li>${x}</li>`).join('')}</${b.t}>`;
       return '';

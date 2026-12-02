@@ -109,8 +109,8 @@ function blocks(bs, {skipH2 = false} = {}) {
   return bs.map(b => {
     switch (b.t) {
       case 'p': { const h = b.html.trim(); return h ? `<p>${h}</p>` : ''; }
-      case 'img': return (b.alt || b.cap) ? `<figure>${imgTag(b)}${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ''}</figure>` : `<figure>${imgTag({...b, alt: '教材實拍'})}</figure>`;
-      case 'gallery': return `<div class="kr-gallery">${b.items.map(i => `<figure>${imgTag({...i, alt: i.alt || i.cap || '教材實拍'})}${i.cap ? `<figcaption>${esc(i.cap)}</figcaption>` : ''}</figure>`).join('')}</div>`;
+      case 'img': return (b.alt || b.cap) ? `<figure>${imgTag(b)}${b.cap ? `<figcaption>${esc(b.cap)}</figcaption>` : ''}</figure>` : `<figure>${imgTag({...b, alt: 'KidsRead 教材'})}</figure>`;
+      case 'gallery': return `<div class="kr-gallery">${b.items.map(i => `<figure>${imgTag({...i, alt: i.alt || i.cap || 'KidsRead 教材'})}${i.cap ? `<figcaption>${esc(i.cap)}</figcaption>` : ''}</figure>`).join('')}</div>`;
       case 'h2': return skipH2 ? '' : `<h4>${esc(b.text)}</h4>`;
       case 'ul': case 'ol': return `<${b.t}>${b.items.map(x => `<li>${x}</li>`).join('')}</${b.t}>`;
       case 'hr': return '';
@@ -233,7 +233,7 @@ function body(p) {
   const S = [];
   if (p.id === 'hub') {
     const picksBy = a => (C.picks || []).filter(x => x.age === a).map(x => ({...x, it: byId[x.id]})).filter(x => x.it);
-    S.push(['new', '這次新書', '新書實拍：孩子在家讀的樣子', newBooksHtml()]);
+    S.push(['new', '這次新書', '新書：孩子在家讀的樣子', newBooksHtml()]);
     S.push(['finder', '找教材', '30 秒找到適合的教材', `<p>選孩子的年齡和想先學的，下面的書單會馬上更新。每張卡片點進去，可以看那套教材的完整介紹。</p>${filterBlock(items, {goals: true})}${listButton}<div id="kr-books">${grid(items, 'hub', '全部教材')}</div>`]);
     S.push(['picks', '鷹家推薦', '不知道選哪個？鷹家先幫你挑', [['0-3', '0–2 歲'], ['3-6', '3–5 歲'], ['6+', '6 歲以上']].map(([a, l]) => `<h3>${l}</h3><ul class="kr-picks">${picksBy(a).map(x => `<li><a href="${attr(bookHref(x.it))}" data-book="${attr(x.it.id)}"><img src="${attr(x.it.cover)}" width="208" height="208" alt="${attr(x.it.name)}" loading="lazy" decoding="async"></a><div><p><strong>${esc(x.it.name)}</strong></p><p>${esc(x.why)}</p><button type="button" class="kr-add" data-kr-add="${attr(x.it.id)}" hidden>加入選購清單</button></div></li>`).join('')}</ul>`).join('')]);
     S.push(['bundles', '開團套組', '11/30 開團套組：照年齡直接選一組', bundlesHtml()]);
