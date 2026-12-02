@@ -1346,5 +1346,13 @@
   "/assets/kids-typing/cover-960.webp": {
     "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
     "variant": "745b417ddb8bc5241455c4f70d853cd035d441149ee1797420100e3ef04920bc"
+  },
+  "/assets/kids-english-apps/cover-480.webp": {
+    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+    "variant": "4ddaa2008cde223fbd7521287ed87a72467b9ddda6c7edc5e0d3b4a1d1130a8f"
+  },
+  "/assets/kids-english-apps/cover-960.webp": {
+    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+    "variant": "62254037b6e95686044e96d8800f8d62e2390c4595955444656508bf831619e3"
   }
 }
