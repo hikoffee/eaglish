@@ -257,14 +257,6 @@ export const LEGACY_ALLOWLIST = {
     "團購 2026/11/16～12/07 晚上 23:59，預計 12 月上旬陸續出貨", // 團購日期、出貨日期
     "台灣本島單筆滿 NT$3,000 免運", // 免運門檻
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/jowua/index.html 這幾句後，刪掉這組條目。
-  "blog/jowua/index.html": [
-    "滿 NT$2,000 免運，用折扣後的金額算", // 免運門檻
-    "小提醒：官網滿 NT$2,000 免運，是用折扣後的金額算", // 免運門檻
-    "單筆滿 NT$2,000 免運，未滿酌收 NT$80（", // 免運門檻
-    "單筆滿 NT$2,000 免運，用的是折扣後金額", // 免運門檻
-    "滿 NT$2,000 免運是用折扣後的金額算", // 免運門檻
-  ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kids-active-toys/index.html 這幾句後，刪掉這組條目。
   "blog/kids-active-toys/index.html": [
     "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
@@ -366,12 +358,6 @@ export const LEGACY_ALLOWLIST = {
   "blog/meroware/index.html": [
     "本島運費 100 元，單筆滿 1,500 元免運，外島運費 250 元", // 運費金額、免運門檻
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/mitoy-rice-blocks/index.html 這幾句後，刪掉這組條目。
-  "blog/mitoy-rice-blocks/index.html": [
-    "都超過 MiToy 官網滿 $999 免運的門檻", // 免運門檻
-    "積木組合都達滿 $999 免運", // 免運門檻
-    "組各 NT$2,048，滿 $999 免運", // 免運門檻
-  ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/momax-locator/index.html 這幾句後，刪掉這組條目。
   "blog/momax-locator/index.html": [
     "這一檔 11/1–11/30", // 團購日期
@@ -393,18 +379,6 @@ export const LEGACY_ALLOWLIST = {
   "blog/shoumaji/index.html": [
     "這一檔團購到 12/27：XS 每包 3 片 298", // 團購日期
     "本島運費 110 元，滿 2,000 元免運", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/wave-hummus/index.html 這幾句後，刪掉這組條目。
-  "blog/wave-hummus/index.html": [
-    "15 盒和香料烤蔬菜 8 盒免運，其他組合另付運費", // 免運門檻
-    "黑貓冷凍宅配，當週下單、下週週間出貨", // 出貨日期
-    "團購從 9/1 開始、長期開到合作結束", // 團購日期
-    "盒、10 盒、15 盒（15 盒免運）", // 免運門檻
-    "這一團的組合8 盒一組（免運）", // 免運門檻
-    "15 盒或香料烤蔬菜 8 盒（都免運）", // 免運門檻
-    "15 盒一組、香料烤蔬菜 8 盒一組免運，訂兩組經典 15 盒也", // 免運門檻
-    "15 盒、香料烤蔬菜 8 盒免運，其他組合運費依團購頁為", // 免運門檻
-    "15 盒和香料烤蔬菜 8 盒免運", // 免運門檻
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/yookidoo-trixie/index.html 這幾句後，刪掉這組條目。
   "blog/yookidoo-trixie/index.html": [
