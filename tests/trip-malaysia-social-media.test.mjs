@@ -40,5 +40,5 @@ test('photo correction does not rewrite facts, stories, planner, source rights, 
  assert.equal(value.sources.filter(s=>refreshSources.includes(s.id)).length,5);value.sources=value.sources.filter(s=>!refreshSources.includes(s.id));
  const oldEurope=JSON.parse(readFileSync(new URL('trip/data/europe-approved-travel-v1.json',root),'utf8'));
  const nl=value.countries.find(c=>c.id==='netherlands'),oldNl=oldEurope.countries.find(c=>c.id==='netherlands');nl.image=oldNl.image;nl.discovery.assetId=oldNl.discovery.assetId;
- assert.equal(hash(JSON.stringify(value)),'4703050ba7e4e097b53bf4ae0e14c5b71043b2bc53cec5c2a8796a24314d81ab'); // Hiram 2026-12-02 16:43：meta 拿掉「實訪」後重新凍結
+ assert.equal(hash(JSON.stringify(value)),'3b3fa72f40bfadfb4cebc5859d9115463df30d0c74edc4049a2abfdde8772c2e'); // Hiram 2026-12-02 16:43 拿掉實訪；全站審查 2026-12-02 B-9 meta、B-11 延伸閱讀後重新凍結
 });
