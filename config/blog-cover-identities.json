@@ -2313,6 +2313,27 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/grade1-prep/": {
+      "identity": "小一先修",
+      "image": "/assets/grade1-prep/cover.webp",
+      "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+      "source": "/assets/grade1-prep/cover-source.html",
+      "sourceSha256": "3fbbd0368db703eec6a9ff7614abacf724f2885f68b47e2ee06b7cbd00a261e9",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 grade1-prep cover.webp 原圖與 320/390/768/1440 渲染：「小一先修」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
+      }
     }
   }
 }

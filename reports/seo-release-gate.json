@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 156,
+    "pages": 157,
     "blocking": 0,
     "warnings": 50,
     "total": 50
@@ -11,14 +11,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 10307
+      "index": 10314
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13878
+      "index": 13885
     },
     {
       "level": "warn",
@@ -32,7 +32,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13143
+      "index": 13150
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14861
+      "index": 14856
     },
     {
       "level": "warn",
