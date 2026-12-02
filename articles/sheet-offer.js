@@ -56,7 +56,7 @@
         }
         set(true, ProductContent.withUTM(campaign.url, item.brands[0]));
         const end = campaign.end ? campaign.end.replace(/^(\d{4})-(\d{2})-(\d{2})$/, '$1/$2/$3') : '';
-        status.textContent = end ? `本期團購至 ${end} 23:59。` : '這一檔正在開團。';
+        status.textContent = end ? `本期團購至 ${end} 23:59，結束日依團購頁為準。` : '這一檔正在開團。';
       } catch (error) { set(false, '', true); status.textContent = '目前暫時讀取不到團購資料，點上方按鈕重新確認。'; console.warn('Sheet offer unavailable:', error.message); }
       finally { busy = false; }
     }

@@ -47,10 +47,14 @@ test('GB-079 review (Elio 2026-12-02): title has no size claim, names spelled ri
   assert.doesNotMatch(y.match(/<title>[^<]*<\/title>/)[0] + y.match(/<h1>[^<]*<\/h1>/)[0], /尺寸/);
   assert.equal(content.entry('Yookido 水玩具＋trixie 背包').displayName, 'Yookidoo 戲水玩具＋trixie 背包');
   for (const f of ['guides/index.html', 'blog/yookidoo-trixie/index.html', 'blog/maylily-copper-pearl/index.html']) assert.doesNotMatch(read(f), /Yookido 水玩具/, f);
-  assert.match(y, /團購到 12\/15（二）23:59/);
   const m = read('blog/maylily-copper-pearl/index.html');
-  assert.match(m, /團購到 12\/31（四）23:59/);
   assert.match(m, /不收大來（Diners）、美國運通（AmEx）和銀聯/);
   assert.match(read('blog/janod-magnetibook/index.html'), /<h1>[^<]*<span class="nowrap">Magnéti’book<\/span>/);
+  // 結束日不寫死在靜態稿（Elio 12/1 brief：團購可能延長或提早結束）；日期由 sheet-offer.js 從 Sheet 即時帶出。
+  for (const [html, end] of [[y, /12\/15/], [m, /12\/31/]]) {
+    assert.match(html, /結束日依團購頁為準/);
+    assert.doesNotMatch(html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/, ''), end);
+  }
+  assert.match(read('articles/sheet-offer.js'), /本期團購至 \$\{end\} 23:59，結束日依團購頁為準。/);
   assert.match(read('design/design.js'), /alt="\$\{esc\(p\.displayName \|\| p\.brand\)\}"/);
 });
