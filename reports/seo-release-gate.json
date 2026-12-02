@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 157,
+    "pages": 160,
     "blocking": 0,
     "warnings": 50,
     "total": 50
@@ -11,28 +11,28 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 10307
+      "index": 10331
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13878
+      "index": 13902
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16895
+      "index": 16873
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13133
+      "index": 13167
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14839
+      "index": 14823
     },
     {
       "level": "warn",
@@ -95,14 +95,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 13899
+      "index": 13945
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13699
+      "index": 13717
     },
     {
       "level": "warn",
