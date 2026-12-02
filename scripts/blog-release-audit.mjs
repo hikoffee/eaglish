@@ -30,6 +30,16 @@ function tagValue(html, tag, attribute, value, outputAttribute = 'content') {
 function jsonLd(html) {
   return [...html.matchAll(/<script[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map((match) => JSON.parse(match[1]));
 }
+function faqMatchesVisible(schemas, html) {
+  const nodes = [];
+  const walk = (item) => { if (Array.isArray(item)) item.forEach(walk); else if (item && typeof item === 'object') { if ([].concat(item['@type']).includes('FAQPage')) nodes.push(item); if (item['@graph']) walk(item['@graph']); } };
+  walk(schemas);
+  const clean = (t) => String(t).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  const visible = new Set([...html.matchAll(/<summary\b[^>]*>([\s\S]*?)<\/summary>/gi)].map((m) => clean(m[1])));
+  const questions = nodes.flatMap((n) => [].concat(n.mainEntity || []));
+  return questions.length >= 3 && questions.every((q) => visible.has(clean(q?.name || '')) && clean(q?.acceptedAnswer?.text || '').length > 0);
+}
+
 function types(value, found = new Set()) {
   if (Array.isArray(value)) value.forEach((item) => types(item, found));
   else if (value && typeof value === 'object') {
@@ -134,7 +144,9 @@ export function auditBlog({ root = ROOT } = {}) {
       }
       check(`${id}:schema-images`, Array.isArray(article?.image) && article.image.length > 0 && article.image.every((url) => /^https:\/\/www\.eaglish\.store\//.test(url)), 'Article images use absolute first-party URLs.');
       check(`${id}:schema-keywords`, Array.isArray(article?.keywords) && article.keywords.length >= 2, 'Article has a restrained query/topic cluster.');
-      check(`${id}:schema-noise`, !schemaTypes.has('FAQPage') && !schemaTypes.has('Product'), 'No unsupported commercial FAQ or volatile Product/Offer markup.');
+      // FAQPage is allowed only on knowledge articles, and only when every question is a visible <summary> (Kingdom PR #1, 2026-12-02 Insta360 清關攻略).
+      const faqOk = !schemaTypes.has('FAQPage') || (knowledge && faqMatchesVisible(schemas, html));
+      check(`${id}:schema-noise`, faqOk && !schemaTypes.has('Product'), 'No unsupported commercial FAQ or volatile Product/Offer markup; knowledge FAQPage mirrors visible questions.');
       check(`${id}:opening-answer`, /<section\s+class=["'][^"']*opening[^"']*["'][\s\S]*?data-answer-block[\s\S]*?<\/section>/i.test(html), 'A source-grounded direct answer is visible near the opening.');
       check(`${id}:answer-depth`, (html.match(/<details>/gi) || []).length >= 3, 'At least three visible reader questions support extractable answers.');
       check(`${id}:crawlable-offer-fallback`, knowledge

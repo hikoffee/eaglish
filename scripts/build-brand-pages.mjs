@@ -49,10 +49,10 @@ export function renderBrandPage(p){
   ?`<p><a class="brand-buy" href="/go/${esc(p.buy.goSlug)}/?c=brand-${esc(p.slug)}">${esc(p.buy.label)}</a></p>`
   :`<p class="brand-buy-status">開團時間待公告</p>`;
  const sections=p.sections.map(s=>`<section><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p></section>`).join('');
- const ld={'@context':'https://schema.org','@type':'WebPage',url,name:p.title,description:p.description,inLanguage:'zh-TW',about:{'@type':'Brand',name:p.brand},publisher:{'@id':origin+'/#organization'}};
+ const ld={'@context':'https://schema.org','@type':'WebPage',url,name:p.title,description:p.description,inLanguage:'zh-Hant-TW',about:{'@type':'Brand',name:p.brand},publisher:{'@id':origin+'/#organization'}};
  return `<!doctype html>
 ${marker}
-<html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(p.title)}</title>
 <meta name="description" content="${esc(p.description)}">
 <meta name="robots" content="${p.indexable?'index,follow,max-image-preview:large':'noindex,follow'}">

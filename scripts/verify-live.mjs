@@ -22,6 +22,8 @@ export const DEFAULT_ORIGIN='https://www.eaglish.store';
 // Files in the repo that GitHub Pages does not serve as site content.
 const NOT_SERVED=[/^(?:scripts|tests|docs|config|reports|node_modules|src|flights-pipeline|\.github|\.claude)\//,/^(?:package(?:-lock)?\.json|AGENTS\.md|CNAME|_config\.yml|tailwind\.config\.[cm]?js|\.[^/]+)$/,/\.md$/];
 
+// Pages the deploy workflow rewrites after checkout (scripts/render-calendar-ssr.mjs).
+export const DEPLOY_RENDERED=['calendar/index.html'];
 export function servedPath(file){
  if(NOT_SERVED.some(re=>re.test(file)))return null;
  if(file==='index.html')return '/';
@@ -96,7 +98,10 @@ export async function verifyLive({sha,base=null,repoDir=process.cwd(),origin=DEF
  if(served.length>maxFiles){listed=served.slice(0,maxFiles);notes.push(`改到 ${served.length} 個網站檔案，只核對前 ${maxFiles} 個（--max-files）；其餘 ${served.length-maxFiles} 個沒核對`);}
  const items=listed.map(c=>c.status==='D'
   ?{kind:'gone',label:`${c.path}（移除）`,url:liveUrl(origin,c.path)}
-  :{kind:'same',label:c.path,url:liveUrl(origin,c.path),expectedHash:sha256(fileAt(repoDir,full,c.file))});
+  :DEPLOY_RENDERED.includes(c.file)
+   // The deploy step fills this page's lists from the live Sheet, so its bytes never equal the commit.
+   ?{kind:'text',label:`${c.path}（部署時填入開團清單，核對頁面在線）`,url:liveUrl(origin,c.path),mustInclude:['id="calendar-lists"']}
+   :{kind:'same',label:c.path,url:liveUrl(origin,c.path),expectedHash:sha256(fileAt(repoDir,full,c.file))});
  for(const page of checks?.pages||[]){
   items.push({kind:'text',label:`${page.path} 內容`,url:liveUrl(origin,page.path),mustInclude:page.mustInclude,mustNotInclude:page.mustNotInclude,status:page.status});
  }

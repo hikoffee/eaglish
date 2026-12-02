@@ -93,7 +93,7 @@ ${related}${g.book ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AF
 }
 
 function coverSource(g) {
-  return `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>${esc(g.slug)} 封面原稿</title><style>*{box-sizing:border-box}body{margin:0}p,h1{margin:0}
+  return `<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>${esc(g.slug)} 封面原稿</title><style>*{box-sizing:border-box}body{margin:0}p,h1{margin:0}
 .stage{position:relative;width:1600px;height:1000px;overflow:hidden;background:#faf9f3;font-family:"Noto Serif CJK TC","Noto Serif TC","Songti TC",serif;color:#333b32}
 .photo{position:absolute;inset:0}.photo img{width:100%;height:100%;object-fit:cover;display:block}
 .card{position:absolute;left:56px;bottom:56px;max-width:720px;background:rgba(250,249,243,.96);padding:36px 44px 38px;border-left:8px solid #36594f}
