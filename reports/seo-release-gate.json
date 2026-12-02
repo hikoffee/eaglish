@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 175,
+    "pages": 176,
     "blocking": 0,
     "warnings": 51,
     "total": 51
@@ -32,7 +32,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13119
+      "index": 13125
     },
     {
       "level": "warn",
@@ -67,7 +67,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11931
+      "index": 11946
     },
     {
       "level": "warn",
@@ -102,7 +102,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13679
+      "index": 13686
     },
     {
       "level": "warn",
