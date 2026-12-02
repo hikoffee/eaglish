@@ -2313,6 +2313,27 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/kids-learning-apps/": {
+      "identity": "學習App",
+      "image": "/assets/kids-learning-apps/cover.webp",
+      "imageSha256": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
+      "source": "/assets/kids-learning-apps/cover-source.html",
+      "sourceSha256": "75f329032834306cfce18803d61700f9a7d656a259ce1b772026c4415971835d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 kids-learning-apps cover.webp 原圖與 320/390/768/1440 渲染：左欄「兒童學習 App 怎麼挑」與右欄單行「每一科，挑對工具就好」不重複、可讀；注音格為站上既有的問路商店截圖，其他科目只列名稱、不放他牌圖片。"
+      }
     }
   }
 }
