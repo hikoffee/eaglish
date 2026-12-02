@@ -2618,6 +2618,111 @@
         "reviewScope": "Grace 2026-12-02 看過 wenlu cover.webp 原圖與 320/390/768/1440 渲染：左欄「問路是什麼」與右欄單行「聽字音、選注音，答對就施法」不重複、可讀；右欄為站上既有的問路商店截圖（assets/works/wenlu）。"
       }
     },
+    "/blog/wenlu-price/": {
+      "identity": "問路",
+      "image": "/assets/wenlu-price/cover.webp",
+      "imageSha256": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+      "source": "/assets/wenlu-price/cover-source.html",
+      "sourceSha256": "b4dbe0f5e3e0d46b060c0d8a095b8e74bee0d9332f5da51bf16c6dc7103298f3",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 wenlu-price cover.webp 原圖與 320/390/768/1440 渲染：「問路」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路 App 圖示與遊戲畫面（assets/works/wenlu）。"
+      }
+    },
+    "/blog/zhuyin-game-vs-flashcards/": {
+      "identity": "遊戲學注音",
+      "image": "/assets/zhuyin-game-vs-flashcards/cover.webp",
+      "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+      "source": "/assets/zhuyin-game-vs-flashcards/cover-source.html",
+      "sourceSha256": "c63c7f6a0d1b983699ee71baab0583d24ce8d730e4a032623ee7a154b62c7ec2",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 zhuyin-game-vs-flashcards cover.webp 原圖與 320/390/768/1440 渲染：「遊戲學注音」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路遊戲畫面（assets/works/wenlu）。"
+      }
+    },
+    "/blog/kids-typing/": {
+      "identity": "學打字",
+      "image": "/assets/kids-typing/cover.webp",
+      "imageSha256": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+      "source": "/assets/kids-typing/cover-source.html",
+      "sourceSha256": "92054061e81580c574736e87788c4712a7f9edc7f7e508fc0e999b4c68f7186c",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 kids-typing cover.webp 原圖與 320/390/768/1440 渲染：「學打字」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
+      }
+    },
+    "/blog/kids-english-apps/": {
+      "identity": "幼兒英文 App",
+      "image": "/assets/kids-english-apps/cover.webp",
+      "imageSha256": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+      "source": "/assets/kids-english-apps/cover-source.html",
+      "sourceSha256": "a13ab9a22643604a7ad0ef688e54f5f5cc75cb41b23a1fa582fd9b6b5f554a01",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 kids-english-apps cover.webp 原圖與 320/390/768/1440 渲染：「幼兒英文 App」字樣與標題可讀，右欄單行不換行；右欄照片沿用站上 BuddyPhones 文章的在恩、在熙照片，未裁到臉。"
+      }
+    },
+    "/blog/grade1-prep/": {
+      "identity": "小一先修",
+      "image": "/assets/grade1-prep/cover.webp",
+      "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+      "source": "/assets/grade1-prep/cover-source.html",
+      "sourceSha256": "3fbbd0368db703eec6a9ff7614abacf724f2885f68b47e2ee06b7cbd00a261e9",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 grade1-prep cover.webp 原圖與 320/390/768/1440 渲染：「小一先修」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
+      }
+    },
     "/blog/english-picture-books/": {
       "identity": "英文繪本",
       "image": "/assets/guides/english-picture-books/cover.webp",

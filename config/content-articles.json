@@ -1606,6 +1606,93 @@
       "dateModified": "2026-12-03",
       "datePrepared": "2026-12-03"
     },
+    "wenlu-price": {
+      "mode": "explainer",
+      "intent": "Pricing explainer for Wenlu (our Zenk Studio app): free scope, monthly/annual/lifetime unlock differences without price figures, family sharing, parental gate and auto-renew.",
+      "title": "問路免費能玩到哪？月訂、年訂、一次買斷怎麼選",
+      "description": "《問路》可以免費下載：第一部故事全部、第二部序章、注音第 1～5 章等內容免費玩，其餘章節用內購解鎖。整理免費範圍、月訂、年訂、一次買斷差在哪、購買與自動續訂怎麼管理；方案和價格寫在商店頁。",
+      "image": "/assets/wenlu-price/cover.webp",
+      "alt": "問路免費能玩到哪：左邊是標題，右邊是問路 App 圖示和遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "zhuyin-game-vs-flashcards": {
+      "mode": "explainer",
+      "intent": "Knowledge article: why learn zhuyin with a story game vs flashcards and handwriting; where Wenlu (our Zenk Studio app) fits; when flashcards or stroke practice fit better.",
+      "title": "為什麼用遊戲學注音，而不是只背字卡",
+      "description": "字卡、描寫、故事遊戲都能學注音，差在目標：字卡認符號、描寫練筆順，遊戲把聽音、選注音和讀句子串在一起。整理遊戲幫得上忙的地方、什麼時候字卡和筆順練習比較合適，以及我們做的《問路》怎麼設計。",
+      "image": "/assets/zhuyin-game-vs-flashcards/cover.webp",
+      "alt": "為什麼用遊戲學注音：左邊是標題，右邊是《問路》聽字音選注音、讀有聲故事的遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kids-typing": {
+      "mode": "explainer",
+      "intent": "How kids start typing: zhuyin first, then keyboard; English vs zhuyin typing; Typing Land; Wenlu only as a zhuyin option.",
+      "title": "小孩學打字怎麼開始：先會注音，再練鍵盤",
+      "description": "小孩學打字，先會注音、再練鍵盤，比較不會同時卡在認音和找鍵。英文打字和注音打字是兩條路：英文指法可以用 Typing Land 在電腦上練，需要實體鍵盤；注音還不熟，先把聽音和拼讀練起來。",
+      "image": "/assets/kids-typing/cover.webp",
+      "alt": "小孩學打字怎麼開始：左邊是標題，右邊列出先會注音、再練鍵盤兩個步驟",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kids-english-apps": {
+      "mode": "explainer",
+      "intent": "Preschool English apps by goal: Nessy (we use it), Duolingo ABC, Khan Academy Kids; Wenlu only as a separate zhuyin path.",
+      "title": "幼兒英文 App 怎麼選：磨耳朵、自然發音，還是課程型",
+      "description": "幼兒英文 App 先對目標再挑：想磨耳朵、想學字母和自然發音，還是想要有評量和進度的系統課程。整理我們家在用的 Nessy，以及 Duolingo ABC、Khan Academy Kids 的年齡、費用和介面語言，還有選之前要看的自動續訂與適齡。",
+      "image": "/assets/kids-english-apps/cover.webp",
+      "alt": "幼兒英文 App 怎麼選：左邊是標題，右邊是在恩和在熙並排坐著、各戴一副耳機",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kids-books",
+        "english-reading-learning"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "grade1-prep": {
+      "mode": "explainer",
+      "intent": "Knowledge article on grade-1 preparation: routines first, gentle zhuyin exposure (Wenlu by our Zenk Studio as one option), one set of materials, tablet time principles.",
+      "title": "小一先修先準備什麼：注音、生活常規、平板，不必一次全學完",
+      "description": "小一先修不必一次全學完。作息、生活自理、聽完指令再動作，加上對注音有點熟悉，比先買一堆 App 重要。整理注音怎麼溫和接觸、實體教材和 App 怎麼選、平板時間怎麼分開看。",
+      "image": "/assets/grade1-prep/cover.webp",
+      "alt": "小一先修先準備什麼：左邊是標題，右邊依序列出作息與自理、熟悉注音、平板分開看三件事",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin",
+        "knsh"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
     "english-picture-books": {
       "mode": "explainer",
       "intent": "Migrated guide (選購清單): 英文繪本推薦, 英文繪本, 幼兒英文繪本",
