@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a75cc61a139686634afb3c75ab6b87f65304e93ad73ae41b2273976298ce59e1"
+      "sourceHash": "0320dd87adcf617535ac62cf4e82970f45a9cacfb5bbfbf178f61762325e50fe"
     },
     {
       "slug": "fushan-gifts",
@@ -1460,12 +1460,12 @@
     {
       "slug": "insta360-ezway",
       "url": "https://www.eaglish.store/blog/insta360-ezway/",
-      "title": "Insta360 官網買相機，FedEx 要你填 EZ WAY：清單空白不用等，自己按「新增」",
+      "title": "Insta360 官網台灣清關攻略：EZ WAY、關稅與 NCC 切結書怎麼做",
       "mode": "explainer",
-      "intent": "How to complete EZ WAY self-use declaration, real-name delegation and paper delegation for Insta360 official-store imports to Taiwan.",
+      "intent": "Taiwan customs guide for Insta360 official-store imports: EZ WAY self-use declaration, real-name and paper delegation, duty and VAT, carriers, delivery time, returns and warranty.",
       "productNames": [],
       "productId": null,
-      "description": "從 Insta360 官方商城買相機寄到台灣，要在 EZ WAY 完成 NCC 自用切結書、海關實名委任、紙本委任書三件事。切結書和紙本委任書清單空白是正常的，要自己按「新增」；實名委任等推播後點「申報相符」。附數量限制、課稅與保固常見問題。",
+      "description": "從 Insta360 官方商城寄到台灣：收到 EZ WAY 推播先核對再確認委任，需要 NCC 自用切結書時依通知補件，表單清單空白就按「新增」。另整理關稅與營業稅怎麼算、被代收怎麼辦、FedEx 和 DHL 差在哪、到貨時程、退貨與保固維修。",
       "image": "/assets/insta360-ezway/cover.webp",
       "alt": "Insta360 官網直營 EZ WAY 報關教學：切結書清單空白，自己按新增",
       "cluster": "travel",
@@ -1475,18 +1475,19 @@
       "publicationState": "published",
       "datePrepared": "2026-11-17",
       "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "topics": [
+        "Insta360 清關",
         "EZ WAY",
-        "Insta360 官網",
-        "自用切結書",
+        "Insta360 關稅",
+        "NCC 自用切結書",
         "海關實名委任",
         "紙本委任書"
       ],
       "prepared": "2026-11-17",
       "published": "2026-11-17",
-      "modified": "2026-11-17",
-      "sourceHash": "442ee6965d98b569a5c815226775d0bb124709b2a45a1f076102f7be2f9f1d0b"
+      "modified": "2026-12-02",
+      "sourceHash": "3cc138e0bff7603977096fda76f7af2c426119984ba56ee5f61377623e1fdbae"
     },
     {
       "slug": "jan-jul-winter",
