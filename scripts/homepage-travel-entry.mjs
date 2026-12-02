@@ -19,7 +19,7 @@ export function renderHomepageTravelEntry(countries=travelHomeModel().countries)
   <div class="travel-entry-copy">
    <p class="eyebrow">鷹家遠行所 · 旅行指南</p>
    <h2 id="travel-entry-title">下一趟，<br>想一起去哪裡？</h2>
-   <p>滑滑看，我們一家走過的 ${shown.length} 個國家。<br>從實訪照片找靈感，再看景點、交通與行程。</p>
+   <p>滑滑看，我們一家走過的 ${shown.length} 個國家。<br>從旅行照片找靈感，再看景點、交通與行程。</p>
    <a class="button primary" href="/trip/">探索所有目的地 <span aria-hidden="true">→</span></a>
   </div>
   <div class="travel-entry-rail-wrap">

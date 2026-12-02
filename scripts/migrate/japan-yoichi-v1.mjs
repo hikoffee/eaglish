@@ -42,9 +42,9 @@ const places=[
   paragraphs:['Kiroro 是小樽西南邊山裡的滑雪度假村，官網介紹離小樽約 30 分鐘。我們沒有租車，從余市的住處搭房東的車上山。','孩子穿著前一晚買齊的雪衣雪褲，大人到了雪場才租外套。上山後原本想在山上的餐廳吃飯，結果那間沒開，最後在另一間有暖氣的餐廳吃午餐，下午再去房東安排的雪上活動。'],
   facts:{what:fact('是什麼','小樽西南邊山裡的滑雪度假村，官網介紹離小樽約 30 分鐘。',[o.kiroroAccess]),
    play:fact('玩什麼','搭纜車上山、玩雪；雪具與雪衣可在 Mountain Center 1 樓租借。',[o.kiroroRental,y.kiroro]),
-   arrival:fact('怎麼去','我們由房東開車接送。官網冬季交通頁另有 JR、巴士與計程車的說明，班次與票價以官網為準。',[o.kiroroAccess,y.kiroro]),
+   arrival:fact('怎麼去','我們由房東開車接送。官網冬季交通頁另有 JR、巴士與計程車的說明，班次和票價會改，出發前看官網那一頁。',[o.kiroroAccess,y.kiroro]),
    duration:fact('留多久','我們 9:30 出門，上午在雪場、午餐後去雪上活動，下午 4 點才離開。',[y.kiroro,y.snow]),
-   availability:fact('何時能去','2025–26 雪季高峰期纜車 9:00–15:00 運行，2 月中旬起延到 15:30；2026–27 雪季的時刻以官網公告為準。',[o.kiroroHours]),
+   availability:fact('何時能去','2025–26 雪季高峰期纜車 9:00–15:00 運行，2 月中旬起延到 15:30。2026–27 雪季的時刻，看官網當季公告。',[o.kiroroHours]),
    conditions:fact('雨天或特殊條件','我們那天遇到大雪和強風，山上起霧；官網註明積雪會影響運行的纜車。2026–27 雪季租借在纜車開始前 30 分鐘營業，最晚在結束前 1 小時借出。',[o.kiroroHours,o.kiroroRental,y.kiroro])},
   story:['那天早上剛起床時雪還很小，像在下雨，出門後越下越大，風也很強。雪場人很多，光是三個大人租外套就排了一段時間。','上山的路上起霧，什麼都看不太清楚。進到餐廳裡很暖，大家脫到只剩內層，吃飽再出發去下午的雪上活動。'],storySources:[y.kiroro],
   links:[{label:'Kiroro 冬季交通',url:'https://www.kiroro.co.jp/ja/access-winter/'},{label:'Kiroro 營運時間',url:'https://www.kiroro.co.jp/ja/operating_hours/'}]},
@@ -64,7 +64,7 @@ const places=[
    play:fact('玩什麼','預約制的免費導覽約 60 分鐘；沒預約也能逛博物館、商店和餐廳。',[o.nikkaTour,o.nikkaAccess]),
    arrival:fact('怎麼去','JR 小樽站搭函館本線約 30 分鐘到余市站，再步行約 5 分鐘；官網提醒小樽到余市的班次不多。小樽站前搭巴士約 40 分鐘。',[o.nikkaAccess]),
    duration:fact('留多久','導覽約 60 分鐘；我們沒預約到，只在商店停留。',[o.nikkaTour,y.nikka]),
-   availability:fact('何時能去','導覽 9:30–14:30 每 30 分鐘一梯，每組 1–9 人，網路預約到前一天 11:59；12/23–1/7 休館。博物館、商店與餐廳的最後入場時間各頁寫法不同，出發前以官網為準。',[o.nikkaTour,o.nikkaAccess]),
+   availability:fact('何時能去','導覽 9:30–14:30 每 30 分鐘一梯，每組 1–9 人，網路預約到前一天 11:59；12/23–1/7 休館。博物館、商店和餐廳的最後入場時間各頁寫得不一樣，出發前對一下官網。',[o.nikkaTour,o.nikkaAccess]),
    conditions:fact('雨天或特殊條件','導覽可能額滿，要提早預約，我們去的那天就沒有名額。',[o.nikkaTour,y.nikka])},
   story:['我們到的那天，導覽已經額滿，沒辦法進廠參觀。沒預約到也不用直接離開：可以跟工作人員拿一張地圖，商店在後面。','我們開車繞到後面的商店，買了巧克力和伴手禮，大約七千日圓。外面一直下大雪，買完就上車往下一站。'],storySources:[y.nikka],
   links:[{label:'Nikka 余市蒸餾所導覽預約',url:'https://distillery.nikka.com/yoichi/reservation'},{label:'Nikka 余市蒸餾所交通',url:'https://www.nikka.com/en/distilleries/yoichi/access/'}]}
@@ -110,7 +110,7 @@ const city={id:'yoichi',countryId:'japan',path:'/trip/guides/yoichi-with-kids/',
    sub('snow-activity','房東安排的雪上活動',['午餐後房東載我們到雪上活動的場地，玩了雪上摩托車、橡皮艇和香蕉船。香蕉船比較刺激，小孩不能坐，就在旁邊有滑梯的區域玩雪。','項目大概兩三種，大人可能覺得很快就結束；孩子最開心的還是玩雪，玩到不想離開。'],[y.snow],'stay-snow'),
    sub('park','在地人的公園玩雪',['最後一天我們去了在地人玩雪的公園，免費，剛好遇到大雪。旁邊有位年輕人穿短袖在玩，我們手都已經凍到發抖。'],[y.park],'stay-park'),
    sub('dinner','最後一晚的日式晚餐',['最後一晚是 Family Tour 附的私廚日式晚餐，私廚帶了兩大箱器材和食材來，在度假屋裡上菜，從前菜開始一道一道吃。'],[y.dinner],'stay-dinner'),
-   sub('tour','Family Tour 包含什麼',['影片中提到，這個五天四夜的 Family Tour 是 5 個人 17 萬日圓，含住宿，另外附三項：雪上活動、雪場門票和日式晚餐，其餘行程是房東預先排好的建議。現行方案與價格以官網為準。','它不是整天待在雪場的滑雪行程，比較適合想帶孩子認識當地、不打算四五天都滑雪的家庭。房東也說，台灣家庭通常沒有雪具，之後會調整準備的內容。'],[y.wrap])
+   sub('tour','Family Tour 包含什麼',['影片中提到，這個五天四夜的 Family Tour 是 5 個人 17 萬日圓，含住宿，另外附三項：雪上活動、雪場門票和日式晚餐，其餘行程是房東預先排好的建議。現在的方案和價格看官網。','這趟不是把四五天都耗在雪場，比較適合想帶孩子認識當地、不打算天天滑雪的家庭。房東也說，台灣家庭通常沒有雪具，之後會調整準備的內容。'],[y.wrap])
   ]},
  arrival:{title:'交通：沒有租車，由房東接送',paragraphs:[
    '我們從小樽站被接到余市，這幾天都沒有租車。房東建議來這一帶還是以自駕為主，移動比較自由；他們接待的客人大多也是自駕。',

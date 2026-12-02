@@ -40,5 +40,5 @@ test('photo correction does not rewrite facts, stories, planner, source rights, 
  assert.equal(value.sources.filter(s=>refreshSources.includes(s.id)).length,5);value.sources=value.sources.filter(s=>!refreshSources.includes(s.id));
  const oldEurope=JSON.parse(readFileSync(new URL('trip/data/europe-approved-travel-v1.json',root),'utf8'));
  const nl=value.countries.find(c=>c.id==='netherlands'),oldNl=oldEurope.countries.find(c=>c.id==='netherlands');nl.image=oldNl.image;nl.discovery.assetId=oldNl.discovery.assetId;
- assert.equal(hash(JSON.stringify(value)),'073da6bdc240dba9c9c96ca6e42de0c45d1ccc2113bfbbff051f03fc37e42db0');
+ assert.equal(hash(JSON.stringify(value)),'6ea47e25f70ec9bcfac718c410d65a09f68deeaaad36c4b67250ece5619db272');
 });

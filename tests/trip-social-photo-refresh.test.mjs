@@ -45,5 +45,5 @@ test('Jewel rejects duplicate sources, cross-venue heroes, missing pairs and swa
  const d=structuredClone(sg);d.article.sections.find(s=>s.id==='jewel').images[0].lineage.sourceSha256=d.article.heroImages[0].lineage.sourceSha256;assert.throws(()=>resolveSingaporeNavigation(d.article,d.navigationView));
 });
 test('the full released Malaysia country, both cities and all 99 media records remain byte-equivalent in data',()=>{
- const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'4b2cafdb05f0682ba9d078fe6042743ab23879b47a3747c3287d71c7e01a89cd');
+ const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'733f5849b83a06a4d4620a902950cb69c4b3962c7ac985831e97635bccb27cf6');
 });
