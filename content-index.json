@@ -131,7 +131,7 @@
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "73d8c4376ae2cb5fcb00f64875b80f2b6611fb1c20eafa6c00b7955f0e752477"
+      "sourceHash": "ef2ce46df9a31a21acfd5fde6f4b44cb5ad91d56f659324bf63456abeb294a2f"
     },
     {
       "slug": "atojet",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "8ed4bcff69b8893277809ab7603569c529a9acaf5570cf86e649461e890664c1"
+      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
     },
     {
       "slug": "breast-pump",
@@ -523,7 +523,7 @@
       "cluster": "travel",
       "published": "2026-09-13",
       "modified": "2026-09-14",
-      "sourceHash": "72d3483f0f32b51e46d01091b86fa5d717c01981809c094e8b4b807f269b2452"
+      "sourceHash": "57774b41c521b1b555ccd89abf9ce2403fb2af9d38081fce4493eff1ed1906cc"
     },
     {
       "slug": "camelbak-eddy",
@@ -578,7 +578,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "83cdb1d3f631cb927bb975cef3b5ff785d11e9d8014adcaf419e537408bbe754"
+      "sourceHash": "dd942d68c4abe2127b0825c0a9f1019c16b6e058476cfe2effd31d7b12a4e42c"
     },
     {
       "slug": "confinement-center",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "e0c7699de2fe853f81dda9c23842913f3fe164b9089812677ab982f7d431dfcb"
+      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1402,7 +1402,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-10-13",
-      "sourceHash": "f07ba14802b6d5462bb7c151ef43448b4cd8a9aa5668961bd028686ff6e0bec9"
+      "sourceHash": "bd6a6182f5a54e5df68d87857b8b40110ec949ae34d8d3dd316e52c46cc19d6e"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -2170,7 +2170,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "0c7490c395c1fb98aed617753f05a2101b2345aeb19bf9d8d5774260735b215b"
+      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
     },
     {
       "slug": "luk",
@@ -2344,7 +2344,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "30550ec2351204ef54dfae1a67af1effed31f7bd8932be2bb1bacd7b81a88ea8"
+      "sourceHash": "564e249c8015da4f5b0cf4e2ccb0aee09a281971a8c54d60317d39776e0a9c19"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2363,7 +2363,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "1c2eacabcde9803e9bd6e877072237e710d4aa9eda2efb3cf036c9ed929394fb"
+      "sourceHash": "3c706aa7463357992b4a824cb783ea1a465a2d8527ff3f14100e6759b48230e9"
     },
     {
       "slug": "momax-locator",
@@ -2389,7 +2389,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "38b5325c1f19c1fb1d17e60f6dec0dde812fe0a9ed4a339c999e2cb7e0ab77c8"
+      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
     },
     {
       "slug": "mr-living",
@@ -2723,7 +2723,7 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "ccca0179a3189f3f83073480900ca8e7311ee14ea1805b4082cc8f002c8775b0"
+      "sourceHash": "630e281beffb1989ec7b4149e14c1e36fa1957db09f44a1d12435f77065c8c40"
     },
     {
       "slug": "shinwa-living",
@@ -2986,7 +2986,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-11-06",
-      "sourceHash": "cf84d0dc47d6786455922b6582b5dcfa071f079d72a349e61778a6eb44a0089c"
+      "sourceHash": "5e005f134087960082abb8c658ede67b53e4dfd1297ea2fcf95e5b19a97bf7d6"
     },
     {
       "slug": "wealthy-or-poor-education",
