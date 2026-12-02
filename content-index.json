@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
+      "sourceHash": "c3f8987d1d41863c356d76b526c393660083ce337e7bbb1ef409717c04cd1cab"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
+      "sourceHash": "da060e150abe7979f9cc9d3ec6c8b30d182bed65d2722958c90460e5a6bdc096"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
+      "sourceHash": "6b97fc3539838eabea3cf2367bb413a24fe4989cfe55fff52367dced8a524439"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
+      "sourceHash": "e90b8cc367a64b9824c11b80b61bb5d97204989e1a78e3e455eec18cc75133b4"
     },
     {
       "slug": "happymoon",
@@ -1374,7 +1374,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "1cfcc95e3d9b1d658b660a4c3d04422ef16fa79b573cfefcf302be73acaacad8"
+      "sourceHash": "4d522b1f66323c6e32055c7e5622561167570be4b05f1cdcf034a021c5fba34d"
     },
     {
       "slug": "hummus-guide",
@@ -1479,7 +1479,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
+      "sourceHash": "4571da1afcb4662c1a82c93d38b6c2d574a935854821fa70f1616af92dddb5e6"
     },
     {
       "slug": "janod-magnetibook",
@@ -1565,7 +1565,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
+      "sourceHash": "db45757f6bc5bdd550bb91cf15361f5e8327e770a3d337d06da753978526e058"
     },
     {
       "slug": "kamee",
@@ -2002,7 +2002,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
+      "sourceHash": "f54ef670679c5a6d85dc54b4c3b831f30a641883b72b1ac44f537e0d4dacd8e7"
     },
     {
       "slug": "kinyo-adapter",
@@ -2025,7 +2025,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
+      "sourceHash": "8824b14f70990c9cb4174ac6cdb724c314c59d3740d5147445ace77e6d3997d2"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2048,7 +2048,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
+      "sourceHash": "38c55a57933d1dc94872377dbdc61b518d59b32eba16bb2fd294cae410219294"
     },
     {
       "slug": "knsh",
@@ -2155,7 +2155,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
+      "sourceHash": "e31d17cc89cfa81ef012ad51ff5a5e09c84ef7d572e9bcaf596f510fbef7833c"
     },
     {
       "slug": "leofoo",
@@ -2201,7 +2201,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
+      "sourceHash": "bcaf03b9b58cc8880d22968ef52fec58072be26c47d60b31bc65d47e9869c2f2"
     },
     {
       "slug": "luk",
@@ -2441,7 +2441,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
+      "sourceHash": "d1f5df64cb75e77256967b4b87a44e2b81d314ecb02a21995cceecee9ca1443f"
     },
     {
       "slug": "mr-living",
@@ -2529,7 +2529,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
+      "sourceHash": "a5bb9c6f65e20b2f40618877c3d4bca7744148b40319e51fdcac5174836f0bad"
     },
     {
       "slug": "play-mat-guide",
@@ -2920,6 +2920,38 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "f95a20c76206c6f6744fe0451f5746d20202687228fc6b2d5f3e34648104f5ab"
+    },
+    {
+      "slug": "taiwan-kids-hotels",
+      "url": "https://www.eaglish.store/blog/taiwan-kids-hotels/",
+      "title": "台灣親子飯店怎麼選？依年齡挑動物、樂園、溫泉和海邊",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 親子飯店推薦, 親子飯店 怎麼選, 台灣 親子飯店",
+      "productNames": [],
+      "productId": null,
+      "description": "帶孩子住台灣，先依年齡和度假類型挑：動物飯店、樂園旁、溫泉、海邊和露營車。整理六福莊、墾丁凱撒、宜蘭悅川、花蓮黑屋 camp、大板根與三富，細節連回各篇攻略。",
+      "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
+      "alt": "親子飯店怎麼選：動物、樂園、溫泉、海邊",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "親子飯店推薦",
+        "親子飯店 怎麼選",
+        "台灣 親子飯店",
+        "親子飯店 北部",
+        "親子飯店 宜蘭"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "d09a6996ab48aa9a647df4c87f7a490750f92937b79025bbf64d856a0748be1d"
     },
     {
       "slug": "teach-english-baby-bottle",
