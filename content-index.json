@@ -39,7 +39,7 @@
     {
       "slug": "acer-luggage",
       "url": "https://www.eaglish.store/blog/acer-luggage/",
-      "title": "acer 前開式行李箱怎麼選？哥本哈根 20、25、28 吋尺寸、容量與全家搭法｜鷹家選物誌",
+      "title": "acer 哥本哈根前開式行李箱評價：20、25、28 吋尺寸、容量與登機規定｜鷹家選物誌",
       "productNames": [
         "acer 前開式行李箱"
       ],
@@ -54,8 +54,8 @@
       ],
       "cluster": null,
       "published": "2026-11-10",
-      "modified": "2026-11-10",
-      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
+      "modified": "2026-12-02",
+      "sourceHash": "339d0b15d9d2479acbb87872acdcd8e0f9c8cbb95a53c1c3bc0a1e0fdbe83648"
     },
     {
       "slug": "aisenuo-scissors",
@@ -117,7 +117,7 @@
     {
       "slug": "artisan-cb301",
       "url": "https://www.eaglish.store/blog/artisan-cb301/",
-      "title": "ARTISAN CB301 電動清潔刷：浴室真正難刷的，不是最髒的那一塊｜鷹式一家",
+      "title": "ARTISAN CB301 電動清潔刷評價：伸縮長桿、刷頭怎麼選、能不能泡水｜鷹家選物誌",
       "productNames": [
         "ARTISAN浴室清潔＆小腿按摩器"
       ],
@@ -125,18 +125,19 @@
       "mode": "product",
       "intent": "product:artisan-cb301",
       "topics": [
-        "ARTISAN CB301 電動清潔刷",
-        "ARTISAN CB301 電動清潔刷 怎麼選"
+        "ARTISAN CB301",
+        "電動清潔刷 評價",
+        "浴室電動清潔刷"
       ],
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "b13cbeb6af52bdcf1fbbd2aff9c56ee5ffe251351da5adec793e7f5edf603e96"
+      "sourceHash": "ccb4b7fef2e41343ffcde8997cee9cdea67b8b43f266ad260b6c140ea496c903"
     },
     {
       "slug": "atojet",
       "url": "https://www.eaglish.store/blog/atojet/",
-      "title": "Atojet 濾芯蓮蓬頭：洗澡的水，看起來很乾淨。直到我們拆開了濾芯｜鷹式一家",
+      "title": "Atojet 蓮蓬頭評價：濾芯怎麼換、多久換一次、家用款怎麼選｜鷹家選物誌",
       "productNames": [
         "Atojet 濾芯蓮蓬頭"
       ],
@@ -144,13 +145,15 @@
       "mode": "product",
       "intent": "product:atojet",
       "topics": [
-        "Atojet 濾芯蓮蓬頭",
-        "Atojet 濾芯蓮蓬頭 怎麼選"
+        "Atojet 蓮蓬頭",
+        "Atojet 濾芯 怎麼換",
+        "Atojet 濾芯 多久換",
+        "Atojet 評價"
       ],
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "c10f5ff575d625eece3ca452a84043d976403908a8b44eadc7892b99b231dc42"
+      "sourceHash": "9a6a464ebe66e0975d363cb6a0bf2d556e03436ff4654cac041b6bd3f914efe7"
     },
     {
       "slug": "baby-bottles",
@@ -251,7 +254,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "58e16f9c2478b91c2f2574a30e5e21b6ea6c656c451bce84d4c34532cc6b4400"
+      "sourceHash": "c536b60bfbeb33adfc090243e2d610985f9e0e03fa48445a26167ba930b14582"
     },
     {
       "slug": "bernie",
@@ -378,7 +381,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
+      "sourceHash": "d791440ab2f36f860b331787e4de0ca4a331b1b690c1de6672e42c2c4e63c852"
     },
     {
       "slug": "breast-pump",
@@ -506,7 +509,7 @@
     {
       "slug": "caesar-kenting",
       "url": "https://www.eaglish.store/blog/caesar-kenting/",
-      "title": "墾丁凱撒大飯店怎麼選房？親子房型圖解、一泊二食與訂房 FAQ｜鷹家選物誌",
+      "title": "墾丁凱撒大飯店房型怎麼選？五種親子房型比較、一泊二食與訂房 FAQ｜鷹家選物誌",
       "productNames": [
         "墾丁凱撒大飯店"
       ],
@@ -522,8 +525,8 @@
       ],
       "cluster": "travel",
       "published": "2026-09-13",
-      "modified": "2026-09-14",
-      "sourceHash": "57774b41c521b1b555ccd89abf9ce2403fb2af9d38081fce4493eff1ed1906cc"
+      "modified": "2026-12-02",
+      "sourceHash": "5e7d14c601ad45bb6a521c949b3a8a01207c79f0e29332fdcf949e4b40713014"
     },
     {
       "slug": "camelbak-eddy",
@@ -556,12 +559,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
+      "sourceHash": "364a101c3f3660bb67451446ae3fce0050c023d224ed016f2f8ebecfdee1cb5e"
     },
     {
       "slug": "chulu-aomori-drinks",
       "url": "https://www.eaglish.store/blog/chulu-aomori-drinks/",
-      "title": "台東初鹿與青森飲品怎麼選？原味、調味與蘋果汁整理｜鷹家選物誌",
+      "title": "初鹿保久乳與青森蘋果汁怎麼選？容量、成分、保存方式比較表｜鷹家選物誌",
       "productNames": [
         "台東初鹿&青森蘋果汁"
       ],
@@ -569,16 +572,14 @@
       "mode": "product",
       "intent": "product:chulu-aomori-drinks",
       "topics": [
-        "初鹿保久乳團購怎麼選",
-        "初鹿原味保久乳",
-        "初鹿調味乳",
-        "黑豆芝麻飲",
-        "青森蘋果汁"
+        "青森蘋果汁",
+        "初鹿保久乳",
+        "初鹿 調味乳"
       ],
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "03ea22ff04398057d2502f78633d86e5580a144cd78a3d14d1b66c24f85b3601"
+      "sourceHash": "8874ae326a45a1cd7d4975f0332c0af822a818ea55f2425dd4aa18d50963a7ab"
     },
     {
       "slug": "confinement-center",
@@ -643,7 +644,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c848f20e64980a67dc423daa29c24d206d4cc1dd074bb5b9bc6ed27427708e4e"
+      "sourceHash": "78449133ad7776585d765f63ce28994a4e938d217ed4bcb269d3a0e0da3ea96b"
     },
     {
       "slug": "cubo-ai-baby-monitor",
@@ -830,7 +831,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "86000a339be315b0f8c70b4d2f215583f7d628df08d865c230e6ad3dd3eaf8a4"
+      "sourceHash": "920129eeccc5062351c1cb0baefaf2c6779beaaa9e64fec2062cde09bdf83290"
     },
     {
       "slug": "early-education",
@@ -1063,7 +1064,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ed4407e602a48a118a39540024f4ee0260f75842f4cee20a9993f9ff5c8a3ca3"
+      "sourceHash": "a0ab4fa90eef085788e39dce4440c76ec6afdce09e53ed901a9eef4a8892afe7"
     },
     {
       "slug": "first-birthday-party",
@@ -1153,7 +1154,7 @@
       "cluster": "table",
       "published": "2026-09-12",
       "modified": "2026-09-12",
-      "sourceHash": "01263b71987ec3ed8636a5f80188a978081d18b70a500a353f2655a7e6133f99"
+      "sourceHash": "a7932176dcf5f0bb6fd2a444b16852103c93a8631b5c9edd0c4cba08cfebd39b"
     },
     {
       "slug": "futian-farm",
@@ -1186,7 +1187,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "43206107093555470901cfd77863ecd12df414743a7f2ad09b2151b63fd2aeaa"
+      "sourceHash": "c562d3ba0b2c32a7772f10f12b0d2a28443665a78e329d583a27fcb60ad69a06"
     },
     {
       "slug": "fuxing-park",
@@ -1218,7 +1219,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e9fef78e7a8e5575240bbe327489814882d99c710625f1d8132aade4db3c1d21"
+      "sourceHash": "64499612301abf618d6bb829ec082d7f11695cfa6aedef376d82400ee586adfa"
     },
     {
       "slug": "giaretti",
@@ -1264,7 +1265,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
+      "sourceHash": "e52e69ff967365d1fef9a045afcda47e19dc9100dc4ba58224d5335476cbc8b1"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1311,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
+      "sourceHash": "0c330a543d76fc3de9ddb43b12fd8cd677bab72e8ef5e0cec5f0c757e9a1dde3"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1402,7 +1403,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-10-13",
-      "sourceHash": "c8213dfbaf57c374e6f7575f437a59b0723f963b89fc44f8e5c0ef3913bd8aed"
+      "sourceHash": "4f0a921de01a43e3b7fd2a58fd7c86d76d8c32875ea78db7340c1585146a20ea"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1478,7 +1479,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
+      "sourceHash": "b3eae5cfa13175a694b63fa455567a8b92e892926586467966f1e63df47f89e9"
     },
     {
       "slug": "janod-magnetibook",
@@ -1547,7 +1548,7 @@
     {
       "slug": "jowua",
       "url": "https://www.eaglish.store/blog/jowua/",
-      "title": "Jowua 折扣碼 eagle 全館 95 折｜Tesla 車用配件怎麼挑、折扣碼怎麼用｜鷹家選物誌",
+      "title": "Jowua 評價：Tesla 配件怎麼選？遮陽簾、腳踏墊、Qi2 車架與折扣碼用法｜鷹家選物誌",
       "productNames": [
         "Jowua"
       ],
@@ -1563,8 +1564,8 @@
       ],
       "cluster": null,
       "published": "2026-11-16",
-      "modified": "2026-11-16",
-      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
+      "modified": "2026-12-02",
+      "sourceHash": "7d97d2b50c98f2b1027dd39b37075fbbf18417b5f955771e5efea90495d74377"
     },
     {
       "slug": "kamee",
@@ -1978,7 +1979,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "43ebb86bb5f302ed302e16405b79b58df1c522542727a6b5e02ede59f10a8480"
+      "sourceHash": "bf461a9a33238a44fd2bb4378e1765947d9229c35bde8bbe422efa359f9c1b81"
     },
     {
       "slug": "kinyo",
@@ -2001,7 +2002,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
+      "sourceHash": "832d70719455687f5c061c575fcfbf23c0f51559bc2fa9a6ca88824b7fdb172c"
     },
     {
       "slug": "kinyo-adapter",
@@ -2024,7 +2025,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
+      "sourceHash": "2c13f83fc76e663ffc3e6ebb0baa15db22a4bf91d329def9d0395a4ab270b83c"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2047,7 +2048,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
+      "sourceHash": "fa1049c8e5c79ecb99484e58b5ebc077a874766eeab5bc06f24ee516d79a32a8"
     },
     {
       "slug": "knsh",
@@ -2121,7 +2122,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "384ac005977aa59b81ba758eae6531dda4ed1e808495e0eea70f29945540cc49"
+      "sourceHash": "f9f23fbbac9ee9763652a9b8b3e24c2f8529cde947484f7cbac6a78c3bf600d0"
     },
     {
       "slug": "lapo",
@@ -2154,7 +2155,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
+      "sourceHash": "f8b61e3d57f619bd0819a3e905992e2710fcbc4ecae7297cc97258dfaf2371e4"
     },
     {
       "slug": "leofoo",
@@ -2179,7 +2180,7 @@
       "cluster": "travel",
       "published": "2026-10-02",
       "modified": "2026-10-02",
-      "sourceHash": "93d19ae6a72efa56f405576245bcfc3423b6ea018011ed05d2f899f70c32d16f"
+      "sourceHash": "2d0860e14ef1efed909ab8145a20fe554d2c99051df8ff11e79291ce45c2321d"
     },
     {
       "slug": "locknlock",
@@ -2200,7 +2201,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
+      "sourceHash": "8f5ead1d3ecd59a9c5be8672a3e03867225a78c807b68daad5da522d5d8bdc2f"
     },
     {
       "slug": "luk",
@@ -2360,7 +2361,7 @@
     {
       "slug": "meroware",
       "url": "https://www.eaglish.store/blog/meroware/",
-      "title": "Meroware 餐具與水壺怎麼選？現行系列與三個孩子的使用筆記｜鷹家選物誌",
+      "title": "Meroware 評價：吸管杯、水壺、隔熱碗與學習餐具怎麼選｜鷹家選物誌",
       "productNames": [
         "Meroware 美學育兒用品"
       ],
@@ -2368,13 +2369,15 @@
       "mode": "product",
       "intent": "product:meroware",
       "topics": [
-        "Meroware 餐具與水壺",
-        "Meroware 餐具與水壺 怎麼選"
+        "Meroware",
+        "Meroware 水杯",
+        "Meroware 水壺",
+        "Meroware 學習餐具"
       ],
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "36841a5ce1dddc38b54f17123b58322fe0c8f9ca03515d9be51a487f33b00643"
+      "sourceHash": "a7db705c90d45d4d51689e5e5ad3511b9a1777f09f631c8ca5788358354b9ad0"
     },
     {
       "slug": "miamily",
@@ -2395,12 +2398,12 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "564e249c8015da4f5b0cf4e2ccb0aee09a281971a8c54d60317d39776e0a9c19"
+      "sourceHash": "d86a30f11a8ff7c5776fe907f0dc5a3d6e64d4c7b38940dd396b18b1f5314f94"
     },
     {
       "slug": "mitoy-rice-blocks",
       "url": "https://www.eaglish.store/blog/mitoy-rice-blocks/",
-      "title": "MiToy 米積木怎麼選？25顆、50顆與玩法整理｜鷹家選物誌",
+      "title": "MiToy 米積木怎麼選？25 顆、50 顆與主題組差在哪｜鷹家選物誌",
       "productNames": [
         "MiToy米積木"
       ],
@@ -2408,13 +2411,14 @@
       "mode": "product",
       "intent": "product:mitoy-rice-blocks",
       "topics": [
-        "MiToy 米積木怎麼選",
-        "天然米香積木"
+        "米積木",
+        "MiToy",
+        "MiToy 米積木"
       ],
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "7a8c0401c2d0a1dc59ced4b204c47cc8cc741db62f52178aa839bdada3ad2460"
+      "sourceHash": "dfdf46eb47fd90573efde0b5366321c68b1fa05a99a89e823034bf4eb210cf02"
     },
     {
       "slug": "momax-locator",
@@ -2440,7 +2444,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
+      "sourceHash": "2f779414d34596e6fc05ad2eb0400d27b461d32fffc573f9bb771cd9e27a2d26"
     },
     {
       "slug": "mr-living",
@@ -2528,7 +2532,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
+      "sourceHash": "0d7f83dacb3e82c11932e2c3b3541a00a9c98e5b36284c5f9c5da2e9fc0c11c6"
     },
     {
       "slug": "play-mat-guide",
@@ -2616,7 +2620,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0875dd9b25a300a25c36a82cd4df400e3e5a090455cae373ffb9d213f43e5982"
+      "sourceHash": "c7e9e1c99a901fa502a9db23e9a7957456883ff1a947862365f59cf53fea205b"
     },
     {
       "slug": "puzzle",
@@ -2684,7 +2688,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9488f7326a3c66bcda926b6167c3b21c591a4c732478687bace81e5e498e6003"
+      "sourceHash": "6e7a8d1295304b638504eac7f05f30b081166b72938f492842c0feebe605e905"
     },
     {
       "slug": "qbi",
@@ -2774,12 +2778,12 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "630e281beffb1989ec7b4149e14c1e36fa1957db09f44a1d12435f77065c8c40"
+      "sourceHash": "7cbcb7ba3c32d81a09c32220afaaa39f208881def4f54ec1d29ea94776823320"
     },
     {
       "slug": "shinwa-living",
       "url": "https://www.eaglish.store/blog/shinwa-living/",
-      "title": "心窪生活手工木作推薦｜台灣檜木積木、兒童桌椅與木製禮物",
+      "title": "心窪生活手工木作：台灣檜木積木、兒童桌椅與訂製禮物怎麼選｜鷹家選物誌",
       "productNames": [
         "心窪生活"
       ],
@@ -2796,7 +2800,7 @@
       "cluster": "home",
       "published": "2026-10-14",
       "modified": "2026-10-14",
-      "sourceHash": "39101bf7f2e5842d92d38ba764e690c9d6e7ca608808a2f45ac65bab548fef32"
+      "sourceHash": "9c949284e6b9ff017bff89db0b4447db2807bcb6b2111fab8992c8783843f5d0"
     },
     {
       "slug": "shoumaji",
@@ -2817,7 +2821,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "785b876a8bbf7e742a960b836ecd8ac1053cca9a20d1f6bc89c5224544c105fc"
+      "sourceHash": "619ecc8da917008b554854f8dc50491c8745192b31af334bf240a6fcdc98313f"
     },
     {
       "slug": "smart-games",
@@ -3037,7 +3041,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-11-06",
-      "sourceHash": "7f273afdf0114b318c2a574e4c3493f7ee7cf31814547fe956ad35d872486302"
+      "sourceHash": "1857719703c72e315d2e73f889bcfb445e5db3987dca2b4cb2c78c14bff15eb2"
     },
     {
       "slug": "wealthy-or-poor-education",
@@ -3171,7 +3175,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a12eea3955b8cf0aa3b65ba67b041e91ac40833537cbc37ab6cc057c3bdade25"
+      "sourceHash": "6e4d12f071719c403a2bc07d66f08da28cb54b41c6d29bac6cafd12e48c432e6"
     },
     {
       "slug": "yehliu-ocean-world",
@@ -3204,7 +3208,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "bf132bc6140e89fe63a8cb34acd14e3db6544597d614e757d37bd390e45a0471"
+      "sourceHash": "8a67bc1fbe9c533ec8c833034a5059b18f2aadab5c69d077f4c0dbbef168e348"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -3238,7 +3242,7 @@
       "prepared": "2026-12-01",
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "3b520d256f89333e7f8327ccd5a92f24b81b65f8453d4e8762adcaccf6b698f3"
+      "sourceHash": "2f1f2ed21ba080347848cc92b09e8fe74bce18fad3b37da57063e11aba5821be"
     },
     {
       "slug": "yilan-kids-3d2n",
@@ -3275,7 +3279,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "03d6b7651ce534e10b44299feeeaa416be4e22dfc5aa4fde4d33a1a20d0a6766"
+      "sourceHash": "36a94758811cc53a21c0f3ca3ed1770d6b8d731bc11452a50cd800eba05364a7"
     },
     {
       "slug": "yilan-walden-hotel",
@@ -3307,7 +3311,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8e1670ac915eb04d6d9fed5768e7ea90c065c9b6acab233fe8a85e12397ad8bd"
+      "sourceHash": "9a5bdb81db7ed444673f82ef27b1ae90158edf8734e21111206d7e91f4395a96"
     },
     {
       "slug": "yookidoo-trixie",
