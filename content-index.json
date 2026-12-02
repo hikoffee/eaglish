@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
+      "sourceHash": "e210f77784a98cfa8b44a843b4e98a07219192af180b6c3fa67600ea8edd43af"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
+      "sourceHash": "74a56a0fdcdc5399296ab57ed08a714885bd8529365966fa342a35ebfd772564"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
+      "sourceHash": "28fe05877ec68fe4ddeefe7e3b044cf784388f86e0bbb693751a99ac7900dbf2"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0320dd87adcf617535ac62cf4e82970f45a9cacfb5bbfbf178f61762325e50fe"
+      "sourceHash": "1d459c844a47fd8ecc2a931f0a7e406522aa9a872d0d60b591b38f2b93bd26e7"
     },
     {
       "slug": "fushan-gifts",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
+      "sourceHash": "090fa95ad68b61fbeaaed407e1ad3371094b25005370892fe3793b8d607fca7f"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
+      "sourceHash": "6db18a2b999caaac875908834fa128728a1d10201b76b31be9a83413f7499378"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1479,7 +1479,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
+      "sourceHash": "b392741fe049eca98777ed56e5b57374f10588881df3eb4bc13214bc12bf4b4b"
     },
     {
       "slug": "janod-magnetibook",
@@ -1565,7 +1565,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
+      "sourceHash": "c79e0595fa3b9f518d53b5e2506c2dc2e28843b7c3908c22211b65e6d67a75bf"
     },
     {
       "slug": "kamee",
@@ -1747,6 +1747,37 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "daffc096b1a5b56c29749e19c851079874ec54019cd2fd727550cc46bb7f231d"
+    },
+    {
+      "slug": "kids-sunglasses-guide",
+      "url": "https://www.eaglish.store/blog/kids-sunglasses-guide/",
+      "title": "兒童太陽眼鏡需要嗎？幾歲可以戴、UV400 和偏光差在哪",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡, 兒童太陽眼鏡 需要嗎, 寶寶 太陽眼鏡 幾歲",
+      "productNames": [],
+      "productId": null,
+      "description": "兒童太陽眼鏡需要嗎？孩子的眼睛也要擋紫外線，但未滿 6 個月先靠遮蔭。整理寶寶幾歲可以戴、UV400 和鏡片深淺分類、偏光各代表什麼、一體成型軟框和可折鏡腳差在哪、怎麼看戴不戴得住，以及散步、海邊、雪地的需求。",
+      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
+      "alt": "兒童太陽眼鏡：幾歲可以戴、UV400 和偏光差在哪",
+      "cluster": "family",
+      "relatedArticles": [
+        "kietla-kids-sunglasses"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "兒童太陽眼鏡",
+        "兒童太陽眼鏡 需要嗎",
+        "寶寶 太陽眼鏡 幾歲",
+        "兒童太陽眼鏡 UV400",
+        "兒童太陽眼鏡 偏光"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "64a4aa4d00e56f8a454d1a543bcccaee97735ca04116edb7df4de57e4af60cc2"
     },
     {
       "slug": "kidsread",
@@ -2002,7 +2033,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
+      "sourceHash": "bfb5baee5dad02bd45c82d478d9ea572ded27191bb3221c63fc74dadd53f2fd5"
     },
     {
       "slug": "kinyo-adapter",
@@ -2025,7 +2056,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
+      "sourceHash": "e0134f76f22532151799b7aea36a860852d3c3fa136ef98068dbf33a893f7005"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2048,7 +2079,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
+      "sourceHash": "a16c6c72a31da0d30308519517c60f7b32d83b175490aa5530470952ade67cbb"
     },
     {
       "slug": "knsh",
@@ -2155,7 +2186,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
+      "sourceHash": "44bb02d0808de5d1a24cffae89b1f863b77c4c5afebbbe389d733fe85beac084"
     },
     {
       "slug": "leofoo",
@@ -2201,7 +2232,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
+      "sourceHash": "7016d4c9c7db2e869ef453c446b367be51913e8c65fb081709d746cba6bb1d93"
     },
     {
       "slug": "luk",
@@ -2441,7 +2472,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
+      "sourceHash": "5a5902198f82a2110e6ddcbe822de9d9a2a1f02bff551cbabd465f93c688efaf"
     },
     {
       "slug": "mr-living",
@@ -2529,7 +2560,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
+      "sourceHash": "61ba8cf9f3d31f05426c8ecba3f68d1c77cb924080c5c4f2a667a835c732658b"
     },
     {
       "slug": "play-mat-guide",
