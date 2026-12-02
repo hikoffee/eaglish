@@ -135,7 +135,7 @@
       "id": "image-alt",
       "passed": true,
       "severity": "warning",
-      "detail": "0 of 56 static image(s) lack alt text."
+      "detail": "0 of 63 static image(s) lack alt text."
     },
     {
       "id": "iframe-title",
