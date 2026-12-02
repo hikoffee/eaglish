@@ -1349,6 +1349,27 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "christmas-gifts-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
+      "title": "聖誕禮物怎麼挑：小孩禮物依年齡推薦，積木、相機、攀爬架和體驗",
+      "description": "聖誕禮物給小孩怎麼挑：0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。附預算怎麼分、出貨時間和團購價。",
+      "image": "/assets/guides/christmas-gifts-kids/cover.webp",
+      "alt": "聖誕禮物怎麼挑：依年齡挑，玩具、相機到體驗",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "mitoy-rice-blocks",
+        "zoofamily-kids-camera",
+        "happymoon",
+        "shinwa-living",
+        "kids-books"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
