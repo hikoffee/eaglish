@@ -1349,6 +1349,24 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "power-bank-on-plane": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 行動電源 飛機, 行動電源 可以托運嗎, 行動電源 登機",
+      "title": "行動電源可以帶上飛機嗎？2026 年規定一次看：Wh 怎麼算、帶幾個、能不能託運",
+      "description": "行動電源可以帶上飛機，但只能放隨身行李、不能託運。100Wh 以下不用申請；台灣從 2026 年 4 月 8 日起每人最多帶 2 個，飛行途中不能使用也不能充電。整理 mAh 怎麼換算 Wh、為什麼不能託運、中國境內航班的 3C 規定，和帶小孩出門前怎麼準備。",
+      "image": "/assets/guides/power-bank-on-plane/cover.webp",
+      "alt": "行動電源能帶上飛機嗎：隨身不託運，每人 2 個",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }

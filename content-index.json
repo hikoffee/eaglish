@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a75cc61a139686634afb3c75ab6b87f65304e93ad73ae41b2273976298ce59e1"
+      "sourceHash": "2d72a1631d85c2698bbb1a310a51980aba6a20005065fe92f3f3453be1ada44f"
     },
     {
       "slug": "fushan-gifts",
@@ -1455,7 +1455,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-11-17",
-      "sourceHash": "442ee6965d98b569a5c815226775d0bb124709b2a45a1f076102f7be2f9f1d0b"
+      "sourceHash": "273f73405ecb423f38f7ab5e7a5271535eaf8ecc0c8f354ffb4a15d44ae334e1"
     },
     {
       "slug": "jan-jul-winter",
@@ -2584,6 +2584,38 @@
       "published": "2026-09-11",
       "modified": "2026-12-02",
       "sourceHash": "8f13096a6969f1d3b01f77bfd652a779748e801b219c744c67972478d365259a"
+    },
+    {
+      "slug": "power-bank-on-plane",
+      "url": "https://www.eaglish.store/blog/power-bank-on-plane/",
+      "title": "行動電源可以帶上飛機嗎？2026 年規定一次看：Wh 怎麼算、帶幾個、能不能託運",
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 行動電源 飛機, 行動電源 可以托運嗎, 行動電源 登機",
+      "productNames": [],
+      "productId": null,
+      "description": "行動電源可以帶上飛機，但只能放隨身行李、不能託運。100Wh 以下不用申請；台灣從 2026 年 4 月 8 日起每人最多帶 2 個，飛行途中不能使用也不能充電。整理 mAh 怎麼換算 Wh、為什麼不能託運、中國境內航班的 3C 規定，和帶小孩出門前怎麼準備。",
+      "image": "/assets/guides/power-bank-on-plane/cover.webp",
+      "alt": "行動電源能帶上飛機嗎：隨身不託運，每人 2 個",
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "行動電源 飛機",
+        "行動電源 可以托運嗎",
+        "行動電源 登機",
+        "行動電源 Wh",
+        "行動電源 帶幾個"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "0d7c1234b64bffcf8192cce3540d088a3f6db5d736ed988d02f9d24b4f49b7ad"
     },
     {
       "slug": "pusin-ranch",
