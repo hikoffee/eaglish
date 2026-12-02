@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "000daba2c1c7dff0799bcfa815d99f602deffe15d60a4e4fdb7c30800d5b31d2"
+      "sourceHash": "ecc3fec3617b537d5e3f07576b73d02813ce285bf7a9007995fac32bc72ded7f"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "d19a3821e0b45613926e08ad0f7bf99f5aa38ed6681893a6a3a9831874352511"
+      "sourceHash": "e46619ff6800a62d10840f6eae7e1a8a3a7975c01830a3eb809daa5405ceb770"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2061107bcdc67f49967ee2b290e236a5f97a5a0921efb745de4ef5e645c49bc8"
+      "sourceHash": "de6190d52ae0d748606813b7c2bf5911e474ed25bf89c5b0bed4c8c82d4e8982"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "0c6277d5869a79746756e718e1b89f9a4a4520dcef3a908a20e36a1cf7b28dea"
+      "sourceHash": "4f14df7687a93b1cd2598878d5fc473240cea985ffb698755645b2a2a27046a6"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "8974871be22d7cdf0696eff3b99f5ff549d9aeb3bab531642c346a16252cea1f"
+      "sourceHash": "ef8d096385ac82ab5c3e98b3f7c228ef27f7be316083da55ccae783892452293"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1478,7 +1478,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "14d65ac7cb65828241c8339e6c0c9a8a6360adadaf4c80d625366362c3cf8c3f"
+      "sourceHash": "53f8ac8d5075e25fe964afeef98331b1b9ca0b170d541a93674536266505a74e"
     },
     {
       "slug": "jews-education",
@@ -1534,7 +1534,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "e5f1ee19fa8024de25b2911b19d146aee135b9f1afd30553329e0d6d55df880d"
+      "sourceHash": "f5b5e11d99c4d95ee46e70ae82643c2818926901e4985210c412d1a85e129d8f"
     },
     {
       "slug": "kamee",
@@ -1948,12 +1948,12 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "0a7c5739fc7f476d2a653950f6face9e97faff8cecb757229ba3de3a30ce3803"
+      "sourceHash": "e86a982a6d36e8fe1e899184b4fe700f5fc24af66212b441a99cc2221e4aa3c8"
     },
     {
       "slug": "kinyo",
       "url": "https://www.eaglish.store/blog/kinyo/",
-      "title": "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭：兩款小鍋、三款轉接頭怎麼挑｜鷹家選物誌",
+      "title": "KINYO 旅行小圓鍋與萬國轉接頭：這一團兩樣，分開挑｜鷹家選物誌",
       "productNames": [
         "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭"
       ],
@@ -1970,8 +1970,54 @@
       ],
       "cluster": null,
       "published": "2026-12-01",
-      "modified": "2026-12-01",
-      "sourceHash": "6759ecd05fbe4d5f3a0a8364ac38bfa17038db2f38bfcdd33fdfe857c12df415"
+      "modified": "2026-12-02",
+      "sourceHash": "a6ab6b99d281a21a1956ffa196e3d7bbc0b8b7cc357f52d5b04dac88b50825cb"
+    },
+    {
+      "slug": "kinyo-adapter",
+      "url": "https://www.eaglish.store/blog/kinyo-adapter/",
+      "title": "KINYO 萬國轉接頭怎麼選：迷你款、17W 雙插座、多合一旅行款差在哪｜鷹家選物誌",
+      "productNames": [
+        "KINYO 萬國轉接頭"
+      ],
+      "productId": "kinyo-adapter",
+      "mode": "product",
+      "intent": "product:kinyo-adapter",
+      "topics": [
+        "KINYO",
+        "萬國轉接頭",
+        "旅行轉接頭",
+        "出國插頭",
+        "MPP-3517",
+        "MPP-3500"
+      ],
+      "cluster": null,
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "847f58b6d4988f03d1fe5f838890c1fe4af58ff9a31e006a6e585980e08bfef3"
+    },
+    {
+      "slug": "kinyo-travel-pot",
+      "url": "https://www.eaglish.store/blog/kinyo-travel-pot/",
+      "title": "KINYO 雙電壓旅行小圓鍋怎麼選：0.9L 和第二代 0.7L，出國在飯店煮碗熱的｜鷹家選物誌",
+      "productNames": [
+        "KINYO 雙電壓旅行小圓鍋"
+      ],
+      "productId": "kinyo-travel-pot",
+      "mode": "product",
+      "intent": "product:kinyo-travel-pot",
+      "topics": [
+        "KINYO",
+        "旅行小圓鍋",
+        "雙電壓快煮鍋",
+        "出國電鍋",
+        "TRFP-051",
+        "TRFP251"
+      ],
+      "cluster": null,
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "f1908549bdaea48ae7374d19eb37e565ddfb5d6d72aa48b3cc8dc21f85c23f11"
     },
     {
       "slug": "knsh",
@@ -2078,7 +2124,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "29f743b0be091893a91ab033e54a96f9664d900bdb91cd7c6143497285da0843"
+      "sourceHash": "976052192f407d0313a5b152281584c550bce7acf960d303cbabdec8c7daf859"
     },
     {
       "slug": "leofoo",
@@ -2124,7 +2170,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "936ccc360a8ccee9742e277ddffa71765773e084ad79c4335e10680b1974f45e"
+      "sourceHash": "d16c9866fcb606344ec3954811e8fa64549551daf73a01f6acbee7aaccb157fc"
     },
     {
       "slug": "luk",
@@ -2298,7 +2344,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "43c1a5ba031985ed072497ee7ca798fb80ce2959e8bc06e4892a075888c4f9e5"
+      "sourceHash": "0d50cf41288234223c7da027d74a289750d41845b439c12c3c3080cfe9a6a773"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2343,7 +2389,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "8bd63eee6e7ac0ba391454f8e1843c206ea513d5d1fc88a39cb28497ec860050"
+      "sourceHash": "794e9829d3c43d16df64f41085b8395f78c41f8a8085a1d079b2b3765ff42cab"
     },
     {
       "slug": "mr-living",
@@ -2431,7 +2477,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "b23d8a90b3940a985d82cfadbb4f9ea2127f4cd6c3bc066b5e7032fae0948a78"
+      "sourceHash": "a5300e8d05c7773d9d213a931c947d30a0bd5e6280548946430b8abd64e94dfb"
     },
     {
       "slug": "play-mat-guide",
@@ -2720,7 +2766,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "0c15d4a5bbac29789b2171dd4a33554096f89ede9669ac3ffdeb4091bf9b8ccf"
+      "sourceHash": "2f18d4ef5e519bdc7772c1a9f50b2333be29c8437e5eecf7e241290c0ef14d48"
     },
     {
       "slug": "smart-games",

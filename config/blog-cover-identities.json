@@ -2127,13 +2127,13 @@
     "/blog/kinyo/": {
       "identity": "KINYO",
       "image": "/assets/kinyo/cover.webp",
-      "imageSha256": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
+      "imageSha256": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
       "source": "/assets/kinyo/cover-source.html",
-      "sourceSha256": "ae7f3ffc3229e2e7dd996044109f5fe9685e03ed3e44e408ec3d7c98f38e0050",
+      "sourceSha256": "a3ea3e23cd6310dce4172eeabf5279f31e36f599d6ad9be6ae76c35c6734895a",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
+        "imageSha256": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
         "viewportWidths": [
           320,
           390,
@@ -2142,7 +2142,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章頁封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為本團推播圖，未修改。"
+        "reviewScope": "Grace 2026-12-02 看過索引頁新封面 cover.webp（左側 KINYO 標題、右側兩張單品卡）與 product-card.webp 在 320/390/768/1440 的渲染：KINYO 字樣可讀；舊合併封面已換掉。"
       }
     },
     "/blog/happymoon/": {
@@ -2207,6 +2207,48 @@
           768,
           1440
         ]
+      }
+    },
+    "/blog/kinyo-travel-pot/": {
+      "identity": "KINYO",
+      "image": "/assets/kinyo-travel-pot/cover.webp",
+      "imageSha256": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+      "source": "/assets/kinyo-travel-pot/cover-source.html",
+      "sourceSha256": "124fe18877d54118d5e7cc05b384514435e5591316aab0d096946e36a2d55b52",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 kinyo-travel-pot cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
+      }
+    },
+    "/blog/kinyo-adapter/": {
+      "identity": "KINYO",
+      "image": "/assets/kinyo-adapter/cover.webp",
+      "imageSha256": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+      "source": "/assets/kinyo-adapter/cover-source.html",
+      "sourceSha256": "a573fee367c77cca180172f044522307da77a09b18061c0d8de5578f845a5906",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 kinyo-adapter cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
       }
     }
   }

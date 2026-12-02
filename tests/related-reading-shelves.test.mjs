@@ -20,7 +20,7 @@ test('eight shelves with valid neighbours, and every content-index article belon
     assert.equal(s.neighbors.length, 2, s.id);
     for (const n of s.neighbors) assert.ok(ids.has(n) && n !== s.id, `${s.id} -> ${n}`);
   }
-  assert.equal(index.length, 111);
+  assert.equal(index.length, Object.keys(shelves.articles).length);
   for (const a of index) assert.ok(ids.has(shelves.articles[a.slug]), `shelf for ${a.slug}`);
   assert.deepEqual(Object.keys(shelves.articles).filter(slug => !index.some(a => a.slug === slug)), []);
 });
