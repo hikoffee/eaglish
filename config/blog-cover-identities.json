@@ -1977,17 +1977,17 @@
     "/blog/pusin-ranch/": {
       "identity": "埔心牧場",
       "image": "/assets/guides/pusin-ranch/cover.webp",
-      "imageSha256": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
+      "imageSha256": "de467dd1ce665d643bf6d3d2262e625355b857bd1b18eafd5ec05969b33103bb",
       "source": "/assets/guides/pusin-ranch/cover-source.html",
-      "sourceSha256": "a0573e5896da5886422ccb5248a54955d8b4c407b854e3016c646fdb58d07a4b",
+      "sourceSha256": "aae031db36630b10303403829ca773b9f3e519ad59a62b1eaa02ccd483dd7022",
       "review": {
         "identityVisible": true,
-        "imageSha256": "78832e92a32dcb11c4268280bd40167ad77069f65d860fb99eb1b182912c94fb",
+        "imageSha256": "de467dd1ce665d643bf6d3d2262e625355b857bd1b18eafd5ec05969b33103bb",
         "mobileCardLegible": true,
-        "note": "在恩隔鐵網餵羊的舊站實拍完整保留；背景大人失焦戴口罩、無法辨識。右側卡片「埔心牧場」整行可見。",
+        "note": "改成歇業說明封面：在恩隔鐵網餵羊的舊站照片完整保留在左側（背景大人失焦戴口罩、無法辨識）；右側卡片「埔心牧場／已結束營業」兩行各自不換行，一眼看得出已歇業。選物誌列表卡在 320/390/768/1440 看過。",
         "realPhotoPreserved": true,
         "reviewedBy": "Grace",
-        "reviewedOn": "2026-11-29",
+        "reviewedOn": "2026-12-03",
         "viewportWidths": [
           320,
           390,

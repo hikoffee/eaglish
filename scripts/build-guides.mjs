@@ -33,6 +33,8 @@ const isTrip = g => isTravel(g) || isItinerary(g);
 // AFF-004 商品比較／清單（kind:"picks"）：選物誌知識版型＋「去哪買」（團購頁、聯盟連結）＋文末一行揭露。
 const isPicks = g => g.kind === 'picks';
 const published = g => g.published && !g.legacy ? g.published : PUBLISHED;
+// 舊文更新（例如景點歇業改寫）：`modified` 只動 dateModified 和署名，datePublished 照舊。
+const modified = g => g.modified || published(g);
 const AFF_DISCLOSURE = '本文含聯盟連結，透過連結購買我們可能獲得分潤，價格不變。';
 const AFF_REL = 'sponsored nofollow noopener';
 const mapsUrl = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
@@ -47,14 +49,14 @@ function page(g) {
   const n = i => String(i + 1).padStart(2, '0');
   const fig = im => { const b = im.from ? `/assets/guides/${im.from}/${im.name}` : `/assets/guides/${g.slug}/${im.name}`; return `<figure class="guide-figure${im.h > im.w * 1.1 ? ' is-tall' : ''}"><img ${im.src ? `src="${attr(im.src)}"` : `src="${b}-640.webp" srcset="${b}-640.webp 640w, ${b}-1080.webp 1080w" sizes="(max-width:760px) 100vw, 680px"`} width="${im.w}" height="${im.h}" alt="${attr(im.alt)}" loading="lazy" decoding="async">${im.cap ? `<figcaption>${esc(im.cap)}</figcaption>` : ''}</figure>`; };
   const sections = S.map(([id, label, h2, html, imgs], i) => `<section id="${id}" data-editorial-section>\n<p class="section-label">${n(i + (IT ? 1 : 0))}・${esc(label)}</p>\n<h2>${esc(h2)}</h2>\n${(imgs || []).map(fig).join('')}${html}\n</section>`).join('\n\n');
-  const toc = `<nav class="choice-links" data-reading-nav aria-label="文章目錄">${IT ? '<a href="#overview">行程一覽</a>' : ''}${S.map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}${isTravel(g) ? '<a href="#plan">出發前</a>' : ''}${g.nearby ? '<a href="#nearby">周邊推薦</a>' : ''}${g.book ? `<a href="#book">${esc(g.book.label || '怎麼訂')}</a>` : ''}<a href="#faq">常見問題</a></nav>`;
+  const toc = `<nav class="choice-links" data-reading-nav aria-label="文章目錄">${IT ? '<a href="#overview">行程一覽</a>' : ''}${S.map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}${isTravel(g) ? `<a href="#plan">${esc(g.place.label || '出發前')}</a>` : ''}${g.nearby ? '<a href="#nearby">周邊推薦</a>' : ''}${g.book ? `<a href="#book">${esc(g.book.label || '怎麼訂')}</a>` : ''}<a href="#faq">常見問題</a></nav>`;
   const off = IT ? 1 : 0;
   const overview = IT ? `<section id="overview" data-editorial-section><p class="section-label">01・行程一覽</p><h2>${esc(g.timeline.h2)}</h2>${g.timeline.intro || ''}${g.timeline.days.map(([day, items]) => `<div class="itinerary-day"><h3>${esc(day)}</h3><ol class="itinerary-timeline">${items.map(([t, what, href]) => `<li><span class="itinerary-time">${esc(t)}</span><span class="itinerary-what">${href ? `<a href="${attr(href)}">${esc(what)}</a>` : esc(what)}</span></li>`).join('')}</ol></div>`).join('')}</section>` : '';
   const nearby = g.nearby ? `<section id="nearby" data-editorial-section><p class="section-label">${String(S.length + off + 1).padStart(2, '0')}・周邊推薦</p><h2>${esc(g.nearby.h2)}</h2>${g.nearby.intro || ''}<ul class="itinerary-nearby">${g.nearby.items.map(([name, what]) => `<li><strong>${esc(name)}</strong><span>${esc(what)}</span></li>`).join('')}</ul></section>` : '';
   const book = g.book ? `<section id="book" data-editorial-section><p class="section-label">${String(S.length + off + (g.nearby ? 2 : 1)).padStart(2, '0')}・${esc(g.book.label || '怎麼訂')}</p><h2>${esc(g.book.h2)}</h2>${g.book.intro || ''}<ul class="itinerary-book">${g.book.links.map(([label, href, note]) => `<li><a href="${attr(href)}" target="_blank" rel="${AFF_REL}">${esc(label)} ↗</a>${note ? `<span>${esc(note)}</span>` : ''}</li>`).join('')}</ul>${(g.book.codes || []).length ? `<div class="itinerary-codes">${g.book.codes.map(([code, what]) => what.includes(code) ? `<p>${esc(what).replace(esc(code), `<b>${esc(code)}</b>`)}</p>` : `<p><strong>${esc(code)}</strong>${esc(what)}</p>`).join('')}</div>` : ''}</section>` : '';
   // 旅遊文：地址、交通、營業與票價摘要放在 FAQ 前，連 Google 地圖、官網與遠行所台灣專頁。
   const P = g.place || {};
-  const plan = isTravel(g) ? `<section id="plan" data-editorial-section><p class="section-label">${n(S.length)}・出發前</p><h2>出發前看一下</h2><dl class="guide-facts">${P.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="guide-plan-links"><a href="${attr(mapsUrl(P.mapsQuery))}" target="_blank" rel="noopener noreferrer">Google 地圖 ↗</a>${P.officialUrl ? `<a href="${attr(P.officialUrl)}" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>` : ''}<a href="/trip/taiwan/">更多台灣親子景點 →</a></p><p class="guide-aff-note">${P.note ? esc(P.note) : `營業時間和票價是 ${esc(P.checkedOn)} 對照官網整理。`}</p></section>` : '';
+  const plan = isTravel(g) ? `<section id="plan" data-editorial-section><p class="section-label">${n(S.length)}・${esc(P.label || '出發前')}</p><h2>${esc(P.h2 || '出發前看一下')}</h2><dl class="guide-facts">${P.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="guide-plan-links">${P.hideMap ? '' : `<a href="${attr(mapsUrl(P.mapsQuery))}" target="_blank" rel="noopener noreferrer">Google 地圖 ↗</a>`}${P.officialUrl ? `<a href="${attr(P.officialUrl)}" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>` : ''}<a href="/trip/taiwan/">更多台灣親子景點 →</a></p><p class="guide-aff-note">${P.note ? esc(P.note) : `營業時間和票價是 ${esc(P.checkedOn)} 對照官網整理。`}</p></section>` : '';
   const faq = `<section id="faq" data-editorial-section><p class="section-label">${n(S.length + (isTravel(g) ? 1 : 0) + off + (g.nearby ? 1 : 0) + (g.book ? 1 : 0))}・常見問題</p><h2>常見問題</h2>${g.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
   const related = (g.related || []).length ? `<section id="series" data-editorial-section><p class="section-label">延伸閱讀</p><h2>接著讀</h2><ul class="guide-related">${g.related.map(([href, t]) => `<li><a href="${attr(href)}">${esc(t)}</a></li>`).join('')}</ul></section>` : '';
   // 沒有綁團購的知識文：底部放 LINE 開團提醒和買物社入口（floating-offer.js 讓它在讀到一半時浮起來）。
@@ -62,7 +64,7 @@ function page(g) {
   const canonical = ORIGIN + url(g);
   const titleTag = `${g.title}｜鷹家選物誌`;
   const ld = {'@context': 'https://schema.org', '@graph': [
-    {'@type': 'Article', headline: g.title, description: g.desc, image: [ORIGIN + coverPath(g)], datePublished: published(g), dateModified: published(g), inLanguage: 'zh-Hant-TW',
+    {'@type': 'Article', headline: g.title, description: g.desc, image: [ORIGIN + coverPath(g)], datePublished: published(g), dateModified: modified(g), inLanguage: 'zh-Hant-TW',
       author: {'@type': 'Organization', name: '鷹式一家', url: ORIGIN + '/'}, publisher: {'@type': 'Organization', '@id': ORIGIN + '/#organization', name: '鷹式一家', url: ORIGIN + '/'},
       mainEntityOfPage: canonical, isAccessibleForFree: true, keywords: g.keywords},
     {'@type': 'BreadcrumbList', itemListElement: [
@@ -76,7 +78,7 @@ function page(g) {
 <section class="opening" id="intro" data-editorial-section data-answer-block>
 <p class="guide-crumb">${isTrip(g) ? `<a href="/trip/taiwan/">遠行所・台灣</a> › ${esc(g.county)}` : `<a href="/blog/#guides">知識指南</a> › ${esc(g.subcat)}`}</p><p class="eyebrow">${esc(g.eyebrow)}</p>
 <h1>${g.h1}</h1>
-<p class="byline">鷹式一家｜${esc(g.meta)}｜${!g.legacy ? `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>` : `<time datetime="${PUBLISHED}">2026/11/29</time> 改寫（原刊於鷹式家庭 ${ym(g.legacy.published)}）`}</p>
+<p class="byline">鷹式一家｜${esc(g.meta)}｜${!g.legacy ? `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>` : g.modified ? `<time datetime="${g.modified}">${g.modified.replaceAll('-', '/')}</time> 更新（原刊於鷹式家庭 ${ym(g.legacy.published)}）` : `<time datetime="${PUBLISHED}">2026/11/29</time> 改寫（原刊於鷹式家庭 ${ym(g.legacy.published)}）`}</p>
 <div class="answer">${g.answer}</div><img class="article-cover" src="${coverPath(g)}" alt="${attr(coverAlt(g))}" width="1600" height="1000" fetchpriority="high">
 </section>
 ${toc}
@@ -133,7 +135,7 @@ function registerArticles() {
   for (const g of GUIDES) box[g.slug] = {mode: 'explainer', intent: `Migrated guide (${g.subcat}): ${g.keywords.slice(0, 3).join(', ')}`,
     title: g.title, description: g.desc, image: coverPath(g), alt: coverAlt(g), productNames: [], cluster: isTrip(g) ? 'travel' : 'family',
     relatedArticles: (g.related || []).filter(([h]) => h.startsWith('/blog/')).map(([h]) => h.split('/').filter(Boolean).pop()).filter(s => s !== g.slug),
-    publicationState: 'published', datePublished: published(g), dateModified: published(g), datePrepared: published(g)};
+    publicationState: 'published', datePublished: published(g), dateModified: modified(g), datePrepared: published(g)};
   write(path, JSON.stringify(d, null, 2) + '\n');
 }
 const IT_LABEL = g => isItinerary(g) ? '閱讀組合行程' : isPicks(g) ? '閱讀選購比較' : '閱讀知識指南';

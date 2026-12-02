@@ -1257,21 +1257,23 @@
     },
     "pusin-ranch": {
       "mode": "explainer",
-      "intent": "Migrated guide (親子旅行): 埔心牧場, 埔心牧場餵動物, 埔心牧場水豚",
-      "title": "桃園埔心牧場親子攻略：餵馬、羊、乳牛和水豚，推車和園區怎麼逛",
-      "description": "桃園楊梅的埔心牧場是從老牧場轉型的親子休閒牧場，可以用牧草餵馬、山羊、綿羊和乳牛，還有水豚互動區、環場列車和森林恐龍車。這篇整理園區有哪些動物、我們帶在恩和在熙去的經驗、推嬰兒車要注意什麼，以及桃園其他可以餵動物的地方。",
+      "intent": "Migrated guide (親子旅行): 埔心牧場, 埔心牧場 歇業, 埔心牧場 結束營業",
+      "title": "埔心牧場已結束營業：改去桃園富田和其他親子農場",
+      "description": "桃園楊梅埔心牧場已結束營業，不要再訂票或前往。想帶孩子餵動物，改去大溪富田花園農場，或宜蘭宜農牧場、斑比山丘、金山鹿羽松、高雄淨園。本頁保留歇業前的舊紀錄。",
       "image": "/assets/guides/pusin-ranch/cover.webp",
-      "alt": "埔心牧場餵牛餵馬：楊梅老牧場的親子動物園區",
+      "alt": "埔心牧場已結束營業：想餵動物，改去大溪富田",
       "productNames": [],
       "cluster": "travel",
       "relatedArticles": [
         "futian-farm",
-        "window-on-world",
-        "feed-deer-tree"
+        "e-long-farm",
+        "bambiland",
+        "feed-deer-tree",
+        "kaohsiung-jingyuan"
       ],
       "publicationState": "published",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-03",
       "datePrepared": "2026-11-29"
     },
     "yilan-kids-2d1n": {
