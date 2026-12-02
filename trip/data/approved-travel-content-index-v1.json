@@ -3,32 +3,32 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "publication": true
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "publication": true
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "packageSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "publication": true
     },
     {
       "dataPath": "trip/data/singapore-approved-travel-v1.json",
-      "packageSha256": "e6542d7be3f2faf6fecbf5828522a55c6d09aad4a3c04785349d50b9537a818e",
+      "packageSha256": "1c9b15bd244a60977221da3181f467f0430fb4e41c9010d5191b03fa2eb399de",
       "publication": true
     },
     {
       "dataPath": "trip/data/cebu-bohol-approved-travel-v1.json",
-      "packageSha256": "50486ab1b1e2752b63ae157c37fdc1964b34f68e32db21516f44fae4a97d60cc",
+      "packageSha256": "fb3c2252c991e97d25980e883da3bf561c35d67a989ca1626dde1c3fb674a2da",
       "publication": true
     },
     {
       "dataPath": "trip/data/new-zealand-approved-travel-v1.json",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "publication": true
     },
     {
@@ -40,9 +40,9 @@
   "pages": [
     {
       "path": "/trip/norway/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "挪威旅行，這次想往哪裡走？",
-      "description": "比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的親子玩法，先選季節和目的地，再串機票、住宿與完整遊玩日。",
+      "description": "挪威親子旅行怎麼排：比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的玩法，怎麼飛到斯瓦巴、季節與衣物，再串機票、住宿與跨城移動日。",
       "updatedOn": "2026-10-04",
       "sourceIds": [
         "editorial-source-167",
@@ -141,13 +141,13 @@
         "photo-tromso-polarmuseet-2",
         "photo-tromso-polarmuseet-3"
       ],
-      "sha256": "2a35ab72236ceac9e39880f353829837e98916b5949325e540cec4e8b4ce1f89"
+      "sha256": "7f08573a0f7377537b180429b6c1d790a5d791b493c570ccb7e7e078483a7795"
     },
     {
       "path": "/trip/netherlands/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "荷蘭旅行，城市與近郊怎麼搭？",
-      "description": "阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋另作加選，包含往返交通、訂位與住宿考量。",
+      "description": "荷蘭親子旅行：阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋可以加選，附往返交通、訂位與住宿安排。",
       "updatedOn": "2026-10-04",
       "sourceIds": [
         "editorial-source-159",
@@ -180,11 +180,11 @@
         "photo-hans-grietje-2",
         "photo-hans-grietje-3"
       ],
-      "sha256": "33cb353790c14ec0fcd5ea4fe4057d554bb516dbf3fc681f6c6d99c5b934534f"
+      "sha256": "3b6078fd0fdfaa793d4a791a03d9e5bfbf14d632078344e2c734f3eb6358414f"
     },
     {
       "path": "/trip/malaysia/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "馬來西亞親子旅行",
       "description": "從爸爸熟悉的檳城吃食，到孩子想見朋友的吉隆坡，整理鷹式一家的照片、旅行故事、景點與住宿經驗，搭配兩城交通及親子行程規劃。",
       "updatedOn": "2026-10-12",
@@ -206,9 +206,9 @@
     },
     {
       "path": "/trip/guides/oslo-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "奧斯陸親子攻略：恐龍、維京展品與極地船",
-      "description": "整理三座博物館的親子玩法、機場進城、住宿選擇與一至兩個完整城市日的安排。",
+      "description": "整理奧斯陸自然史博物館、歷史博物館與 Fram 博物館的親子玩法，加上機場進城、住宿位置，以及一到兩個完整城市日、雨天與時差的排法。",
       "updatedOn": "2026-10-04",
       "sourceIds": [
         "editorial-source-120",
@@ -237,11 +237,11 @@
         "photo-oslo-fram-2",
         "photo-oslo-fram-3"
       ],
-      "sha256": "c35c66cbf47f3d15d46c62895fbf0f51b8951549f4af618384fdd6693e80142b"
+      "sha256": "3e963dec19f13576eb489f3348df02d9ecc52a39812476fc8c6ab9752f88fbc0"
     },
     {
       "path": "/trip/guides/svalbard-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "斯瓦巴親子攻略：長年鎮、種子庫與冰川船行",
       "description": "帶孩子在長年鎮住五天：輪式狗車、博物館、全球種子庫與冰川船行的紀錄，搭配種子備份的故事、Radisson住宿及SAS航線。",
       "updatedOn": "2026-10-05",
@@ -289,13 +289,13 @@
         "photo-svalbard-glacier-cruise-2",
         "photo-svalbard-glacier-cruise-3"
       ],
-      "sha256": "0210de11b62a02c6ba143ca10b8da87c9d2b54d6993e29b7e1f9ec9df3ab48d0"
+      "sha256": "fb29934bc59545c585bb66695987c3dd8f1d43169b8a4099622e95714e65ee92"
     },
     {
       "path": "/trip/guides/tromso-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "特羅姆瑟親子攻略：海豹、馴鹿與山頂景色",
-      "description": "整理 Polaria、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法、住宿與天候調整。",
+      "description": "整理特羅姆瑟 Polaria 海豹、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法，附餐食、住宿、市區交通，雨天和極光分開安排。",
       "updatedOn": "2026-10-04",
       "sourceIds": [
         "editorial-source-148",
@@ -328,11 +328,11 @@
         "photo-tromso-polarmuseet-2",
         "photo-tromso-polarmuseet-3"
       ],
-      "sha256": "20a057f2c7d89260415f0f0c7b129537164833198739b9057defd707ee441ff5"
+      "sha256": "853d8adb0914c92ed68c5c422ebbc3f1309fe739c8b5ef2e35d6a33dd0f9d201"
     },
     {
       "path": "/trip/guides/amsterdam-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "阿姆斯特丹親子攻略：ARTIS 與羊角村日遊",
       "description": "以阿姆斯特丹為基地，ARTIS 城市日與羊角村船遊分天安排，Zeewolde 的 Hans & Grietje 另作加選；整理交通、住宿與親子玩法。",
       "updatedOn": "2026-10-04",
@@ -366,11 +366,11 @@
         "photo-hans-grietje-2",
         "photo-hans-grietje-3"
       ],
-      "sha256": "b7111f24c1b6873db94a5137e25694cca4c73627c40731673871a988fcf8981e"
+      "sha256": "4c70ca3e53f7b7884bcbb1f98ca93cbcb22126505b45682db15def87dcd449bd"
     },
     {
       "path": "/trip/guides/penang-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "檳城親子旅行",
       "description": "跟著鷹式一家逛喬治市與姓氏橋、聽娘惹宅邸導覽、試榴槤，再到光大、Entopia 與升旗山。包含照片、食宿故事、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
@@ -385,7 +385,7 @@
     },
     {
       "path": "/trip/guides/kuala-lumpur-with-kids/",
-      "packageSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "title": "吉隆坡親子旅行",
       "description": "為了孩子與朋友相見出發，整理吉隆坡塔、Petrosains、老城、REXKL 與 KidZania 的家庭行程，搭配 Skyline 公寓經驗、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
@@ -397,7 +397,7 @@
     },
     {
       "path": "/trip/japan/",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "title": "日本親子旅行：北海道旭川、札幌、小樽與余市攻略",
       "description": "日本親子旅行先看北海道：旭川動物園、札幌滑雪與市區、小樽運河與三角市場、余市海邊度假屋與 Kiroro 玩雪，附照片、交通和嬰兒照顧經驗。",
       "updatedOn": "2026-10-22",
@@ -410,13 +410,13 @@
         "o01",
         "y00"
       ],
-      "sha256": "30b1106dc0f24d7f6ce7b7c7f6d2ffc0b7660f6e32b32f5be8264a4ca0d202f7"
+      "sha256": "e141d6092b9038378b85be62efaa6bbe7cc8ffeba91aa3f753380173bd9ef8c8"
     },
     {
       "path": "/trip/guides/asahikawa-with-kids/",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "title": "旭川親子攻略：旭山動物園、科學館與博物館",
-      "description": "一家人帶著嬰兒走進旭川，從旭山動物園到科學館、博物館，再吃烤羊肉，記下各站玩法與家庭步調。",
+      "description": "帶嬰兒玩旭川：旭山動物園、旭川市科學館、旭川市博物館、拉麵村與成吉思汗烤羊肉，記下各站玩法，附住宿、轉城行李與室內備案。",
       "updatedOn": "2026-10-22",
       "sourceIds": [
         "ig-asahikawa",
@@ -428,13 +428,13 @@
         "alma-zoo-behavior",
         "alma-museum-context"
       ],
-      "sha256": "5267883c58aa64f6b7e2c74e7e678ffcecf60e8bd71007870ae6ed05b2dfc1e4"
+      "sha256": "139aa8b54d5acfb299b474c2aa49184b53f4698a98adf020e29801b0114a41e4"
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "title": "札幌親子攻略：手稻滑雪、白色戀人與 AOAO 水族館",
-      "description": "我們在札幌住 Airbnb，安排兩天 iSKI 滑雪課，也帶孩子做巧克力、看水族館，記下嬰兒照顧與市區移動的實際經驗。",
+      "description": "札幌親子玩法：手稻 iSKI 滑雪分組課、白色戀人做巧克力、AOAO SAPPORO 水族館與 Ario 補給，附 Airbnb 住宿、滑雪接送與市區移動。",
       "updatedOn": "2026-10-22",
       "sourceIds": [
         "s01",
@@ -448,11 +448,11 @@
         "terra-aoao",
         "terra-aoao-access"
       ],
-      "sha256": "9c3befd58435ab5ff57b1d105da4e647cbb10dd7ef9cfa5aecebffc10b6456e2"
+      "sha256": "fb488fa865c6d11cad792aeee9125e377072251a9c3b70ed81f115f0999e18f8"
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "title": "小樽親子散步：音樂盒、運河遊船與三角市場",
       "description": "滑雪摔傷的隔天，我們帶著嬰兒從南小樽一路逛到小樽站：音樂盒、六花亭、炸雞午餐、運河館與運河遊船，晚上在三角市場吃螃蟹；另附 2023–24 年冬天的水族館一日。",
       "updatedOn": "2026-10-21",
@@ -462,11 +462,11 @@
         "o09",
         "o10"
       ],
-      "sha256": "45be614c776780ca1cfebe99f02b2c29b50d3c35b5a9231e4c31a96181176ceb"
+      "sha256": "d6c74b9df05d4e148d0e8a0c2f63b1f689df79a3b58e2c9f267614ba9be02b64"
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
-      "packageSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "packageSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "title": "余市親子攻略：海邊度假屋、Kiroro 玩雪與 Nikka 酒廠",
       "description": "冬天住在余市海邊的度假屋五天四夜：Kiroro 雪場、雪上活動、えびす岩・大黒岩、在地迴轉壽司和 Nikka 余市蒸餾所的商店。住宿與 Family Tour 為受邀體驗。",
       "updatedOn": "2026-10-24",
@@ -477,24 +477,24 @@
         "y10",
         "yoichi-town-profile"
       ],
-      "sha256": "09bf79b7092127dfcde654c681f374427ac07ea7e1bc8a373ca2110eefa49047"
+      "sha256": "0a527f22b520bc06104d051765c5471172ada64fab4fc56737734a1daa650aea"
     },
     {
       "path": "/trip/thailand/",
-      "packageSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "title": "泰國親子旅行：曼谷、清邁、清萊",
-      "description": "看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
+      "description": "泰國親子自由行：看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
       "updatedOn": "2026-09-27",
       "sourceIds": [
         "v-youtube-com-watch-v-f5h0ggdax2c",
         "v-youtube-com-watch-v-droh1lm7dmo",
         "v-instagram-com-reel-ctrl60vqjsw"
       ],
-      "sha256": "4ec487c7bb626f9955e76ffb73684914072650336b99c147257a38861dfa3921"
+      "sha256": "ccce1d25e043c3db9e1e8cd15085b183195cc76f296e6b79d4f328c685dc30fc"
     },
     {
       "path": "/trip/guides/bangkok-with-kids/",
-      "packageSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "title": "曼谷親子景點與行程：市集、搭船、動物園與侏羅紀體驗",
       "description": "曼谷親子自由行去哪玩？整理恰圖恰、兒童館、SEA LIFE、Safari World、侏羅紀體驗、河濱夜市、暹羅蛇園、老屋餐廳與空邦龍運河搭船，附照片、地圖、交通、雨備與 2～5 日區域行程。",
       "updatedOn": "2026-09-27",
@@ -511,11 +511,11 @@
         "o-tattpe-org-tw-uploads-content-files-e-brochure-20bangkok-28e",
         "v-youtube-com-watch-v-f5h0ggdax2c-t-742s"
       ],
-      "sha256": "165df2f35f1bce16face5a460a3f50652a8f786d394cc6dbd8bc235423a274f3"
+      "sha256": "400c4fdebfb29cdae6d2a4da92da2a991672aa07668f32cdd9b346346939fa7f"
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
-      "packageSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "title": "清邁親子自由行：穿泰服逛古城、動手造紙，走進飛機咖啡廳",
       "description": "清邁親子自由行去哪玩？古城泰服、Elefin 大象咖啡廳、Jing Jai、週日市集、大象紙園、飛機咖啡廳、One Nimman 與動物園，附實景照片、Google Maps、營業提醒、雨備及可依星期調整的行程試排。",
       "updatedOn": "2026-09-27",
@@ -528,11 +528,11 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "0d5c756e07942ad4a80dc6d1bbeac935c9aa9de07b70174b7dcc70751fa4e14a"
+      "sha256": "851339b820777b4780c697e2f08d0328bdc62fbd83b3d846778a39f3dc4eaadf"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
-      "packageSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "title": "清萊親子自由行：花園、農場與夜市，白廟黑屋分兩區玩",
       "description": "清萊親子自由行怎麼排？Singha Park、Lalitta 花園、Akha FarmVille 山景與羊群、村落文化參訪和夜市，搭配白廟、黑屋的分區路線。附實景照片、Google Maps、雨備與互動行程。",
       "updatedOn": "2026-09-27",
@@ -546,11 +546,11 @@
         "o-singhapark-com",
         "o-lalittacafe-com-about-us"
       ],
-      "sha256": "a37a07a5c79569162897075c3778a665bbb244b5c590da2ad0fb0ae80e17df3d"
+      "sha256": "f8bba5e6cbe1bd02b1ad6e2631bc8682809d31cbdda6eeb1ff25758898581f7c"
     },
     {
       "path": "/trip/singapore/",
-      "packageSha256": "e6542d7be3f2faf6fecbf5828522a55c6d09aad4a3c04785349d50b9537a818e",
+      "packageSha256": "1c9b15bd244a60977221da3181f467f0430fb4e41c9010d5191b03fa2eb399de",
       "title": "新加坡自由行：8 個景點、親子玩法與 2–4 日行程安排",
       "description": "從新加坡動物園、濱海灣花園到星耀樟宜，整理鷹式一家實際走過的景點、美食與住宿經驗，搭配 2–4 日建議行程、交通及雨天安排。",
       "updatedOn": "2026-10-03",
@@ -567,11 +567,11 @@
         "v-youtube-com-watch-v-wny-jlq8tjm-t-0s",
         "o-mandai-com-en-river-wonders-html"
       ],
-      "sha256": "2be6075db5c2296ac0a558b64062dca140456bf36f545564b709e315d620f688"
+      "sha256": "2c3fe6a6d3ff83a778b6e5e81d7acabb454ae62b56a06fcbfc88576f6293f8e0"
     },
     {
       "path": "/trip/guides/cebu-bohol-with-kids/",
-      "packageSha256": "50486ab1b1e2752b63ae157c37fdc1964b34f68e32db21516f44fae4a97d60cc",
+      "packageSha256": "fb3c2252c991e97d25980e883da3bf561c35d67a989ca1626dde1c3fb674a2da",
       "title": "宿霧、薄荷島親子自由行：景點、餐廳與住宿，跨島怎麼排？",
       "description": "從鷹式一家去過的巧克力山、buggy、Bilar眼鏡猴、Loboc午餐船與Lila鯨鯊，搭配MIST、Ubeco及薄荷島住宿，按兩島交通、用餐和休息安排親子旅行。",
       "updatedOn": "2026-09-30",
@@ -583,11 +583,11 @@
         "v-youtube-com-watch-v-qmngtzfpvdk-t-502s",
         "v-youtube-com-watch-v-qmngtzfpvdk-t-589s"
       ],
-      "sha256": "eb7bd8650e5232d6095f8e740f5e3abb6e9d22944ad7297e63ba3118ca29a42c"
+      "sha256": "2a9c5a2c3538bc436563d3cd1b6e258c997c044a6a80d3a1f1c1b494c85c9be6"
     },
     {
       "path": "/trip/new-zealand/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "紐西蘭親子自由行：南島、北島怎麼選？從七天到三週的路線規劃",
       "description": "第一次帶孩子去紐西蘭，先決定想過怎樣的幾天，再挑景點：是住在城市搭車看展，開車去哈比村與滑車園區，還是把時間交給湖泊、海岸和雪山？這份總覽把我們去過的地方分成八個區域，照假期長度選一條走得通的路線。",
       "updatedOn": "2026-09-28",
@@ -602,7 +602,7 @@
     },
     {
       "path": "/trip/new-zealand/north-island/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "奧克蘭出發的北島親子自駕：滑車、哈比村與動物園，三到五天怎麼選？",
       "description": "想從城市看風景，也想帶孩子玩滑車、走進電影場景，紐西蘭北島可以把這幾種旅行放在一起。這條路線以奧克蘭為起終點，往 Hamilton、Matamata 與 Rotorua 延伸；重點是先選想玩的活動，再決定沿途住哪裡。",
       "updatedOn": "2026-09-28",
@@ -616,11 +616,11 @@
         "o-aucklandcouncil-govt-nz-en-parks-recreation-get-outdoors-aklpaths-path",
         "o-rotorua-skyline-co-nz-things-to-do-luge-rotorua"
       ],
-      "sha256": "1f536f665da228de7642f0c0e929f4ba011e2135f6d0259144ad0b228dae2d89"
+      "sha256": "9b3d46adb422b1a9207b362f8633d957c61f37f215cf85f750ddad27f95d01aa"
     },
     {
       "path": "/trip/new-zealand/wellington/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "威靈頓親子自由行：海港、Te Papa、動物園與纜車，兩到三天怎麼排？",
       "description": "威靈頓可以從海港一路玩進博物館，也能搭一趟沿坡而上的纜車，換個高度看城市。把我們走過的四種玩法分開安排，兩天以城市與動物園為主，多一天再放慢步調。",
       "updatedOn": "2026-09-28",
@@ -634,11 +634,11 @@
         "o-tepapa-govt-nz-visit-plan-your-visit",
         "o-tepapa-govt-nz-visit-tickets-international-visitor-museum-entry"
       ],
-      "sha256": "4101ca18ec7bf35d79596922a278e8291c1523cda9a138092de2fa7c9f004a32"
+      "sha256": "e5c79cc25b5a989b044763f83a2ff4a7de76c7fe048c903af77a24f90fb30a95"
     },
     {
       "path": "/trip/new-zealand/christchurch/3-days/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "基督城＋Akaroa 親子三日：市區電車、羊駝農場與海灣出海怎麼安排？",
       "description": "基督城適合用電車與街區散步慢慢進入南島旅行；離開城市，Akaroa 則把羊駝、海濱與出海放在同一個海灣周邊。三天可以看見兩種風景，但應該先分出城市日與海灣日，再決定要不要在 Akaroa 過夜。",
       "updatedOn": "2026-09-28",
@@ -652,11 +652,11 @@
         "o-ninjavalley-co-nz-christchurch-hours",
         "o-ninjavalley-co-nz-christchurch-pricing"
       ],
-      "sha256": "844b600d9e91c05eed43dcbba2cd9bcb32ec68202097cdf593b104508d34ff5f"
+      "sha256": "9ebe2a796e172eaee03dea50068aaacdcc4157fbc51a622de81724bfe885fced"
     },
     {
       "path": "/trip/new-zealand/mid-canterbury/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "Mid Canterbury 親子自駕：Ashburton 看飛機、Methven 飛熱氣球，冬天再上 Mt Hutt",
       "description": "從基督城往外走，Mid Canterbury 可以是看博物館的一天，也可以是滑雪、滑冰或飛上天空的活動假期。這一區先選季節和想玩的活動，再排景點順序。",
       "updatedOn": "2026-09-28",
@@ -670,11 +670,11 @@
         "o-ashburtonmuseum-co-nz-visit",
         "o-aviationmuseum-co-nz"
       ],
-      "sha256": "8eb4d97fa5e9a4a6a718fa094f5502bcf7eaf160a4adf3f89b9633aeba11c6d7"
+      "sha256": "6465b95a9e7cf6480a4ff0fdae310a047f714e122001a38696115927d7fdb607"
     },
     {
       "path": "/trip/new-zealand/kaikoura/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "Kaikōura 親子海岸：看海狗、走海邊，兩天怎麼安排？",
       "description": "帶孩子到 Kaikōura，不一定要用一張出海船票開始。從 Ōhau Point 的觀景平台看海狗，到海岸散步，先在陸地認識這片海，再決定要不要安排海上皮划艇，就能組成一段有層次的旅行。",
       "updatedOn": "2026-09-28",
@@ -684,11 +684,11 @@
         "o-doc-govt-nz-kaikoura-marine",
         "o-doc-govt-nz-give-wildlife-space"
       ],
-      "sha256": "8e0055d5de973d2cf448bd975791eec6b054d744c5804d276acf518f90c98a1d"
+      "sha256": "676c4f61a771ca1f5e1111df78e0397a161345b217345fd5857b58730bb04072"
     },
     {
       "path": "/trip/new-zealand/otago/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "Oamaru、Moeraki 到但尼丁：看圓石、走海岸，親子三天怎麼排？",
       "description": "這段南島東岸行程，適合喜歡邊開車邊換風景的家庭：從 Oamaru 的歷史街區，到 Moeraki 的圓石沙灘，再到但尼丁的博物館、陡街與 Sandfly Bay。把三地順著旅程方向串起來，會比住在同一處每天往返更實際。我們 2026 年 9 月 28 日對過參觀資訊。臨時休館或路況有變，出發當天再看一次公告。",
       "updatedOn": "2026-09-28",
@@ -702,11 +702,11 @@
         "o-dunedin-govt-nz-community-facilities-freedom-camping",
         "o-doc-govt-nz-parks-and-recreation-places-to-go-otago-places-otago-penin"
       ],
-      "sha256": "27312696f13640ecd1d2a7cbb25b13223bfd25556fad8e40aac34d88508ac0a8"
+      "sha256": "d66f193d678c83543845608f2d83d087fc701ff093d131b528d3e786a369d98f"
     },
     {
       "path": "/trip/new-zealand/queenstown-arrowtown/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "皇后鎮＋箭鎮親子自由行：滑車、蒸汽船、農場與淘金，兩到三天怎麼選？",
       "description": "皇后鎮可以上山玩滑車，也能搭船到湖的另一邊看農場；箭鎮則把老街、博物館與淘金放在一起。從我們實際走過的地方選行程，先分成「山上、湖上、老街」三條線，就容易決定要留幾天。",
       "updatedOn": "2026-09-28",
@@ -720,11 +720,11 @@
         "o-queenstown-skyline-co-nz-activities-luge",
         "o-realnz-com-en-experiences-tss-earnslaw-walter-peak-experiences"
       ],
-      "sha256": "1bfadf7a7198f5e159a3ec6b0ded208c5f514c84a737876812d6d5e1a704c051"
+      "sha256": "cdb280dd89d2f946c3f62f6407eeeda98071aec53f6dd0291739fe12be4546e1"
     },
     {
       "path": "/trip/new-zealand/wanaka-tekapo/",
-      "packageSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "packageSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "title": "Cardrona、Wānaka 到 Tekapo：湖區親子自駕，途中停靠與住宿怎麼分？",
       "description": "湖邊散步、看一棵長在水邊的樹、到小教堂前看看山與湖，是南島旅行裡不必買一整天套票的玩法。這條路最需要安排的，其實是「今晚住在哪裡」：Cardrona、Wānaka 與 Tekapo 分屬不同位置，選對停靠與住宿，風景才不會只剩下車窗外的一瞬間。參觀資訊核對：2026 年 9 月 28 日；臨時開閉與",
       "updatedOn": "2026-09-28",
@@ -735,7 +735,7 @@
         "o-wanaka-co-nz-wanaka-stories-your-guide-to-the-wanaka-tree",
         "o-churchofthegoodshepherd-org-nz-visit"
       ],
-      "sha256": "1d78bde61b43ed4603ff2d153694b898057705034f4c5078fdd258528c7f7aa0"
+      "sha256": "3e2cbe2ee4c006bd01394ae860f0f4bc9723257e92c50e109a8890272e3bc746"
     },
     {
       "path": "/trip/guides/dubai-with-kids/",
@@ -748,7 +748,7 @@
         "ae-c-drive",
         "ae-o-uae-fact-sheet"
       ],
-      "sha256": "fe2d7378c67bd24871e4529f3766bbd1ed48c67522684a54379905d319347eba"
+      "sha256": "6faa57ebf08a0ec47280cd20df95f06cbfd4afb39c4f64d84867e61a7d7f6af1"
     }
   ]
 }

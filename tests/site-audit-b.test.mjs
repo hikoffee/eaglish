@@ -47,3 +47,28 @@ test('editorial guidelines carry the end-date exception and the self-check skips
   assert.match(doc, /sed 's\/結束日依團購頁為準\/\/g'/);
   assert.doesNotMatch(doc, /團購到 11\/22，選好款式就能下單/);
 });
+
+// 全站審查 2026-12-02 B-8：曼谷、清邁、杜拜的聯盟揭露放文末一行，景點旁只留「聯盟連結」小字。
+test('Bangkok, Chiang Mai and Dubai end with one affiliate disclosure line; place boxes keep only a short label', () => {
+  for (const slug of ['bangkok-with-kids', 'chiang-mai-with-kids', 'dubai-with-kids']) {
+    const html = read(`trip/guides/${slug}/index.html`);
+    const lines = html.match(/<p class="affiliate-note affiliate-disclosure">[^<]*<\/p>/g) || [];
+    assert.equal(lines.length, 1, slug);
+    assert.match(lines[0], /本頁含 [^<]*聯盟連結，透過連結購買我們可能獲得分潤，價格不變。/, slug);
+    const article = html.slice(html.indexOf('<article class="prose">'), html.indexOf('</article>', html.indexOf('<article class="prose">')));
+    assert.ok(article.trimEnd().endsWith(lines[0]), `${slug}: disclosure is the last line of the article`);
+    assert.doesNotMatch(html, /價格與方案依預訂頁顯示|請比較方案包含內容/, slug);
+  }
+});
+
+// 全站審查 2026-12-02 B-12：舊旅遊網址在 Cloudflare Pages 走 301，目標和原本的 meta refresh 一致。
+test('_redirects sends each legacy travel URL to the page its meta refresh already points to', () => {
+  const rules = read('_redirects').split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.trim().split(/\s+/));
+  assert.ok(rules.length >= 5);
+  for (const [from, to, code] of rules) {
+    assert.equal(code, '301', from);
+    const page = read(from.replace(/^\//, '').replace(/\/?$/, '/') + 'index.html');
+    assert.match(page, new RegExp(`http-equiv="refresh" content="0;url=${to.replace(/[/]/g, '\\/')}"`), from);
+    assert.match(read(to.replace(/^\//, '') + 'index.html'), /<meta name="robots" content="index/, to);
+  }
+});

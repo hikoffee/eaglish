@@ -24,7 +24,7 @@ test('one source catalog drives 9 reusable places, real media, maps and current 
   for(const suffix of ['',...[640,960].filter(w=>w<m.width).map(w=>'-'+w)])assert.ok(existsSync(resolve(root,`trip/assets/${m.id}${suffix}.webp`)));
  }
  assert.equal(catalog.places.find(p=>p.anchor==='plane').hoursStatus,'confirm-before-going');
- assert.match(html,/rel="sponsored nofollow noopener"/);assert.match(html,/可能獲得佣金/);
+ assert.match(html,/rel="sponsored nofollow noopener"/);assert.match(html,/可能獲得分潤，價格不變/); // 全站審查 2026-12-02 B-8：文末揭露
  assert.match(html,/週日不提供中文導覽/);
  assert.doesNotMatch(html,/\/Users\/|API_KEY|AI 生成|2～4 日/);
 });

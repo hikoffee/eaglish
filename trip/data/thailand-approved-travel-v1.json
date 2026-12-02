@@ -4228,7 +4228,7 @@
       "flag": "🇹🇭",
       "title": "泰國親子旅行：曼谷、清邁、清萊",
       "metadataTitle": "泰國自由行：曼谷、清邁、清萊景點與行程｜鷹家遠行所",
-      "description": "看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
+      "description": "泰國親子自由行：看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
       "intro": [
         "曼谷的水族館與河畔夜晚、清邁的古城與手作，清萊的白廟與山景。",
         "先挑一座，也可以把泰北兩城串起來。"
@@ -10744,7 +10744,20 @@
         "sourceIds": [
           "v-youtube-com-watch-v-droh1lm7dmo"
         ],
-        "links": [],
+        "links": [
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/branden/",
+            "label": "行李壓縮袋怎麼選"
+          }
+        ],
         "subsections": [
           {
             "id": "ganesha",
@@ -12500,7 +12513,20 @@
         "sourceIds": [
           "v-instagram-com-p-cty2vosvqnc"
         ],
-        "links": [],
+        "links": [
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/branden/",
+            "label": "行李壓縮袋怎麼選"
+          }
+        ],
         "subsections": [
           {
             "id": "phra-kaew",

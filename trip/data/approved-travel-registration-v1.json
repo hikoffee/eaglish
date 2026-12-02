@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "expectedSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
       "countryIds": [
         "norway",
         "netherlands",
@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
+      "expectedSha256": "bd378ca97644d561e418ef504a0724e7a381738060c57aaaafd9c2b270beca77",
       "countryIds": [
         "japan"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
+      "expectedSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "countryIds": [
         "thailand"
       ],
@@ -51,7 +51,7 @@
     },
     {
       "dataPath": "trip/data/singapore-approved-travel-v1.json",
-      "expectedSha256": "e6542d7be3f2faf6fecbf5828522a55c6d09aad4a3c04785349d50b9537a818e",
+      "expectedSha256": "1c9b15bd244a60977221da3181f467f0430fb4e41c9010d5191b03fa2eb399de",
       "countryIds": [
         "singapore"
       ],
@@ -62,7 +62,7 @@
     },
     {
       "dataPath": "trip/data/cebu-bohol-approved-travel-v1.json",
-      "expectedSha256": "50486ab1b1e2752b63ae157c37fdc1964b34f68e32db21516f44fae4a97d60cc",
+      "expectedSha256": "fb3c2252c991e97d25980e883da3bf561c35d67a989ca1626dde1c3fb674a2da",
       "countryIds": [
         "philippines"
       ],
@@ -73,7 +73,7 @@
     },
     {
       "dataPath": "trip/data/new-zealand-approved-travel-v1.json",
-      "expectedSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
+      "expectedSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "countryIds": [
         "new-zealand"
       ],
