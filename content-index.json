@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "1bc7459974e7e440871f2d1c498944477f7502214b10169adf0906e647082622"
+      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "536ba5a388fcbaeb13aea26847f258628ce3381b83794b84a5a83ba1184b1977"
+      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b1fcf770ef94fc9d91e675266642e5bc0a927d437ac9afaa805f3701675a8da7"
+      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "fc33322bf2c1ea9ba092bbda044ab7d5746e64059de04b0e7d96d10f799a1e22"
+      "sourceHash": "0320dd87adcf617535ac62cf4e82970f45a9cacfb5bbfbf178f61762325e50fe"
     },
     {
       "slug": "fushan-gifts",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "5deb2d65919c8fded823ee505b91cf8c27912a57c4a00de61206d641569666e1"
+      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "5aa971701fad49c0b4e6ce6717591f7475f3b1393150fc2ca52fd69f0cfdf13c"
+      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1429,12 +1429,12 @@
     {
       "slug": "insta360-ezway",
       "url": "https://www.eaglish.store/blog/insta360-ezway/",
-      "title": "Insta360 官網買相機，FedEx 要你填 EZ WAY：清單空白不用等，自己按「新增」",
+      "title": "Insta360 官網台灣清關攻略：EZ WAY、關稅與 NCC 切結書怎麼做",
       "mode": "explainer",
-      "intent": "How to complete EZ WAY self-use declaration, real-name delegation and paper delegation for Insta360 official-store imports to Taiwan.",
+      "intent": "Taiwan customs guide for Insta360 official-store imports: EZ WAY self-use declaration, real-name and paper delegation, duty and VAT, carriers, delivery time, returns and warranty.",
       "productNames": [],
       "productId": null,
-      "description": "從 Insta360 官方商城買相機寄到台灣，要在 EZ WAY 完成 NCC 自用切結書、海關實名委任、紙本委任書三件事。切結書和紙本委任書清單空白是正常的，要自己按「新增」；實名委任等推播後點「申報相符」。附數量限制、課稅與保固常見問題。",
+      "description": "從 Insta360 官方商城寄到台灣：收到 EZ WAY 推播先核對再確認委任，需要 NCC 自用切結書時依通知補件，表單清單空白就按「新增」。另整理關稅與營業稅怎麼算、被代收怎麼辦、FedEx 和 DHL 差在哪、到貨時程、退貨與保固維修。",
       "image": "/assets/insta360-ezway/cover.webp",
       "alt": "Insta360 官網直營 EZ WAY 報關教學：切結書清單空白，自己按新增",
       "cluster": "travel",
@@ -1444,18 +1444,19 @@
       "publicationState": "published",
       "datePrepared": "2026-11-17",
       "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "topics": [
+        "Insta360 清關",
         "EZ WAY",
-        "Insta360 官網",
-        "自用切結書",
+        "Insta360 關稅",
+        "NCC 自用切結書",
         "海關實名委任",
         "紙本委任書"
       ],
       "prepared": "2026-11-17",
       "published": "2026-11-17",
-      "modified": "2026-11-17",
-      "sourceHash": "442ee6965d98b569a5c815226775d0bb124709b2a45a1f076102f7be2f9f1d0b"
+      "modified": "2026-12-02",
+      "sourceHash": "3cc138e0bff7603977096fda76f7af2c426119984ba56ee5f61377623e1fdbae"
     },
     {
       "slug": "jan-jul-winter",
@@ -1478,7 +1479,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "de10adc731ce30d77b2d209b503b7270ebfc9e7d6de6069cb80c9a196d799848"
+      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
     },
     {
       "slug": "janod-magnetibook",
@@ -1564,7 +1565,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "6b3754ebffc58c17ffc5f2aef1c75ba24b1615faf1123cddfb250382007937d3"
+      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
     },
     {
       "slug": "kamee",
@@ -2001,7 +2002,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5247ea7947ec32840413a47e22806103a7516fa1d93d896ff5d1989f2a4b34e7"
+      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
     },
     {
       "slug": "kinyo-adapter",
@@ -2024,7 +2025,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "b54a34b4022a7511c4ccc60bc7d2e37f96d8fe533c5af854dc3d94e985b594f9"
+      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2047,7 +2048,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "5f8da1e4fc10c9f9161eb17d537e912b9887f7385cfaf07b3072439af35d3f66"
+      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
     },
     {
       "slug": "knsh",
@@ -2154,7 +2155,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "785e748e6fdd454a5342f85f98dc6cf767f1a6968e1e146539b09490f6875c77"
+      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
     },
     {
       "slug": "leofoo",
@@ -2200,7 +2201,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "c47ab0d21abb82d5a7571ec3423affa682500324ef1cd889fd05375c11451f0f"
+      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
     },
     {
       "slug": "luk",
@@ -2440,7 +2441,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "bca0813c269b3d90b6462db8b2aeef40c0311f21740c2b8e556743cf5f4f91f0"
+      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
     },
     {
       "slug": "mr-living",
@@ -2528,7 +2529,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "e7f95caf4ef0bc27cb3ca7a223263b4ce9d63ae072219ba6bea967bcfaff015f"
+      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
     },
     {
       "slug": "play-mat-guide",
@@ -2720,39 +2721,6 @@
       "sourceHash": "187eee29901e4923342280e1ce63fb52432d8087c9f1206af67e834fc5729ebd"
     },
     {
-      "slug": "roll-up-vs-compression-bags",
-      "url": "https://www.eaglish.store/blog/roll-up-vs-compression-bags/",
-      "title": "手捲收納袋和壓縮袋差在哪？手捲、拉鍊、真空三種旅行壓縮袋怎麼選",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 手捲收納袋 壓縮袋, 旅行壓縮袋好用嗎, 手捲收納袋 怎麼選",
-      "productNames": [],
-      "productId": null,
-      "description": "手捲收納袋和壓縮袋差在排氣方式：手捲式封口後捲出空氣，不用工具；拉鍊式靠第二條拉鍊收攏；抽氣式真空壓縮袋要吸塵器或抽氣筒。整理三種適合收什麼、旅途中好不好重開、短途和一週行程怎麼配，以及壓縮後重量不會變。",
-      "image": "/assets/guides/roll-up-vs-compression-bags/cover.webp",
-      "alt": "手捲收納袋和壓縮袋：手捲、拉鍊、真空三種怎麼選",
-      "cluster": "family",
-      "relatedArticles": [
-        "shoumaji",
-        "branden"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "手捲收納袋 壓縮袋",
-        "旅行壓縮袋好用嗎",
-        "手捲收納袋 怎麼選",
-        "真空壓縮袋",
-        "收麻吉",
-        "BRANDEN 壓縮袋"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "48cd27e320533ab18eb4967da3657cc33cba578ae416e03daa8b3f67de74424c"
-    },
-    {
       "slug": "rollybike",
       "url": "https://www.eaglish.store/blog/rollybike/",
       "title": "Rollybike 滑步車二合一使用心得：滑步車怎麼挑、騎車要戴安全帽",
@@ -2850,7 +2818,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "b541dfaf03848d76410400219174072f87fce6b384c899ee3199a650b7cb3971"
+      "sourceHash": "785b876a8bbf7e742a960b836ecd8ac1053cca9a20d1f6bc89c5224544c105fc"
     },
     {
       "slug": "smart-games",
