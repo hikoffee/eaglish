@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 153,
+    "pages": 156,
     "blocking": 0,
-    "warnings": 48,
-    "total": 48
+    "warnings": 50,
+    "total": 50
   },
   "findings": [
     {
@@ -18,21 +18,21 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13913
+      "index": 13878
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16861
+      "index": 16895
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13133
+      "index": 13143
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14879
+      "index": 14861
     },
     {
       "level": "warn",
@@ -67,7 +67,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11942
+      "index": 11939
     },
     {
       "level": "warn",
@@ -81,14 +81,28 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13200
+      "index": 13227
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13798
+      "index": 13810
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
+      "file": "blog/maylily-copper-pearl/index.html",
+      "index": 13953
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
+      "file": "blog/yookidoo-trixie/index.html",
+      "index": 13699
     },
     {
       "level": "warn",
@@ -277,49 +291,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9279
+      "index": 9350
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9393
+      "index": 9464
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9507
+      "index": 9578
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9620
+      "index": 9691
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9734
+      "index": 9805
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 65775
+      "index": 66904
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 65775
+      "index": 66904
     },
     {
       "level": "warn",

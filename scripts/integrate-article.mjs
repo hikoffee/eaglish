@@ -113,7 +113,7 @@ write(articlePath, html);
 log(`${articlePath} wired`);
 
 // --- 5. catalog entry: exact Sheet brand, article, titles, cover and product card.
-const fields = {id: slug, brands: [site.brand], article: `/blog/${slug}/`, title: site.cardTitle || title,
+const fields = {id: slug, brands: [site.brand], ...(site.displayName ? {displayName: site.displayName} : {}), ...(site.description ? {description: site.description} : {}), article: `/blog/${slug}/`, title: site.cardTitle || title,
   readingTitle: site.readingTitle || title, coverAlt, excerpt: site.excerpt, category: site.category,
   image: site.cover, ...(site.card ? {cardImage: site.card} : {}), published};
 const entry = `    ${key}:{${Object.entries(fields).map(([k, v]) => `${k}:${Array.isArray(v) ? `[${v.map(x => `'${js(x)}'`).join(',')}]` : `'${js(v)}'`}`).join(',')}},`;

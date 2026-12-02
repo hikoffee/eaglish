@@ -1332,6 +1332,23 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "janod-magnetibook": {
+      "mode": "explainer",
+      "intent": "Product introduction for Janod Magnéti’book magnetic books: what it is, how to play, where to bring it, difference from magnetic tiles. No current group buy.",
+      "title": "Janod Magnéti’book 磁貼書怎麼玩？外出、餐廳等餐時的安靜玩具",
+      "description": "Janod Magnéti’book 是書本造型的磁貼書：照範例卡拼圖或自己排故事，闔起來好帶，適合餐廳等餐、搭車。以工地主題為例看片數、年齡和尺寸，以及和磁力片差在哪。",
+      "image": "/assets/janod-magnetibook/cover.webp",
+      "alt": "Janod Magnéti’book 工地主題磁貼書打開，磁鐵小片拼成工地車輛",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "magnetic-tiles"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
