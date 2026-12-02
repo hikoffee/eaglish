@@ -1418,6 +1418,25 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "winter-break-north-taiwan-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (季節專題): 寒假親子旅遊 北部, 寒假親子旅遊, 北部親子景點",
+      "title": "寒假帶孩子玩北部：樂園、動物飯店、溫泉住宿怎麼排（2027 寒假）",
+      "description": "2027 寒假親子旅遊北部怎麼排：先決定一天來回還是住一晚。一天來回看桃園小人國、萬里野柳海洋世界加北海岸；住一晚看六福村加六福莊動物飯店、三峽大板根森林溫泉、煙波新竹湖濱館。整理每個地方適合怎麼玩、下雨怎麼辦，附周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/winter-break-north-taiwan-kids/cover.webp",
+      "alt": "寒假玩北部怎麼排：樂園、動物飯店、溫泉住宿",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "leofoo",
+        "window-on-world",
+        "yehliu-ocean-world"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }

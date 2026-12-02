@@ -2314,6 +2314,28 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
+    "/blog/winter-break-north-taiwan-kids/": {
+      "identity": "寒假",
+      "image": "/assets/guides/winter-break-north-taiwan-kids/cover.webp",
+      "imageSha256": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+      "source": "/assets/guides/winter-break-north-taiwan-kids/cover-source.html",
+      "sourceSha256": "ff1e4ee2413914a48c2575304f0ed1182c069724c6ba783dc6a371a1768d7633",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+        "mobileCardLegible": true,
+        "note": "六福莊動物區一家人穿探險背心的站內照完整保留在左側，右側卡片「寒假玩北部怎麼排」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/when-to-learn-zhuyin/": {
       "identity": "學注音",
       "image": "/assets/when-to-learn-zhuyin/cover.webp",
