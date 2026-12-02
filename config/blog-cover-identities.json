@@ -2254,13 +2254,13 @@
     "/blog/yookidoo-trixie/": {
       "identity": "Yookidoo",
       "image": "/assets/yookidoo-trixie/cover.webp",
-      "imageSha256": "a23ee2630e49a94e79d72be7ef154ba32be0646065877a6ad61d70bbb5a35878",
+      "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
       "source": "/assets/yookidoo-trixie/cover-source.html",
-      "sourceSha256": "f37c16862a75910ddeda368b3fd02926006fc05552f0d887988c739c824bcc0b",
+      "sourceSha256": "ada72152e5ce20007122aba4160559d5509b940377557bb479b3fe0acb3ae877",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "a23ee2630e49a94e79d72be7ef154ba32be0646065877a6ad61d70bbb5a35878",
+        "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
         "viewportWidths": [
           320,
           390,
@@ -2269,7 +2269,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 yookidoo-trixie cover.webp 原圖與 320/390/768/1440 渲染：Yookidoo 字樣與標題可讀，右欄單行不換行。"
+        "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：右側分「浴缸裡玩／Yookidoo 戲水玩具」與「出門背／trixie 動物背包」兩格，全用賣場商品圖，不再出現滑板車；看過原圖與 320/390/768/1440 渲染，品牌字樣與標題可讀、不換行。"
       }
     },
     "/blog/maylily-copper-pearl/": {

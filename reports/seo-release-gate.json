@@ -2,8 +2,8 @@
   "counts": {
     "pages": 157,
     "blocking": 0,
-    "warnings": 52,
-    "total": 52
+    "warnings": 51,
+    "total": 51
   },
   "findings": [
     {
@@ -102,7 +102,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13648
+      "index": 13689
     },
     {
       "level": "warn",
@@ -264,13 +264,6 @@
       "message": "Image exceeds 350KB (474KB): /assets/shinwa-living/cat-shoehorn-use.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
       "index": 11072
-    },
-    {
-      "level": "warn",
-      "category": "images",
-      "message": "Image exceeds 350KB (466KB): /assets/yookidoo-trixie/trixie-fox-dino.webp. File weight alone does not guarantee ranking; only flagged for review.",
-      "file": "blog/yookidoo-trixie/index.html",
-      "index": 8269
     },
     {
       "level": "warn",
