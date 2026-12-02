@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 176,
+    "pages": 177,
     "blocking": 0,
     "warnings": 51,
     "total": 51
@@ -18,7 +18,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13875
+      "index": 13877
     },
     {
       "level": "warn",
@@ -32,14 +32,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13125
+      "index": 13119
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 13915
+      "index": 13917
     },
     {
       "level": "warn",
@@ -53,42 +53,42 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 15125
+      "index": 15164
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14764
+      "index": 14766
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11946
+      "index": 11931
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9593
+      "index": 9607
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13294
+      "index": 13333
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13838
+      "index": 13852
     },
     {
       "level": "warn",
@@ -102,42 +102,42 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13686
+      "index": 13679
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 85761
+      "index": 86586
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#north",
       "file": "trip/index.html",
-      "index": 94566
+      "index": 94694
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#central",
       "file": "trip/index.html",
-      "index": 94741
+      "index": 94869
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#south",
       "file": "trip/index.html",
-      "index": 94897
+      "index": 95025
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
       "file": "trip/index.html",
-      "index": 95209
+      "index": 95337
     },
     {
       "level": "warn",
@@ -284,84 +284,84 @@
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "calendar/index.html",
-      "index": 3073
+      "index": 3074
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 4430
+      "index": 4427
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9350
+      "index": 9347
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9464
+      "index": 9461
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9578
+      "index": 9575
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9691
+      "index": 9688
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9805
+      "index": 9802
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66937
+      "index": 66934
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66937
+      "index": 66934
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
-      "index": 87094
+      "index": 87222
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 46493
+      "index": 46467
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/thailand/index.html",
-      "index": 45474
+      "index": 45448
     }
   ]
 }

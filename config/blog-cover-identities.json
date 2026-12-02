@@ -2744,6 +2744,50 @@
         "reviewedOn": "2026-12-02",
         "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 Wave 商品圖（抹麵包、配炒菇）。"
       }
+    },
+    "/blog/kids-travel-packing-list/": {
+      "identity": "出國行李清單",
+      "image": "/assets/guides/kids-travel-packing-list/cover.webp",
+      "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+      "source": "/assets/guides/kids-travel-packing-list/cover-source.html",
+      "sourceSha256": "1c1de332378aba359bb28d5435a43c3055e3c6c73fa81da514c3d2d0c63f4107",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+        "mobileCardLegible": true,
+        "note": "站內 Ki ET LA 一家出遊照完整保留在左側，右側卡片「帶孩子出國行李清單」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/english-picture-books/": {
+      "identity": "英文繪本",
+      "image": "/assets/guides/english-picture-books/cover.webp",
+      "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+      "source": "/assets/guides/english-picture-books/cover-source.html",
+      "sourceSha256": "3ca5cd8a36fa4670f0c76f28afce446a9f423600255bba0a981e88ec8d636328",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+        "mobileCardLegible": true,
+        "note": "兩兄弟在沙發上一起看書的站內家庭照完整保留在左側，右側卡片「英文繪本怎麼挑」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
