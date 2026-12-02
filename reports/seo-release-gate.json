@@ -60,7 +60,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14841
+      "index": 14860
     },
     {
       "level": "warn",
@@ -88,7 +88,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13772
+      "index": 13773
     },
     {
       "level": "warn",
@@ -130,7 +130,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/branden/index.html",
-      "index": 7060
+      "index": 7054
     },
     {
       "level": "warn",
@@ -312,14 +312,14 @@
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 65779
+      "index": 65780
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 65779
+      "index": 65780
     },
     {
       "level": "warn",
