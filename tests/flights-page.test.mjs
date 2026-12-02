@@ -17,9 +17,10 @@ test('flights stays available by direct URL without a shop or journal entry', ()
   assert.match(html, /src="\/flights\/flights\.js/);
 });
 
-test('flights page has an indexable canonical consumer entry', () => {
+test('flights page keeps its canonical but stays out of the index while paused (Leo SEO #11 = A, 2026-12-02)', () => {
   assert.match(html, /<link rel="canonical" href="https:\/\/www\.eaglish\.store\/trip\/flights\/"/);
-  assert.match(html, /<meta name="robots" content="index,follow,max-image-preview:large"/);
+  assert.match(html, /<meta name="robots" content="noindex,follow"/);
+  assert.doesNotMatch(readFileSync(new URL('../sitemap.xml', import.meta.url), 'utf8'), /\/trip\/flights\//);
   assert.equal((html.match(/<h1>/g) || []).length, 1);
 });
 

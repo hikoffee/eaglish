@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 154,
+    "pages": 153,
     "blocking": 0,
-    "warnings": 49,
-    "total": 49
+    "warnings": 48,
+    "total": 48
   },
   "findings": [
     {
@@ -95,7 +95,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 85763
+      "index": 85761
     },
     {
       "level": "warn",
@@ -324,13 +324,6 @@
     {
       "level": "warn",
       "category": "images",
-      "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
-      "file": "trip/flights/index.html",
-      "index": 8797
-    },
-    {
-      "level": "warn",
-      "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
       "index": 87094
@@ -340,7 +333,7 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 46513
+      "index": 46493
     },
     {
       "level": "warn",

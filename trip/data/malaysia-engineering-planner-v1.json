@@ -414,7 +414,7 @@
             },
             "conditions": {
               "label": "同行條件",
-              "value": "戶外行程留遮陽與飲水休息；推車路線先選騎樓連續段，現場台階以實際路面為準。",
+              "value": "戶外行程留遮陽與飲水休息；推車路線先選騎樓連續段，現場台階看實際路面。",
               "sourceIds": [],
               "kind": "editorial_estimate"
             }
@@ -1199,7 +1199,7 @@
                     "my-penang-komtar-the-top"
                   ],
                   "kind": "visit",
-                  "condition": "戶外玻璃步道依天氣；室內觀景亦以當日售票開放為準"
+                  "condition": "戶外玻璃步道依天氣；室內觀景也要看當天有沒有在賣票"
                 }
               ],
               "pace": {

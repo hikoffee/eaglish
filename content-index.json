@@ -150,7 +150,7 @@
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "84fcbf5fc378375a232314338ddfcb49ba275e1e40bc78953b232234032d21aa"
+      "sourceHash": "83be3293f4f33281305e2814eedc1997015d5d9aada6e61e9921ceed9e688150"
     },
     {
       "slug": "baby-bottles",
@@ -271,7 +271,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "3ce34eb96f02b91f6e01955c921f865b5a7b1d20080acfbaa5f62c1eb27f7f3b"
+      "sourceHash": "8f6dc4e8c36827422bb022f398c29cef960318351571e9ebeebbce8d6ac4c876"
     },
     {
       "slug": "bible-for-kids",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "6c0543d6b4be0f34a3be383ca7f177e212d6d91af6234cd34f1086e4a1485d7c"
+      "sourceHash": "3d9d2b29e5ccf30a36340f5533cc9ba83756cba00ef4b2e1c3f6186fa71d0a27"
     },
     {
       "slug": "breast-pump",
@@ -467,7 +467,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "abe62ab5b85a86498adb11305ebf1662088b3163cfcdd9e1b62344e84a2f3fe7"
+      "sourceHash": "25c1a37bb18292e660e670455cc2f1ece4397554e1e60d8529b3e40a0fe2eb8d"
     },
     {
       "slug": "buddyphones",
@@ -578,7 +578,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "be8cad57544853c860633ea8ad1397191a429100b70ad18fd56a8ccc223b96f3"
+      "sourceHash": "dd942d68c4abe2127b0825c0a9f1019c16b6e058476cfe2effd31d7b12a4e42c"
     },
     {
       "slug": "confinement-center",
@@ -916,7 +916,7 @@
       "cluster": null,
       "published": "2026-09-29",
       "modified": "2026-09-29",
-      "sourceHash": "971c88f72b2a9f936dd4c84b13dd4c93e3ea91ba7b5717790edcac19e5946a02"
+      "sourceHash": "bdb80347081ff27873d4f69f27b121fd7aec5f7f09e47e03933df4a239801313"
     },
     {
       "slug": "elodie-inchblue",
@@ -2036,7 +2036,7 @@
       "cluster": null,
       "published": "2026-10-13",
       "modified": "2026-10-14",
-      "sourceHash": "5052eb8383694f279b2c62996d6bf69e5c3de7daa2758d214cb9a5c9df766804"
+      "sourceHash": "3f2139b735936e61b71b79f96f365f7937003f90f63bc15a8b39341d834a47cb"
     },
     {
       "slug": "lange",
@@ -2170,7 +2170,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "056e0e6cf9730ec84273efb1951da4ecbe54cd81c2291ef489f4c64d2463358a"
+      "sourceHash": "1a2cea2389458e859db6c538593556376df201569c2eea52f65775ae0becee39"
     },
     {
       "slug": "luk",
@@ -2344,7 +2344,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "b623c4e3f0e80b0b886252224472dd346af416cc4d9f1e165e72a621a8e07aca"
+      "sourceHash": "8ff01f1add858b00a6de48692fe2b1c57f002f477e0270e281691a68ef4918c6"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2363,7 +2363,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "3c706aa7463357992b4a824cb783ea1a465a2d8527ff3f14100e6759b48230e9"
+      "sourceHash": "48fdcf08662c9e0c6fd44601e5ea406f941c8bbb976e923cac092f3184b76810"
     },
     {
       "slug": "momax-locator",
@@ -2723,7 +2723,7 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "630e281beffb1989ec7b4149e14c1e36fa1957db09f44a1d12435f77065c8c40"
+      "sourceHash": "657704b4d8099987d30750b398919066eb5ea354308345f82358510a18394108"
     },
     {
       "slug": "shinwa-living",
