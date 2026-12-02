@@ -928,5 +928,20 @@
       768,
       1440
     ]
+  },
+  "roll-up-vs-compression-bags": {
+    "identityVisible": true,
+    "imageSha256": "703c9d738c7b777b98a6ea433bab140fe4e171af4797846fc6fbbf1dc7c71522",
+    "mobileCardLegible": true,
+    "note": "左欄標題「手捲收納袋和壓縮袋差在哪」，右欄兩格：手捲排氣（收麻吉包裝與手捲畫面）、拉鍊壓縮（BRANDEN 二代與 Lite），右欄標題單行；480 寬卡片字可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
