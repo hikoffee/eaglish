@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/chiang-mai-chiang-rai-6-days/": {
+      "identity": "清邁",
+      "image": "/assets/guides/chiang-mai-chiang-rai-6-days/cover.webp",
+      "imageSha256": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+      "source": "/assets/guides/chiang-mai-chiang-rai-6-days/cover-source.html",
+      "sourceSha256": "4c02eff6d3fa5c848ae35bf02b868d441cb7c926f950c98d90a01010b296c21f",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+        "mobileCardLegible": true,
+        "note": "清邁塔佩門前一家人穿泰服的站內家庭照完整保留在左側，右側卡片「清邁＋清萊／親子 6 天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
