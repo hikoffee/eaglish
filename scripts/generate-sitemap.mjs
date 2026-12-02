@@ -10,14 +10,17 @@ const root=resolve(import.meta.dirname,'..');
 const origin='https://www.eaglish.store';
 const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value||'')&&Number.isFinite(Date.parse(value+'T00:00:00Z'))&&new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
 
+// Taipei calendar date; a sitemap lastmod must never be later than this (Leo SEO P2 #10, 2026-12-02).
+export const taipeiToday=(now=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
 // Never substitute the build clock for a missing content modification date.
-export function supportedLastmod({file,html='',dirty=false,committed=''}){
+export function supportedLastmod({file,html='',dirty=false,committed='',today=taipeiToday()}){
+ const notFuture=date=>date>today?today:date;
  if(file.startsWith('blog/')&&file.endsWith('/index.html')){
   const schemaDate=html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
-  if(validDate(schemaDate))return schemaDate;
+  if(validDate(schemaDate))return notFuture(schemaDate);
  }
  if(dirty)return undefined;
- return validDate(committed)?committed:undefined;
+ return validDate(committed)?notFuture(committed):undefined;
 }
 
 export function generateSitemap(siteRoot=root){

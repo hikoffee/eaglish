@@ -9,6 +9,18 @@ const ORIGIN = 'https://www.eaglish.store';
 const WRITE = process.argv.includes('--write');
 const TOUCH_DATE = process.argv.includes('--touch-date');
 const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
+// Knowledge (explainer) articles mirror their visible FAQ into FAQPage (Leo SEO/GEO P1 #2, 2026-12-02).
+const ARTICLE_META = JSON.parse(readFileSync(resolve(ROOT, 'config/content-articles.json'), 'utf8'));
+const KNOWLEDGE = new Set(Object.entries(ARTICLE_META.articles || ARTICLE_META).filter(([, v]) => v?.mode === 'explainer').map(([k]) => k));
+
+export function visibleFaq(html) {
+  const page = html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g, '');
+  const faqSection = page.match(/<section\b[^>]*\bid=["']faq["'][^>]*>([\s\S]*?)<\/section>/i)?.[1];
+  const body = faqSection && /<details\b/i.test(faqSection) ? faqSection : page;
+  return [...body.matchAll(/<details\b[^>]*>\s*<summary\b[^>]*>([\s\S]*?)<\/summary>([\s\S]*?)<\/details>/gi)]
+    .map((m) => ({ q: decode(text(m[1])), a: decode(text(m[2])) }))
+    .filter((x) => x.q && x.a);
+}
 
 function text(value) {
   return String(value || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -73,6 +85,23 @@ function normalize(path) {
       article.keywords = [...new Set([subject, `${subject} 怎麼選`].filter(Boolean))];
     }
     article.mainEntityOfPage = canonical;
+    const slug = path.split('/')[1];
+    const faqIndex = graph.findIndex((item) => item?.['@type'] === 'FAQPage');
+    const faq = KNOWLEDGE.has(slug) ? visibleFaq(html) : [];
+    if (faq.length >= 3) {
+      const node = { '@type': 'FAQPage', mainEntity: faq.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
+      if (Array.isArray(data['@graph'])) {
+        if (faqIndex >= 0) graph[faqIndex] = node; else graph.splice(graph.indexOf(article) + 1, 0, node);
+      } else {
+        const ctx = data['@context'] || 'https://schema.org';
+        delete data['@context'];
+        const rebuilt = { '@context': ctx, '@graph': [{ ...data }, node] };
+        Object.keys(data).forEach((k) => delete data[k]);
+        Object.assign(data, rebuilt);
+      }
+    } else if (faqIndex >= 0 && Array.isArray(data['@graph']) && !KNOWLEDGE.has(slug)) {
+      graph.splice(faqIndex, 1);
+    }
     if (TOUCH_DATE && (socialMetadataChanged || JSON.stringify(article) !== previousArticle)) article.dateModified = TODAY;
     return `${open}${JSON.stringify(data)}${close}`;
   });

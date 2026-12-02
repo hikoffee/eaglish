@@ -55,7 +55,7 @@ function itemMarkup({product: p, leofooPlans}, group, now) {
   const buy = leofoo
     ? (p.status.key === 'open' ? '<a class="button primary" href="/blog/leofoo/#plans">比較三種方案</a>' : '')
     : p.status.key === 'open' && p.url
-      ? `<a class="button primary" href="${esc(PC.withUTM(p.url, p.brand))}" target="_blank" rel="noopener noreferrer">去團購 <span aria-hidden="true">↗</span></a>`
+      ? `<a class="button primary" href="${esc(PC.withUTM(p.url, p.brand))}" target="_blank" rel="sponsored nofollow noopener noreferrer">去團購 <span aria-hidden="true">↗</span></a>`
       : '';
   return `<article class="cal-item" data-product-key="${esc(p.key)}"><div class="cal-thumb">${thumb ? `<img src="${esc(thumb)}" alt="" width="240" height="180" loading="lazy" decoding="async">` : ''}</div><div class="cal-body"><h3>${esc(title)}</h3><p class="cal-dates">${datesLine(p, group)} ${countdown}</p><div class="cal-actions">${buy}${reading ? `<a class="cal-link" href="${esc(reading)}">看選物誌</a>` : ''}</div></div></article>`;
 }
@@ -79,7 +79,26 @@ export function renderCalendarHtml(html, products, now = Date.now()) {
   const total = counts.closing + counts.open;
   out = out.replace(/(<p class="summary" id="calendar-summary" aria-live="polite">)[^<]*(<\/p>)/, (_, open, close) => `${open}限時開團 ${total} 檔（3 天內截止 ${counts.closing} 檔）・即將開團 ${counts.upcoming} 檔。這份清單在 ${stamp(now)} 整理，打開頁面會再更新。${close}`);
   out = out.replace('<div class="wrap calendar-lists" id="calendar-lists" aria-busy="true">', '<div class="wrap calendar-lists" id="calendar-lists">');
+  const list = itemListJsonLd(groups, products);
+  if (list && out.includes('</head>')) out = out.replace('</head>', () => `<script type="application/ld+json" id="calendar-itemlist">${JSON.stringify(list).replace(/</g, '\\u003c')}</script></head>`);
   return out;
+}
+
+// Same items as the visible lists (Leo SEO/GEO P1 #2). ItemList of on-site articles only: the Sheet has no
+// structured price, so Product/Offer would be invalid without inventing one; group-buy windows are not Events.
+export function itemListJsonLd(groups, products) {
+  const seen = new Set();
+  const items = [];
+  for (const group of ['closing', 'open', 'upcoming', 'evergreen']) {
+    for (const {product: p, leofooPlans} of CatalogCore.groupLeofooForDisplay(groups[group], products)) {
+      const leofoo = leofooPlans.length === CatalogCore.LEOFOO_PLANS.length;
+      const path = leofoo ? '/blog/leofoo/' : (p.article?.article || '');
+      if (!path.startsWith('/') || seen.has(path)) continue;
+      seen.add(path);
+      items.push({'@type': 'ListItem', position: items.length + 1, name: leofoo ? '六福莊住宿｜三種方案' : p.brand, url: `https://www.eaglish.store${path}`});
+    }
+  }
+  return items.length ? {'@context': 'https://schema.org', '@type': 'ItemList', name: '鷹家買物社目前的團購', itemListOrder: 'https://schema.org/ItemListUnordered', numberOfItems: items.length, itemListElement: items} : null;
 }
 
 export async function loadProducts(rootDir = root) {

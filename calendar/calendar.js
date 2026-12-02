@@ -57,7 +57,7 @@
     const buy = leofoo
       ? (p.status.key === "open" ? `<a class="button primary" href="/blog/leofoo/#plans">比較三種方案</a>` : "")
       : p.status.key === "open" && p.url
-        ? `<a class="button primary" href="${esc(ProductContent.withUTM(p.url, p.brand))}" data-buy-key="${esc(p.key)}" target="_blank" rel="noopener noreferrer">去團購 <span aria-hidden="true">↗</span></a>`
+        ? `<a class="button primary" href="${esc(ProductContent.withUTM(p.url, p.brand))}" data-buy-key="${esc(p.key)}" target="_blank" rel="sponsored nofollow noopener noreferrer">去團購 <span aria-hidden="true">↗</span></a>`
         : "";
     const remind = (p.start || p.end) ? `<button class="cal-link" type="button" data-remind="${index}">加入行事曆</button>` : "";
     return `<article class="cal-item" data-product-key="${esc(p.key)}">

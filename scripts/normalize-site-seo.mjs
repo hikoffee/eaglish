@@ -47,7 +47,7 @@ for(const page of collectIndexablePages(root)){
 // An optional human-readable directory, not a requirement or promise of AI inclusion.
 const pages=collectIndexablePages(root);
 const item=page=>`- [${decodeHtml(page.html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]||'').replace(/\s+/g,' ').replaceAll('[','').replaceAll(']','')}](${page.canonical})：${metaContent(page.html,'description')}`;
-const groups=[['主要入口',pages.filter(p=>['/','/blog/','/guides/','/how-we-select/','/trip/'].includes(p.path))],['旅行目的地與指南',pages.filter(p=>p.path.startsWith('/trip/')&&p.path!=='/trip/')],['選物文章',pages.filter(p=>p.path.startsWith('/blog/')&&p.path!=='/blog/')]];
+const groups=[['主要入口',pages.filter(p=>['/','/calendar/','/blog/','/guides/','/how-we-select/','/trip/'].includes(p.path))],['旅行目的地與指南',pages.filter(p=>p.path.startsWith('/trip/')&&p.path!=='/trip/')],['選物文章',pages.filter(p=>p.path.startsWith('/blog/')&&p.path!=='/blog/')]];
 const llms=`# 鷹式一家：買物社、選物誌與遠行所\n\n> 鷹式一家 Eaglish Family 的官方網站，提供生活選物筆記、當期團購入口，以及有實訪照片的旅行目的地與親子指南。\n\n這份目錄整理本站正式頁面，方便找到內容來源。頁面正文與引用來源是內容依據；此檔不是搜尋收錄、AI 引用或排名保證。\n\n## 內容與時效\n\n- 選物文章與旅行指南使用固定網址，引用時優先連到對應文章或目的地。\n- 團購價格、開團狀態、票券、營業時間與交通條件可能變動，請確認正文日期及供應商最新資訊。查詢參數不是獨立文章。\n- 便宜機票雷達目前暫停更新，不能從舊頁或舊紀錄推定仍有可購買票價。\n- [我們怎麼選物](${siteOrigin}/how-we-select/)說明生活紀錄、廠商資料與團購合作的區別。\n- [Sitemap](${siteOrigin}/sitemap.xml)列出可索引的正式網址；製圖來源、內部工具與測試頁不列入。\n\n${groups.map(([heading,records])=>`## ${heading}\n\n${records.map(item).join('\n')}`).join('\n\n')}\n`;
 if(readFileSync(resolve(root,'llms.txt'),'utf8')!==llms){changed++;if(write)writeFileSync(resolve(root,'llms.txt'),llms);}
 // The reading manifest fingerprints delivered HTML, including its metadata.
