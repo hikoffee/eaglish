@@ -265,7 +265,7 @@
     const actions = [
       mode === "choose" ? `<button type="button" class="button ${selected ? "primary picked" : "pick"}" data-toggle="${scene}" data-brand="${esc(brand)}" aria-pressed="${selected}">${selected ? "✓ 已選" : "選這個"}</button>` : "",
       `<button type="button" class="button ghost" data-detail="${esc(brand)}">看更多</button>`,
-      mode !== "choose" && i.url ? `<a class="button" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">前往團購</a>` : "",
+      mode !== "choose" && i.url ? `<a class="button" href="${esc(i.url)}" target="_blank" rel="sponsored nofollow noopener noreferrer">前往團購</a>` : "",
       mode === "list" ? `<button type="button" class="text-link" data-remove="${esc(brand)}">移除</button>` : "",
       mode === "" ? `<button type="button" class="save${inCart ? " on" : ""}" data-cart="${esc(brand)}" aria-pressed="${inCart}">${inCart ? "✓ 已在購物清單" : "＋ 購物清單"}</button>` : "",
     ].filter(Boolean).join("");
@@ -509,7 +509,7 @@
     $("#product-title").textContent = b;
     $("#product-body").innerHTML = `${carousel(b, { big: true })}
       <div class="detail-copy">${statusBadge(i)}<p>${esc(i.description || "商品說明以團購頁為準。")}</p>
-      <div class="product-actions">${i.url ? `<a class="button primary" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">前往團購</a>` : ""}${i.article ? `<a class="button" href="${esc(i.article)}">讀完整選物誌</a>` : ""}<button type="button" class="save${inCart ? " on" : ""}" data-cart="${esc(b)}" aria-pressed="${inCart}">${inCart ? "✓ 已在購物清單" : "＋ 購物清單"}</button></div>
+      <div class="product-actions">${i.url ? `<a class="button primary" href="${esc(i.url)}" target="_blank" rel="sponsored nofollow noopener noreferrer">前往團購</a>` : ""}${i.article ? `<a class="button" href="${esc(i.article)}">讀完整選物誌</a>` : ""}<button type="button" class="save${inCart ? " on" : ""}" data-cart="${esc(b)}" aria-pressed="${inCart}">${inCart ? "✓ 已在購物清單" : "＋ 購物清單"}</button></div>
       <p class="small">商品、配送與售後由廠商提供，詳情以當期團購頁為準。</p></div>`;
   }
 
