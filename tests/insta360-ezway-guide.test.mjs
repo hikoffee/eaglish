@@ -43,6 +43,7 @@ test('Insta360 清關攻略: no evasion advice, no coupon code in body, sponsore
   const body = html.slice(html.indexOf('<main'), html.indexOf('<!-- related-reading:start -->'));
   assert.doesNotMatch(body, /INRAEZ8/);
   assert.match(body, /不能分開申報/);
+  assert.match(body, /擇一/);
   for (const a of body.match(/<a [^>]*href="https?:\/\/[^"]*insta360[^"]*"[^>]*>/g) || []) {
     if (/utm_source=AffiliateCenter|utm_term=/.test(a)) assert.match(a, /rel="[^"]*sponsored[^"]*nofollow|rel="[^"]*nofollow[^"]*sponsored/);
   }
