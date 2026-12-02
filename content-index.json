@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
+      "sourceHash": "caca052808c531b3fb3c6ab4a1186db0146eb6d3fd7b211f8d904be5c7bb64c5"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
+      "sourceHash": "9e1fb796dc6f3d63d7873f926f8492acd438ed78bd241d70c2725732abf68ea5"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
+      "sourceHash": "cd9fcd68739d114d69d128786d42c843697b44bf19d61babac1073ea14806392"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a75cc61a139686634afb3c75ab6b87f65304e93ad73ae41b2273976298ce59e1"
+      "sourceHash": "1451991d0b47f3728032f6084d606da4b89511f47f6f9870183dcb4f90c5fb3a"
     },
     {
       "slug": "fushan-gifts",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
+      "sourceHash": "077e9319d50880307b96e42cef2badf091b6a5ae7de55fa315217454ddb604a5"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
+      "sourceHash": "fcbc49361a3218e7008c24c40bc7731224d6db2cbd9f6b70855bb6cd34c19c7d"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1478,7 +1478,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
+      "sourceHash": "9f9837c34ffa38f0bfeaf45d50e8b67456b5cb21b14fa15ce11702edd5e36305"
     },
     {
       "slug": "janod-magnetibook",
@@ -1564,7 +1564,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
+      "sourceHash": "b8eaca8147f3027678b33d6032cd265f31be6d1836e2a6861daff0b787f505a2"
     },
     {
       "slug": "kamee",
@@ -1746,6 +1746,41 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "daffc096b1a5b56c29749e19c851079874ec54019cd2fd727550cc46bb7f231d"
+    },
+    {
+      "slug": "kids-trip-charging",
+      "url": "https://www.eaglish.store/blog/kids-trip-charging/",
+      "title": "帶小孩出遊充電怎麼準備：行動電源、充電線、萬國轉接頭怎麼帶",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",
+      "productNames": [],
+      "productId": null,
+      "description": "帶小孩出遊行動電源要帶多大？先算這趟要充幾台、離開插座多久，再決定行動電源、充電線和萬國轉接頭。整理出門一天、過夜、出國各要準備什麼，行動電源怎麼看容量和能不能登機，轉接頭為什麼不會變壓。",
+      "image": "/assets/guides/kids-trip-charging/cover.webp",
+      "alt": "帶小孩出遊充電：行動電源、充電線、萬國轉接頭",
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon",
+        "kinyo-adapter",
+        "kinyo-travel-pot",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "帶小孩出遊 行動電源",
+        "親子出遊充電",
+        "萬國轉接頭 怎麼選",
+        "行動電源 容量",
+        "GUXON 極方塊",
+        "KINYO 萬國轉接頭"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "a65c42b14830098b3bfb2ccd67b145f560be616d52f56bef5f1b0e3bbbdcff6a"
     },
     {
       "slug": "kidsread",
@@ -2001,7 +2036,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
+      "sourceHash": "a37910f0408a4e4a3b2b70058be6b57d5c77a9b4c9a378961a97d34e486968a0"
     },
     {
       "slug": "kinyo-adapter",
@@ -2024,7 +2059,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
+      "sourceHash": "55926ab82a9d55d1709e4753580f20b9a0a376471464da947833fd62c7291d3d"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2047,7 +2082,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
+      "sourceHash": "e593c2119ce6f5300795059dc136d590606b9a8be9c57842ee9056d5cd58c708"
     },
     {
       "slug": "knsh",
@@ -2154,7 +2189,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
+      "sourceHash": "548f2995049f12df58c7c65a31d083f5d2847098eb97e09f49ca0f378d7456b9"
     },
     {
       "slug": "leofoo",
@@ -2200,7 +2235,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
+      "sourceHash": "6b644b85f47e2fe0a7cf38840bdc9631d030f318cf52feffaa5b5eba37be12e9"
     },
     {
       "slug": "luk",
@@ -2440,7 +2475,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
+      "sourceHash": "7789b7bc6dda17b2bd5e279a980ec148355f05416e61fc5125ebd938881d1e4e"
     },
     {
       "slug": "mr-living",
@@ -2528,7 +2563,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
+      "sourceHash": "57f9e245018d9fa53146e9d982d35a5bcd1a05221f5dfbcab8faf0bab40cc902"
     },
     {
       "slug": "play-mat-guide",
