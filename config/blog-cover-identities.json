@@ -2250,6 +2250,69 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：左欄改成這篇要回答的選擇問題、右欄單行標題＋商品照（商品照裁自 GB-078 單品首圖 hero-src.png，存成 product-src.png），不再左右重複；看過 cover.webp 原圖與 320/390/768/1440 渲染，KINYO 字樣與標題可讀。"
       }
+    },
+    "/blog/yookidoo-trixie/": {
+      "identity": "Yookidoo",
+      "image": "/assets/yookidoo-trixie/cover.webp",
+      "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+      "source": "/assets/yookidoo-trixie/cover-source.html",
+      "sourceSha256": "ada72152e5ce20007122aba4160559d5509b940377557bb479b3fe0acb3ae877",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：右側分「浴缸裡玩／Yookidoo 戲水玩具」與「出門背／trixie 動物背包」兩格，全用賣場商品圖，不再出現滑板車；看過原圖與 320/390/768/1440 渲染，品牌字樣與標題可讀、不換行。"
+      }
+    },
+    "/blog/maylily-copper-pearl/": {
+      "identity": "Maylily",
+      "image": "/assets/maylily-copper-pearl/cover.webp",
+      "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+      "source": "/assets/maylily-copper-pearl/cover-source.html",
+      "sourceSha256": "5bdad29b2f408f7821b5885f497e344653c0b1a85ae6674bbbb12f27d7a68e68",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 maylily-copper-pearl cover.webp 原圖與 320/390/768/1440 渲染：Maylily 字樣與標題可讀，右欄單行不換行。"
+      }
+    },
+    "/blog/janod-magnetibook/": {
+      "identity": "Janod",
+      "image": "/assets/janod-magnetibook/cover.webp",
+      "imageSha256": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+      "source": "/assets/janod-magnetibook/cover-source.html",
+      "sourceSha256": "4a589230e68edecf85357b94145f8ae5d7237403c333b431cd6d30e7cfc53a65",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
+      }
     }
   }
 }
