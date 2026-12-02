@@ -1419,6 +1419,23 @@
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
     },
+    "kenting-kids-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 墾丁親子兩天一夜, 墾丁親子, 墾丁兩天一夜",
+      "title": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐，白天去哪",
+      "description": "墾丁親子兩天一夜怎麼排：第一天下午入住墾丁凱撒大飯店，先玩泳池和兒童館，晚上在二樓發現西餐廳吃自助晚餐；第二天吃完早餐到小灣海邊走走，退房後去海生館、鵝鑾鼻或後壁湖。附時間表、一泊二食值不值得、下雨怎麼改和住宿怎麼訂。",
+      "image": "/assets/guides/kenting-kids-2d1n/cover.webp",
+      "alt": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
+    },
     "christmas-gifts-kids": {
       "mode": "explainer",
       "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
