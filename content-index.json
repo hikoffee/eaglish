@@ -112,7 +112,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "547723436c1130eca840ffcad8088037dd9b02b8e4a425d2835fccbc99aa98b5"
+      "sourceHash": "a3f776ce555cf8994372cb469754882b5f5ec873f2c7016d8e3f579eb0eb753e"
     },
     {
       "slug": "artisan-cb301",
@@ -223,7 +223,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "f0613ad922ea9cd22e97d526b3eeae3c52f61026dfbc148a47e6974e40419f9a"
+      "sourceHash": "add428ee3855ac206534fee27114df94f6457c02e72907f5747afe23f86596b7"
     },
     {
       "slug": "baby-talk-talk",
@@ -343,7 +343,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f541e905a989609dedd0576841b23c555f1225686f427797094f6a7111481659"
+      "sourceHash": "eec381f0256950a0824f52dd08d251df3a346a6d6c3bc8eed5c99c24175401a4"
     },
     {
       "slug": "blackmores",
@@ -540,7 +540,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "119a578364f4dfbaa8eb77fe726ccabf557b88370a976db4a48c6ea143339987"
+      "sourceHash": "2060707b7a79d99c4332c977494d0eea295c31167e98e0b782335ae6f7005b6c"
     },
     {
       "slug": "caesar-kenting",
@@ -663,7 +663,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "b7d0ef022d9678864c25aba741eca8a630b7c0a066e430d019b7caa92966b7ec"
+      "sourceHash": "55fa57c82772ccc76c2a0dc61495c913cc5ebf99963d4ebb9f82328639806a0c"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -781,7 +781,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a424d4607c00bb21fcbc6b33fb27b411b8162952b171500b27dfaa49afe05f9a"
+      "sourceHash": "2cb18fa954a159adc2b32dbd7d1fe63a931ebe58aa35f504a83e5eea3c2df02b"
     },
     {
       "slug": "diaper-rash",
@@ -968,7 +968,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ca4b640efa4d24d26d0ba0a25c0acacbb42a21850a231f4caa846a88000b6a32"
+      "sourceHash": "461dc0326e2e9c3d88f9dcd94797a3a48d40e3e4c5b6c9fbfabdabf2faaa1140"
     },
     {
       "slug": "eat-by-self",
@@ -1346,7 +1346,38 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "6d628639f3929d433983083cfd37b648a2edba91f1a3aecdc4bc0b40a5c4f870"
+      "sourceHash": "cbf4f000095d5c5cdcafff3e42c394483bf91c826cd82410225c2b234e5af403"
+    },
+    {
+      "slug": "grade1-prep",
+      "url": "https://www.eaglish.store/blog/grade1-prep/",
+      "title": "小一先修先準備什麼：注音、生活常規、平板，不必一次全學完",
+      "mode": "explainer",
+      "intent": "Knowledge article on grade-1 preparation: routines first, gentle zhuyin exposure (Wenlu by our Zenk Studio as one option), one set of materials, tablet time principles.",
+      "productNames": [],
+      "productId": null,
+      "description": "小一先修不必一次全學完。作息、生活自理、聽完指令再動作，加上對注音有點熟悉，比先買一堆 App 重要。整理注音怎麼溫和接觸、實體教材和 App 怎麼選、平板時間怎麼分開看。",
+      "image": "/assets/grade1-prep/cover.webp",
+      "alt": "小一先修先準備什麼：左邊是標題，右邊依序列出作息與自理、熟悉注音、平板分開看三件事",
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin",
+        "knsh"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "小一先修",
+        "幼小銜接",
+        "小一 準備",
+        "注音"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "e0eda85c020dd13881ee7e7cf8fcf908569eb84a888122c64dd26c29087f71ce"
     },
     {
       "slug": "guxon",
@@ -1393,7 +1424,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "56aa4bd79e8650e53cc794241f310fc67a7676b6ad97dd6f37f4f32e6972bf13"
+      "sourceHash": "3e57e132217a3c30df2d063a8b4c46e2bd4bbb462c3c351e5ca4fa58d3cc688f"
     },
     {
       "slug": "hereu-tag",
@@ -1447,7 +1478,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "70a646f0bd798a3b02cdfc22adf5b8d767a3cb81026be5fdf48984809e00286a"
+      "sourceHash": "b6c9a867530bf10e4741b485d39866642373d643174d7addf588d069c47b0126"
     },
     {
       "slug": "hualien-lakehouse",
@@ -1532,7 +1563,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "aa2a8805c0b37cf023cb50fdfd71401ed201fe4c1fabba4df006699dbbe2a56f"
+      "sourceHash": "daa502975c285dd5fbbdcb9b62d32196a9414b33d1819098257f4859df1ff760"
     },
     {
       "slug": "insta360-ezway",
@@ -1793,7 +1824,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "df6c532c9474f8d6c168c7b8c187bdbcd65ec31ffe5353be652ba5d1bf9df72a"
+      "sourceHash": "d6161f56d400a44262c95d70e4f5e28ad29c873f9b58bec6d1e5b3ad480a5390"
     },
     {
       "slug": "kids-active-toys",
@@ -1949,7 +1980,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a39db747ebd529ca64dfcba0ae343ac645746164bdf587543e820a454930348e"
+      "sourceHash": "9e2f88b917cec5da62dfc8cbcc3df72b8c97f115de9097c50e0fae0a8c88a4d8"
     },
     {
       "slug": "kids-typing",
@@ -2498,7 +2529,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2b654ba80bff7acb4df18347210a3723ab73b44bef37c0aad52e3ef0fd72b9e6"
+      "sourceHash": "d8f1399b3f837a14b456e2377e2e46933e6ffaa24d19440f75ff6f3b14e41927"
     },
     {
       "slug": "lunar-new-year-trip-kids",
@@ -2597,7 +2628,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "3f5ad60c5f315050f380a130a3f54bf06f4354a6dcb9b6ac6483e607f740ba0a"
+      "sourceHash": "7946fa69e2b07231362404d9030d6609f4de123c005ff6cbbecd7fbed4881e2a"
     },
     {
       "slug": "maylily-copper-pearl",
@@ -2652,7 +2683,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a3736eab2b69adace3613b90eacf41b303f9041d41191feb106d1127dcff6e1a"
+      "sourceHash": "31cc360300b141367fbac3273307e6d6d3ec09bc94ac487e79282586b7ea4fe0"
     },
     {
       "slug": "meroware",
@@ -2714,7 +2745,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "fd9a7d8d902de8d20505c50502169edca3e3791574fbbe5794dbfadd628e5aa4"
+      "sourceHash": "c96d34deecfb5d743f7cecb577e680d887dd907dc558fba43bb2a9da05fac455"
     },
     {
       "slug": "momax-locator",
@@ -2899,7 +2930,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "ed9761a2bb57f0024cfbd75a568f13105af1b9050293df5230cf3f878f33788c"
+      "sourceHash": "81a8983f70774ff8c782379d0ac14e3eaf55a505fa39f91bb3ff15f41639975b"
     },
     {
       "slug": "playzu",
@@ -3286,7 +3317,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "7d018a4a2581e817bbe30f0647b2573ded872cb362de0311c3482229ad84507b"
+      "sourceHash": "daa0fa94925d75af844ecca62f42e487c48949ad92623ce0a8caf78b6849d152"
     },
     {
       "slug": "teach-english-baby-bottle",
@@ -3470,7 +3501,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "d80afdaf77d30bbeb3cc77c6917b3fa62a4de8ecdf5a0948b816156a6eddf3d4"
+      "sourceHash": "7c8b19d552c2dfbe77436b5b08d24d2814537a4ea3db5362972a8799f9d83b3d"
     },
     {
       "slug": "wenlu-price",
@@ -3500,7 +3531,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "9727a6f7c2103b7ab45521b2e2c3d139d29a555baef23737d2f1a30028f9c4b6"
+      "sourceHash": "7f73503944470857cbd82eac3e0b39df9a3f798053984a5bb884fd0a9b01d120"
     },
     {
       "slug": "when-to-have-solid-food",
@@ -3535,7 +3566,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ae116d55876dc1c6535b3bb3c068a0437300a5926237f8f34c77f742146847ff"
+      "sourceHash": "e402ad0c70338ac16a6013de7dbb68a04d2be7f83e0676d3db616505f49018ee"
     },
     {
       "slug": "when-to-learn-zhuyin",
@@ -3598,7 +3629,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "094794ae7fe062f99836f3ace61b601538bedc2819dbda332e9dcf750e962fa8"
+      "sourceHash": "988479b2af6a354790ce487e623c1b98d7f0ea8b0399c6a22294c07268f892d9"
     },
     {
       "slug": "window-on-world",
@@ -3887,7 +3918,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "3321391a7901a3b232b41e6b7588d195bcb430899ee7578b623617567e4949c7"
+      "sourceHash": "346c266eed500b669d6cb94185d89631928d706aa809eca695f8c51caaccead7"
     },
     {
       "slug": "zhuyin-game-vs-flashcards",
@@ -3917,7 +3948,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "d3153f35487a26f0565f37295593f7e33839f56a3fd3e6f24a15e2bb4070bdf6"
+      "sourceHash": "30d7b17178d717d2b3bacaa468570507608393dd45c358b61c611dc1ad59f1f8"
     },
     {
       "slug": "zoofamily-kids-camera",

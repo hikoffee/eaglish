@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 174,
+    "pages": 175,
     "blocking": 0,
     "warnings": 51,
     "total": 51
@@ -32,7 +32,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13136
+      "index": 13119
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14835
+      "index": 14824
     },
     {
       "level": "warn",
