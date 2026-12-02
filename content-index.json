@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "ecc3fec3617b537d5e3f07576b73d02813ce285bf7a9007995fac32bc72ded7f"
+      "sourceHash": "593795214cea5738624e5bd8204004ab0e5cf9e6026ec6e1550a785b868cc53b"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "e46619ff6800a62d10840f6eae7e1a8a3a7975c01830a3eb809daa5405ceb770"
+      "sourceHash": "42d27b880ae7966df2f6925e26a82a3211a3f2fa5e95d9a5b5f807f75dc93a4a"
     },
     {
       "slug": "breast-pump",
@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "7ea3a0bffa7d0000d03511912c1763f604f2d00ad0ff2c7cd21b11dd9d8fd3d6"
+      "sourceHash": "517a15679f2a37e30b2e27cc13bc1f9610b3333707f2ce4e2804e58ffd19017c"
     },
     {
       "slug": "fushan-gifts",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "4f14df7687a93b1cd2598878d5fc473240cea985ffb698755645b2a2a27046a6"
+      "sourceHash": "852a2ba39a3d1645ac44ef770de8457743acb073c88df8b46c0ee3792e793aab"
     },
     {
       "slug": "happymoon",
@@ -1478,7 +1478,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "53f8ac8d5075e25fe964afeef98331b1b9ca0b170d541a93674536266505a74e"
+      "sourceHash": "93c1a267a9d56dc445a11589b6487debb439e596b1d3b8e5fb45c8c992e7fcf9"
     },
     {
       "slug": "jews-education",
@@ -1534,7 +1534,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "9c0fc102a6220435ddb58c6f702978f67c205384498819fe020c2e344283965e"
+      "sourceHash": "fe754526b5eebff32b2389cb3330baa19dcb69a10ee31e4daae0f3e1e6a0cb91"
     },
     {
       "slug": "kamee",
@@ -1971,7 +1971,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "f82ebdbdf86020a8b30e6046e6dd287f56e319eb08e4a9ef2305ac80e5a59e87"
+      "sourceHash": "9cc0a9ad4495fa2c11acc14f9180f2c55149204705a7093fb23d1d7847bd768b"
     },
     {
       "slug": "kinyo-adapter",
@@ -1994,7 +1994,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "0fd2aa720874ae1cb966dbd06f4242d09f63582206ebe18f18ccb136081e7daa"
+      "sourceHash": "58079cb438005393441de9de9645fab6182d8116b2e1b7e90225af6a46489410"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2017,7 +2017,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "7aad1c8207867d1d45c8099038c5b6211d3edbaa5a7303b2738ba170965e296e"
+      "sourceHash": "bede764c43db66e41d154fafb5577b6f4e9da2290734d246c626f61451f61072"
     },
     {
       "slug": "knsh",
@@ -2113,7 +2113,7 @@
       "publicationState": "published",
       "datePrepared": "2026-11-29",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-02",
       "topics": [
         "行動電源怎麼選",
         "行動電源搭飛機",
@@ -2123,8 +2123,8 @@
       ],
       "prepared": "2026-11-29",
       "published": "2026-11-29",
-      "modified": "2026-11-29",
-      "sourceHash": "a3e308e5f9d9f0645ebcb034b681ffed993779e2a0713712dd02ab33c6888953"
+      "modified": "2026-12-02",
+      "sourceHash": "48a598b548bb7febaceed8e395003030fc87e12b16b61c2ffb3d5952bb50a9ce"
     },
     {
       "slug": "leofoo",
@@ -2170,7 +2170,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "d16c9866fcb606344ec3954811e8fa64549551daf73a01f6acbee7aaccb157fc"
+      "sourceHash": "ea4e02b95a88de0c5a4417978701c714f2a080e0e39b8448b9345044f380fba8"
     },
     {
       "slug": "luk",
@@ -2389,7 +2389,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "794e9829d3c43d16df64f41085b8395f78c41f8a8085a1d079b2b3765ff42cab"
+      "sourceHash": "20140ebe160ec948d08d6b1ee608dee791638e113dd9f38f14bfbfdbf397dc36"
     },
     {
       "slug": "mr-living",
@@ -2477,7 +2477,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "a5300e8d05c7773d9d213a931c947d30a0bd5e6280548946430b8abd64e94dfb"
+      "sourceHash": "90ee3ed66f688e14437759462c642d09724714349507f424dcd2730eeec01a7e"
     },
     {
       "slug": "play-mat-guide",
