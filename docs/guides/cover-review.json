@@ -929,6 +929,21 @@
       1440
     ]
   },
+  "yilan-rainy-day-kids": {
+    "identityVisible": true,
+    "imageSha256": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+    "mobileCardLegible": true,
+    "note": "悅川親子館幼兒區的站內家庭照完整保留在左側，右側卡片「宜蘭下雨天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "newborn-essentials": {
     "identityVisible": true,
     "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
