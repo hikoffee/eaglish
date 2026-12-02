@@ -2212,13 +2212,13 @@
     "/blog/kinyo-travel-pot/": {
       "identity": "KINYO",
       "image": "/assets/kinyo-travel-pot/cover.webp",
-      "imageSha256": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+      "imageSha256": "65db9eb824b3bb0d556b6d77934f3b6958a10bf6d0c09c86cab0a090c953f806",
       "source": "/assets/kinyo-travel-pot/cover-source.html",
-      "sourceSha256": "124fe18877d54118d5e7cc05b384514435e5591316aab0d096946e36a2d55b52",
+      "sourceSha256": "41073907be15ed011beb91c401807df67b2fd1e9b12c8a85d70e7f2a96e64eed",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+        "imageSha256": "65db9eb824b3bb0d556b6d77934f3b6958a10bf6d0c09c86cab0a090c953f806",
         "viewportWidths": [
           320,
           390,
@@ -2227,19 +2227,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 kinyo-travel-pot cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
+        "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：左欄改成這篇要回答的選擇問題、右欄單行標題＋商品照（商品照裁自 GB-078 單品首圖 hero-src.png，存成 product-src.png），不再左右重複；看過 cover.webp 原圖與 320/390/768/1440 渲染，KINYO 字樣與標題可讀。"
       }
     },
     "/blog/kinyo-adapter/": {
       "identity": "KINYO",
       "image": "/assets/kinyo-adapter/cover.webp",
-      "imageSha256": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+      "imageSha256": "29e0e192399ee6acffb3de40e0d3a8dbfe46158dc2b343b0138e1130ce111980",
       "source": "/assets/kinyo-adapter/cover-source.html",
-      "sourceSha256": "a573fee367c77cca180172f044522307da77a09b18061c0d8de5578f845a5906",
+      "sourceSha256": "6d6cca75b87d3f84afeb9b871b2ce1bc6cb6fc8682816762e374bcb5c4a158ce",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+        "imageSha256": "29e0e192399ee6acffb3de40e0d3a8dbfe46158dc2b343b0138e1130ce111980",
         "viewportWidths": [
           320,
           390,
@@ -2248,7 +2248,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 kinyo-adapter cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
+        "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：左欄改成這篇要回答的選擇問題、右欄單行標題＋商品照（商品照裁自 GB-078 單品首圖 hero-src.png，存成 product-src.png），不再左右重複；看過 cover.webp 原圖與 320/390/768/1440 渲染，KINYO 字樣與標題可讀。"
       }
     },
     "/blog/yookidoo-trixie/": {
