@@ -835,6 +835,14 @@
     "source": "a94278c7a43ae0eb10a52b61a4291250e33c1b8258f889e4770666945a48853d",
     "variant": "58ce9b583c00ab4a6954dadb23d8beaed93a5c886376d0d04d8381ff8aac3c68"
   },
+  "/assets/janod-magnetibook/cover-480.webp": {
+    "source": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+    "variant": "926ad9e9fa1fdfc08ac7a04fcd5901baabf89fc55c083da4c186b4fc8706da65"
+  },
+  "/assets/janod-magnetibook/cover-960.webp": {
+    "source": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+    "variant": "cc46fde53428443578499f934ed0e1abc296f500c3a6a6284c7916d1712e6ae4"
+  },
   "/assets/jowua/cover-480.webp": {
     "source": "fe448b05e0873463dd52cbd6b6d74f24defafbae7ff3a1b19a4baba72fc750c9",
     "variant": "771f241c87f749ecf8c438bc3d34e8ea169290e458699d7ba76c071adfa38f90"
@@ -940,12 +948,12 @@
     "variant": "7afb22f9fd530fa2c47b0b2e93ce608ba9c81d17dafc984b1b877b86f3652d37"
   },
   "/assets/kinyo-adapter/cover-480.webp": {
-    "source": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
-    "variant": "762ff97eb4c797660b433e6f48df06ebfd6c8f2e56bfcc258f4cf3b5e63cab71"
+    "source": "29e0e192399ee6acffb3de40e0d3a8dbfe46158dc2b343b0138e1130ce111980",
+    "variant": "06868b0a094a22b32702972c8af05cb93dca0ba626d8ed5a566d163ad39cc91f"
   },
   "/assets/kinyo-adapter/cover-960.webp": {
-    "source": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
-    "variant": "ccb54afc34d9f88b8252169993c1bc6ed4fc5d3f7a6d27628f8d0702b14c27e4"
+    "source": "29e0e192399ee6acffb3de40e0d3a8dbfe46158dc2b343b0138e1130ce111980",
+    "variant": "b8795850e2cd5571478405f7b3d1bc4933f1e4c70b33625af9020f0e939569f1"
   },
   "/assets/kinyo-adapter/product-card-480.webp": {
     "source": "c6205a7c465dcb0cabde4818332cc3a0e51128f3e6115dec7f5fe506e452772e",
@@ -956,12 +964,12 @@
     "variant": "f802d7155ab8b4efc88f9111f15e6ea8c1fd5bace9fb222284a75fe39dae307c"
   },
   "/assets/kinyo-travel-pot/cover-480.webp": {
-    "source": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
-    "variant": "ee00e6c1e53d1b20bd93310f29f8a7d9183ab6a49ebe82b3d3e54c57878c813c"
+    "source": "65db9eb824b3bb0d556b6d77934f3b6958a10bf6d0c09c86cab0a090c953f806",
+    "variant": "25cf1d90311c394f0cc13d7daadf37c2da2e2c831d995e9dff2ae0aab691fb91"
   },
   "/assets/kinyo-travel-pot/cover-960.webp": {
-    "source": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
-    "variant": "8616f51443be26be8e22f017ca8e2d15bd901857c234b3706b1f89cd71463aad"
+    "source": "65db9eb824b3bb0d556b6d77934f3b6958a10bf6d0c09c86cab0a090c953f806",
+    "variant": "c09f69f48fc0b82ff9fc4aeefb78e79642f1ba6dde0c4900bc53063ef6e315db"
   },
   "/assets/kinyo-travel-pot/product-card-480.webp": {
     "source": "026541864027aabe8b351051ec3ea6ba56b455d01ebb61e5e621d8ecde781fbb",
@@ -1042,6 +1050,14 @@
   "/assets/locknlock/product-card-960.webp": {
     "source": "4d7e54ac4789a0c4b784ce1f957ab8e5df6ec8af99bc15c171144dd7ab3788dc",
     "variant": "68776988ed064a4896e95722d34221ffcce22ae677aac9973a51f1475d4f6d57"
+  },
+  "/assets/maylily-copper-pearl/cover-480.webp": {
+    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+    "variant": "e8a09e59ed6004946e1f31d33863dac01ae6ea8ae1bdbab6d23f16df9de8ba18"
+  },
+  "/assets/maylily-copper-pearl/cover-960.webp": {
+    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+    "variant": "209e7eb2b81b4492a2a7e3a68b5a8b13612bda45a780a6343accebe4b39c756c"
   },
   "/assets/meroware/blog-cover-v1-480.webp": {
     "source": "7d07f7365a74ed458f1859eb837e6575e370ec46837938940ece86de0e324683",
@@ -1170,6 +1186,14 @@
   "/assets/wave/toast-960.webp": {
     "source": "2f1d6c4de12bd97b5ad0bce1d3e663ee5a80266f233701d9b0e72c5e8f4085c5",
     "variant": "6a5604bc1b077d88f6575fe2629dc407bdf2f81637e6ead59cee1b267ae8867a"
+  },
+  "/assets/yookidoo-trixie/cover-480.webp": {
+    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+    "variant": "afca13d7e3f5dd34edbf80a048e36d2d97c2e5bdda1e586bd2f45c1e8dc674ba"
+  },
+  "/assets/yookidoo-trixie/cover-960.webp": {
+    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+    "variant": "539cbb7146dc56ab6c9aeeec651d4b569e6dfa59d010828f0cee4402524878de"
   },
   "/assets/zoofamily-kids-camera/cover-480.webp": {
     "source": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
