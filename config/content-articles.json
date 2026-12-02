@@ -1349,6 +1349,25 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "solid-food-checklist": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 副食品準備清單, 寶寶副食品要買什麼, 副食品 餐具 怎麼買",
+      "title": "寶寶副食品準備清單：食物、餐具、圍兜一次看，先買能開始的",
+      "description": "寶寶副食品要買什麼？這份副食品準備清單只談要準備的東西：先買能開始的餐椅、碗、湯匙和圍兜，再看自己做、冷凍食物磚、常溫副食品各適合什麼時候，餐具和水杯怎麼分階段添，哪些機器可以晚點再買。",
+      "image": "/assets/guides/solid-food-checklist/cover.webp",
+      "alt": "副食品準備清單：先買能開始的，不必一次買齊",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "when-to-have-solid-food",
+        "eat-by-self",
+        "meroware"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
