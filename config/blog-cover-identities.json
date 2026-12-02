@@ -365,13 +365,13 @@
     "/blog/wave-hummus/": {
       "identity": "Wave 鷹嘴豆泥",
       "image": "/assets/wave/cover.webp",
-      "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+      "imageSha256": "02523909ec4aee07b31a96422c2e326ab160f55a6da95a0d4662d6a6ac663fcf",
       "source": "/assets/wave/cover-source.html",
-      "sourceSha256": "e365e108cdd6c0993ed1e255bfc17fe0ee3686fdd5a6de35b8c728a4bbd53303",
+      "sourceSha256": "ac1f5e90eec93e34b5d764ff57c2709121f0abf87934e0d5f5bf4bde142cb2f0",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+        "imageSha256": "02523909ec4aee07b31a96422c2e326ab160f55a6da95a0d4662d6a6ac663fcf",
         "viewportWidths": [
           320,
           390,
@@ -380,7 +380,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-06 看過 GB-021R cover／card 原圖與 288px 縮圖（Ophelia mobile-288px-review.png）及文章頁 320／390／768／1440 實際渲染：品牌字清楚、實拍菇類餐盤未重畫。"
+        "reviewScope": "Grace 2026-12-02 重寫時重截封面與商品卡：只把副標從「直接吃、沾蔬菜、配烤肉」改成「經典款與香料烤蔬菜」，菇類餐盤照片未重畫；看過 1600×1000 封面、1000×750 商品卡原圖與 320/390/768/1440 文章頁渲染，Wave 鷹嘴豆泥字樣清楚、副標單行。"
       }
     },
     "/blog/momax-locator/": {
