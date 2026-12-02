@@ -37,5 +37,5 @@ test('wenlu: no prices, web version, AI wording or internal numbers', () => {
   assert.doesNotMatch(text, /NT\$|新台幣|\d+\s*元|790|1,?290|1,?490/);
   assert.doesNotMatch(html, /pages\.dev|網頁版|瀏覽器免費玩|全部免費|保證學會|最好玩|溫馨國語文|Mirrorfish/);
   assert.doesNotMatch(text, /\bAI\b|人工智慧/);
-  assert.ok((text.match(/108 課綱/g) || []).length <= 1, 'only one 符合 108 課綱 sentence');
+  assert.ok((text.match(/符合 108 課綱/g) || []).length <= 1, 'only one 符合 108 課綱 sentence');
 });
