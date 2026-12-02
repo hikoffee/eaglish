@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/where-to-buy-hummus/": {
+      "identity": "鷹嘴豆泥",
+      "image": "/assets/guides/where-to-buy-hummus/cover.webp",
+      "imageSha256": "6f4cefaf95f436dac1c374e3888e948726791f47ff21d9c6dcf57aa8513d3cb8",
+      "source": "/assets/guides/where-to-buy-hummus/cover-source.html",
+      "sourceSha256": "e95206c4f806ae7e70527d56a16b632c1c4ea7045b34578af82166a8aa2cd483",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "6f4cefaf95f436dac1c374e3888e948726791f47ff21d9c6dcf57aa8513d3cb8",
+        "mobileCardLegible": true,
+        "note": "左欄標題「鷹嘴豆泥哪裡買」，右欄兩格：看標示（吐司與豆泥盒）、看吃法（盤邊配炒菇），圖為站上既有 Wave 圖，右欄標題單行；480 寬卡片字可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }

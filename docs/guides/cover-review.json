@@ -928,5 +928,20 @@
       768,
       1440
     ]
+  },
+  "where-to-buy-hummus": {
+    "identityVisible": true,
+    "imageSha256": "6f4cefaf95f436dac1c374e3888e948726791f47ff21d9c6dcf57aa8513d3cb8",
+    "mobileCardLegible": true,
+    "note": "左欄標題「鷹嘴豆泥哪裡買」，右欄兩格：看標示（吐司與豆泥盒）、看吃法（盤邊配炒菇），圖為站上既有 Wave 圖，右欄標題單行；480 寬卡片字可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }

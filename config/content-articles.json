@@ -1349,6 +1349,24 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "where-to-buy-hummus": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 鷹嘴豆泥哪裡買, 鷹嘴豆泥 怎麼挑, 鷹嘴豆泥 成分",
+      "title": "鷹嘴豆泥哪裡買？成品怎麼挑：看成分、保存方式和包裝大小",
+      "description": "鷹嘴豆泥哪裡買、成品怎麼挑：先看成分（芝麻醬、蒜、鹽、油）和保存方式（冷藏或冷凍、解凍後幾天內吃完），再決定在實體店、網路或團購買。整理買成品還是自己做、芝麻過敏和五辛要看哪裡，以及第一次買從多大包裝開始。",
+      "image": "/assets/guides/where-to-buy-hummus/cover.webp",
+      "alt": "鷹嘴豆泥哪裡買：看成分、保存和包裝",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "wave-hummus",
+        "hummus-guide"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
