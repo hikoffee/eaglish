@@ -1349,6 +1349,23 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "kids-typing": {
+      "mode": "explainer",
+      "intent": "Knowledge article: how kids start typing — zhuyin first, then keyboard; English vs zhuyin typing; Typing Land (family uses it on a computer); Wenlu only as a zhuyin option, not a typing app.",
+      "title": "小孩學打字怎麼開始：先會注音，再練鍵盤",
+      "description": "小孩學打字，先會注音、再練鍵盤，比較不會同時卡在認音和找鍵。英文打字和注音打字是兩條路：英文指法可以用 Typing Land 在電腦上練，需要實體鍵盤；注音還不熟，先把聽音和拼讀練起來。",
+      "image": "/assets/kids-typing/cover.webp",
+      "alt": "小孩學打字怎麼開始：左邊是標題，右邊列出先會注音、再練鍵盤兩個步驟",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
