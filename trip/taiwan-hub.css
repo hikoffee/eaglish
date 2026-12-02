@@ -18,6 +18,8 @@ body.taiwan-hub{margin:0;overflow-x:clip;background:var(--hub-paper);color:var(-
 .taiwan-hub .skip{position:fixed;left:12px;top:-100px;z-index:100;background:#fff;color:var(--hub-navy);padding:12px 16px;border-radius:8px}
 .taiwan-hub .skip:focus{top:12px}
 .hub-wrap{width:min(var(--hub-wrap),100% - 2*var(--hub-gutter));margin-inline:auto}
+/* 電腦版和三站頁首同一條 1180 線：最窄留 40px（Hiram 2026-12-02 選 A）。手機版不變。 */
+@media (min-width:701px){:root{--hub-gutter:40px}}
 
 /* Header */
 .hub-top{position:sticky;top:0;z-index:60;background:rgba(252,250,245,.94);border-bottom:1px solid var(--hub-line)}
