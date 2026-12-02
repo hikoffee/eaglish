@@ -10,9 +10,10 @@ test('editorial style preserves source images and functioning offer/video hooks'
   assert.ok(html.includes('eaglish-journal-wordmark-v1.svg'));
   for(const source of ['vendor-shower.webp','video-06.webp','video-12.webp','home-set.webp'])assert.ok(html.includes(source));
   for(const hook of ['data-current-offer','id="offer-status"','id="article-videos"'])assert.equal(html.split(hook).length-1,1);
-  assert.equal((html.match(/<details>/g)||[]).length,4);
-  assert.ok(html.includes('合作推廣內容'));
-  assert.ok(html.includes('不等於水質檢測結果'));
+  // 全站審查 2026-12-02 C-1：改寫成換芯教學，FAQ 5 題，文末揭露改成站上統一的一行。
+  assert.equal((html.match(/<details>/g)||[]).length,5);
+  assert.ok(html.includes('本文含團購連結'));
+  assert.ok(html.includes('不是水質檢測結果'));
   assert.ok(html.includes('index,follow,max-image-preview:large'));
   assert.ok(!html.includes('noindex'));
   assert.ok(html.includes('"@type":"Article"'));

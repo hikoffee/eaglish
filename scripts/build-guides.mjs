@@ -28,6 +28,7 @@ for (const g of GUIDES) {
 }
 const isTravel = g => g.kind === 'travel';
 // AFF-004 組合行程（兩天一夜、三天兩夜）：行程一覽時間軸 → 各站 → 周邊推薦 → 怎麼訂（聯盟連結、折扣碼）→ 文末一行揭露。
+// 台灣以外的組合行程用 crumb: [連結, 文字] 指定麵包屑（例如 ["/trip/thailand/", "遠行所・泰國"]），沒寫就是遠行所・台灣。
 const isItinerary = g => g.kind === 'itinerary';
 const isTrip = g => isTravel(g) || isItinerary(g);
 // AFF-004 商品比較／清單（kind:"picks"）：選物誌知識版型＋「去哪買」（團購頁、聯盟連結）＋文末一行揭露。
@@ -76,7 +77,7 @@ function page(g) {
 <body class="guide-article" data-article-key="${g.slug}" data-reading-nav-instant><a class="skip" href="#article">跳到文章</a><div class="journal-chrome"><header class="masthead"><a class="brand" href="/blog/" aria-label="鷹家選物誌，返回首頁"><span class="sr-only">鷹家選物誌</span><img src="/assets/editorial/eaglish-journal-wordmark-v1.svg" width="420" height="100" alt="" aria-hidden="true"></a><a href="/blog/">回到選物誌 ↗</a></header></div>
 <main id="article" class="article-layout"><article><div class="article-body">
 <section class="opening" id="intro" data-editorial-section data-answer-block>
-<p class="guide-crumb">${isTrip(g) ? `<a href="/trip/taiwan/">遠行所・台灣</a> › ${esc(g.county)}` : `<a href="/blog/#guides">知識指南</a> › ${esc(g.subcat)}`}</p><p class="eyebrow">${esc(g.eyebrow)}</p>
+<p class="guide-crumb">${isTrip(g) ? `<a href="${attr((g.crumb || [])[0] || '/trip/taiwan/')}">${esc((g.crumb || [])[1] || '遠行所・台灣')}</a> › ${esc(g.county)}` : `<a href="/blog/#guides">知識指南</a> › ${esc(g.subcat)}`}</p><p class="eyebrow">${esc(g.eyebrow)}</p>
 <h1>${g.h1}</h1>
 <p class="byline">鷹式一家｜${esc(g.meta)}｜${!g.legacy ? `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>` : g.modified ? `<time datetime="${g.modified}">${g.modified.replaceAll('-', '/')}</time> 更新（原刊於鷹式家庭 ${ym(g.legacy.published)}）` : `<time datetime="${PUBLISHED}">2026/11/29</time> 改寫（原刊於鷹式家庭 ${ym(g.legacy.published)}）`}</p>
 <div class="answer">${g.answer}</div><img class="article-cover" src="${coverPath(g)}" alt="${attr(coverAlt(g))}" width="1600" height="1000" fetchpriority="high">
@@ -107,7 +108,7 @@ h1 small{display:block;font-size:38px;color:#36594f;font-weight:600;letter-spaci
 .card.at-right{left:auto;right:56px}
 .is-split{background:#f4f1ea}.is-split .photo{inset:0 auto 0 0;width:1040px;display:flex;align-items:center;padding:40px}.is-split .photo img{height:auto;object-fit:contain;border-radius:18px}
 .is-split .card{left:auto;right:48px;top:50%;bottom:auto;transform:translateY(-50%);max-width:500px}.is-split h1{font-size:76px}
-</style><div class="stage${g.cover.plain ? ' is-plain' : ''}${g.cover.split ? ' is-split' : ''}"><div class="photo"><img src="${g.cover.photo.startsWith(`/assets/guides/${g.slug}/`) ? g.cover.photo.split('/').pop() : '../../' + g.cover.photo.split('/').slice(2).join('/')}" alt="" style="object-position:${g.cover.position || '50% 50%'}"></div><div class="card${g.cover.cardRight ? ' at-right' : ''}"><p class="brand">${isTrip(g) ? '鷹家遠行所' : '鷹家選物誌'}</p><h1><small>${esc(g.cover.kicker)}</small>${g.cover.title}</h1><p class="sub">${esc(g.cover.sub)}</p></div></div></html>
+</style><div class="stage${g.cover.plain ? ' is-plain' : ''}${g.cover.split ? ' is-split' : ''}"><div class="photo"><img src="${g.cover.photo.startsWith(`/assets/guides/${g.slug}/`) ? g.cover.photo.split('/').pop() : g.cover.photo.startsWith('/trip/') ? '../../..' + g.cover.photo : '../../' + g.cover.photo.split('/').slice(2).join('/')}" alt="" style="object-position:${g.cover.position || '50% 50%'}"></div><div class="card${g.cover.cardRight ? ' at-right' : ''}"><p class="brand">${isTrip(g) ? '鷹家遠行所' : '鷹家選物誌'}</p><h1><small>${esc(g.cover.kicker)}</small>${g.cover.title}</h1><p class="sub">${esc(g.cover.sub)}</p></div></div></html>
 `;
 }
 
