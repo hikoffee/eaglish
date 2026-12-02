@@ -34,12 +34,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c32715d68e7dde28d1ed949a3e45b696f38f9309ff611fdfe7abefa5355b91a2"
+      "sourceHash": "c8ab7e532459a9cc0f7d36f566844c032610781315a9c9cd99addd2eeb02d153"
     },
     {
       "slug": "acer-luggage",
       "url": "https://www.eaglish.store/blog/acer-luggage/",
-      "title": "acer 前開式行李箱怎麼選？哥本哈根 20、25、28 吋尺寸、容量與全家搭法｜鷹家選物誌",
+      "title": "acer 哥本哈根前開式行李箱評價：20、25、28 吋尺寸、容量與登機規定｜鷹家選物誌",
       "productNames": [
         "acer 前開式行李箱"
       ],
@@ -54,8 +54,8 @@
       ],
       "cluster": null,
       "published": "2026-11-10",
-      "modified": "2026-11-10",
-      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
+      "modified": "2026-12-02",
+      "sourceHash": "28a9b2e589ea12cb1744a6ec9116e2d09e38933b51b038c32a9485cf04dc5e50"
     },
     {
       "slug": "aisenuo-scissors",
@@ -78,7 +78,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "ec6a20debfda9e904193516e5f310219a4adc42b276487f00b591f6800dca63b"
+      "sourceHash": "e562111da4deab3bf747092e82ba21468d5c627a62637d6f06042baf58bb0441"
     },
     {
       "slug": "alzipmat",
@@ -112,12 +112,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b3e3b10e117dc66ff9640baff59fadf27c09e090d2956265eb310628031efa47"
+      "sourceHash": "0b30c0a962d2ade6d7cd208ced5e271eef3547fa4576986369f933c8c531aad3"
     },
     {
       "slug": "artisan-cb301",
       "url": "https://www.eaglish.store/blog/artisan-cb301/",
-      "title": "ARTISAN CB301 電動清潔刷：浴室真正難刷的，不是最髒的那一塊｜鷹式一家",
+      "title": "ARTISAN CB301 電動清潔刷評價：伸縮長桿、刷頭怎麼選、能不能泡水｜鷹家選物誌",
       "productNames": [
         "ARTISAN浴室清潔＆小腿按摩器"
       ],
@@ -125,18 +125,19 @@
       "mode": "product",
       "intent": "product:artisan-cb301",
       "topics": [
-        "ARTISAN CB301 電動清潔刷",
-        "ARTISAN CB301 電動清潔刷 怎麼選"
+        "ARTISAN CB301",
+        "電動清潔刷 評價",
+        "浴室電動清潔刷"
       ],
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "c401da430804afa0f22d98fb43af97ce828c3b2eae174da5128757059caaf620"
+      "sourceHash": "809962cbcfc0a7e4a401fece9e42307a5170daa3b42168f84496577e997f3f59"
     },
     {
       "slug": "atojet",
       "url": "https://www.eaglish.store/blog/atojet/",
-      "title": "Atojet 濾芯蓮蓬頭：洗澡的水，看起來很乾淨。直到我們拆開了濾芯｜鷹式一家",
+      "title": "Atojet 蓮蓬頭評價：濾芯怎麼換、多久換一次、家用款怎麼選｜鷹家選物誌",
       "productNames": [
         "Atojet 濾芯蓮蓬頭"
       ],
@@ -144,13 +145,15 @@
       "mode": "product",
       "intent": "product:atojet",
       "topics": [
-        "Atojet 濾芯蓮蓬頭",
-        "Atojet 濾芯蓮蓬頭 怎麼選"
+        "Atojet 蓮蓬頭",
+        "Atojet 濾芯 怎麼換",
+        "Atojet 濾芯 多久換",
+        "Atojet 評價"
       ],
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "9c37d79ef626ef2c16b4b79b2e3b4b1307f88a1d7303087f54200d449dce336c"
+      "sourceHash": "302dc30b11b5658317f559f13366f009611a22cc7495d14257ee55ca92ae8ea6"
     },
     {
       "slug": "baby-bottles",
@@ -184,7 +187,43 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b81bda6ff6bf5add40373908f3fbb6fe986d67738e9acb4d56e5c108baddbb6c"
+      "sourceHash": "25ae2ca22f3f0ba5bc6e516cc5002147945556cf7897200292587413bfb7b1c5"
+    },
+    {
+      "slug": "baby-feeding-gear",
+      "url": "https://www.eaglish.store/blog/baby-feeding-gear/",
+      "title": "寶寶餐具怎麼選：副食品到自己吃，湯匙、碗、水杯照階段挑",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 寶寶餐具推薦, 寶寶餐具, 副食品餐具",
+      "productNames": [],
+      "productId": null,
+      "description": "寶寶餐具推薦怎麼挑：約滿 6 個月、看寶寶準備好了再開始副食品；大人餵用的湯匙和孩子自己拿的湯匙不一樣；練自己吃先用手抓，再用好握的短湯匙從米飯開始；學習杯挑不用咬、防漏、好洗的。附我們家用過的 Meroware、這一團怎麼買，和清洗收納的注意事項。",
+      "image": "/assets/guides/baby-feeding-gear/cover.webp",
+      "alt": "寶寶餐具怎麼選：副食品到自己吃，照階段挑",
+      "cluster": "family",
+      "relatedArticles": [
+        "meroware",
+        "when-to-have-solid-food",
+        "eat-by-self",
+        "unilove-feed-me",
+        "camelbak-eddy"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "寶寶餐具推薦",
+        "寶寶餐具",
+        "副食品餐具",
+        "學習餐具",
+        "學習杯",
+        "Meroware"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "9f389e48c216beab532b775bd00d46690e87b5c8c745973e7952d7742ef4e86b"
     },
     {
       "slug": "baby-talk-talk",
@@ -218,7 +257,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "86cdae7c6681570a3f09df7415a372f1028c47c177db36d4150cb0025df78ac9"
+      "sourceHash": "79af76355e4fe1e5e8e1a7c460c7446d6806a612525b46d9fc31acea5bd02ab4"
     },
     {
       "slug": "bambiland",
@@ -251,7 +290,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "58e16f9c2478b91c2f2574a30e5e21b6ea6c656c451bce84d4c34532cc6b4400"
+      "sourceHash": "a7c1fe1b24f16662b975f54f2e814a70a994e31726ea9e201d8ee99427ad2d2f"
     },
     {
       "slug": "bernie",
@@ -271,7 +310,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "7d0e612d754b90f8d919da3ee173dc53f4af0ac5e8ee281b7baac0f3d4f11c06"
+      "sourceHash": "f12573fe7446168dd4568c0fecfce74588f1e3c5953435730f9ab4778ea79ce7"
     },
     {
       "slug": "bible-for-kids",
@@ -304,7 +343,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "632035f897212f32477335556a4bfd92a41a4019c364d862be22de99d8fd6bec"
+      "sourceHash": "6cb8c2765866edc2f6806465418929a792163ac93a1ff8b19e4b5be1785b3943"
     },
     {
       "slug": "blackmores",
@@ -326,7 +365,7 @@
       "cluster": null,
       "published": "2026-10-19",
       "modified": "2026-10-22",
-      "sourceHash": "d60170ea78689d7a58f178ce212aa388e012f0f84176b30aedead377d485853f"
+      "sourceHash": "eee777a1c38b942021af62c3d9f9a28d845401c094ae42f4e29bb60a2c782313"
     },
     {
       "slug": "bonson",
@@ -359,7 +398,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "57d621aa1764c202e8edb4d1f2840319a21e1ec970abc7be3d70f7191db71f5b"
+      "sourceHash": "aaf0e101213a723e78a3258f17bbf666abdc928d9dad79d12261115e13f0f3bf"
     },
     {
       "slug": "branden",
@@ -378,7 +417,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
+      "sourceHash": "04a97b653fe6ce49c593b3e0cfc15ba6b533682e6eee264b853964fb70c9929d"
     },
     {
       "slug": "breast-pump",
@@ -412,7 +451,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "97cdb045bbb8a02c21d9e3eda027118c6db81c68b3978c5fd6abd1d456dc59a6"
+      "sourceHash": "81426d0dcbd8706faa412dc13ca7fbc8ec5d1af764e5fadafa9198cbaf5728a1"
     },
     {
       "slug": "bruno-iron",
@@ -445,7 +484,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f90532d0b346b8a1e44767dbf3390dc36bc9b997ab924c357d594f6ee88d2eb8"
+      "sourceHash": "019843a5a1b95b14908fe934ca709d6b86c3b346ee9598923d8b7c9ac3722d58"
     },
     {
       "slug": "brush-baby",
@@ -467,7 +506,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "5019378279d63b007152ac8f900803abd44a7bac123d2268bfd99d03ca29bcb4"
+      "sourceHash": "c5fb41a5ff371228a40ebd96d819d4579aaac428dcf71f1d8e6a753d1799b8d4"
     },
     {
       "slug": "buddyphones",
@@ -501,12 +540,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2920bb39d8b2cbf63c2811eb9bfc9bed5e8627594fdacda4545df5ed81c8a23b"
+      "sourceHash": "392f21d075a1f2048eb6fdbb0e48537638b43604ba435b96dae09e29de7b386a"
     },
     {
       "slug": "caesar-kenting",
       "url": "https://www.eaglish.store/blog/caesar-kenting/",
-      "title": "墾丁凱撒大飯店怎麼選房？親子房型圖解、一泊二食與訂房 FAQ｜鷹家選物誌",
+      "title": "墾丁凱撒大飯店房型怎麼選？五種親子房型比較、一泊二食與訂房 FAQ｜鷹家選物誌",
       "productNames": [
         "墾丁凱撒大飯店"
       ],
@@ -522,8 +561,8 @@
       ],
       "cluster": "travel",
       "published": "2026-09-13",
-      "modified": "2026-09-14",
-      "sourceHash": "57774b41c521b1b555ccd89abf9ce2403fb2af9d38081fce4493eff1ed1906cc"
+      "modified": "2026-12-02",
+      "sourceHash": "d9a69df99033a281ab778630d92e4f60c39df94f2de04454c50514f9085040cb"
     },
     {
       "slug": "camelbak-eddy",
@@ -556,12 +595,80 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
+      "sourceHash": "8f15b347b1994d730dcf6c58e213d0fdb482d60b85463e848294ccfab8de3bb3"
+    },
+    {
+      "slug": "chiang-mai-chiang-rai-6-days",
+      "url": "https://www.eaglish.store/blog/chiang-mai-chiang-rai-6-days/",
+      "title": "清邁＋清萊親子 6 天：大象、市集、白廟一次排好",
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 清邁 清萊 親子行程, 清邁清萊 6 天, 泰北親子自由行",
+      "productNames": [],
+      "productId": null,
+      "description": "清邁清萊親子行程 6 天怎麼排：清邁 3 天去大象紙園做紙、週末早上逛 Jing Jai 市集、在古城穿泰服拍全家照、週日晚上逛步行市集；第 4 天移動到清萊，晚上吃夜市；第 5 天白廟加 Singha Park；第 6 天 Lalitta 花園咖啡廳後回清邁。附每天時間表、兩城住哪區、周邊推薦和票券怎麼訂。",
+      "image": "/assets/guides/chiang-mai-chiang-rai-6-days/cover.webp",
+      "alt": "清邁＋清萊親子 6 天：大象、市集、白廟一次排好",
+      "cluster": "travel",
+      "relatedArticles": [
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "清邁 清萊 親子行程",
+        "清邁清萊 6 天",
+        "泰北親子自由行",
+        "清萊白廟",
+        "大象紙園",
+        "Singha Park"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "4a0e60bfb036cb40c7f5524aaf986acee30e82940793f04bf19a741b83c2eb7f"
+    },
+    {
+      "slug": "christmas-gifts-kids",
+      "url": "https://www.eaglish.store/blog/christmas-gifts-kids/",
+      "title": "聖誕禮物怎麼挑：小孩禮物依年齡推薦，積木、相機、攀爬架和體驗",
+      "mode": "explainer",
+      "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
+      "productNames": [],
+      "productId": null,
+      "description": "聖誕禮物給小孩怎麼挑：0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。附預算怎麼分、出貨時間和團購價。",
+      "image": "/assets/guides/christmas-gifts-kids/cover.webp",
+      "alt": "聖誕禮物怎麼挑：依年齡挑，玩具、相機到體驗",
+      "cluster": "family",
+      "relatedArticles": [
+        "mitoy-rice-blocks",
+        "zoofamily-kids-camera",
+        "happymoon",
+        "shinwa-living",
+        "kids-books"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "聖誕禮物 小孩 推薦",
+        "聖誕禮物 小孩",
+        "兒童聖誕禮物",
+        "MiToy 米積木",
+        "ZooFamily 兒童相機",
+        "Happymoon 攀爬架"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "b2e3346e782bf5515d30f5c51a1331fc687dacf569bc14a4b9ec680544312a9d"
     },
     {
       "slug": "chulu-aomori-drinks",
       "url": "https://www.eaglish.store/blog/chulu-aomori-drinks/",
-      "title": "台東初鹿與青森飲品怎麼選？原味、調味與蘋果汁整理｜鷹家選物誌",
+      "title": "初鹿保久乳與青森蘋果汁怎麼選？容量、成分、保存方式比較表｜鷹家選物誌",
       "productNames": [
         "台東初鹿&青森蘋果汁"
       ],
@@ -569,16 +676,14 @@
       "mode": "product",
       "intent": "product:chulu-aomori-drinks",
       "topics": [
-        "初鹿保久乳團購怎麼選",
-        "初鹿原味保久乳",
-        "初鹿調味乳",
-        "黑豆芝麻飲",
-        "青森蘋果汁"
+        "青森蘋果汁",
+        "初鹿保久乳",
+        "初鹿 調味乳"
       ],
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "4d817ffaf6e718f68505bc4699789ed9e5aa079738bdb7b55b0c63063d33867b"
+      "sourceHash": "ad1452fffef79da3867cef446c13a45304e08ec07f467590ebc84ea28e3aabd8"
     },
     {
       "slug": "confinement-center",
@@ -611,7 +716,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "23e91d2afb83dee74a123843c4f9aab401aa469500f5917ebfce6cf44c1bc663"
+      "sourceHash": "1f9a551f89d2631b0dcce1fa34b6bc51a5815e2fe2b1fc82877d3a98ef7385b2"
     },
     {
       "slug": "cpc-museum",
@@ -643,7 +748,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c848f20e64980a67dc423daa29c24d206d4cc1dd074bb5b9bc6ed27427708e4e"
+      "sourceHash": "f2f7f78e08bfb6b45d5878e0a343bfdb2e3f7cb4c343bf4092ce1f664f16d204"
     },
     {
       "slug": "cubo-ai-baby-monitor",
@@ -676,7 +781,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "72694b07ffc6f6ead6f4a535a250bf5f84ac4b97d5b16fba646b4e4743e3a4b3"
+      "sourceHash": "444cbe78b6c99a9cfd47360bfcb99bc193e59e89e3ce07da8f3c955bc626db77"
     },
     {
       "slug": "diaper-rash",
@@ -710,7 +815,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "59880e2febfa3b67b68fe9bcc7fd491014002b5d790540f57ce660700057e424"
+      "sourceHash": "e44561ef44699f6b263da8476c5dafac256ea887bb8db7e038355fa7fd1fb525"
     },
     {
       "slug": "dirty-but-healthy",
@@ -744,7 +849,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e0f6af1ab7bea7d47c9ea116a90312544e5c20ebc83a7e455de4eeeff7642044"
+      "sourceHash": "d459b3c77445c851b9b6b1eb00a07d42f5ffc460963cdc6cc802502b581cac0e"
     },
     {
       "slug": "done-by-deer",
@@ -764,7 +869,7 @@
       "cluster": null,
       "published": "2026-10-22",
       "modified": "2026-10-22",
-      "sourceHash": "58ba0524cda3a68e4235f37cedb438867093f1d231bbd0c7ee1971affb5e3e79"
+      "sourceHash": "cd65bf689470a49db974cb467c7cf43a9fecf61ce8d025c0a284260fce140090"
     },
     {
       "slug": "dust-mite-vacuum",
@@ -797,7 +902,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6688d31d7c64ea9c1dc8e97ead905b6c438ef8123dc91c69e6597e7bd5a694b1"
+      "sourceHash": "a23ee6ee26731d5086434e91c831deb184818e749d4217a79238f926ce87cfa5"
     },
     {
       "slug": "e-long-farm",
@@ -830,7 +935,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "86000a339be315b0f8c70b4d2f215583f7d628df08d865c230e6ad3dd3eaf8a4"
+      "sourceHash": "f78f03b829bf9bb06da4ec5a0ee9325eac2e704335d8c774c13b81e4e1e4d88e"
     },
     {
       "slug": "early-education",
@@ -863,7 +968,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "85b64299eba1b1c7191e1d36f743b921d4f56710b706b61b7b4beec76951fcbe"
+      "sourceHash": "a2d4a429a08b85c838ad632c750fc7ccde4465c6f03400181ea06243f09844f3"
     },
     {
       "slug": "eat-by-self",
@@ -896,7 +1001,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "63a9da2ce5b88e3ace33ee8aaf6eba0ff5406b061c999993b89483bdcfac0469"
+      "sourceHash": "084b30b3a1c67056c2a9e0a89dac74e53f8a7a1b53e764ac74b354ad6f3ad4f0"
     },
     {
       "slug": "eben-kombucha",
@@ -916,7 +1021,7 @@
       "cluster": null,
       "published": "2026-09-29",
       "modified": "2026-09-29",
-      "sourceHash": "8dea0474ae627cd418fbe7332c457f3a93052ad5f275acd384614ad6d5916d57"
+      "sourceHash": "5ae46b1e779af64304d6c1a79077929d28b4a8ce778abb6dd8d5c9a6dd08e1d1"
     },
     {
       "slug": "elodie-inchblue",
@@ -940,7 +1045,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "9cf522b1e028725c6997c2a8942c1aa4e0d54640170b4417b0697a84cdf8b272"
+      "sourceHash": "d02a99d7bf32b48d0ffd12e4cd9bef69b8306102b4adc36013b3522601cb9989"
     },
     {
       "slug": "elpheco",
@@ -963,7 +1068,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "ee2d677205bafa766df0074baf73fbd093de7c816de5ec6a16dc1a23bdd13c2c"
+      "sourceHash": "7d8a3cc41637970b5555902525d9b492be189b72cffff37a77f63bf9b8d1f902"
     },
     {
       "slug": "english-reading-learning",
@@ -996,7 +1101,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "74a989246cfa50f671094b9d81cd641132f9e78b5523c688a6c926cbab761499"
+      "sourceHash": "bd7f6b36d7498374d48e1c38232abf312d99eaa386260251d8defd3873a689c0"
     },
     {
       "slug": "eton-photo",
@@ -1029,7 +1134,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8fd026ee40da9aae4783b38444b3586e5227d87a7fc9d434bce846056c8f28a0"
+      "sourceHash": "3aae10cb0c4199ab127633fce1f2416ea27b22e15599be8fe468b9c556026713"
     },
     {
       "slug": "feed-deer-tree",
@@ -1063,7 +1168,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ed4407e602a48a118a39540024f4ee0260f75842f4cee20a9993f9ff5c8a3ca3"
+      "sourceHash": "5c8b53f2280792bd7e8a0e4c85981f5bd71631b1b698587227ee559759bf69a5"
     },
     {
       "slug": "first-birthday-party",
@@ -1097,7 +1202,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e01e267392d95675b57ec8550782b114174aeb23514709c01f5a0c99aa3c8c97"
+      "sourceHash": "3838a7fbf990c23292a2983903dba9fe963618cc5164742e031322a7e6b5e963"
     },
     {
       "slug": "flying-with-baby",
@@ -1131,7 +1236,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0320dd87adcf617535ac62cf4e82970f45a9cacfb5bbfbf178f61762325e50fe"
+      "sourceHash": "d6eb5397f144d1673728f2df85151a38457c47d9b3dd80cc4f92337f2edf6fea"
     },
     {
       "slug": "fushan-gifts",
@@ -1153,7 +1258,7 @@
       "cluster": "table",
       "published": "2026-09-12",
       "modified": "2026-09-12",
-      "sourceHash": "f81f77b871a339417c4d9b33ad3e22e4372a48f5cdb91ca01fe0fecf301ee6e7"
+      "sourceHash": "4b2dcdf7cfefa0699ce572ffcd90b8291e15cf7d68546668a269c497c8047943"
     },
     {
       "slug": "futian-farm",
@@ -1186,7 +1291,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "43206107093555470901cfd77863ecd12df414743a7f2ad09b2151b63fd2aeaa"
+      "sourceHash": "b505983387a3e1a206238d2005db5735d6b1c5075b37a9a32dbe4a2c82090d56"
     },
     {
       "slug": "fuxing-park",
@@ -1218,7 +1323,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e9fef78e7a8e5575240bbe327489814882d99c710625f1d8132aade4db3c1d21"
+      "sourceHash": "2e34e467f65d3f97c9ccb7911d0102f1a4cd42dd7d10a9648224ab80472e9d97"
     },
     {
       "slug": "giaretti",
@@ -1241,7 +1346,7 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "335de30d7a661c317f19d29965cb3e255c5742168444d8ffd304bb795144c22f"
+      "sourceHash": "beed1f0d89f6be0c6814a70c98269854dedb3373e2f03b2bf70deed0f307ccd4"
     },
     {
       "slug": "guxon",
@@ -1264,7 +1369,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
+      "sourceHash": "bf3bd75c993e7f03d661f7dad09446cf3d881046c718147b869cfef969f5d9ea"
     },
     {
       "slug": "happymoon",
@@ -1288,7 +1393,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "17f8e449513630007b7d03b63f9d7a990b9cdfb02ab96c4d23313ffbc209b733"
+      "sourceHash": "b12c1bb535a1650542e39869c9b912708fe97fc49175085a2a0b48631afe6a20"
     },
     {
       "slug": "hereu-tag",
@@ -1310,7 +1415,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
+      "sourceHash": "5cb32859701206486db9a7a9d7d9faa531e02f3772f51d8583d82afd8c68a8e9"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1342,7 +1447,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "442a0c68f3310f2c61734c8429ae400ca55cb2c1cabf8469d4e5c6604e351efa"
+      "sourceHash": "7a275318da644fdc0555290fa61d145c5ae6d5406dea55a900ac82d93dfac3da"
     },
     {
       "slug": "hualien-lakehouse",
@@ -1374,7 +1479,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "1cfcc95e3d9b1d658b660a4c3d04422ef16fa79b573cfefcf302be73acaacad8"
+      "sourceHash": "291ba983d71c0f8b714aca1c02b8b7f1edab15ffb29987c3a4cb6ed86a5efa4c"
     },
     {
       "slug": "hummus-guide",
@@ -1405,7 +1510,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-12-03",
-      "sourceHash": "f354f6a8831a2392608e108d966dcc7386be6010b1759106946b78fa746ea082"
+      "sourceHash": "8e2ca563595e82c7de24fc744310aaa534a833af6abf8aa90a4deeb79285352c"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1427,7 +1532,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "36116216c0481e4da74861a9a29665fe64480c438de5c920c41fda347a0bb65c"
+      "sourceHash": "f75d0a71da2508e0ae47f0b5bb2f0901c009834b38c59a97055448bfc8f5cb14"
     },
     {
       "slug": "insta360-ezway",
@@ -1459,7 +1564,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "3cc138e0bff7603977096fda76f7af2c426119984ba56ee5f61377623e1fdbae"
+      "sourceHash": "f299360d1a5f1b740d7a9bd1b70413375730b937d5c1cdf72dcde2195baa7d6c"
     },
     {
       "slug": "jan-jul-winter",
@@ -1482,7 +1587,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
+      "sourceHash": "584e5691874f9f104096199ee67282a0f4f67b9b022f8f3d516210d930d3034b"
     },
     {
       "slug": "janod-magnetibook",
@@ -1512,7 +1617,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "a2256a51c7f6d9b042e61ec1841b6424a20f8b928ccd75b57c48cbafc36a3216"
+      "sourceHash": "637f5c9bcd3f1fcea5f77506a3eebf39d389248f45bfb29fede060d9c95b2a65"
     },
     {
       "slug": "jews-education",
@@ -1546,12 +1651,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0c065f82ec05fc0194999cdd696e4580fdde4ba75fb7fac2f744134b748db6c3"
+      "sourceHash": "3406c07dcdedd1c29d203458f69ea1670204bd885c869071dd6d9371261796ef"
     },
     {
       "slug": "jowua",
       "url": "https://www.eaglish.store/blog/jowua/",
-      "title": "Jowua 折扣碼 eagle 全館 95 折｜Tesla 車用配件怎麼挑、折扣碼怎麼用｜鷹家選物誌",
+      "title": "Jowua 評價：Tesla 配件怎麼選？遮陽簾、腳踏墊、Qi2 車架與折扣碼用法｜鷹家選物誌",
       "productNames": [
         "Jowua"
       ],
@@ -1567,8 +1672,8 @@
       ],
       "cluster": null,
       "published": "2026-11-16",
-      "modified": "2026-11-16",
-      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
+      "modified": "2026-12-02",
+      "sourceHash": "174e8bb9f3cb1d20c839d15c690083e53b2aa2a2a50c1effcbe8232dc949305a"
     },
     {
       "slug": "kamee",
@@ -1591,7 +1696,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "8500829b28f7836394a3e3cefe5d0e6be5746046d21b97e071b73c916f957894"
+      "sourceHash": "e5bbaa7638ff5b2c23329e1e4d1e5e99bef6792495a2bb1dc767af730bcef16e"
     },
     {
       "slug": "kaohsiung-jingyuan",
@@ -1623,7 +1728,38 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2496841357bf8b1e08d478c66c3785ff1660cea0d682dcea3027a412671c4a70"
+      "sourceHash": "a704d08bc3b63b8a59b4bf50a9a9ce93375728de2649aa65ac5e5ef705a88040"
+    },
+    {
+      "slug": "kenting-kids-2d1n",
+      "url": "https://www.eaglish.store/blog/kenting-kids-2d1n/",
+      "title": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐，白天去哪",
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 墾丁親子兩天一夜, 墾丁親子, 墾丁兩天一夜",
+      "productNames": [],
+      "productId": null,
+      "description": "墾丁親子兩天一夜怎麼排：第一天下午入住墾丁凱撒大飯店，先玩泳池和兒童館，晚上在二樓發現西餐廳吃自助晚餐；第二天吃完早餐到小灣海邊走走，退房後去海生館、鵝鑾鼻或後壁湖。附時間表、一泊二食值不值得、下雨怎麼改和住宿怎麼訂。",
+      "image": "/assets/guides/kenting-kids-2d1n/cover.webp",
+      "alt": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐",
+      "cluster": "travel",
+      "relatedArticles": [
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "墾丁親子兩天一夜",
+        "墾丁親子",
+        "墾丁兩天一夜",
+        "墾丁凱撒",
+        "凱撒一泊二食"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "2a83460cffd8ce3b2d46d7a4ad82466196f8de59404b886212757e3d34cc3c94"
     },
     {
       "slug": "kid-cal",
@@ -1657,7 +1793,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8c31a7dc3f63fcc548228c563bcfc9deb829f69b2db9f756582256152d9251e1"
+      "sourceHash": "f6227c790e427f36fbae2a5083d6c8cae198f5e97e74cf3eabd0ee253030d307"
     },
     {
       "slug": "kids-active-toys",
@@ -1680,7 +1816,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "1f7884d30ae7b611c0404359fa3f83d952d44eccc0864fbded86a89b732c5b11"
+      "sourceHash": "d503b128ba4620220478390a6e6b5279e668cf2262744a2adc27790ec6e46715"
     },
     {
       "slug": "kids-books",
@@ -1715,7 +1851,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "854f84921a5e9460f37a41b47802ad9403fea82b1f55b5b5d182b2837339e6e8"
+      "sourceHash": "354fee31d5203d8214619b5a60da3f356aed5c20026deab5caf89c8170e14994"
     },
     {
       "slug": "kids-crayons",
@@ -1749,7 +1885,38 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "daffc096b1a5b56c29749e19c851079874ec54019cd2fd727550cc46bb7f231d"
+      "sourceHash": "52cce525547e1ce37ef7193a3e7bada1ca737dc692865cd97f8371e027b1955e"
+    },
+    {
+      "slug": "kids-learning-apps",
+      "url": "https://www.eaglish.store/blog/kids-learning-apps/",
+      "title": "兒童學習 App、網站推薦：數學、注音、英文打字怎麼挑",
+      "mode": "explainer",
+      "intent": "Learning app/site table by subject: 問路 (ours) for zhuyin, Nessy, Beast Academy, Typing Land (in use), Duolingo ABC, Junyi, Khan Academy Kids. CTA: store downloads.",
+      "productNames": [],
+      "productId": null,
+      "description": "兒童學習 App 推薦不做排行榜，先對科目再挑：注音和國字看問路，英文讀寫看 Nessy、Duolingo ABC、Khan Academy Kids，數學看 Beast Academy、均一，英文打字看 Typing Land。比較年齡、平台、免費範圍和語言，也寫我們家有在用哪幾樣。",
+      "image": "/assets/kids-learning-apps/cover.webp",
+      "alt": "兒童學習 App 總表：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin",
+        "english-reading-learning"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "兒童學習 App 推薦",
+        "小孩學習 App",
+        "兒童學習網站",
+        "學習 App 比較"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "3470bf2cca262c8209f7023a54f9b179bcb9851b2e83f9f6c58f04f48b2d895b"
     },
     {
       "slug": "kidsread",
@@ -1784,7 +1951,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "421bb165945363a3ec28dbaa34dafd252d3c75c13a73904b8f03c720b137565d"
+      "sourceHash": "20ff052413f2f68beca1097767749d4558dd316cc9f9eb725b21cb50be1a65a8"
     },
     {
       "slug": "kidsread-chinese",
@@ -1819,7 +1986,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "8201a6e6ac392040b9970590b43d39b7c97125a9ab18aa7a48fb4043140a026d"
+      "sourceHash": "9c3da0920813047ef38724bacdac295af8076073de9841a4d62d9d6529240b27"
     },
     {
       "slug": "kidsread-english",
@@ -1854,7 +2021,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "566645c373b578bd3c303bc9353d2af6432e0694dbd69197890819a63920a231"
+      "sourceHash": "34cf47b3ceb49f82d58069bc99c8d56f8892ade65c33fcd83e13dcffcce3adfa"
     },
     {
       "slug": "kidsread-pen",
@@ -1889,7 +2056,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "2c30e4fd3c01c9b0b24eabb30a94cbb00e57b5e54f5dd071ebca5b20f40a1624"
+      "sourceHash": "57b9e85b50277e5f03cafd7ecc6beca3ee4b842d87205157f2421155c1b2cfd8"
     },
     {
       "slug": "kidsread-phonics-roadmap",
@@ -1924,7 +2091,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "2b1a3a25fa6a36f4496192ee192cff34a45b00660e1590cb874019973c0fd433"
+      "sourceHash": "1870ea09baddb99213352b85d095716d21b55c0ed9a4b6708be80ea9cfb6058a"
     },
     {
       "slug": "kidsread-zhuyin",
@@ -1959,7 +2126,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "f159ed1dabbb4c07a157f4a8ebdb2893a9aaffb9683c10c7b8f4cb5352af6f7c"
+      "sourceHash": "1dea0776f1f405708443a67b7a5fb69ed9835c3e44d303e00ed884472adb79ed"
     },
     {
       "slug": "kietla-kids-sunglasses",
@@ -1982,7 +2149,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "43ebb86bb5f302ed302e16405b79b58df1c522542727a6b5e02ede59f10a8480"
+      "sourceHash": "a6b53d9fd00aed5e86ac1fe7d86311d573ad125e67c20d7a6f779ec483d6abd9"
     },
     {
       "slug": "kinyo",
@@ -2005,7 +2172,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
+      "sourceHash": "6ba2d85312315c733e49125ebbf5d13e3d88750b2771ba1143270632080590c9"
     },
     {
       "slug": "kinyo-adapter",
@@ -2028,7 +2195,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
+      "sourceHash": "8f4fc0f136fc7af8012db16051fdec686edeb67b93caf26d388adbcb23a3a870"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2051,7 +2218,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
+      "sourceHash": "3ef0417400cccb9a2496d76c5fcb29ea75b16c4f5c4ad9f9d9ed92d0d120ea48"
     },
     {
       "slug": "knsh",
@@ -2070,7 +2237,7 @@
       "cluster": null,
       "published": "2026-10-13",
       "modified": "2026-10-14",
-      "sourceHash": "e28c0d199f12e567cfbd1d4861f20c01eb20f7f4e9338a856d863e4963369d2a"
+      "sourceHash": "e64c4ff4ca2c564b19902487c8c42e836eca4ca93178dce90caa894f9b92688b"
     },
     {
       "slug": "lange",
@@ -2091,7 +2258,7 @@
       "cluster": "family",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "cb7e11d746fc8075ad21121965a5267b1fb11ddaaa1df79750ac0ad52c4d54bc"
+      "sourceHash": "f0f2aedcee49aa435e11064045c86c924fb1e098d588068d7ebd3cb8e74cde0b"
     },
     {
       "slug": "laomei",
@@ -2125,7 +2292,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "384ac005977aa59b81ba758eae6531dda4ed1e808495e0eea70f29945540cc49"
+      "sourceHash": "1a6d9037d2de84a82a8c0a6ff5eb91e0d3dd890299c976e10e0a88a0e68c85ac"
     },
     {
       "slug": "lapo",
@@ -2147,7 +2314,7 @@
       "publicationState": "published",
       "datePrepared": "2026-11-29",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-02",
       "topics": [
         "行動電源怎麼選",
         "行動電源搭飛機",
@@ -2157,8 +2324,8 @@
       ],
       "prepared": "2026-11-29",
       "published": "2026-11-29",
-      "modified": "2026-11-29",
-      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
+      "modified": "2026-12-02",
+      "sourceHash": "7735990d41d2060e3a7ea7f969c47dbedf4c6ce433d33a64d5dd9ec826d4bd80"
     },
     {
       "slug": "leofoo",
@@ -2183,7 +2350,38 @@
       "cluster": "travel",
       "published": "2026-10-02",
       "modified": "2026-10-02",
-      "sourceHash": "93d19ae6a72efa56f405576245bcfc3423b6ea018011ed05d2f899f70c32d16f"
+      "sourceHash": "590cab64e2cc74c6002edd5394096ee50f391e83a50a5fe7d6651fee1441e2ee"
+    },
+    {
+      "slug": "leofoo-2d1n",
+      "url": "https://www.eaglish.store/blog/leofoo-2d1n/",
+      "title": "六福村＋六福莊兩天一夜：樂園和動物飯店怎麼排",
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 六福莊 六福村 兩天一夜, 六福村 六福莊, 六福村兩天一夜",
+      "productNames": [],
+      "productId": null,
+      "description": "六福村加六福莊兩天一夜怎麼排：第一天白天玩六福村，設施和動物區分開排，下午 4 點入住關西六福莊；第二天早上排動物體驗、走木棧道看動物，11 點退房再順路去內灣老街。附時間表、動物體驗場次和年齡、周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/leofoo-2d1n/cover.webp",
+      "alt": "六福村＋六福莊：樂園玩一天，晚上住動物飯店",
+      "cluster": "travel",
+      "relatedArticles": [
+        "leofoo"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "六福莊 六福村 兩天一夜",
+        "六福村 六福莊",
+        "六福村兩天一夜",
+        "六福莊動物體驗",
+        "新竹親子兩天一夜"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "2bf8ab04967cbc070a16cf5314747ec21e1aad1a488b0ef91f7429fc491b7051"
     },
     {
       "slug": "locknlock",
@@ -2204,7 +2402,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
+      "sourceHash": "a6207ec6cd82bce4c61e45758d8b6230eb4f0f1c61f936d153492d95844b2b95"
     },
     {
       "slug": "luk",
@@ -2237,7 +2435,39 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f23e4020041c3f4ba44ee8dc1a1b5dfb20bab81a70a19542552f689b768bf1bc"
+      "sourceHash": "8bb36e38faecceb57b118315b260916d2de501526972b27b4deffd8f89f91173"
+    },
+    {
+      "slug": "lunar-new-year-trip-kids",
+      "url": "https://www.eaglish.store/blog/lunar-new-year-trip-kids/",
+      "title": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜怎麼選",
+      "mode": "explainer",
+      "intent": "Migrated guide (旅遊比較): 春節 親子 出國, 過年帶小孩出國, 春節出國 推薦",
+      "productNames": [],
+      "productId": null,
+      "description": "春節親子出國去哪：清邁看大象紙園、逛週末市集和穿泰服；檳城吃老街早餐、光大大樓室內館和蝴蝶園，台北直飛約四個半到五小時；札幌上 iSKI 滑雪課、白色戀人做巧克力，課程期間涵蓋春節；杜拜冬天去最舒服，法拉利樂園全室內、沙漠度假村騎駱駝。四個我們去過的地方，附比較表和票券怎麼訂。",
+      "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
+      "alt": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜",
+      "cluster": "travel",
+      "relatedArticles": [
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "春節 親子 出國",
+        "過年帶小孩出國",
+        "春節出國 推薦",
+        "親子出國 比較",
+        "札幌滑雪 親子",
+        "杜拜親子"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "f1462ab7c9221970e5d529c4a853fb207188fc9a72c69b19e78acf3b9178ddf6"
     },
     {
       "slug": "magnetic-tiles",
@@ -2271,7 +2501,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "38f0ca21fcf7297bf0c50fc333815afe45c31e0f50733eac641aa870ade18b2e"
+      "sourceHash": "714f42f8f5a1efb72bf46e8cf2d8d9ca5b35efa2efc64b49d467698470c7e4e6"
     },
     {
       "slug": "mamayo-clay",
@@ -2304,7 +2534,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6c3569f5a6d696e95e23ae9b15e1265101fffd8ccfc20c2cb452acb661a35a70"
+      "sourceHash": "53f3360bace66fcd4a6f0a27f98271542cd86e047fb7a027eba2666d0a4a378b"
     },
     {
       "slug": "maylily-copper-pearl",
@@ -2325,7 +2555,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "55ef52480c396565b610929a8c925267cf0fe16effead3c9373dfe11f507114e"
+      "sourceHash": "4cc09cf07c3294635de95170efa417c2a6dfca0f454375f464c934c0e0ed81fc"
     },
     {
       "slug": "melissa-doug",
@@ -2359,12 +2589,12 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ebaaf28b3bbc88099124bf58d650611ddf874c7a9e3c870b411239fb28354ed9"
+      "sourceHash": "5a03cd1c4a598ad8ac55989285156a9a0eac15128bc17ad9fc8e5526782b0997"
     },
     {
       "slug": "meroware",
       "url": "https://www.eaglish.store/blog/meroware/",
-      "title": "Meroware 餐具與水壺怎麼選？現行系列與三個孩子的使用筆記｜鷹家選物誌",
+      "title": "Meroware 評價：吸管杯、水壺、隔熱碗與學習餐具怎麼選｜鷹家選物誌",
       "productNames": [
         "Meroware 美學育兒用品"
       ],
@@ -2372,13 +2602,15 @@
       "mode": "product",
       "intent": "product:meroware",
       "topics": [
-        "Meroware 餐具與水壺",
-        "Meroware 餐具與水壺 怎麼選"
+        "Meroware",
+        "Meroware 水杯",
+        "Meroware 水壺",
+        "Meroware 學習餐具"
       ],
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "314574f24c69b5233832fd88c096272e3ed0e0a21a9edaa8f9bd55ff6115734d"
+      "sourceHash": "52eecdc791e8a51da8edf59e759252b19d42931221ed336e6d410bb66743faaa"
     },
     {
       "slug": "miamily",
@@ -2399,12 +2631,12 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-11-30",
-      "sourceHash": "564e249c8015da4f5b0cf4e2ccb0aee09a281971a8c54d60317d39776e0a9c19"
+      "sourceHash": "c0ce84595c42785407b49166ca5afd4e7cd256985442b3d827558975d87efc89"
     },
     {
       "slug": "mitoy-rice-blocks",
       "url": "https://www.eaglish.store/blog/mitoy-rice-blocks/",
-      "title": "MiToy 米積木怎麼選？25顆、50顆與玩法整理｜鷹家選物誌",
+      "title": "MiToy 米積木怎麼選？25 顆、50 顆與主題組差在哪｜鷹家選物誌",
       "productNames": [
         "MiToy米積木"
       ],
@@ -2412,13 +2644,14 @@
       "mode": "product",
       "intent": "product:mitoy-rice-blocks",
       "topics": [
-        "MiToy 米積木怎麼選",
-        "天然米香積木"
+        "米積木",
+        "MiToy",
+        "MiToy 米積木"
       ],
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "7a8c0401c2d0a1dc59ced4b204c47cc8cc741db62f52178aa839bdada3ad2460"
+      "sourceHash": "8ee842d83d8636fa8ace822ca38b31451d011c0e52d177983b504aa1778dc4fe"
     },
     {
       "slug": "momax-locator",
@@ -2444,7 +2677,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
+      "sourceHash": "3f48fb9b51165be8455179ac2a51b46b1a5a6060570416541e40151417925774"
     },
     {
       "slug": "mr-living",
@@ -2477,7 +2710,44 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6f26734ddef35cb5bec25741491aa42b6a24ad69e1c8d237a46c4e6ae8bc2e32"
+      "sourceHash": "08f5f49020b63f127f7ccb91a658f95730c98183ec48058a3d1eff69c09a6c61"
+    },
+    {
+      "slug": "newborn-essentials",
+      "url": "https://www.eaglish.store/blog/newborn-essentials/",
+      "title": "新生兒用品清單：待產包到滿月，我們家真的用上的",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 新生兒用品清單, 新生兒用品, 待產包",
+      "productNames": [],
+      "productId": null,
+      "description": "新生兒用品清單怎麼準備：待產包先問月子中心提供什麼；奶瓶準備 5 到 6 支、每天擠好幾次選雙邊擠乳器；分房睡的家庭再看嬰兒監視器；紅屁屁靠勤換尿布和隔離霜；包巾、拍嗝巾和澡盆怎麼挑，哪些東西可以晚點再買。",
+      "image": "/assets/guides/newborn-essentials/cover.webp",
+      "alt": "新生兒用品清單：待產包到滿月，真的用上的",
+      "cluster": "family",
+      "relatedArticles": [
+        "baby-bottles",
+        "breast-pump",
+        "cubo-ai-baby-monitor",
+        "diaper-rash",
+        "maylily-copper-pearl",
+        "confinement-center"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "新生兒用品清單",
+        "新生兒用品",
+        "待產包",
+        "新生兒必備",
+        "奶瓶怎麼挑",
+        "嬰兒監視器"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "c13dfa3ab871cca24abfb8a6a7f7de712966b81077c8ebbe831166ac1fc3f6c3"
     },
     {
       "slug": "osmo",
@@ -2511,7 +2781,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "1974dd403d26290c6ec5f30f20f2d0a75f4e69837847e82fbf3659ef8e014921"
+      "sourceHash": "3188b04d252043926c67c2fc2251db6c98e1f70f48b1285ee53b84f6a26594f1"
     },
     {
       "slug": "parakito",
@@ -2532,7 +2802,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
+      "sourceHash": "c971c6bfd3daed811dd16763cb5045808af39929057caba9c692892000098241"
     },
     {
       "slug": "play-mat-guide",
@@ -2566,7 +2836,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "06142979b326470eb06defc93dee9ddc9837cc6d3ce84b7a20ecfa59aedb3a22"
+      "sourceHash": "559ce4d022c642af6d52241c31988c99b132cfadd1a6f66c810d615e2d4d59b6"
     },
     {
       "slug": "playzu",
@@ -2587,7 +2857,7 @@
       "cluster": "family",
       "published": "2026-09-11",
       "modified": "2026-12-02",
-      "sourceHash": "8f13096a6969f1d3b01f77bfd652a779748e801b219c744c67972478d365259a"
+      "sourceHash": "cb35e2ff306ccb314b9a217460c4fa87bee33e9d7e85f6d926c4779a8eabd814"
     },
     {
       "slug": "pusin-ranch",
@@ -2620,7 +2890,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0875dd9b25a300a25c36a82cd4df400e3e5a090455cae373ffb9d213f43e5982"
+      "sourceHash": "9ec12edb7b4b18f0182d73cbec615f0514b26e048fec41461c4cd13dd5242e61"
     },
     {
       "slug": "puzzle",
@@ -2654,7 +2924,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "bcf23fc3c4b95eecbf823698a3c5aec01f35ddf5e1e97f06132ac5874be1006b"
+      "sourceHash": "5b38be24110d614f6851a3968290a0bbc31d2b8dc709cfd212ceed3374dbac0c"
     },
     {
       "slug": "qbdays",
@@ -2688,7 +2958,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9488f7326a3c66bcda926b6167c3b21c591a4c732478687bace81e5e498e6003"
+      "sourceHash": "86873cb7054b6a4ac5eaacdc9674230e327406c5d418b56bf36288357abcc868"
     },
     {
       "slug": "qbi",
@@ -2721,7 +2991,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "187eee29901e4923342280e1ce63fb52432d8087c9f1206af67e834fc5729ebd"
+      "sourceHash": "0fa18f566311e2d58298259a58836d846a9a523fe410dd7629af3ee0c18b47ed"
     },
     {
       "slug": "rollybike",
@@ -2754,7 +3024,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "dcb4ec352401a3923e8f7f86ba0bb779e03ba16657e635140b6bce87b1a9ea0c"
+      "sourceHash": "f4d8f675068741c577231cf727b6a39b6fddb7ff15777922a03802b848ffb888"
     },
     {
       "slug": "sanfufarm",
@@ -2778,12 +3048,12 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "630e281beffb1989ec7b4149e14c1e36fa1957db09f44a1d12435f77065c8c40"
+      "sourceHash": "23fb9835214b14d90c1c6f5be063654e0b618dddbe2c39bbed7719769c1e262b"
     },
     {
       "slug": "shinwa-living",
       "url": "https://www.eaglish.store/blog/shinwa-living/",
-      "title": "心窪生活手工木作推薦｜台灣檜木積木、兒童桌椅與木製禮物",
+      "title": "心窪生活手工木作：台灣檜木積木、兒童桌椅與訂製禮物怎麼選｜鷹家選物誌",
       "productNames": [
         "心窪生活"
       ],
@@ -2800,7 +3070,7 @@
       "cluster": "home",
       "published": "2026-10-14",
       "modified": "2026-10-14",
-      "sourceHash": "8b40b1d9e29fbaf0de46dd8e4c34b7c7cbc61c0be58e171b6e1fb32550002522"
+      "sourceHash": "cf09f95153d161a8f1eb66a7378f5d88b66481250217adf4d349f6ef4a0e9f2a"
     },
     {
       "slug": "shoumaji",
@@ -2821,7 +3091,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "785b876a8bbf7e742a960b836ecd8ac1053cca9a20d1f6bc89c5224544c105fc"
+      "sourceHash": "68b7899cba8cfa2e93deaef2cc686661eac012226cde9b3ce35a13872fba68d4"
     },
     {
       "slug": "smart-games",
@@ -2855,7 +3125,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d0eaf18266875f6f47144c8eb38158a5bb501fc20de67b0cd63f27bbdf5446e4"
+      "sourceHash": "89b71b53e6b5cb910cf7b8e38ef67b07dc33b2d1df6d6e7d2206f72c5aace20a"
     },
     {
       "slug": "sobble-mat",
@@ -2888,7 +3158,38 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "3f53648d322f8477a53989db21aaa17fc866415e9a2881fa22e12a1ea4f4f650"
+      "sourceHash": "0ebbabe253112f4348f830efb89c6a6f3cafdcec9b1f63b76ba75bb13730c5f9"
+    },
+    {
+      "slug": "solid-state-power-bank",
+      "url": "https://www.eaglish.store/blog/solid-state-power-bank/",
+      "title": "固態電池行動電源是什麼？和一般鋰電池差在哪、怎麼挑",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 固態電池 行動電源, 半固態 行動電源, 固態電解質 行動電源",
+      "productNames": [],
+      "productId": null,
+      "description": "固態電池行動電源和一般鋰電池行動電源，差在電解質是液體還是固體、膠狀，不是容量。整理半固態是什麼、廠商說的不易漏液怎麼讀，以及挑行動電源要看的 Wh、重量、自帶線、輸出和 BSMI 認證，以 GUXON 極方塊為例。",
+      "image": "/assets/guides/solid-state-power-bank/cover.webp",
+      "alt": "固態電池行動電源：差在電解質，不在容量",
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "固態電池 行動電源",
+        "半固態 行動電源",
+        "固態電解質 行動電源",
+        "行動電源怎麼挑",
+        "GUXON 極方塊"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "011c78b32cdb4505fd3f179f49aeb98cf794b61896c6515952d85b2d5dc78bb7"
     },
     {
       "slug": "storytime-toys",
@@ -2922,7 +3223,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f95a20c76206c6f6744fe0451f5746d20202687228fc6b2d5f3e34648104f5ab"
+      "sourceHash": "a8869f516f8e670760f6690b19ff99836df6f3df31a71f4ce0f16695ae77c75b"
     },
     {
       "slug": "teach-english-baby-bottle",
@@ -2955,7 +3256,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "28ea84e3a0b7e150c12b505d9be904b1a3d51c99e3b8401643039c02f9a70d17"
+      "sourceHash": "55d66fc4d7ef411538684896b6e3088886b815edf70ab1a8aafbdadb4b9cb493"
     },
     {
       "slug": "unilove-feed-me",
@@ -2989,7 +3290,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c24395fe6912964de47a683fd9ffb36d685382a1503919929a1496ef6a4cc8fd"
+      "sourceHash": "1da4f136fa1f425d53649a97aa665b8510a30df744a681bed1597dff26b17056"
     },
     {
       "slug": "vilac",
@@ -3022,7 +3323,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "416ae3beb85a0ac90f69ad02eed142acc1b7b0bc3996fd34d46248432d1a2209"
+      "sourceHash": "1eaad014960d5898c1190e5ee419e1eaa618ef422d9d00edce4d255f229e2d28"
     },
     {
       "slug": "wave-hummus",
@@ -3043,7 +3344,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-12-03",
-      "sourceHash": "11c323c91d3ba3d8e8f7ac50ee3b2334b143cb0c629d6244b288a5fce03e43c6"
+      "sourceHash": "f2e7e5a4f1c8e878725641d2c216bca92e98e41fb6a4d455411ddb2371d72f50"
     },
     {
       "slug": "wealthy-or-poor-education",
@@ -3076,7 +3377,37 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ceb1ad25b46c1117f5f1275b85aa4b8d9c558a65c619cf3ea286fcac68438c99"
+      "sourceHash": "40135e59f76ab4bd617d09232a5062ad0c5e71791e0856b0b1ec523a5e2759d4"
+    },
+    {
+      "slug": "wenlu",
+      "url": "https://www.eaglish.store/blog/wenlu/",
+      "title": "問路是什麼：用冒險故事學注音的閱讀遊戲",
+      "mode": "explainer",
+      "intent": "Product intro for 問路, our Zenk Studio zhuyin reading adventure: gameplay, units, age, parent features, free scope. CTA: store downloads, no prices.",
+      "productNames": [],
+      "productId": null,
+      "description": "問路 App 是給剛開始學注音的孩子玩的閱讀冒險：聽字音、選注音，答對就施法打怪，讀懂有聲故事才能往下走。整理玩法、注音以外的國字與邏輯單元、適合年齡、家長功能，以及免費能玩到哪。",
+      "image": "/assets/wenlu/cover.webp",
+      "alt": "問路 App 圖示與三張遊戲畫面：答對注音施法打怪、阿瑪老師教注音、讀有聲故事找路",
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "問路 App",
+        "問路 注音",
+        "問路 遊戲",
+        "注音遊戲"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "b7eb4e6ef92be799262adc90013f1ad56bed613d3590770a6bc69a9ff19631b7"
     },
     {
       "slug": "when-to-have-solid-food",
@@ -3111,7 +3442,37 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a0d3b61389f8ba9b7920080971a4965624842ed4b382d299021297359388d085"
+      "sourceHash": "ae116d55876dc1c6535b3bb3c068a0437300a5926237f8f34c77f742146847ff"
+    },
+    {
+      "slug": "when-to-learn-zhuyin",
+      "url": "https://www.eaglish.store/blog/when-to-learn-zhuyin/",
+      "title": "幾歲開始學注音？小一前一定要先修嗎",
+      "mode": "explainer",
+      "intent": "When to start learning zhuyin: no fixed age, gentle pre-school contact aiming at familiarity; tutoring, materials and apps as tools; light mention of our 問路.",
+      "productNames": [],
+      "productId": null,
+      "description": "幾歲開始學注音沒有人人適用的答案：小一前可以溫和接觸，目標是熟悉，不是精熟，也不必當成搶跑。整理學前可以怎麼接觸注音、正音班和教材怎麼看、App 放在哪個位置，以及每天要練多久的原則。",
+      "image": "/assets/when-to-learn-zhuyin/cover.webp",
+      "alt": "幾歲開始學注音：正音班、紙本注音教材、遊戲 App 三種接觸方式，配上ㄅㄆㄇ注音學習套裝和問路遊戲畫面",
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "幾歲開始學注音",
+        "小一前學注音",
+        "要不要上正音班",
+        "注音先修"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "0a0f2eb9a7d30459134406c39e0ffa7e413c433a1ce718cedf8bbf651a59443c"
     },
     {
       "slug": "win-win",
@@ -3144,7 +3505,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "3b7207b8908ad9d9235e489b68b29c0265833d7e9cc3bc9259d027b9339366d5"
+      "sourceHash": "094794ae7fe062f99836f3ace61b601538bedc2819dbda332e9dcf750e962fa8"
     },
     {
       "slug": "window-on-world",
@@ -3177,7 +3538,42 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a12eea3955b8cf0aa3b65ba67b041e91ac40833537cbc37ab6cc057c3bdade25"
+      "sourceHash": "1efefc326320055a098673fb5dbebb4da8cd8140ba684c77f70272605576b15f"
+    },
+    {
+      "slug": "winter-break-north-taiwan-kids",
+      "url": "https://www.eaglish.store/blog/winter-break-north-taiwan-kids/",
+      "title": "寒假帶孩子玩北部：樂園、動物飯店、溫泉住宿怎麼排（2027 寒假）",
+      "mode": "explainer",
+      "intent": "Migrated guide (季節專題): 寒假親子旅遊 北部, 寒假親子旅遊, 北部親子景點",
+      "productNames": [],
+      "productId": null,
+      "description": "2027 寒假親子旅遊北部怎麼排：先決定一天來回還是住一晚。一天來回看桃園小人國、萬里野柳海洋世界加北海岸；住一晚看六福村加六福莊動物飯店、三峽大板根森林溫泉、煙波新竹湖濱館。整理每個地方適合怎麼玩、下雨怎麼辦，附周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/winter-break-north-taiwan-kids/cover.webp",
+      "alt": "寒假玩北部怎麼排：樂園、動物飯店、溫泉住宿",
+      "cluster": "travel",
+      "relatedArticles": [
+        "leofoo",
+        "window-on-world",
+        "yehliu-ocean-world"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "寒假親子旅遊 北部",
+        "寒假親子旅遊",
+        "北部親子景點",
+        "六福村 六福莊",
+        "小人國",
+        "野柳海洋世界",
+        "大板根森林溫泉"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "df0eacbec3f3fd77727a8f9c0e5be55341d92858fb28e6587dadd815f4786327"
     },
     {
       "slug": "yehliu-ocean-world",
@@ -3210,7 +3606,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "bf132bc6140e89fe63a8cb34acd14e3db6544597d614e757d37bd390e45a0471"
+      "sourceHash": "95d9e0472283bd7dbdec00c89e0d0d78b453eecda170f7273e5c5370673fb478"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -3244,7 +3640,7 @@
       "prepared": "2026-12-01",
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "3b520d256f89333e7f8327ccd5a92f24b81b65f8453d4e8762adcaccf6b698f3"
+      "sourceHash": "0292988af782ca74a94e2c0f7675b125255aef43375323be715a47956cdb0aac"
     },
     {
       "slug": "yilan-kids-3d2n",
@@ -3281,7 +3677,41 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "03d6b7651ce534e10b44299feeeaa416be4e22dfc5aa4fde4d33a1a20d0a6766"
+      "sourceHash": "a0b0a6386ceae8441658284d3ed506b428865097f34023d81666e79f516a6574"
+    },
+    {
+      "slug": "yilan-rainy-day-kids",
+      "url": "https://www.eaglish.store/blog/yilan-rainy-day-kids/",
+      "title": "宜蘭下雨天帶孩子去哪：室內 DIY、親子館一天排法",
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 宜蘭 雨天 親子, 宜蘭下雨天去哪, 宜蘭室內景點 親子",
+      "productNames": [],
+      "productId": null,
+      "description": "宜蘭下雨天帶孩子去哪：上午到五結的台灣足鞋健康知識館做石膏腳彩繪（要先預約），下午去員山勝洋看水草溫室、做水草生態瓶，傍晚入住宜蘭市悅川酒店，房客玩綠野仙蹤親子館到晚上。附一天時間表、晚餐怎麼改、周邊室內備案和票券住宿怎麼訂。",
+      "image": "/assets/guides/yilan-rainy-day-kids/cover.webp",
+      "alt": "宜蘭下雨天：室內 DIY、親子館一天排法",
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n",
+        "yilan-walden-hotel"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "宜蘭 雨天 親子",
+        "宜蘭下雨天去哪",
+        "宜蘭室內景點 親子",
+        "台灣足鞋健康知識館",
+        "勝洋水草",
+        "悅川酒店親子館"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "328ff5f4490e4b20c5d57708b741f6d9350b8c2b5d37c21a70daeaef27fdcb0a"
     },
     {
       "slug": "yilan-walden-hotel",
@@ -3313,7 +3743,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8e1670ac915eb04d6d9fed5768e7ea90c065c9b6acab233fe8a85e12397ad8bd"
+      "sourceHash": "c2b321ec9764b8e7297d6cacb0ea65d0667fc95167a16c83ebe0bc49c1d66b12"
     },
     {
       "slug": "yookidoo-trixie",
@@ -3334,7 +3764,37 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "f106d2c58f4573a8736d5ce9d979411c288a50d9c0ec7c7cd7389e3ef1fcbe5b"
+      "sourceHash": "7bec77ed5560603f7e6a3d9245eb2126711bdd08ec3428b00af64428f6632eda"
+    },
+    {
+      "slug": "zhuyin-apps",
+      "url": "https://www.eaglish.store/blog/zhuyin-apps/",
+      "title": "注音 App 怎麼選：認符號、練拼讀、寫筆順，還是故事冒險",
+      "mode": "explainer",
+      "intent": "Zhuyin app comparison by goal: 問路 (ours), 注音學習卡, 零鴨蛋, 注音冒險王, 注音小學堂, Lumi; six dimensions from public store/official data. CTA: store downloads.",
+      "productNames": [],
+      "productId": null,
+      "description": "注音 App 推薦不排名，先對目標：想認符號、練筆順、跟課本考試、免費闖關，還是在故事裡聽音讀下去。比較問路、注音學習卡、零鴨蛋、注音冒險王、注音小學堂、Lumi 注音星球的玩法、年齡、免費範圍，以及故事性、美術、RPG、教育內容、配音和課綱。",
+      "image": "/assets/zhuyin-apps/cover.webp",
+      "alt": "注音 App 怎麼選：認符號、寫筆順、跟課本、免費闖關、故事冒險五種目標，故事冒險一格放問路遊戲畫面",
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "注音 App 推薦",
+        "注音 App 怎麼選",
+        "學注音 App",
+        "ㄅㄆㄇ App"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "3321391a7901a3b232b41e6b7588d195bcb430899ee7578b623617567e4949c7"
     },
     {
       "slug": "zoofamily-kids-camera",
@@ -3354,7 +3814,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "30c8a5f5d1f9e486624f64a0912e5aa8ce7917e3a14da6c50c943bd0168f245b"
+      "sourceHash": "9e0c98591465dbbd257d1b847c37d140c322d62fe23a3e2f5d4cec682c071a1b"
     }
   ]
 }

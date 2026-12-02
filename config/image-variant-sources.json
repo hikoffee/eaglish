@@ -275,6 +275,14 @@
     "source": "d8c28c3d6537862bbd326f3554d27209785ab48db79600d90ccea5966255c335",
     "variant": "aae241b421bfea70bc799b160d4ff91304ca9a36e0c3e101f7d3f3db98cd66dd"
   },
+  "/assets/guides/baby-feeding-gear/cover-480.webp": {
+    "source": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+    "variant": "4b38a9e0d17643a73f865a067cb343c9c198a1a75d11f6ef0f43cc3745719de1"
+  },
+  "/assets/guides/baby-feeding-gear/cover-960.webp": {
+    "source": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+    "variant": "587c65eed6c04ea496dedf154d505b04e78331ecb0e919de8749713e6ac8b5e3"
+  },
   "/assets/guides/baby-talk-talk/cover-480.webp": {
     "source": "45fff9e0246d68d644eed8a180cc311c49446bb1c21f11588306e8815b2432cd",
     "variant": "fc976b848ee16571b026565aad9da48465778e4df6a1f09e1a2c0acf0fbed1d2"
@@ -338,6 +346,22 @@
   "/assets/guides/camelbak-eddy/cover-960.webp": {
     "source": "f57f05495383b2a525788cbd49c89629712ea392255b2d292496c9ea9d4cc80b",
     "variant": "fe067357c8377e6ea75e0c28832966349013d61e597023cf86bbde8e3a17870e"
+  },
+  "/assets/guides/chiang-mai-chiang-rai-6-days/cover-480.webp": {
+    "source": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+    "variant": "d7b0ea9554b6be0865daaf611ea38c9e333fc5f902d2b25e666b3543635b1f4d"
+  },
+  "/assets/guides/chiang-mai-chiang-rai-6-days/cover-960.webp": {
+    "source": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+    "variant": "215c82ea100e325146a30085f3756efc15f975a4f54f5d2b34a69dc378f5beda"
+  },
+  "/assets/guides/christmas-gifts-kids/cover-480.webp": {
+    "source": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+    "variant": "6094d152ca1ddd19d2a953fb105157dabf9f345418a5e81ea3ac1b7f109b691e"
+  },
+  "/assets/guides/christmas-gifts-kids/cover-960.webp": {
+    "source": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+    "variant": "3e1a58750a297adefffb5a6c54e69cafeea771ea7c1bab529d61f3cd475986b7"
   },
   "/assets/guides/confinement-center/cover-480.webp": {
     "source": "0c8a9b62a7fb2574e0f3d821ddd277f1254cf694e5aad6c155031c884135f4b1",
@@ -499,6 +523,14 @@
     "source": "a95817408c98013a04ad5aff1568e613a35151d6235001192e62d970e2bd11ef",
     "variant": "3c08e5cd114c57a5b1e5d278567fbd0b83eb1f18878522b60ef32e413495fc88"
   },
+  "/assets/guides/kenting-kids-2d1n/cover-480.webp": {
+    "source": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+    "variant": "154db2d6b013aad5b5ca23ff34958ba9d3152fc7591728e88125349c95e097eb"
+  },
+  "/assets/guides/kenting-kids-2d1n/cover-960.webp": {
+    "source": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+    "variant": "c56c77e7a32fbc226501de00e8a15421c7a843bff53d6aa35a799789b2b2c096"
+  },
   "/assets/guides/kid-cal/cover-480.webp": {
     "source": "d66f627158ca468ba17f3879a80ef762f66b36d55dd36d1cd22ff87cb217f32a",
     "variant": "5ae39a3e0931d0da59ba3b7cb8e2e61c8d6b8f3cf264fbb3a78c0c64ea19c2a6"
@@ -539,6 +571,14 @@
     "source": "56d59480dbaaaffc399d5123996dc8093a5f89730921ffbfd7bf20989b55eebc",
     "variant": "f035e0b6ecf1db1b8ac46872571932c41fc0b22b2632cb95c28ac97217ecb33b"
   },
+  "/assets/guides/leofoo-2d1n/cover-480.webp": {
+    "source": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+    "variant": "cfd0ef26e4dc355034d6f68e8afde9ab4d8fdf27ff8707006dd89302bf0ee236"
+  },
+  "/assets/guides/leofoo-2d1n/cover-960.webp": {
+    "source": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+    "variant": "629a0682a4ff14c4a4101a1aaefb8e4e668ada4fb653f4cdca99ce78e82cc320"
+  },
   "/assets/guides/luk/cover-480.webp": {
     "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
     "variant": "91284696f9e2cb791ab2ba991f6be0545d3fd62b18ed3ec5cde43dba93cf4286"
@@ -546,6 +586,14 @@
   "/assets/guides/luk/cover-960.webp": {
     "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
     "variant": "1d6581cc6f847b8196df778b5ca62cda59e0ef7550d1d6f83399e5cdf6cac6e3"
+  },
+  "/assets/guides/lunar-new-year-trip-kids/cover-480.webp": {
+    "source": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+    "variant": "adb5b2bcee03e7ca474767a4fdf7e8f4eaa84dff0aaa8124da1967ad788f5aea"
+  },
+  "/assets/guides/lunar-new-year-trip-kids/cover-960.webp": {
+    "source": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+    "variant": "7734260bcc7dd9b6969b82d18f446f90245f437b6f18ce62cc3db6f37b00b01c"
   },
   "/assets/guides/magnetic-tiles/cover-480.webp": {
     "source": "3eaf1376e4eab52c231091f459f0ea6f8b67c23483ade278b82a960ff1666335",
@@ -578,6 +626,14 @@
   "/assets/guides/mr-living/cover-960.webp": {
     "source": "7f4591a19f4e171ce9fc453724ce87a813b0dbe07f3671e7eb78948b5fd82c9d",
     "variant": "5e9b326bce20f82a630c075e8a2f0c0981075f171f45b4ba975f8d032774be53"
+  },
+  "/assets/guides/newborn-essentials/cover-480.webp": {
+    "source": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+    "variant": "6fcfacb9ab82ecfef630484616c703bd2d8b7e269b2fffb6bea3a39a824d1ea6"
+  },
+  "/assets/guides/newborn-essentials/cover-960.webp": {
+    "source": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+    "variant": "f7fa41ffd320e77560f794ed6f4d3a87ac42ba3f75bbbbfe51a89a04eeba59ff"
   },
   "/assets/guides/osmo/cover-480.webp": {
     "source": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
@@ -651,6 +707,14 @@
     "source": "c4e1cda99bc329bc62657091ea8752a93e937a4d8287d2a19dfa4bc7fff9c5f2",
     "variant": "5f5354ba7e87f3abac8d03bbdadbc615e08d58015388c2553ec5e509ff69688f"
   },
+  "/assets/guides/solid-state-power-bank/cover-480.webp": {
+    "source": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+    "variant": "fd8d0f63ef195f11183020ca66b73dd115bc345a0b48b02f34d952e34ce47e22"
+  },
+  "/assets/guides/solid-state-power-bank/cover-960.webp": {
+    "source": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+    "variant": "6f85ce5a2e316ddd0477b96ffea4682ef6adf4e394f71c5fc9418357f52159cb"
+  },
   "/assets/guides/storytime-toys/cover-480.webp": {
     "source": "584320d07e489255a39471bb4ee6863b304fa4cbb86213ecdaf5568524ff7e8c",
     "variant": "5f02e1616059759d2026a87798f81baa4da55ca4ab2807d7d3f80befbabbce3c"
@@ -715,6 +779,14 @@
     "source": "f6cb09243e802a5009b565d34338aff8ed1cad13423cc3109fc79f5d085911bb",
     "variant": "34075144b6f90a2e3f9be0fa89e2408d6ee97202523ba192d065e69414c0affe"
   },
+  "/assets/guides/winter-break-north-taiwan-kids/cover-480.webp": {
+    "source": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+    "variant": "4a4f41e60f27f22b282067ce0626bddd3a0d66c6e8a9ccc0740a12c6c54cb357"
+  },
+  "/assets/guides/winter-break-north-taiwan-kids/cover-960.webp": {
+    "source": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+    "variant": "36156c68ff9a218dba374f562b4a8d1421ec9fe9e5cc0fa4ed7cd45096402747"
+  },
   "/assets/guides/yehliu-ocean-world/cover-480.webp": {
     "source": "ee3d59033c203e42c00101b378a1bf467320ce1aa595b81fb204eb8415922ff1",
     "variant": "d93693c20d913d7e1f1d9009f009a9fb290b075aaf0d4415f2888eaf919885e6"
@@ -738,6 +810,14 @@
   "/assets/guides/yilan-kids-3d2n/cover-960.webp": {
     "source": "1067fae939ecde4f16329528f5f9de2100fe770a93d07393b3346a6b18816380",
     "variant": "58b5e595f2f504493b1752c70f0e14f2f5c24da9b825c23d5a121d7d5a60da9d"
+  },
+  "/assets/guides/yilan-rainy-day-kids/cover-480.webp": {
+    "source": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+    "variant": "54b169f260ff316f700b52ed3f6f8d6230aa8980c24ac9f5e082c0591b24a6be"
+  },
+  "/assets/guides/yilan-rainy-day-kids/cover-960.webp": {
+    "source": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+    "variant": "98dd5ffeac7f2a79e2b81d23a4063adc26bc305176239b0a1d36b7a2128dd61c"
   },
   "/assets/guides/yilan-walden-hotel/cover-480.webp": {
     "source": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
@@ -890,6 +970,14 @@
   "/assets/kids-active-toys/product-card-960.webp": {
     "source": "f20fa489e975dc273df8b771fb9282a0c12f74f0aa77a4f6c425147dc4a1a95a",
     "variant": "3f71260620e7a74f9ae4283aa2f53f092a61522eeb8933de83fd66a2288703ba"
+  },
+  "/assets/kids-learning-apps/cover-480.webp": {
+    "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
+    "variant": "968e04e0ed2642c6e19cdb707b19a7677e9fae2c89636ae328a195d51bc7f537"
+  },
+  "/assets/kids-learning-apps/cover-960.webp": {
+    "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
+    "variant": "264389266d25d7fc59e9b04a70a8607d1fbfe0f8739d4e770215c71f19cef332"
   },
   "/assets/kidsread/covers/chinese-480.webp": {
     "source": "8342c88a4e9963ca3a037e33605d708b3e480ef8521610b9050e88de839c4abc",
@@ -1187,6 +1275,22 @@
     "source": "2f1d6c4de12bd97b5ad0bce1d3e663ee5a80266f233701d9b0e72c5e8f4085c5",
     "variant": "6a5604bc1b077d88f6575fe2629dc407bdf2f81637e6ead59cee1b267ae8867a"
   },
+  "/assets/wenlu/cover-480.webp": {
+    "source": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
+    "variant": "62d7a17042238217d68b36e9da2cfb46ade2dbada2e76f9ff4a0bbdab2344365"
+  },
+  "/assets/wenlu/cover-960.webp": {
+    "source": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
+    "variant": "34e8661639ecb523faf3d0e5c391cc16a04049345783f120c87ae0a018108eda"
+  },
+  "/assets/when-to-learn-zhuyin/cover-480.webp": {
+    "source": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+    "variant": "6e013c93954a9619a64b4b65c11fe940a7419f6b1ce06b1d172f473a24515218"
+  },
+  "/assets/when-to-learn-zhuyin/cover-960.webp": {
+    "source": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+    "variant": "3de1719cd90412097c44a79e286f054df8b040f4685eb90730bcb0547c976f3f"
+  },
   "/assets/yookidoo-trixie/cover-480.webp": {
     "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
     "variant": "afca13d7e3f5dd34edbf80a048e36d2d97c2e5bdda1e586bd2f45c1e8dc674ba"
@@ -1194,6 +1298,14 @@
   "/assets/yookidoo-trixie/cover-960.webp": {
     "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
     "variant": "539cbb7146dc56ab6c9aeeec651d4b569e6dfa59d010828f0cee4402524878de"
+  },
+  "/assets/zhuyin-apps/cover-480.webp": {
+    "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+    "variant": "f498dd835235386c6721e10eaf60d8bef8d16004c87bf3ffbebfaeeeae5d834c"
+  },
+  "/assets/zhuyin-apps/cover-960.webp": {
+    "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+    "variant": "8bc9fc41613d13c1d50454935247b9be7a240449a9a22ea5214fbff84a6bc43c"
   },
   "/assets/zoofamily-kids-camera/cover-480.webp": {
     "source": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
