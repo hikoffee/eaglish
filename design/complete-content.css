@@ -745,6 +745,11 @@ html { scroll-padding-top: 150px; }
   .content-nav > a:first-of-type { margin-left: 12px; }
   .content-nav > a:last-of-type { margin-right: 12px; }
 }
+/* 平板到 1100px 寬，導覽列靠左排：第一個分頁和選物誌分頁列一樣，從三站同一條 40px 線開始（Hiram 2026-12-02 選 A）。 */
+@media (min-width: 701px) and (max-width: 1100px) {
+  .content-nav > a:first-of-type { margin-left: 40px; }
+  .content-nav > a:last-of-type { margin-right: 40px; }
+}
 /* 項目間距只由各項目左右內距決定（不用 gap，否則兩端漸層和第一個項目之間會多出空隙）。 */
 .content-nav.content-nav { gap: 0; }
 
