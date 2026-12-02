@@ -971,6 +971,14 @@
     "source": "f20fa489e975dc273df8b771fb9282a0c12f74f0aa77a4f6c425147dc4a1a95a",
     "variant": "3f71260620e7a74f9ae4283aa2f53f092a61522eeb8933de83fd66a2288703ba"
   },
+  "/assets/kids-english-apps/cover-480.webp": {
+    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+    "variant": "4ddaa2008cde223fbd7521287ed87a72467b9ddda6c7edc5e0d3b4a1d1130a8f"
+  },
+  "/assets/kids-english-apps/cover-960.webp": {
+    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+    "variant": "62254037b6e95686044e96d8800f8d62e2390c4595955444656508bf831619e3"
+  },
   "/assets/kids-learning-apps/cover-480.webp": {
     "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
     "variant": "968e04e0ed2642c6e19cdb707b19a7677e9fae2c89636ae328a195d51bc7f537"
@@ -978,6 +986,14 @@
   "/assets/kids-learning-apps/cover-960.webp": {
     "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
     "variant": "264389266d25d7fc59e9b04a70a8607d1fbfe0f8739d4e770215c71f19cef332"
+  },
+  "/assets/kids-typing/cover-480.webp": {
+    "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+    "variant": "e99204c13606db4ae858065221cebf7c041784afb448152e17a0ed3dce125674"
+  },
+  "/assets/kids-typing/cover-960.webp": {
+    "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+    "variant": "745b417ddb8bc5241455c4f70d853cd035d441149ee1797420100e3ef04920bc"
   },
   "/assets/kidsread/covers/chinese-480.webp": {
     "source": "8342c88a4e9963ca3a037e33605d708b3e480ef8521610b9050e88de839c4abc",
@@ -1275,6 +1291,14 @@
     "source": "2f1d6c4de12bd97b5ad0bce1d3e663ee5a80266f233701d9b0e72c5e8f4085c5",
     "variant": "6a5604bc1b077d88f6575fe2629dc407bdf2f81637e6ead59cee1b267ae8867a"
   },
+  "/assets/wenlu-price/cover-480.webp": {
+    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+    "variant": "944570d0a373cf3fd57c02e520b1ca10f3f0b6948871e4b022973d5871668d51"
+  },
+  "/assets/wenlu-price/cover-960.webp": {
+    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+    "variant": "e76c034d74efc03dc15d4c8e2b52d474fdc052d54fc2bc1392e2600078655b65"
+  },
   "/assets/wenlu/cover-480.webp": {
     "source": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
     "variant": "62d7a17042238217d68b36e9da2cfb46ade2dbada2e76f9ff4a0bbdab2344365"
@@ -1307,6 +1331,14 @@
     "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
     "variant": "8bc9fc41613d13c1d50454935247b9be7a240449a9a22ea5214fbff84a6bc43c"
   },
+  "/assets/zhuyin-game-vs-flashcards/cover-480.webp": {
+    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+    "variant": "7e510f01da0cc2cb06ae83cc1a39b1c2d1674386ff843a4ec8b0968c3ff3141e"
+  },
+  "/assets/zhuyin-game-vs-flashcards/cover-960.webp": {
+    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+    "variant": "5fc7fd80a29e2b81dc5968fd040ba514b65c60bd64585e0a009726c62b11a267"
+  },
   "/assets/zoofamily-kids-camera/cover-480.webp": {
     "source": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
     "variant": "e987d9603084f4a8c0db3081c71864eebdee559d0079125108e14e679a51c370"
@@ -1322,37 +1354,5 @@
   "/assets/zoofamily-kids-camera/product-card-960.webp": {
     "source": "e5d9fb35d4316726eaa810beb477926870602aff41a4fb0c384bec90d3a40cbe",
     "variant": "8f66ffd9c511c32ebb2fc02020fd64607750e055f6a1ce103a28466963a23768"
-  },
-  "/assets/wenlu-price/cover-480.webp": {
-    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
-    "variant": "944570d0a373cf3fd57c02e520b1ca10f3f0b6948871e4b022973d5871668d51"
-  },
-  "/assets/wenlu-price/cover-960.webp": {
-    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
-    "variant": "e76c034d74efc03dc15d4c8e2b52d474fdc052d54fc2bc1392e2600078655b65"
-  },
-  "/assets/zhuyin-game-vs-flashcards/cover-480.webp": {
-    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
-    "variant": "7e510f01da0cc2cb06ae83cc1a39b1c2d1674386ff843a4ec8b0968c3ff3141e"
-  },
-  "/assets/zhuyin-game-vs-flashcards/cover-960.webp": {
-    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
-    "variant": "5fc7fd80a29e2b81dc5968fd040ba514b65c60bd64585e0a009726c62b11a267"
-  },
-  "/assets/kids-typing/cover-480.webp": {
-    "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
-    "variant": "e99204c13606db4ae858065221cebf7c041784afb448152e17a0ed3dce125674"
-  },
-  "/assets/kids-typing/cover-960.webp": {
-    "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
-    "variant": "745b417ddb8bc5241455c4f70d853cd035d441149ee1797420100e3ef04920bc"
-  },
-  "/assets/kids-english-apps/cover-480.webp": {
-    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
-    "variant": "4ddaa2008cde223fbd7521287ed87a72467b9ddda6c7edc5e0d3b4a1d1130a8f"
-  },
-  "/assets/kids-english-apps/cover-960.webp": {
-    "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
-    "variant": "62254037b6e95686044e96d8800f8d62e2390c4595955444656508bf831619e3"
   }
 }
