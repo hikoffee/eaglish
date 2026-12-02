@@ -109,35 +109,35 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 86454
+      "index": 86586
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#north",
       "file": "trip/index.html",
-      "index": 94566
+      "index": 94694
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#central",
       "file": "trip/index.html",
-      "index": 94741
+      "index": 94869
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#south",
       "file": "trip/index.html",
-      "index": 94897
+      "index": 95025
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
       "file": "trip/index.html",
-      "index": 95209
+      "index": 95337
     },
     {
       "level": "warn",
@@ -277,84 +277,84 @@
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "calendar/index.html",
-      "index": 3073
+      "index": 3074
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 4430
+      "index": 4427
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9350
+      "index": 9347
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9464
+      "index": 9461
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9578
+      "index": 9575
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9691
+      "index": 9688
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9805
+      "index": 9802
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66904
+      "index": 66901
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66904
+      "index": 66901
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
-      "index": 87094
+      "index": 87222
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 46493
+      "index": 46467
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/thailand/index.html",
-      "index": 45482
+      "index": 45456
     }
   ]
 }

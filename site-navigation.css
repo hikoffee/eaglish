@@ -101,5 +101,7 @@ header.site-header,.journal-chrome header.masthead,header.home-top .home-top-inn
    百分比是相對於頁首自己的寬度（不含捲軸），所以三站在任何寬度都落在同一條線。手機版維持 12/1 的設定。 */
 @media(min-width:701px){
   header.site-header,.journal-chrome header.masthead,header.masthead.wrap,.journal-chrome .status-tabs,.journal-chrome .article-filters{padding-left:max(40px,calc((100% - 1180px) / 2))!important;padding-right:max(40px,calc((100% - 1180px) / 2))!important}
+  /* 遠行所機票頁：頁首裡還有一層 .masthead.wrap，內距已由外層頁首給，內層不再加。 */
+  header.site-header>.masthead.wrap{width:auto;max-width:none;margin:0;padding-left:0;padding-right:0}
   header.home-top .home-top-inner{box-sizing:border-box;width:auto!important;max-width:none!important;margin:0!important;padding-left:max(40px,calc((100% - 1180px) / 2))!important;padding-right:max(40px,calc((100% - 1180px) / 2))!important}
 }
