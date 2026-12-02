@@ -39,7 +39,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 13834
+      "index": 13835
     },
     {
       "level": "warn",
@@ -53,14 +53,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 15152
+      "index": 15127
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14819
+      "index": 14805
     },
     {
       "level": "warn",
@@ -74,21 +74,21 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9570
+      "index": 9571
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13199
+      "index": 13200
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13797
+      "index": 13798
     },
     {
       "level": "warn",
@@ -130,105 +130,105 @@
       "category": "images",
       "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/branden/index.html",
-      "index": 7060
+      "index": 7047
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (375KB): /assets/caesar-kenting/journal/pool-detail.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/caesar-kenting/index.html",
-      "index": 18357
+      "index": 18352
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (357KB): /assets/kids-active-toys/scoot-ride-sit.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kids-active-toys/index.html",
-      "index": 8555
+      "index": 8537
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "blog/kidsread/index.html",
-      "index": 6950
+      "index": 6948
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread/index.html",
-      "index": 49709
+      "index": 49707
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 13359
+      "index": 13394
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 39944
+      "index": 40077
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (443KB): /assets/kidsread/2026-07-IMG_9537.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 52427
+      "index": 52749
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6386
+      "index": 6384
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6536
+      "index": 6534
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6686
+      "index": 6684
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-classic.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6848
+      "index": 6846
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7585
+      "index": 7583
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7740
+      "index": 7738
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7895
+      "index": 7893
     },
     {
       "level": "warn",
@@ -312,14 +312,14 @@
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 65779
+      "index": 65775
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 65779
+      "index": 65775
     },
     {
       "level": "warn",
