@@ -28,20 +28,14 @@ test('Insta360 清關攻略: dates and sources are refreshed', () => {
   assert.match(html, /官方來源（2026\/12\/02 整理）/);
 });
 
-test('Insta360 清關攻略: EZ WAY illustrations exist and are described', () => {
-  for (let n = 1; n <= 7; n += 1) {
-    const src = `/assets/insta360-ezway/ezway-f${n}.webp`;
-    assert.ok(existsSync(new URL(`..${src}`, import.meta.url)), src);
-    const tag = html.match(new RegExp(`<img src="${src}"[^>]*>`))?.[0];
-    assert.ok(tag, `${src} used`);
-    assert.match(tag, /alt="[^"]{8,}"/);
-    assert.match(tag, /loading="lazy"/);
-  }
+test('Insta360 清關攻略: no illustrations (Hiram 2026-12-02 15:23)', () => {
+  assert.doesNotMatch(html, /ezway-f\d|操作示意圖/);
+  assert.ok(!existsSync(new URL('../assets/insta360-ezway/ezway-f2.webp', import.meta.url)));
 });
 
-test('Insta360 清關攻略: no evasion advice, no coupon code in body, sponsored links marked', () => {
+test('Insta360 清關攻略: no evasion advice; affiliate link carries our code and is sponsored', () => {
   const body = html.slice(html.indexOf('<main'), html.indexOf('<!-- related-reading:start -->'));
-  assert.doesNotMatch(body, /INRAEZ8/);
+  assert.match(body, /<a class="offer-link" href="https:\/\/www\.insta360\.com\/[^"]*utm_term=INRAEZ8" target="_blank" rel="sponsored nofollow noopener">/);
   assert.match(body, /不能分開申報/);
   assert.match(body, /擇一/);
   for (const a of body.match(/<a [^>]*href="https?:\/\/[^"]*insta360[^"]*"[^>]*>/g) || []) {
