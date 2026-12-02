@@ -3,9 +3,9 @@
   "articles": {
     "hummus-guide": {
       "mode": "explainer",
-      "intent": "Non-brand hummus definition, daily eating, nutrition/portion, DIY and storage.",
-      "title": "鷹嘴豆泥是什麼？Hummus 的吃法、營養與保存一次看懂",
-      "description": "鷹嘴豆泥 Hummus 怎麼吃、熱量怎麼看？從芝麻醬與中世紀食譜，整理早餐、捲餅、餐盤搭配，對照熟豆與豆泥的每100g營養，並說明自製、冷藏解凍與份量換算，連到 Wave 商品介紹與當期組合。",
+      "intent": "Non-brand hummus definition, Taiwan eating, calories/label reading, Taiwan-portion DIY (tahini vs roasted sesame paste, no-tahini), storage principles, kids/allergy, where to buy.",
+      "title": "鷹嘴豆泥是什麼？Hummus 怎麼吃、熱量、保存與哪裡買",
+      "description": "鷹嘴豆泥 Hummus 是熟鷹嘴豆加芝麻醬 Tahini、檸檬、蒜和橄欖油打成的鹹味豆泥。在台灣怎麼吃、熱量怎麼看標示、用台灣買得到的材料怎麼做（含不加芝麻醬的版本）、怎麼保存、小孩與芝麻過敏要注意什麼，以及哪裡買。",
       "image": "/assets/hummus-guide/cover-v1.webp",
       "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤，搭配鷹嘴豆泥吃法、營養與保存主題標題。",
       "productNames": [],
@@ -15,7 +15,7 @@
       ],
       "publicationState": "published",
       "datePublished": "2026-10-13",
-      "dateModified": "2026-10-13",
+      "dateModified": "2026-12-02",
       "datePrepared": "2026-10-13"
     },
     "insta360-ezway": {

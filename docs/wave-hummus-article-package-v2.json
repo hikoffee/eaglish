@@ -1,0 +1,104 @@
+{
+  "schema": "eaglish.article-package/v1",
+  "editorialStatus": "Grace 重寫（Hiram 2026-12-02 14:30：鷹嘴豆泥兩篇全部重寫，網址不變；Kingdom PR #1 留言 7338594831，decisions/2026-12-02-hiram-hummus-rewrite-pr8-rebase.md）。draft PR 待 Elio 審、Hiram 點頭才上線。",
+  "identity": {
+    "productId": "wave-hummus",
+    "slug": "wave-hummus",
+    "title": "Wave 鷹嘴豆泥怎麼選？經典款與香料烤蔬菜、解凍保存與團購組合"
+  },
+  "scope": "商品文：Wave 這盒從哪來、解凍使用、兩款怎麼選、盒數、本產品保存與團購規則。通用吃法、熱量、自製、保存原則、小孩與過敏一般原則放知識文 /blog/hummus-guide/，兩篇互連。",
+  "sources": [
+    {
+      "kind": "sheet",
+      "url": "Google Sheet「現正開團」Wave 鷹嘴豆泥列",
+      "readAt": "2026-12-02",
+      "facts": [
+        "品牌欄：Wave 鷹嘴豆泥（catalog 綁定用）",
+        "類型：長期；開團日期、結束日期空白",
+        "連結：https://www.asimonshop.com/one-page-stores/eaglishfamily-1"
+      ]
+    },
+    {
+      "kind": "vendor-groupbuy-page",
+      "url": "https://www.asimonshop.com/one-page-stores/eaglishfamily-1",
+      "readAt": "2026-12-02",
+      "facts": [
+        "賣場名稱：鷹式一家&波 專屬賣場；「將波 Wave 餐廳中細緻風味，轉化為日常」",
+        "組合：經典即食盒單盒、6 盒、10 盒、15 盒；香料烤蔬菜即食盒 8 盒（價格不寫進文章，依團購頁）",
+        "開團規則：9/1 起至合作結束",
+        "黑貓冷凍宅配；當週訂單，下週週間出貨；天災或不可抗力順延",
+        "免運：經典 15 盒一組、香料蔬菜 8 盒一組；15＋15 皆免運；15＋10 時 10 盒付 $215；多種混搭時 15 盒以外依材積重量估運費",
+        "運費：1 盒 $160、6 盒 $160、10 盒 $215、15 盒免運",
+        "經典：300g±5g；成分 鷹嘴豆、以色列白芝麻醬、初榨橄欖油、檸檬汁、蒜頭、海鹽；含芝麻；產地臺灣",
+        "保存：常溫一天、冷藏 4°C 三天、冷凍六個月（解凍後冷藏四天）",
+        "食用：退冰後用湯匙攪拌至綿密均勻，可加初榨橄欖油；溫熱食微波 7 秒",
+        "冷凍食品、廚房現做，如單因味道不符合預期，恕不退換貨"
+      ]
+    },
+    {
+      "kind": "vendor-product-page",
+      "url": "https://www.asimonshop.com/products/6a98fdc64c30ef7f638ffd41",
+      "readAt": "2026-12-02",
+      "facts": [
+        "鷹式一家｜鷹嘴豆泥香料烤蔬菜即時盒 8 盒裝",
+        "300g±5g；成分 鷹嘴豆、以色列白芝麻醬、初榨橄欖油、番茄、洋蔥、紅甜椒、紅辣椒、蒜頭、香料混合物、海鹽；含芝麻；產地臺灣",
+        "保存與食用方式同經典款；送貨 黑貓-冷凍；付款 信用卡（Visa／MasterCard／JCB）",
+        "賣場聯絡：猶沐文化有限公司，info@asimonforyou.com，週三至週五 10:00-17:00（頁尾）"
+      ]
+    },
+    {
+      "kind": "vendor-product-page",
+      "url": "https://www.asimonshop.com/products/6721f46740cc76000b2398cf",
+      "readAt": "2026-12-02",
+      "facts": ["經典原味單盒：規格、成分、保存與團購頁相同"]
+    },
+    {
+      "kind": "brand-page",
+      "url": "https://www.asimonshop.com/pages/wave-jaffa-cuisine-press",
+      "readAt": "2026-12-02",
+      "facts": [
+        "波 WAVE Jaffa Cuisine Lab：台北的以色列料理餐廳，空間以特拉維夫－雅法為主題",
+        "主理人波阿斯（Boaz）到以色列旅行二十多次，把以色列美食帶回台灣",
+        "以鷹嘴豆泥為主角的餐點"
+      ]
+    }
+  ],
+  "notStated": [
+    "營養標示（團購頁與商品頁都沒有列，文章不寫 Wave 的熱量）",
+    "香料烤蔬菜的盒上標示照片（成分取自 Wave 賣場商品頁）",
+    "冷藏三天與解凍後冷藏四天的差別：文章照字面寫成「沒冷凍直接冷藏三天、冷凍後解凍四天」，待盒上標示覆核"
+  ],
+  "excludedClaims": [
+    "賣場行銷句不當事實：低 GI、高蛋白、超級食物、低卡、減重、控糖、飲控與健身首選",
+    "不寫實訪、家庭試吃、照片來源句"
+  ],
+  "media": "封面、商品卡沿用 Wave 授權的菇類餐盤照片，副標改「經典款與香料烤蔬菜」重截；經典款盒子 classic-box.webp 取自 Wave 賣場商品圖；香料烤蔬菜用既有授權照 toast.webp（可見藍色 ROASTED VEGETABLES 盒蓋）。賣場的香料烤蔬菜商品圖只有 200px，需要更清楚的單盒照片列給 Hiram。",
+  "technicalSeo": {
+    "author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"},
+    "datePublished": "2026-09-08",
+    "dateModified": "2026-12-02",
+    "social": {"ogImage": "https://www.eaglish.store/assets/wave/cover.webp", "width": 1600, "height": 1000},
+    "structuredData": ["Article", "BreadcrumbList"],
+    "crawlableOfferFallback": "/"
+  },
+  "siteIntegration": {
+    "brand": "Wave 鷹嘴豆泥",
+    "category": "餐桌日常",
+    "journalCategory": "食品",
+    "excerpt": "Wave 鷹嘴豆泥經典款和香料烤蔬菜成分差在哪、到貨怎麼解凍、300g 一盒吃幾次要買幾盒，加上常溫、冷藏、冷凍、解凍後的保存天數與免運組合。",
+    "readLabel": "看兩款怎麼選 →",
+    "cover": "/assets/wave/cover.webp",
+    "card": "/assets/wave/product-card.webp",
+    "coverSource": "/assets/wave/cover-source.html",
+    "coverIdentity": "Wave 鷹嘴豆泥",
+    "catalogKey": "wave",
+    "coverReview": {
+      "identityVisible": true,
+      "realPhotoPreserved": true,
+      "mobileCardLegible": true,
+      "viewportWidths": [320, 390, 768, 1440],
+      "reviewer": "Grace",
+      "reviewScope": "Grace 2026-12-02 重寫時重截封面與商品卡：只把副標從「直接吃、沾蔬菜、配烤肉」改成「經典款與香料烤蔬菜」，菇類餐盤照片未重畫；看過 1600×1000 封面、1000×750 商品卡原圖與 320/390/768/1440 文章頁渲染，Wave 鷹嘴豆泥字樣清楚、副標單行。"
+    }
+  }
+}
