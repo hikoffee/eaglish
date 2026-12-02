@@ -48,6 +48,12 @@ test('GB-079 review (Elio 2026-12-02): title has no size claim, names spelled ri
   assert.equal(content.entry('Yookido 水玩具＋trixie 背包').displayName, 'Yookidoo 戲水玩具＋trixie 背包');
   for (const f of ['guides/index.html', 'blog/yookidoo-trixie/index.html', 'blog/maylily-copper-pearl/index.html']) assert.doesNotMatch(read(f), /Yookido 水玩具/, f);
   assert.doesNotMatch(read('blog/index.html'), /團購到 12\/15|團購到 12\/31。/);
+  const journal = read('blog/index.html');
+  for (const key of ['yookidooTrixie', 'maylilyCopperPearl']) {
+    const card = journal.match(new RegExp(`<article class="article-card" data-article="${key}"[\\s\\S]*?</article>`))[0];
+    assert.match(card, /結束日依團購頁為準/, key);
+    assert.doesNotMatch(card, /12\/15|12\/31/, key);
+  }
   const m = read('blog/maylily-copper-pearl/index.html');
   assert.match(m, /不收大來（Diners）、美國運通（AmEx）和銀聯/);
   assert.match(read('blog/janod-magnetibook/index.html'), /<h1>[^<]*<span class="nowrap">Magnéti’book<\/span>/);
