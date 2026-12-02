@@ -1,9 +1,9 @@
 {
   "counts": {
     "pages": 157,
-    "blocking": 2,
+    "blocking": 0,
     "warnings": 50,
-    "total": 52
+    "total": 50
   },
   "findings": [
     {
@@ -68,20 +68,6 @@
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
       "index": 11939
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/wenlu/",
-      "file": "blog/kids-learning-apps/index.html",
-      "index": 15432
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/zhuyin-apps/",
-      "file": "blog/kids-learning-apps/index.html",
-      "index": 15485
     },
     {
       "level": "warn",
