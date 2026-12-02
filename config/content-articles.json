@@ -1352,11 +1352,11 @@
     },
     "kids-sunglasses-guide": {
       "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡 怎麼選, 寶寶 太陽眼鏡, 兒童太陽眼鏡 UV",
-      "title": "兒童太陽眼鏡怎麼選？鏡片、鏡腳、適合年齡一次看",
-      "description": "兒童太陽眼鏡怎麼選：先確認能擋紫外線（UV400 或 100% UVA／UVB），再看孩子戴不戴得住。整理寶寶幾個月可以戴、鏡片深淺分類和偏光差在哪、一體成型軟框與可折鏡腳怎麼挑，散步、海邊、雪地的需求，以及 Ki ET LA 各系列怎麼對年齡。",
+      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡, 兒童太陽眼鏡 需要嗎, 寶寶 太陽眼鏡 幾歲",
+      "title": "兒童太陽眼鏡需要嗎？幾歲可以戴、UV400 和偏光差在哪",
+      "description": "兒童太陽眼鏡需要嗎？孩子的眼睛也要擋紫外線，但未滿 6 個月先靠遮蔭。整理寶寶幾歲可以戴、UV400 和鏡片深淺分類、偏光各代表什麼、一體成型軟框和可折鏡腳差在哪、怎麼看戴不戴得住，以及散步、海邊、雪地的需求。",
       "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
-      "alt": "兒童太陽眼鏡怎麼選：鏡片、鏡腳、適合年齡",
+      "alt": "兒童太陽眼鏡：幾歲可以戴、UV400 和偏光差在哪",
       "productNames": [],
       "cluster": "family",
       "relatedArticles": [
