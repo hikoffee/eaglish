@@ -1157,16 +1157,16 @@
   ],
   "Wave 鷹嘴豆泥": [
    {
-    "src": "/assets/wave/pita.webp",
-    "alt": "以皮塔餅沾取鷹嘴豆泥"
+    "src": "/assets/wave/mushroom.webp",
+    "alt": "白色圓盤裡鋪一層淡色鷹嘴豆泥，上面放炒過的菇類和芝麻葉"
+   },
+   {
+    "src": "/assets/wave/classic-box.webp",
+    "alt": "Wave 鷹嘴豆泥經典款，橘色盒蓋上印著 HUMMUS 與 CLASSIC FLAVORS"
    },
    {
     "src": "/assets/wave/toast.webp",
-    "alt": "把鷹嘴豆泥抹在麵包上"
-   },
-   {
-    "src": "/assets/wave/mushroom.webp",
-    "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤"
+    "alt": "把鷹嘴豆泥抹在麵包上，旁邊是印著 ROASTED VEGETABLES 的藍色香料烤蔬菜盒蓋"
    }
   ],
   "EBEN康普茶": [
