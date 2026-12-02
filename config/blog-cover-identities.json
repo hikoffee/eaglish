@@ -2250,6 +2250,69 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 kinyo-adapter cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
       }
+    },
+    "/blog/yookidoo-trixie/": {
+      "identity": "Yookidoo",
+      "image": "/assets/yookidoo-trixie/cover.webp",
+      "imageSha256": "a23ee2630e49a94e79d72be7ef154ba32be0646065877a6ad61d70bbb5a35878",
+      "source": "/assets/yookidoo-trixie/cover-source.html",
+      "sourceSha256": "f37c16862a75910ddeda368b3fd02926006fc05552f0d887988c739c824bcc0b",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "a23ee2630e49a94e79d72be7ef154ba32be0646065877a6ad61d70bbb5a35878",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 yookidoo-trixie cover.webp 原圖與 320/390/768/1440 渲染：Yookidoo 字樣與標題可讀，右欄單行不換行。"
+      }
+    },
+    "/blog/maylily-copper-pearl/": {
+      "identity": "Maylily",
+      "image": "/assets/maylily-copper-pearl/cover.webp",
+      "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+      "source": "/assets/maylily-copper-pearl/cover-source.html",
+      "sourceSha256": "5bdad29b2f408f7821b5885f497e344653c0b1a85ae6674bbbb12f27d7a68e68",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 maylily-copper-pearl cover.webp 原圖與 320/390/768/1440 渲染：Maylily 字樣與標題可讀，右欄單行不換行。"
+      }
+    },
+    "/blog/janod-magnetibook/": {
+      "identity": "Janod",
+      "image": "/assets/janod-magnetibook/cover.webp",
+      "imageSha256": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+      "source": "/assets/janod-magnetibook/cover-source.html",
+      "sourceSha256": "4a589230e68edecf85357b94145f8ae5d7237403c333b431cd6d30e7cfc53a65",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e9ae9072b8bd578b311951f2258110c561f3a02f9daf0b79c4ec4392626e3fea",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
+      }
     }
   }
 }

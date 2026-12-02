@@ -2,6 +2,58 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "Maylily旅行小睡床&Copper Pearl": [
+   {
+    "src": "/assets/maylily-copper-pearl/maylily-nest.webp",
+    "alt": "Maylily 竹纖柔雲雙面睡窩，灰色邊框內是藍色鳥語花紋"
+   },
+   {
+    "src": "/assets/maylily-copper-pearl/maylily-blanket.webp",
+    "alt": "Maylily 竹纖珍愛織毯，米色織紋，捲起來的樣子"
+   },
+   {
+    "src": "/assets/maylily-copper-pearl/copper-pearl-swaddle.webp",
+    "alt": "Copper Pearl 絲滑超彈包巾，粉色底印著童話公主圖案"
+   },
+   {
+    "src": "/assets/maylily-copper-pearl/copper-pearl-hat.webp",
+    "alt": "Copper Pearl 絲滑超彈扭結嬰兒帽，頭頂打結，童話公主圖案"
+   },
+   {
+    "src": "/assets/maylily-copper-pearl/copper-pearl-bib.webp",
+    "alt": "Copper Pearl 時尚三角兜 4 件組，四條不同花色的三角圍兜"
+   },
+   {
+    "src": "/assets/maylily-copper-pearl/copper-pearl-burp.webp",
+    "alt": "Copper Pearl 時尚拍嗝巾 3 件組，長方形的三條拍嗝巾"
+   }
+  ],
+  "Yookido 水玩具＋trixie 背包": [
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-fishing.webp",
+    "alt": "Yookidoo 小漁夫釣魚桶：橘色桶子、釣竿和三隻小魚"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
+    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-pirate.webp",
+    "alt": "Yookidoo 冒險海盜鴨與可替換的帽子、眼罩、船錨配件"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-fountain.webp",
+    "alt": "Yookidoo 魔法小鴨噴泉，條紋底座上有三隻小鴨"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/trixie-fox-dino.webp",
+    "alt": "trixie 狐狸背包和恐龍背包，分別掛在兩台滑板車的握把上"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/trixie-toddler-dino.webp",
+    "alt": "trixie 動物造型幼幼背包威力恐龍款，綠色背包上有恐龍臉和背刺"
+   }
+  ],
   "KINYO 萬國轉接頭": [
    {
     "src": "/assets/kinyo/adapter-mini.webp",

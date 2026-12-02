@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 154,
+    "pages": 157,
     "blocking": 0,
-    "warnings": 49,
-    "total": 49
+    "warnings": 52,
+    "total": 52
   },
   "findings": [
     {
@@ -18,21 +18,21 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13913
+      "index": 13880
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16861
+      "index": 16895
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13133
+      "index": 13145
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14879
+      "index": 14863
     },
     {
       "level": "warn",
@@ -67,7 +67,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11942
+      "index": 11941
     },
     {
       "level": "warn",
@@ -89,6 +89,20 @@
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
       "index": 13797
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
+      "file": "blog/maylily-copper-pearl/index.html",
+      "index": 13905
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
+      "file": "blog/yookidoo-trixie/index.html",
+      "index": 13648
     },
     {
       "level": "warn",
@@ -254,6 +268,13 @@
     {
       "level": "warn",
       "category": "images",
+      "message": "Image exceeds 350KB (466KB): /assets/yookidoo-trixie/trixie-fox-dino.webp. File weight alone does not guarantee ranking; only flagged for review.",
+      "file": "blog/yookidoo-trixie/index.html",
+      "index": 8269
+    },
+    {
+      "level": "warn",
+      "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/zoofamily-kids-camera/index.html",
       "index": 6866
@@ -277,49 +298,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9279
+      "index": 9350
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9393
+      "index": 9464
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9507
+      "index": 9578
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9620
+      "index": 9691
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9734
+      "index": 9805
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 65779
+      "index": 66860
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 65779
+      "index": 66860
     },
     {
       "level": "warn",
