@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "80e642a0c6c4dc30cdba9a770c9d344fd22b359feab0d49a7fc3225ea3869772",
+      "expectedSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
       "countryIds": [
         "norway",
         "netherlands",
@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "3a783b98d87afbc3fd3588033aa7fda3fb94028a7d14fccdd3631df46f2fe79a",
+      "expectedSha256": "820246e0cb0e116ad78176969792148be67fce2707c6e4d511e99cd8bf61754e",
       "countryIds": [
         "japan"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "09edb58d49f499aba9d4a6809f40ad59b9348004363f5238839495f036fb510a",
+      "expectedSha256": "96e459c5cf23fc16a706df8dd74cba6332d10fcc74f98b262b4bcb23943653a4",
       "countryIds": [
         "thailand"
       ],
@@ -62,7 +62,7 @@
     },
     {
       "dataPath": "trip/data/cebu-bohol-approved-travel-v1.json",
-      "expectedSha256": "9d452287100cae918e6b12d700ff1855541fbee4a38f91cc199d6b5acbca3c93",
+      "expectedSha256": "50486ab1b1e2752b63ae157c37fdc1964b34f68e32db21516f44fae4a97d60cc",
       "countryIds": [
         "philippines"
       ],
@@ -73,7 +73,7 @@
     },
     {
       "dataPath": "trip/data/new-zealand-approved-travel-v1.json",
-      "expectedSha256": "ac2da17a274fa6c9318c4693b689578b8b8e1118c5d933f5549be5f6df995d18",
+      "expectedSha256": "23abe6d5b10869d0daea7fd101d632df698f43a3fd65c4e178fb98625f8992ca",
       "countryIds": [
         "new-zealand"
       ],
@@ -91,7 +91,7 @@
     },
     {
       "dataPath": "trip/data/uae-approved-travel-v1.json",
-      "expectedSha256": "1cee2b3e3448a7a966d9583469cc3d9ffb43616247d99f153e142b9021fc69ba",
+      "expectedSha256": "033791170ee61832dcc099d8e5597e43464afca5a36018028174e75392a175fc",
       "countryIds": [
         "uae"
       ],
