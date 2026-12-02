@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 154,
+    "pages": 153,
     "blocking": 0,
-    "warnings": 49,
-    "total": 49
+    "warnings": 48,
+    "total": 48
   },
   "findings": [
     {
@@ -320,13 +320,6 @@
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
       "index": 65779
-    },
-    {
-      "level": "warn",
-      "category": "images",
-      "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
-      "file": "trip/flights/index.html",
-      "index": 8797
     },
     {
       "level": "warn",
