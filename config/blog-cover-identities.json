@@ -2314,6 +2314,27 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
+    "/blog/when-to-learn-zhuyin/": {
+      "identity": "學注音",
+      "image": "/assets/when-to-learn-zhuyin/cover.webp",
+      "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+      "source": "/assets/when-to-learn-zhuyin/cover-source.html",
+      "sourceSha256": "57ed67364dfd364b8f5415a0a43c04b788d5f5812a4cf7ee24ebcc07a9a29096",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 when-to-learn-zhuyin cover.webp 原圖與 320/390/768/1440 渲染：左欄「幾歲開始學注音？」與右欄單行「正音班、教材、App 怎麼看」不重複、可讀；紙本教材格為站上既有的ㄅㄆㄇ商店街套裝實拍（assets/kidsread），遊戲格為問路商店截圖。"
+      }
+    },
     "/blog/zhuyin-apps/": {
       "identity": "注音App",
       "image": "/assets/zhuyin-apps/cover.webp",
