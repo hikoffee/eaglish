@@ -2314,6 +2314,28 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
+    "/blog/christmas-gifts-kids/": {
+      "identity": "聖誕禮物",
+      "image": "/assets/guides/christmas-gifts-kids/cover.webp",
+      "imageSha256": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+      "source": "/assets/guides/christmas-gifts-kids/cover-source.html",
+      "sourceSha256": "9e5df8b6a555fca5bf464b0e76f5e77df1a9aee90febbbfee59d8609cbe9cd38",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+        "mobileCardLegible": true,
+        "note": "站內兩兄弟玩 MiToy 米積木的照片完整保留在左側，右側卡片「聖誕禮物怎麼挑」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/leofoo-2d1n/": {
       "identity": "六福",
       "image": "/assets/guides/leofoo-2d1n/cover.webp",
