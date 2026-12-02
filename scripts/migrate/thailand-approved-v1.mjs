@@ -230,7 +230,7 @@ for(const first of Object.keys(order))for(const size of [1,2,3]){
 }
 const thailand={id:'thailand',path:'/trip/thailand/',name:'泰國',englishName:'Thailand',flag:'🇹🇭',
  title:'泰國親子旅行：曼谷、清邁、清萊',metadataTitle:'泰國自由行：曼谷、清邁、清萊景點與行程｜鷹家遠行所',
- description:'看實訪照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。',
+ description:'看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。',
  intro:[`${plain(overview[2]).split('。')[0]}。`,`${plain(overview[2]).split('。').slice(1).join('。').trim()}`].filter(Boolean),
  author:'鷹式一家',updatedOn:'2026-09-27',sourceIds:hubVideoIds,cityIds:['bangkok','chiang-mai','chiang-rai'],image:'cm-thai-dress-family',
  presentation:{overviewTitle:'旅行總覽',overviewText:plain(overview[2]),
