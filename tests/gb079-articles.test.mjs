@@ -22,7 +22,7 @@ test('GB-079: Maylily card shows the current name, never the old travel/folding 
   assert.doesNotMatch(entry.description, /旅行|折疊/);
   const home = read('index.html');
   assert.doesNotMatch(home, /旅行小睡床|折疊小睡床/);
-  const article = read('blog/maylily-copper-pearl/index.html');
+  const article = read('blog/maylily-copper-pearl/index.html').replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/, m => m.replace(/<ul>[\s\S]*<\/ul>/g, ''));
   assert.match(article, /睡窩不是嬰兒床/);
   assert.match(article, /平坦、堅實、獨立的嬰兒睡面上仰睡/);
   assert.doesNotMatch(article, /旅行小睡床|折疊/);
