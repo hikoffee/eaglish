@@ -1349,6 +1349,23 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "kids-sunglasses-guide": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡 怎麼選, 寶寶 太陽眼鏡, 兒童太陽眼鏡 UV",
+      "title": "兒童太陽眼鏡怎麼選？鏡片、鏡腳、適合年齡一次看",
+      "description": "兒童太陽眼鏡怎麼選：先確認能擋紫外線（UV400 或 100% UVA／UVB），再看孩子戴不戴得住。整理寶寶幾個月可以戴、鏡片深淺分類和偏光差在哪、一體成型軟框與可折鏡腳怎麼挑，散步、海邊、雪地的需求，以及 Ki ET LA 各系列怎麼對年齡。",
+      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
+      "alt": "兒童太陽眼鏡怎麼選：鏡片、鏡腳、適合年齡",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kietla-kids-sunglasses"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }

@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/kids-sunglasses-guide/": {
+      "identity": "兒童太陽眼鏡",
+      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
+      "imageSha256": "09e1db69031703ec61e5346da9c52564cd8d22de34dad711c81f50e23462fdb5",
+      "source": "/assets/guides/kids-sunglasses-guide/cover-source.html",
+      "sourceSha256": "7bc0589106d1f09300f3bb3a239c89ab07d546ea2a776ddeabd9133678a9e90a",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "09e1db69031703ec61e5346da9c52564cd8d22de34dad711c81f50e23462fdb5",
+        "mobileCardLegible": true,
+        "note": "左欄標題「兒童太陽眼鏡怎麼選」，右欄兩格：0–1 歲 DIABOLA（在熙配戴照＋商品圖）、1–12 歲 WAZZ（在恩配戴照＋商品圖），右欄標題單行；480 寬卡片字可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
