@@ -929,6 +929,21 @@
       1440
     ]
   },
+  "solid-state-power-bank": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace 寫稿助手（Claude）",
+    "reviewedOn": "2026-12-02",
+    "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 GUXON 七色商品圖與四格選購重點。"
+  },
   "lunar-new-year-trip-kids": {
     "identityVisible": true,
     "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",

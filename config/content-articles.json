@@ -1419,6 +1419,23 @@
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
     },
+    "solid-state-power-bank": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 固態電池 行動電源, 半固態 行動電源, 固態電解質 行動電源",
+      "title": "固態電池行動電源是什麼？和一般鋰電池差在哪、怎麼挑",
+      "description": "固態電池行動電源和一般鋰電池行動電源，差在電解質是液體還是固體、膠狀，不是容量。整理半固態是什麼、廠商說的不易漏液怎麼讀，以及挑行動電源要看的 Wh、重量、自帶線、輸出和 BSMI 認證，以 GUXON 極方塊為例。",
+      "image": "/assets/guides/solid-state-power-bank/cover.webp",
+      "alt": "固態電池行動電源：差在電解質，不在容量",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
+    },
     "lunar-new-year-trip-kids": {
       "mode": "explainer",
       "intent": "Migrated guide (旅遊比較): 春節 親子 出國, 過年帶小孩出國, 春節出國 推薦",
