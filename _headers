@@ -4,3 +4,7 @@ https://:project.pages.dev/*
 
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
+
+# 正式網域：HSTS（一年；不加 includeSubDomains，避免影響 eaglish.store 底下其他子網域）。
+https://www.eaglish.store/*
+  Strict-Transport-Security: max-age=31536000

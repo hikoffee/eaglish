@@ -135,7 +135,7 @@
         buy.className = "hero-buy";
         buy.href = c.url;
         buy.target = "_blank";
-        buy.rel = "noopener noreferrer";
+        buy.rel = "sponsored nofollow noopener noreferrer";
         buy.dataset.buyKey = c.key;
         buy.innerHTML = '去團購<span aria-hidden="true">↗</span>';
         buy.setAttribute("aria-label", `去團購：${item.brands?.[0] || item.title}`);

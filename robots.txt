@@ -3,4 +3,35 @@ Allow: /
 Disallow: /lab/
 Disallow: /docs/
 
+# AI 與搜尋爬蟲：明確寫出，政策和上面相同（開放，/lab/、/docs/ 不收）。
+User-agent: GPTBot
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
+User-agent: CCBot
+Allow: /
+Disallow: /lab/
+Disallow: /docs/
+
 Sitemap: https://www.eaglish.store/sitemap.xml
