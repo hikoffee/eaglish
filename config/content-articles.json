@@ -20,9 +20,9 @@
     },
     "insta360-ezway": {
       "mode": "explainer",
-      "intent": "How to complete EZ WAY self-use declaration, real-name delegation and paper delegation for Insta360 official-store imports to Taiwan.",
-      "title": "Insta360 官網買相機，FedEx 要你填 EZ WAY：清單空白不用等，自己按「新增」",
-      "description": "從 Insta360 官方商城買相機寄到台灣，要在 EZ WAY 完成 NCC 自用切結書、海關實名委任、紙本委任書三件事。切結書和紙本委任書清單空白是正常的，要自己按「新增」；實名委任等推播後點「申報相符」。附數量限制、課稅與保固常見問題。",
+      "intent": "Taiwan customs guide for Insta360 official-store imports: EZ WAY self-use declaration, real-name and paper delegation, duty and VAT, carriers, delivery time, returns and warranty.",
+      "title": "Insta360 官網台灣清關攻略：EZ WAY、關稅與 NCC 切結書怎麼做",
+      "description": "從 Insta360 官方商城寄到台灣：收到 EZ WAY 推播先核對再確認委任，需要 NCC 自用切結書時依通知補件，表單清單空白就按「新增」。另整理關稅與營業稅怎麼算、被代收怎麼辦、FedEx 和 DHL 差在哪、到貨時程、退貨與保固維修。",
       "image": "/assets/insta360-ezway/cover.webp",
       "alt": "Insta360 官網直營 EZ WAY 報關教學：切結書清單空白，自己按新增",
       "productNames": [],
@@ -32,7 +32,7 @@
       ],
       "publicationState": "published",
       "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "datePrepared": "2026-11-17"
     },
     "kidsread": {
@@ -1344,24 +1344,6 @@
       "cluster": "family",
       "relatedArticles": [
         "magnetic-tiles"
-      ],
-      "publicationState": "published",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "datePrepared": "2026-12-02"
-    },
-    "power-bank-on-plane": {
-      "mode": "explainer",
-      "intent": "Migrated guide (親子旅行): 行動電源 飛機, 行動電源 可以托運嗎, 行動電源 登機",
-      "title": "行動電源可以帶上飛機嗎？2026 年規定一次看：Wh 怎麼算、帶幾個、能不能託運",
-      "description": "行動電源可以帶上飛機，但只能放隨身行李、不能託運。100Wh 以下不用申請；台灣從 2026 年 4 月 8 日起每人最多帶 2 個，飛行途中不能使用也不能充電。整理 mAh 怎麼換算 Wh、為什麼不能託運、中國境內航班的 3C 規定，和帶小孩出門前怎麼準備。",
-      "image": "/assets/guides/power-bank-on-plane/cover.webp",
-      "alt": "行動電源能帶上飛機嗎：隨身不託運，每人 2 個",
-      "productNames": [],
-      "cluster": "family",
-      "relatedArticles": [
-        "guxon",
-        "flying-with-baby"
       ],
       "publicationState": "published",
       "datePublished": "2026-12-02",

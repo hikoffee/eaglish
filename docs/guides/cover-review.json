@@ -928,20 +928,5 @@
       768,
       1440
     ]
-  },
-  "power-bank-on-plane": {
-    "identityVisible": true,
-    "realPhotoPreserved": true,
-    "imageSha256": "1addce30f2f73afe828acb8d720d896f14d8f7db153ac267237b36fd05f85ce1",
-    "viewportWidths": [
-      320,
-      390,
-      768,
-      1440
-    ],
-    "mobileCardLegible": true,
-    "reviewedBy": "Grace 寫稿助手（Claude）",
-    "reviewedOn": "2026-12-02",
-    "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 GUXON 七色商品圖與 Wh 三級文字卡。"
   }
 }
