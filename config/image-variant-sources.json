@@ -1322,5 +1322,13 @@
   "/assets/zoofamily-kids-camera/product-card-960.webp": {
     "source": "e5d9fb35d4316726eaa810beb477926870602aff41a4fb0c384bec90d3a40cbe",
     "variant": "8f66ffd9c511c32ebb2fc02020fd64607750e055f6a1ce103a28466963a23768"
+  },
+  "/assets/wenlu-price/cover-480.webp": {
+    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+    "variant": "944570d0a373cf3fd57c02e520b1ca10f3f0b6948871e4b022973d5871668d51"
+  },
+  "/assets/wenlu-price/cover-960.webp": {
+    "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+    "variant": "e76c034d74efc03dc15d4c8e2b52d474fdc052d54fc2bc1392e2600078655b65"
   }
 }
