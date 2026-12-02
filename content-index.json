@@ -72,13 +72,15 @@
         "ARSENAL",
         "萬用剪刀",
         "食物剪刀",
+        "食物剪",
+        "不鏽鋼食物剪",
         "廚房剪刀",
         "可拆式剪刀"
       ],
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "dc98e6d33b6381128a560f67dcb87ae0cdbe6a403c3d68b3090e86f2a03048a6"
+      "sourceHash": "f09dc44f1a5eee8ab9363aaca3b12e1f1bab999e7de4cb02dee00b2452a509de"
     },
     {
       "slug": "alzipmat",
@@ -1241,7 +1243,7 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "9cba5aa5639cd7c3a1d6db8242e8ef7cd606466ab4dce2c87eb76c18a25e143c"
+      "sourceHash": "cd31730eb1a516f4c50b59a52d0cd6bd997d94b47f078551d1618f71da09cd32"
     },
     {
       "slug": "guxon",
@@ -1288,7 +1290,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "73b75fd4237661839dd26672b8ccf86a57d7c1efd31c92f2ef71aaecc5d5b1b8"
+      "sourceHash": "f42a7c4d2c457043cca7ed187ada56e34e8ee6a354aed8b2e59fe2b80386d808"
     },
     {
       "slug": "hereu-tag",
@@ -2851,7 +2853,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "68185cc58d6b48f015be6a4becd77fbb43cc79d609670114f227d343a9a5a3d0"
+      "sourceHash": "4bad4af783844b269d495c135ef8c405a194234baa9ac7ea5f04e30d60cd1dad"
     },
     {
       "slug": "sobble-mat",
