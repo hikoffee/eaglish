@@ -2744,6 +2744,28 @@
           1440
         ]
       }
+    },
+    "/blog/english-picture-books/": {
+      "identity": "英文繪本",
+      "image": "/assets/guides/english-picture-books/cover.webp",
+      "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+      "source": "/assets/guides/english-picture-books/cover-source.html",
+      "sourceSha256": "3ca5cd8a36fa4670f0c76f28afce446a9f423600255bba0a981e88ec8d636328",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+        "mobileCardLegible": true,
+        "note": "兩兄弟在沙發上一起看書的站內家庭照完整保留在左側，右側卡片「英文繪本怎麼挑」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
