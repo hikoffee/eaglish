@@ -27,8 +27,8 @@ test('kinyo: one H1, resolvable chapters, crawlable fallback',()=>{
  assert.match(html,/<noscript>[\s\S]*?href="\/"/);
  assert.doesNotMatch(html,/https:\/\/example\.com\/offer/);
 });
-test('kinyo: listed in the journal with a hidden buy link',()=>{
- const card=readFileSync(new URL('../blog/index.html',import.meta.url),'utf8').match(/<article class="article-card" data-article="kinyo"[\s\S]*?<\/article>/)?.[0];
- assert.ok(card,'journal card');
- assert.ok(card.includes('<a class="buy" data-buy hidden>'));
+test('kinyo: GB-078 index page stays listed and links both split articles, which have their own journal cards',()=>{
+ const index=readFileSync(new URL('../blog/index.html',import.meta.url),'utf8');
+ for(const key of ['kinyo','kinyoTravelPot','kinyoAdapter']){const card=index.match(new RegExp(`<article class="article-card" data-article="${key}"[\\s\\S]*?<\\/article>`))?.[0];assert.ok(card,key);assert.ok(card.includes('<a class="buy" data-buy hidden>'),key);}
+ for(const href of ['/blog/kinyo-travel-pot/','/blog/kinyo-adapter/'])assert.ok(html.includes(`href="${href}"`),href);
 });

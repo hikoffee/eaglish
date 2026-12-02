@@ -939,21 +939,53 @@
     "source": "57be3e05538912782f8eb16bfd0162a9a2b3e561f4bab7f25d89b1a875828100",
     "variant": "7afb22f9fd530fa2c47b0b2e93ce608ba9c81d17dafc984b1b877b86f3652d37"
   },
+  "/assets/kinyo-adapter/cover-480.webp": {
+    "source": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+    "variant": "762ff97eb4c797660b433e6f48df06ebfd6c8f2e56bfcc258f4cf3b5e63cab71"
+  },
+  "/assets/kinyo-adapter/cover-960.webp": {
+    "source": "d073fa6e87f1bb1c173cab9e7ac3d386ffc2515394aed9cf3711da29e111e006",
+    "variant": "ccb54afc34d9f88b8252169993c1bc6ed4fc5d3f7a6d27628f8d0702b14c27e4"
+  },
+  "/assets/kinyo-adapter/product-card-480.webp": {
+    "source": "c6205a7c465dcb0cabde4818332cc3a0e51128f3e6115dec7f5fe506e452772e",
+    "variant": "cde9b17a1a7f156cadbc9451e194150c0303ada6a65b2cfbd96dab261a0d4132"
+  },
+  "/assets/kinyo-adapter/product-card-960.webp": {
+    "source": "c6205a7c465dcb0cabde4818332cc3a0e51128f3e6115dec7f5fe506e452772e",
+    "variant": "f802d7155ab8b4efc88f9111f15e6ea8c1fd5bace9fb222284a75fe39dae307c"
+  },
+  "/assets/kinyo-travel-pot/cover-480.webp": {
+    "source": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+    "variant": "ee00e6c1e53d1b20bd93310f29f8a7d9183ab6a49ebe82b3d3e54c57878c813c"
+  },
+  "/assets/kinyo-travel-pot/cover-960.webp": {
+    "source": "2330feb93e0a480162f14a87c2dc14138829866e4388acca72f4dbab11e2310b",
+    "variant": "8616f51443be26be8e22f017ca8e2d15bd901857c234b3706b1f89cd71463aad"
+  },
+  "/assets/kinyo-travel-pot/product-card-480.webp": {
+    "source": "026541864027aabe8b351051ec3ea6ba56b455d01ebb61e5e621d8ecde781fbb",
+    "variant": "7ba3500f4e9de758974a657e743566fe4cca81cc3f0a428a8265bf0805f4e7e7"
+  },
+  "/assets/kinyo-travel-pot/product-card-960.webp": {
+    "source": "026541864027aabe8b351051ec3ea6ba56b455d01ebb61e5e621d8ecde781fbb",
+    "variant": "d49353bb97c14c7fd002e6b1c92915169760804efdc9646e1a7230e79557102d"
+  },
   "/assets/kinyo/cover-480.webp": {
-    "source": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
-    "variant": "50b7cbda468924e9123aebdc32bcf7200e8752c6fa7092152a19725652af69b1"
+    "source": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
+    "variant": "40a31c0e1891f1f8f25f1c302e88a45a5fcf34108466ca95b70397d36874f1c8"
   },
   "/assets/kinyo/cover-960.webp": {
-    "source": "1a932e193cb29fc36ddd26c406fa3fa2e2cc474639a6a72124d5183b1074488e",
-    "variant": "1ecd00bd6355919863cb025247cc65d1750ddf31c826379c70d79d119c1ad22c"
+    "source": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
+    "variant": "2d66ea58a360f5c0bab75517a9074784a5648aec0f0416472f95397cb1844819"
   },
   "/assets/kinyo/product-card-480.webp": {
-    "source": "1157d459ae1e04e35f60191fcf33038cc40de1b40c442f13887aada84ee48166",
-    "variant": "1623e6f95f9ff1ed643cc25bdf38e2d9df5ffd7a2b156d7b59b801f10bea020b"
+    "source": "e74d507387758823a5ee75796a96a7b178cf0faab56e566c57a7bc615dccc4c3",
+    "variant": "5588689d0a42d917b56c95453fc4a17e2d6d637c7bc3bfefa1168f02a169d299"
   },
   "/assets/kinyo/product-card-960.webp": {
-    "source": "1157d459ae1e04e35f60191fcf33038cc40de1b40c442f13887aada84ee48166",
-    "variant": "5b65deebd160fcea176228ff94714eb14d66598845f81fa4948e587362fb86c0"
+    "source": "e74d507387758823a5ee75796a96a7b178cf0faab56e566c57a7bc615dccc4c3",
+    "variant": "0c2117b919d47a68b12d5652d1e88771591cec6b4496f0d207dda8cc9b231c5f"
   },
   "/assets/knsh/cover-480.webp": {
     "source": "f769a705cdffcc06017d8819953c8f5e46ec2454f6cbcbb4b76d4647b2c683b7",
