@@ -1,6 +1,6 @@
 # Playzu article versions
 
-The active public article at `/blog/playzu/` uses `vintage`, selected in `config/playzu-article-versions.json`. This version contains only the three mat patterns offered by the October purchase page, while keeping the current Sheet-resolved fail-closed offer behavior.
+The active public article at `/blog/playzu/` uses `garden` (December 2026 campaign, four garden patterns), selected in `config/playzu-article-versions.json`. It is not `vintage` (October) or `morocco` (November); those stay as versions. The article keeps the Sheet-resolved fail-closed offer button and never hard-codes the purchase URL; the end date is written as 「依團購頁為準」.
 
 The complete original article, its exact journal card and shared editorial entry are retained in `config/article-variants/playzu/all-series.json`. The original images have not been removed or overwritten. The archive is source JSON, not a second indexable article; no public toggle reveals unavailable patterns.
 

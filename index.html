@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-TW">
+<html lang="zh-Hant-TW">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="/design/design.css?v=20261112-filter-design" />
     <link rel="stylesheet" href="/design/mobile-grid.css?v=20261112-filter-design" />
     <link rel="stylesheet" href="/design/complete-content.css?v=20261112-filter-design" />
-    <link rel="stylesheet" href="/design/travel-entry.css?v=20261021-calendar-g1" />
+    <link rel="stylesheet" href="/design/travel-entry.css?v=20261202-rail" />
     <link rel="stylesheet" href="/design/welcome-guide.css?v=20261112-design-align" />
     <script defer src="/design/papaparse.min.js?v=20261021-calendar-g1"></script>
     <script defer src="/product-content.js?v=20261021-calendar-g1"></script>
@@ -19,6 +19,7 @@
     <script defer src="/design/catalog-core.js?v=20261129-guozi"></script>
     <script defer src="/design/design.js?v=20261125-upcoming"></script>
     <script defer src="/design/mobile-grid.js?v=20261021-calendar-g1"></script>
+    <script defer src="/design/travel-entry.js?v=20261202-rail"></script>
     <script defer src="/design/complete-content.js?v=20261021-calendar-g1"></script>
     <script defer src="/design/campaign-banners.js?v=20261108-luna-link"></script>
     <script defer src="/design/welcome-guide.js?v=20261112-design-align"></script>
@@ -32,21 +33,21 @@
     <meta property="og:url" content="https://www.eaglish.store/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_TW">
-    <meta property="og:image" content="https://www.eaglish.store/logo-eaglish-text.png">
+    <meta property="og:image" content="https://www.eaglish.store/assets/og/eaglish-share-1200x630.png">
     <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
     <link rel="manifest" href="/icons/site.webmanifest">
     <meta name="agd-partner-manual-verification">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.eaglish.store/#organization","name":"鷹家買物社","alternateName":["鷹式一家","Eaglish Family"],"url":"https://www.eaglish.store/","logo":"https://www.eaglish.store/logo-eaglish-text.png","sameAs":["https://www.facebook.com/eaglish.family/","https://www.instagram.com/eaglish.fam/","https://www.youtube.com/@eaglish.family"]},{"@type":"WebSite","@id":"https://www.eaglish.store/#website","url":"https://www.eaglish.store/","name":"鷹家買物社","alternateName":["鷹式一家團購","鷹式一家","Eaglish Family"],"inLanguage":"zh-TW","publisher":{"@id":"https://www.eaglish.store/#organization"}}]}</script>
-  <!-- site-navigation-assets:start --><link rel="stylesheet" href="/site-navigation.css?v=359cc265fd78"><!-- site-navigation-assets:end -->
-<meta property="og:image:alt" content="鷹家買物社">
-<meta property="og:image:width" content="720">
-<meta property="og:image:height" content="308">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.eaglish.store/#organization","name":"鷹家買物社","alternateName":["鷹式一家","Eaglish Family"],"url":"https://www.eaglish.store/","logo":"https://www.eaglish.store/logo-eaglish-text.png","sameAs":["https://www.facebook.com/eaglish.family/","https://www.instagram.com/eaglish.fam/","https://www.youtube.com/@eaglish.family","https://www.tiktok.com/@eaglish.family/"]},{"@type":"WebSite","@id":"https://www.eaglish.store/#website","url":"https://www.eaglish.store/","name":"鷹家買物社","alternateName":["鷹式一家團購","鷹式一家","Eaglish Family"],"inLanguage":"zh-Hant-TW","publisher":{"@id":"https://www.eaglish.store/#organization"}}]}</script>
+  <!-- site-navigation-assets:start --><link rel="stylesheet" href="/site-navigation.css?v=a179fd3cf17d"><!-- site-navigation-assets:end -->
+<meta property="og:image:alt" content="鷹式一家團購｜鷹家買物社：當期開團、折扣碼與選物誌">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="鷹式一家團購｜鷹家買物社：當期開團、折扣碼與選物誌">
 <meta name="twitter:description" content="鷹式一家 Eaglish Family 官方團購網站。看當期開團、團購行事曆、常駐折扣碼，以及鷹家親自用過的選物誌與親子旅行指南，從餐桌好食到居家生活與旅行選物。">
-<meta name="twitter:image" content="https://www.eaglish.store/logo-eaglish-text.png">
-<meta name="twitter:image:alt" content="鷹家買物社">
+<meta name="twitter:image" content="https://www.eaglish.store/assets/og/eaglish-share-1200x630.png">
+<meta name="twitter:image:alt" content="鷹式一家團購｜鷹家買物社：當期開團、折扣碼與選物誌">
 </head>
   <body>
     <a class="skip" href="#catalog">跳至團購商品</a>
@@ -104,11 +105,11 @@
         <div class="hero-carousel" data-editor-picks aria-label="Editor's Pick 選物文章" aria-roledescription="carousel">
           <div class="hero-visual">
             <div class="hero-slides">
-              <article class="hero-slide is-active" data-pick-key="aisenuoScissors" aria-label="第 1 篇精選文章">
-                <a class="hero-image-link" href="/blog/aisenuo-scissors/" aria-label="閱讀：愛森諾可拆式萬用剪刀：剪食物、開蟹殼、拆包裹，刀身拆開好清洗">
-                  <img src="/assets/aisenuo-scissors/cover.webp" alt="愛森諾可拆式萬用剪刀紅、綠、黑三色，刀身可拆開清洗" fetchpriority="high" width="1600" height="1000" srcset="/assets/aisenuo-scissors/cover-480.webp 480w, /assets/aisenuo-scissors/cover-960.webp 960w, /assets/aisenuo-scissors/cover.webp 1600w" sizes="(max-width:700px) 100vw, 50vw" decoding="async" loading="eager" />
+              <article class="hero-slide is-active" data-pick-key="kinyoAdapter" aria-label="第 1 篇精選文章">
+                <a class="hero-image-link" href="/blog/kinyo-adapter/" aria-label="閱讀：KINYO 萬國轉接頭怎麼選：迷你款、17W 雙插座、多合一旅行款差在哪">
+                  <img src="/assets/kinyo-adapter/cover.webp" alt="KINYO 多合一雙插座萬國轉接頭 17W；插頭對上了，全家一起充" fetchpriority="high" width="1600" height="1000" srcset="/assets/kinyo-adapter/cover-480.webp 480w, /assets/kinyo-adapter/cover-960.webp 960w, /assets/kinyo-adapter/cover.webp 1600w" sizes="(max-width:700px) 100vw, 50vw" decoding="async" loading="eager" />
                 </a>
-                <div class="hero-caption" aria-hidden="true"><strong>愛森諾可拆式萬用剪刀：剪食物、開蟹殼、拆包裹，刀身拆開好清洗</strong></div>
+                <div class="hero-caption" aria-hidden="true"><strong>KINYO 萬國轉接頭怎麼選：迷你款、17W 雙插座、多合一旅行款差在哪</strong></div>
                 <span class="photo-index">EDITOR'S PICK / 01</span>
               </article>
             </div>
@@ -275,9 +276,9 @@
     <div class="product-bottom"><a class="card-reading" href="/guides/">先看選購方向 ↗</a>
     </div></div></article>
 <article class="product-card" id="product-96dcfa52e4e8d0b0" data-snapshot-card>
-
+    <div class="product-picture"><a href="/blog/happymoon/" class="image-open"><img src="/assets/happymoon/product-card.webp" width="1000" height="750" alt="Happymoon" loading="lazy" decoding="async" fetchpriority="low" srcset="/assets/happymoon/product-card-480.webp 480w, /assets/happymoon/product-card-960.webp 960w, /assets/happymoon/product-card.webp 1000w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"></a></div>
     <div class="product-body"><span class="status">母嬰</span><h3>Happymoon</h3><p class="product-description">鄰居友善放電神器～從一歲玩到11歲，釋放無限活力，安全陪伴每個探索瞬間</p>
-    <div class="product-bottom"><a class="card-reading" href="/guides/">先看選購方向 ↗</a>
+    <div class="product-bottom"><a class="card-reading" href="/blog/happymoon/">Happymoon選購筆記 ↗</a>
     </div></div></article>
 <article class="product-card" id="product-chulu-aomori-drinks" data-snapshot-card>
     <div class="product-picture"><a href="/blog/chulu-aomori-drinks/" class="image-open"><img src="/assets/chulu-aomori-drinks/flavored.webp" width="1000" height="750" alt="台東初鹿&amp;青森蘋果汁" loading="lazy" decoding="async" fetchpriority="low" srcset="/assets/chulu-aomori-drinks/flavored-480.webp 480w, /assets/chulu-aomori-drinks/flavored-960.webp 960w, /assets/chulu-aomori-drinks/flavored.webp 1400w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"></a></div>
@@ -310,9 +311,9 @@
     <div class="product-bottom"><a class="card-reading" href="/blog/mitoy-rice-blocks/">MiToy米積木選購筆記 ↗</a>
     </div></div></article>
 <article class="product-card" id="product-8c578ff118c1d1e5" data-snapshot-card>
-
+    <div class="product-picture"><a href="/blog/kamee/" class="image-open"><img src="/assets/kamee/product-card.webp" width="1000" height="750" alt="Kamee" loading="lazy" decoding="async" fetchpriority="low" srcset="/assets/kamee/product-card-480.webp 480w, /assets/kamee/product-card-960.webp 960w, /assets/kamee/product-card.webp 1000w" sizes="(max-width:700px) 90vw, (max-width:1100px) 45vw, 30vw"></a></div>
     <div class="product-body"><span class="status">食品</span><h3>Kamee</h3><p class="product-description">客製化保健食品</p>
-    <div class="product-bottom"><a class="card-reading" href="/guides/">先看選購方向 ↗</a>
+    <div class="product-bottom"><a class="card-reading" href="/blog/kamee/">Kamee選購筆記 ↗</a>
     </div></div></article>
 <article class="product-card" id="product-84ea43dcce0460b9" data-snapshot-card>
 
@@ -454,16 +455,40 @@
   <div class="travel-entry-copy">
    <p class="eyebrow">鷹家遠行所 · 旅行指南</p>
    <h2 id="travel-entry-title">下一趟，<br>想一起去哪裡？</h2>
-   <p>把一家人走過的風景，整理成你的下一站。<br>從實訪照片找靈感，再看景點、交通與行程。</p>
+   <p>滑滑看，我們一家走過的 9 個國家。<br>從實訪照片找靈感，再看景點、交通與行程。</p>
    <a class="button primary" href="/trip/">探索所有目的地 <span aria-hidden="true">→</span></a>
   </div>
-  <div class="travel-entry-places"><a class="travel-entry-place" href="/trip/thailand/">
-   <div class="travel-entry-photo"><img src="/trip/assets/cm-thai-dress-family.webp" srcset="/trip/assets/cm-thai-dress-family-640.webp 640w, /trip/assets/cm-thai-dress-family-960.webp 960w, /trip/assets/cm-thai-dress-family.webp 1280w" sizes="(max-width: 700px) calc((100vw - 52px) / 2), (max-width: 1000px) calc((100vw - 100px) / 2), 350px" width="1280" height="853" alt="一家四口穿著泰服，站在清邁塔佩門的紅磚城牆前合照" style="object-position:50% 62%" loading="lazy" fetchpriority="low" decoding="async"></div>
-   <div class="travel-entry-caption"><span>THAILAND</span><h3>泰國 <span aria-hidden="true">→</span></h3><p>3 份城市・區域指南</p></div>
-  </a><a class="travel-entry-place" href="/trip/new-zealand/">
-   <div class="travel-entry-photo"><img src="/trip/assets/nz-wanaka-tree.webp" srcset="/trip/assets/nz-wanaka-tree-640.webp 640w, /trip/assets/nz-wanaka-tree-960.webp 960w, /trip/assets/nz-wanaka-tree.webp 1440w" sizes="(max-width: 700px) calc((100vw - 52px) / 2), (max-width: 1000px) calc((100vw - 100px) / 2), 350px" width="1440" height="960" alt="一家人在 Wānaka 湖畔合照，後方是湖中樹與群山" style="object-position:50% 60%" loading="lazy" fetchpriority="low" decoding="async"></div>
-   <div class="travel-entry-caption"><span>NEW ZEALAND</span><h3>紐西蘭 <span aria-hidden="true">→</span></h3><p>8 份城市・區域指南</p></div>
-  </a></div>
+  <div class="travel-entry-rail-wrap">
+   <div class="travel-entry-rail" data-travel-rail role="list" aria-label="遠行所目的地，左右滑動"><a class="travel-entry-place" role="listitem" data-country="japan" href="/trip/japan/">
+    <div class="travel-entry-photo"><img src="/trip/assets/hokkaido-g3-teine-child-board-v1-640.webp" srcset="/trip/assets/hokkaido-g3-teine-child-board-v1-640.webp 640w, /trip/assets/hokkaido-g3-teine-child-board-v1-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="孩子戴著頭盔和雪鏡，雙腳固定在單板上，站在樹林旁的雪坡。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>JAPAN</span><h3>日本 <span aria-hidden="true">→</span></h3><p>4 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="thailand" href="/trip/thailand/">
+    <div class="travel-entry-photo"><img src="/trip/assets/cm-thai-dress-family-640.webp" srcset="/trip/assets/cm-thai-dress-family-640.webp 640w, /trip/assets/cm-thai-dress-family-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1280" height="853" alt="一家四口穿著泰服，站在清邁塔佩門的紅磚城牆前合照" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>THAILAND</span><h3>泰國 <span aria-hidden="true">→</span></h3><p>3 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="malaysia" href="/trip/malaysia/">
+    <div class="travel-entry-photo"><img src="/trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-640.webp" srcset="/trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-640.webp 640w, /trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="秀秀站在喬治市的腳踏車壁畫旁；壁畫裡是兩個孩子，前方有實體腳踏車。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>MALAYSIA</span><h3>馬來西亞 <span aria-hidden="true">→</span></h3><p>2 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="philippines" href="/trip/guides/cebu-bohol-with-kids/">
+    <div class="travel-entry-photo"><img src="/trip/assets/ph-cebu-bohol-06-chocolate-hills-family-640.webp" srcset="/trip/assets/ph-cebu-bohol-06-chocolate-hills-family-640.webp 640w, /trip/assets/ph-cebu-bohol-06-chocolate-hills-family-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1280" height="853" alt="一家四口在巧克力山紅色欄杆旁合照，後方延伸綠色山丘" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>PHILIPPINES</span><h3>菲律賓 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="singapore" href="/trip/singapore/">
+    <div class="travel-entry-photo"><img src="/trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-640.webp" srcset="/trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-640.webp 640w, /trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="1798" alt="一家七口在星耀樟宜室內瀑布前合照，背景是圓形玻璃屋頂和綠色植栽" style="object-position:50% 30%" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>SINGAPORE</span><h3>新加坡 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="uae" href="/trip/guides/dubai-with-kids/">
+    <div class="travel-entry-photo"><img src="/trip/assets/ae24-l-183-640.webp" srcset="/trip/assets/ae24-l-183-640.webp 640w, /trip/assets/ae24-l-183-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="810" alt="媽媽牽著孩子走在清真寺的白色迴廊，柱子上有彩色花卉圖案，另一個孩子跟在後面。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>UNITED ARAB EMIRATES</span><h3>阿聯酋 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="norway" href="/trip/norway/">
+    <div class="travel-entry-photo"><img src="/trip/assets/eu-tromso-fjellheisen-1-hero-g14-640.webp" srcset="/trip/assets/eu-tromso-fjellheisen-1-hero-g14-640.webp 640w, /trip/assets/eu-tromso-fjellheisen-1-hero-g14-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="一家人在特羅姆瑟山頂眺望城市與海灣" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NORWAY</span><h3>挪威 <span aria-hidden="true">→</span></h3><p>3 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="netherlands" href="/trip/netherlands/">
+    <div class="travel-entry-photo"><img src="/trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-640.webp" srcset="/trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-640.webp 640w, /trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="兩個孩子在大型岩石上，一人站著，一人雙手撐著岩面。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NETHERLANDS</span><h3>荷蘭 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="new-zealand" href="/trip/new-zealand/">
+    <div class="travel-entry-photo"><img src="/trip/assets/nz-wanaka-tree-640.webp" srcset="/trip/assets/nz-wanaka-tree-640.webp 640w, /trip/assets/nz-wanaka-tree-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="一家人在 Wānaka 湖畔合照，後方是湖中樹與群山" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NEW ZEALAND</span><h3>紐西蘭 <span aria-hidden="true">→</span></h3><p>8 份指南</p></div>
+   </a></div>
+   <div class="travel-entry-rail-controls" hidden><button type="button" data-rail-prev aria-label="上一個目的地">←</button><button type="button" data-rail-next aria-label="下一個目的地">→</button></div>
+  </div>
  </section>
       <section class="calendar-section wrap" id="calendar">
         <header class="section-heading">
@@ -567,14 +592,14 @@
               <p class="works-subtitle">用注音施法的閱讀冒險</p>
               <p class="works-desc">給剛開始學注音的孩子：聽字音、選注音，答對了魔法就飛出去打倒怪物。國字、讀句子、邏輯和生活數學也都藏在冒險裡。</p>
               <ul class="works-facts" aria-label="遊戲資訊">
-                <li>免費下載</li><li>6～12 歲</li><li>iPhone・iPad</li><li>沒有廣告</li>
+                <li>免費下載</li><li>6～12 歲</li><li>iPhone・iPad・Android</li><li>沒有廣告</li>
               </ul>
               <div class="works-actions">
                 <div class="works-group">
                   <p class="works-group-label">下載</p>
                   <div class="works-chips">
                     <a class="works-chip is-primary" href="https://apps.apple.com/tw/app/id6827108724" target="_blank" rel="noopener noreferrer" data-outbound-product-id="wenlu-ios" data-outbound-product-name="問路" data-outbound-group-type="app" data-outbound-source-surface="homepage_works" data-outbound-campaign-key="wenlu" data-outbound-retailer="App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.6zM14.2 5.6c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>iOS 下載</a>
-                    <span class="works-chip is-soon" aria-label="Google Play 版審核中，即將上架">Google Play<small>即將上架</small></span>
+                    <a class="works-chip" href="https://play.google.com/store/apps/details?id=wenlu.store" target="_blank" rel="noopener noreferrer" data-outbound-product-id="wenlu-android" data-outbound-product-name="問路" data-outbound-group-type="app" data-outbound-source-surface="homepage_works" data-outbound-campaign-key="wenlu" data-outbound-retailer="Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4zM14.8 13.2l2.8 2.8-11 6.2c-.4.2-.8.2-1.1 0zM5.5 1.8c.3-.2.7-.2 1.1 0l11 6.2-2.8 2.8zM18.9 8.7l2.6 1.5c.8.5.8 1.2 0 1.7l-2.6 1.5-3-3z"/></svg>Google Play 下載</a>
                   </div>
                 </div>
                 <a class="works-link" href="https://zenk.studio/" target="_blank" rel="noopener noreferrer" data-outbound-product-id="wenlu-zenk" data-outbound-product-name="問路" data-outbound-group-type="app" data-outbound-source-surface="homepage_works" data-outbound-campaign-key="wenlu" data-outbound-retailer="Zenk Studio">Zenk Studio 官網<span aria-hidden="true">↗</span></a>

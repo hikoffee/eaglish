@@ -2524,7 +2524,19 @@
             "ae-c-lunch",
             "ae-o-szgmc-booking",
             "ae-c-dress"
-          ]
+          ],
+          "booking": {
+            "title": "沒開車？可以搭共乘接送",
+            "intro": "參觀還是要先在官網預約；這裡放的是從杜拜出發的共乘接送，不含參觀預約。",
+            "links": [
+              {
+                "label": "Klook：杜拜出發共乘接送",
+                "url": "https://www.klook.com/zh-TW/activity/23721-shared-transfers-sheikh-zayed-grand-mosque-dubai/?aid=43858",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         },
         {
           "id": "louvre-abu-dhabi",
@@ -2632,7 +2644,24 @@
             "ae-o-louvre-visit",
             "ae-o-louvre-ticket",
             "ae-o-louvre-hours"
-          ]
+          ],
+          "booking": {
+            "title": "想去阿布達比羅浮宮？先買門票",
+            "intro": "門票可以先在線上買好，出發前再確認當天的開放時間。",
+            "links": [
+              {
+                "label": "Klook：羅浮宮門票",
+                "url": "https://www.klook.com/zh-TW/activity/9659-louvre-tickets-abu-dhabi/?aid=43858",
+                "sponsored": true
+              },
+              {
+                "label": "KKday：羅浮宮門票",
+                "url": "https://www.kkday.com/zh-tw/product/33660?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         },
         {
           "id": "ferrari-world",
@@ -2733,7 +2762,19 @@
             "ae-c-pizza",
             "ae-c-ferrari-wrap",
             "ae-o-ferrari-hours"
-          ]
+          ],
+          "booking": {
+            "title": "想去法拉利樂園？先看套票包含哪些園區",
+            "intro": "這裡放的是亞斯島多樂園套票（含法拉利樂園），不是法拉利樂園單園票，買之前確認包含的園區和天數。",
+            "links": [
+              {
+                "label": "Klook：亞斯島多樂園套票",
+                "url": "https://www.klook.com/zh-TW/activity/12532-abu-dhabi-yas-island-multi-park-tickets/?aid=43858",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         },
         {
           "id": "al-ain-zoo",
@@ -2845,7 +2886,19 @@
             "ae-o-alainzoo-hours",
             "ae-o-alainzoo-faq",
             "ae-c-hot"
-          ]
+          ],
+          "booking": {
+            "title": "想去艾因動物園？先買入場券",
+            "intro": "這是入場券，買好到現場入園。",
+            "links": [
+              {
+                "label": "Klook：艾因動物園入場券",
+                "url": "https://www.klook.com/zh-TW/activity/202390-al-ain-zoo-entry-ticket/?aid=43858",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         },
         {
           "id": "bab-al-shams",
@@ -2956,7 +3009,19 @@
             "ae-c-hot",
             "ae-o-bab-kids-club",
             "ae-o-bab-kids-programme"
-          ]
+          ],
+          "booking": {
+            "title": "想住 Bab Al Shams？先看空房",
+            "intro": "沙漠度假村的房型、空房和價格可以在 Agoda 看。",
+            "links": [
+              {
+                "label": "Agoda：Bab Al Shams",
+                "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1957330&hl=zh-tw&hid=150825",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         },
         {
           "id": "burj-khalifa",
@@ -3067,7 +3132,24 @@
             "ae-o-burj-silver-date",
             "ae-o-burj-gold-date",
             "ae-o-burj-platinum-date"
-          ]
+          ],
+          "booking": {
+            "title": "想上哈里發塔觀景台？先看日期與時段",
+            "intro": "觀景台門票依樓層和入場時段分開賣，先選好日期和時間再比較。",
+            "links": [
+              {
+                "label": "Klook：觀景台門票",
+                "url": "https://www.klook.com/zh-TW/activity/2228-burj-khalifa-observation-deck-dubai/?aid=43858",
+                "sponsored": true
+              },
+              {
+                "label": "KKday：124／125 層觀景台門票",
+                "url": "https://www.kkday.com/zh-tw/product/122188-burj-khalifa-observation-deck-tickets?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "本頁的 Klook／KKday／Agoda 連結為聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準；部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。"
+          }
         }
       ],
       "cards": [

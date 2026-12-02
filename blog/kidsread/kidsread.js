@@ -119,5 +119,72 @@
     const out = $('[data-kr-out]'); if (out) out.textContent = PATHS[b.dataset.krPath];
   });
 
+  // ---------- 新書照片：縮圖切換、左右滑、全螢幕放大 ----------
+  const smooth = () => (window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth');
+  const slideTo = (track, i) => track.scrollTo({left: i * track.clientWidth, behavior: smooth()});
+  const indexOf = track => Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+  $$('[data-kr-gallery]').forEach(g => {
+    const track = $('[data-kr-track]', g), thumbs = $$('[data-kr-thumb]', g), now = $('[data-kr-now]', g);
+    if (!track || thumbs.length < 2) return;
+    let shown = 0, raf = 0;
+    const mark = i => {
+      if (i === shown) return; shown = i;
+      thumbs.forEach((t, k) => t.setAttribute('aria-current', String(k === i)));
+      if (now) now.textContent = i + 1;
+    };
+    track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(() => mark(indexOf(track))); }, {passive: true});
+    thumbs.forEach((t, k) => t.addEventListener('click', () => { slideTo(track, k); mark(k); }));
+    track.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      const i = Math.min(thumbs.length - 1, Math.max(0, indexOf(track) + (e.key === 'ArrowRight' ? 1 : -1)));
+      slideTo(track, i); mark(i);
+    });
+  });
+
+  let box = null, opener = null;
+  function lightbox() {
+    if (box) return box;
+    box = document.createElement('dialog');
+    box.className = 'kr-lightbox';
+    box.setAttribute('aria-label', '照片放大檢視');
+    box.innerHTML = '<p class="kr-lightbox-caption" data-lb-caption></p><div class="kr-lightbox-track" data-lb-track></div>'
+      + '<button type="button" class="kr-lightbox-close" data-lb-close aria-label="關閉放大檢視">關閉</button>'
+      + '<div class="kr-lightbox-bar"><button type="button" data-lb-step="-1" aria-label="上一張">上一張</button><span class="kr-lightbox-count" data-lb-count aria-live="polite"></span><button type="button" data-lb-step="1" aria-label="下一張">下一張</button></div>';
+    document.body.append(box);
+    const track = $('[data-lb-track]', box);
+    const go = d => slideTo(track, Math.min(track.children.length - 1, Math.max(0, indexOf(track) + d)));
+    let raf = 0;
+    const sync = () => {
+      const n = track.children.length, i = indexOf(track);
+      $('[data-lb-count]', box).textContent = `${i + 1} / ${n}`;
+      $('[data-lb-caption]', box).textContent = track.children[i]?.querySelector('img')?.alt || '';
+      $$('[data-lb-step]', box).forEach(b => { b.disabled = (b.dataset.lbStep === '-1' && i === 0) || (b.dataset.lbStep === '1' && i === n - 1); });
+    };
+    box.sync = sync;
+    track.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(sync); }, {passive: true});
+    box.addEventListener('click', e => {
+      const step = e.target.closest('[data-lb-step]');
+      if (step) { go(Number(step.dataset.lbStep)); return; }
+      if (e.target.closest('[data-lb-close]') || e.target === box) box.close();
+    });
+    box.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); go(e.key === 'ArrowRight' ? 1 : -1); }
+    });
+    box.addEventListener('close', () => { if (opener) opener.focus({preventScroll: true}); opener = null; });
+    return box;
+  }
+  document.addEventListener('click', e => {
+    const z = e.target.closest('[data-kr-zoom]'); if (!z) return;
+    const g = z.closest('[data-kr-gallery]'); if (!g || typeof HTMLDialogElement === 'undefined') return;
+    const d = lightbox(), track = $('[data-lb-track]', d);
+    track.innerHTML = $$('[data-kr-slide] img', g).map(img => `<figure class="kr-lightbox-slide"><img src="${esc(img.currentSrc || img.src)}" srcset="${esc(img.getAttribute('srcset') || '')}" sizes="100vw" alt="${esc(img.alt)}" decoding="async"></figure>`).join('');
+    opener = z;
+    d.showModal();
+    track.scrollLeft = Number(z.dataset.krZoom) * track.clientWidth;
+    d.sync();
+    $('[data-lb-close]', d).focus({preventScroll: true});
+  });
+
   syncList();
 })();

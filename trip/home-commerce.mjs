@@ -23,7 +23,7 @@ export const travelHomeCommerce = {
         {
           "id": "klook",
           "label": "Klook：查看入場與套票",
-          "url": "https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F357-sea-life-bangkok-ocean-world-bangkok%2F",
+          "url": "https://www.klook.com/zh-TW/activity/357-sea-life-bangkok/?aid=43858",
           "affiliate": true
         },
         {
@@ -52,7 +52,7 @@ export const travelHomeCommerce = {
         {
           "id": "klook",
           "label": "Klook：查看侏羅紀體驗場次",
-          "url": "https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F187815-jurassic-world-the-experience-bangkok-at-asiatique-the-riverfront%2F",
+          "url": "https://www.klook.com/zh-TW/activity/187815-jurassic-world/?aid=43858",
           "affiliate": true
         }
       ]
@@ -76,7 +76,7 @@ export const travelHomeCommerce = {
         {
           "id": "klook",
           "label": "比較紙園導覽與造紙方案",
-          "url": "https://affiliate.klook.com/redirect?aid=43858&aff_adid=921120&k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F189925-elephant-poopoopaper-park-ticket-chiang-mai%2F",
+          "url": "https://www.klook.com/zh-TW/activity/189925-elephant-poopoopaper-park-ticket-chiang-mai/?aid=43858",
           "affiliate": true
         }
       ]

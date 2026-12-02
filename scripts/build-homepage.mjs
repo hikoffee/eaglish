@@ -46,7 +46,7 @@ const journalPick=`<article class="hero-slide is-active" data-pick-key="${escape
               </article>`;
 if(!/<article class="hero-slide is-active"[\s\S]*?<\/article>/.test(journal))throw Error('Journal hero slide missing');
 writeFileSync(journalPath,journal.replace(/<article class="hero-slide is-active"[\s\S]*?<\/article>/,journalPick.replace(/\n {16}/g,'\n          ').replace(/\n {14}<\/article>/,'\n        </article>')));
-html = html.replace('lang="zh-Hant"', 'lang="zh-TW"')
+html = html.replace('lang="zh-Hant-TW"', 'lang="zh-Hant-TW"')
   .replace(/<title>[^<]*<\/title>/, `<title>鷹式一家團購｜鷹家買物社：當期開團、折扣碼與選物誌</title>`)
   .replace('<span class="sr-only">把喜歡的日常帶回家</span>', '<span class="sr-only">鷹式一家團購：把喜歡的日常帶回家</span>')
   .replace('content="noindex,nofollow"', 'content="index,follow,max-image-preview:large"')
@@ -66,12 +66,12 @@ html = html.replace('lang="zh-Hant"', 'lang="zh-TW"')
     <meta property="og:url" content="https://www.eaglish.store/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="zh_TW">
-    <meta property="og:image" content="https://www.eaglish.store/logo-eaglish-text.png">
+    <meta property="og:image" content="https://www.eaglish.store/assets/og/eaglish-share-1200x630.png">
     <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
     <link rel="manifest" href="/icons/site.webmanifest">
     <meta name="agd-partner-manual-verification">
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.eaglish.store/#organization","name":"鷹家買物社","alternateName":["鷹式一家","Eaglish Family"],"url":"https://www.eaglish.store/","logo":"https://www.eaglish.store/logo-eaglish-text.png","sameAs":["https://www.facebook.com/eaglish.family/","https://www.instagram.com/eaglish.fam/","https://www.youtube.com/@eaglish.family"]},{"@type":"WebSite","@id":"https://www.eaglish.store/#website","url":"https://www.eaglish.store/","name":"鷹家買物社","alternateName":["鷹式一家團購","鷹式一家","Eaglish Family"],"inLanguage":"zh-TW","publisher":{"@id":"https://www.eaglish.store/#organization"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.eaglish.store/#organization","name":"鷹家買物社","alternateName":["鷹式一家","Eaglish Family"],"url":"https://www.eaglish.store/","logo":"https://www.eaglish.store/logo-eaglish-text.png","sameAs":["https://www.facebook.com/eaglish.family/","https://www.instagram.com/eaglish.fam/","https://www.youtube.com/@eaglish.family","https://www.tiktok.com/@eaglish.family/"]},{"@type":"WebSite","@id":"https://www.eaglish.store/#website","url":"https://www.eaglish.store/","name":"鷹家買物社","alternateName":["鷹式一家團購","鷹式一家","Eaglish Family"],"inLanguage":"zh-Hant-TW","publisher":{"@id":"https://www.eaglish.store/#organization"}}]}</script>
   </head>`);
 html=html.replace(/<!-- travel-entry:start -->[\s\S]*?<!-- travel-entry:end -->/,renderHomepageTravelEntry());
 if(!html.includes('id="travel-entry"'))throw Error('Homepage travel entry insertion failed');
@@ -87,6 +87,9 @@ html = html.replace(`src="/design/campaign-banners.js?v=${release}"`, `src="/des
 html = html.replace(`src="/design/permanent-offers.js?v=${release}"`, `src="/design/permanent-offers.js?v=${permanentOffersRelease}"`);
 html = html.replace(`src="/design/welcome-guide.js?v=${release}"`, `src="/design/welcome-guide.js?v=${welcomeGuideRelease}"`)
   .replace(`href="/design/welcome-guide.css?v=${release}"`, `href="/design/welcome-guide.css?v=${welcomeGuideRelease}"`);
+// Hiram 2026-12-02 ADH travel rail: its own version so phones drop the old two-card styles.
+html = html.replace(`href="/design/travel-entry.css?v=${release}"`, 'href="/design/travel-entry.css?v=20261202-rail"')
+  .replace(`src="/design/travel-entry.js?v=${release}"`, 'src="/design/travel-entry.js?v=20261202-rail"');
 for (const file of ['design.css','mobile-grid.css','complete-content.css']) {
   html = html.replace(`href="/design/${file}?v=${release}"`, `href="/design/${file}?v=${productMediaRelease}"`);
 }

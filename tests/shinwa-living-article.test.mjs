@@ -32,9 +32,10 @@ test('article uses the frozen seven-section structure and one public H1', () => 
     'NT$6,800 是一張桌板、兩張椅板的升級套件，不含木架',
     '心窪生活是我們認識多年的朋友；使用本文推薦折扣碼購買，我們可能獲得分潤。',
   ]) assert.ok(html.includes(sentence), sentence);
-  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '';
+  // The shared related-reading shelf (build-content-hubs) is not part of the frozen editorial text.
+  const main = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '').replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g, '');
   const visible = main.replace(/<script\b[\s\S]*?<\/script>/gi, '').replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<[^>]*>/g, ' ');
-  assert.equal(editorialCount(visible), 1960);
+  assert.equal(editorialCount(visible), 1875); // 1960 before 2026-12-02 included the old 85-character related-reading list.
   const css = readFileSync(resolve(root, 'blog/shinwa-living/shinwa.css'), 'utf8');
   assert.match(css, /\[data-article-key="shinwaLiving"\] \.story-photo\{padding:0;border:0;background:transparent;box-shadow:none\}/);
   assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:1\.347fr 1\.705fr 1\.544fr;align-items:start/);

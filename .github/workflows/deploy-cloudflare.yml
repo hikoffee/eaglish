@@ -5,6 +5,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # 每天台北時間 00:07 重新部署一次，/calendar/ 伺服器端清單的「即將截止／開團中」跟著換日。
+  schedule:
+    - cron: '7 16 * * *'
 concurrency:
   group: deploy-cloudflare
   cancel-in-progress: true
@@ -19,6 +22,11 @@ jobs:
           git archive HEAD -- . ':!tests' ':!scripts' ':!docs' ':!.github' ':!reports' | tar -x -C /tmp/dist
           rm -f /tmp/dist/AGENTS.md /tmp/dist/package.json /tmp/dist/package-lock.json /tmp/dist/_config.yml /tmp/dist/CNAME
           find /tmp/dist -type f | wc -l
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: calendar 開團清單先輸出成 HTML（抓不到 Sheet 就跳過，不擋部署）
+        run: node scripts/render-calendar-ssr.mjs /tmp/dist/calendar/index.html
       - name: deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

@@ -37,11 +37,15 @@ Every website change goes through its own branch and PR, and is merged only afte
 
 ### 選物誌必讀：`docs/journal-editorial-guidelines.md`（Hiram 2026-11-20）
 
+Page structure: `docs/journal-article-framework.md` (Hiram 2026-12-01) fixes the shared frame (masthead, opening block with one H1, the shared TOC, the reading-nav side drawer, numbered sections, FAQ, #offer with the Sheet-driven button) and leaves the content area free (calculators, planners, comparison cards) within its guardrails.
+
+
 Every new or revised `/blog/` journal article (product, coupon or explainer) must pass `docs/journal-editorial-guidelines.md` before a PR. In short:
 - Write about the current campaign. Check the live vendor page and the Sheet row first, and state this campaign's dates, items, prices, shipping and return rules as facts.
 - Never keep a previous or closed campaign's dates, links, banners or rules.
 - Never pad with disclaimer phrases such as 「以賣場為準」「請以開團後為準」「價格依某日整理」「僅供參考」「不保證」. If a fact can't be found, leave it out.
 - Own family photos and experience may stay, framed as experience.
+- In-article TOC (目錄, Hiram 2026-12-01): one shared template `/blog/article-toc.css` (the KidsRead style: hairlines, 「這篇目錄」, plain green chapter names at least 24px apart). Article CSS never restyles the TOC; `tests/article-toc-everywhere.test.mjs` enforces it.
 
 ### One-line city request: current canonical section 八
 

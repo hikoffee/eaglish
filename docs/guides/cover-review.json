@@ -883,5 +883,50 @@
       768,
       1440
     ]
+  },
+  "yilan-kids-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "987f0144f0837d659818007d8afea57ed2412374480005e7ad5ed3cd40fd92db",
+    "mobileCardLegible": true,
+    "note": "斑比山丘自家實拍（媽媽抱在恩餵鹿）完整保留在左側，右側卡片「宜蘭親子兩天一夜」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-30",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "play-mat-guide": {
+    "identityVisible": true,
+    "imageSha256": "d3535704983c1a3ac756d5d77c9f8835df8283fee81ec8b48747824f8f59fc51",
+    "mobileCardLegible": true,
+    "note": "客廳 Alzipmat 小山屋自家實拍（兩兄弟坐在平鋪地墊上）完整保留在左側，右側卡片「遊戲地墊怎麼選」整行可見。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-11-30",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "yilan-kids-3d2n": {
+    "identityVisible": true,
+    "imageSha256": "1067fae939ecde4f16329528f5f9de2100fe770a93d07393b3346a6b18816380",
+    "mobileCardLegible": true,
+    "note": "宜農牧場餵小羊喝奶的站內實拍完整保留在左側，右側卡片「宜蘭親子三天兩夜」整行可見；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-01",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
