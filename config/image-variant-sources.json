@@ -1211,6 +1211,14 @@
     "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
     "variant": "539cbb7146dc56ab6c9aeeec651d4b569e6dfa59d010828f0cee4402524878de"
   },
+  "/assets/zhuyin-apps/cover-480.webp": {
+    "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+    "variant": "f498dd835235386c6721e10eaf60d8bef8d16004c87bf3ffbebfaeeeae5d834c"
+  },
+  "/assets/zhuyin-apps/cover-960.webp": {
+    "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+    "variant": "8bc9fc41613d13c1d50454935247b9be7a240449a9a22ea5214fbff84a6bc43c"
+  },
   "/assets/zoofamily-kids-camera/cover-480.webp": {
     "source": "3dfe30841937c6102a538f8a77443b722a64ede2d04bbcc069a05c836b4969a5",
     "variant": "e987d9603084f4a8c0db3081c71864eebdee559d0079125108e14e679a51c370"
