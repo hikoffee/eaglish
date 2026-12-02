@@ -603,6 +603,14 @@
     "source": "7f4591a19f4e171ce9fc453724ce87a813b0dbe07f3671e7eb78948b5fd82c9d",
     "variant": "5e9b326bce20f82a630c075e8a2f0c0981075f171f45b4ba975f8d032774be53"
   },
+  "/assets/guides/newborn-essentials/cover-480.webp": {
+    "source": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+    "variant": "6fcfacb9ab82ecfef630484616c703bd2d8b7e269b2fffb6bea3a39a824d1ea6"
+  },
+  "/assets/guides/newborn-essentials/cover-960.webp": {
+    "source": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+    "variant": "f7fa41ffd320e77560f794ed6f4d3a87ac42ba3f75bbbbfe51a89a04eeba59ff"
+  },
   "/assets/guides/osmo/cover-480.webp": {
     "source": "edf2bde3d171727cc90071995b070ba9613185c1e447846d71acf1fce69a36fd",
     "variant": "e49bb1436783fbd87681a28c58698c60a1822907729446e9873078ac1987f807"

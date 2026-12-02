@@ -2314,6 +2314,28 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
+    "/blog/newborn-essentials/": {
+      "identity": "新生兒用品",
+      "image": "/assets/guides/newborn-essentials/cover.webp",
+      "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+      "source": "/assets/guides/newborn-essentials/cover-source.html",
+      "sourceSha256": "7eb9411fd2536e3f9814bcdcee3d8cedb30988200f93d843b7f01e83c20f7d71",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+        "mobileCardLegible": true,
+        "note": "小獅王奶瓶的站內家庭照完整保留在左側，右側卡片「新生兒用品清單」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/kenting-kids-2d1n/": {
       "identity": "墾丁",
       "image": "/assets/guides/kenting-kids-2d1n/cover.webp",
