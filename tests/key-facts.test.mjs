@@ -55,4 +55,6 @@ test('group-buy buttons are marked sponsored nofollow (site audit 2026-12-02)', 
   const booking = sanfu.match(/<a [^>]*bbnet\.com\.tw[^>]*>/g) || [];
   assert.ok(booking.length > 0);
   for (const a of booking) assert.match(a, /rel="sponsored nofollow noopener noreferrer"/);
+  const sanfuArticle = fs.readFileSync(new URL('../blog/sanfufarm/index.html', import.meta.url), 'utf8');
+  for (const a of sanfuArticle.match(/<a class="offer-cta"[^>]*>/g)) assert.match(a, /rel="sponsored nofollow"/);
 });
