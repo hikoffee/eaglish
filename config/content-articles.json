@@ -1349,6 +1349,27 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "kids-travel-packing-list": {
+      "mode": "explainer",
+      "intent": "Migrated guide (出國清單): 帶小孩出國 行李清單, 帶小孩出國, 親子出國行李清單",
+      "title": "帶孩子出國行李清單：推車、收納袋、小睡床、太陽眼鏡怎麼帶",
+      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶，和這幾樣團購的價格與運費。",
+      "image": "/assets/guides/kids-travel-packing-list/cover.webp",
+      "alt": "帶孩子出國行李清單：推車、收納、睡覺、防曬",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "miamily",
+        "shoumaji",
+        "flying-with-baby",
+        "kietla-kids-sunglasses",
+        "kinyo-adapter"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
