@@ -1704,7 +1704,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "174e8bb9f3cb1d20c839d15c690083e53b2aa2a2a50c1effcbe8232dc949305a"
+      "sourceHash": "1c017df5eaf58d71818ddc97548ec946923c0a0a0960fc62ef7690bc7b56b3a8"
     },
     {
       "slug": "kamee",
@@ -2745,7 +2745,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "c96d34deecfb5d743f7cecb577e680d887dd907dc558fba43bb2a9da05fac455"
+      "sourceHash": "67417b5c73731ce9c4db1ef7d6b95813ba70f2e80f3deb984b511b8032d2b512"
     },
     {
       "slug": "momax-locator",
@@ -3438,7 +3438,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-12-03",
-      "sourceHash": "f2e7e5a4f1c8e878725641d2c216bca92e98e41fb6a4d455411ddb2371d72f50"
+      "sourceHash": "4bc41c767b641f8ed1dab1086de3ad41497f7fec3227b8537c0bb61ccb8d4bb5"
     },
     {
       "slug": "wealthy-or-poor-education",

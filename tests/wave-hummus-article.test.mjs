@@ -40,7 +40,9 @@ const guideText=guide.replace(/<!-- related-reading:start -->[\s\S]*?<!-- relate
 test('wave-hummus: product prices are not frozen; the end date defers to the group-buy page',()=>{
  for(const price of ['NT$239','NT$1,320','NT$2,180','NT$3,225','NT$2,000','NT$160','NT$215'])assert.ok(!html.includes(price),price);
  assert.match(text,/價格與結束日依團購頁為準/);
- assert.match(text,/運費依團購頁為準/);
+ assert.match(text,/運費和免運條件依團購頁為準/);
+ // Elio 審 #81：免運不寫件數門檻、不寫開團日。
+ assert.doesNotMatch(text,/\d+ ?盒[^。；，]{0,3}免運|都免運|免運的 15 盒|9\/1/);
  assert.doesNotMatch(html,/info@asimonforyou\.com|10:00/);
 });
 test('wave-hummus: storage covers room temperature, chilled, frozen and after thawing',()=>{
