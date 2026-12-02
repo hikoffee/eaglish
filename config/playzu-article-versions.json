@@ -1,7 +1,33 @@
 {
-  "activeVersion": "morocco",
+  "activeVersion": "garden",
   "versions": {
     "all-series": {"source": "config/article-variants/playzu/all-series.json"},
+    "garden": {
+      "source": "config/article-variants/playzu/garden.html.txt",
+      "title": "Playzu 地墊花園系列怎麼選？四款花色、尺寸與清潔｜鷹家選物誌",
+      "h1": "Playzu 地墊：把花園的顏色，鋪進日常。",
+      "description": "Playzu 地墊這一檔團購是花園系列：綠野仙蹤、粉黛花海、落羽松林、初雪紛飛。一組 6 片加 12 條邊條，單片 62 公分、鋪好 124×183 公分；從鋪設照片看四款花色怎麼搭，再確認拼接、清潔與滿 NT$3,000 免運。結束日依團購頁為準。",
+      "cardTitle": "Playzu 花園地墊｜四款花色怎麼挑？",
+      "excerpt": "綠野仙蹤、粉黛花海、落羽松林、初雪紛飛：一組 6 片、鋪好 124×183 公分，先量空間再挑花色。",
+      "cover": "/assets/playzu/cover.webp",
+      "coverAlt": "我們家的 Playzu 地墊遊戲角落與不同花色，地板留給孩子、風格留給自己",
+      "dateModified": "2026-12-02",
+      "keywords": ["Playzu 地墊", "Playzu 花園系列", "花園系列地墊", "地墊尺寸與清潔"],
+      "coverReview": {
+        "identity": "Playzu",
+        "image": "/assets/playzu/cover.webp",
+        "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+        "source": "/assets/playzu/family-1.webp",
+        "sourceSha256": "f752428da37111dd1e09b9b5cc27b1cf471c847c763f38f21769c8aacef5901e",
+        "review": {
+          "identityVisible": true,
+          "realPhotoPreserved": true,
+          "imageSha256": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
+          "viewportWidths": [320, 390, 768, 1440],
+          "mobileCardLegible": true
+        }
+      }
+    },
     "morocco": {
       "source": "config/article-variants/playzu/morocco.html.txt",
       "title": "Playzu 地墊摩洛哥系列怎麼選？兩款灰色圖騰、尺寸與清潔｜鷹家選物誌",
