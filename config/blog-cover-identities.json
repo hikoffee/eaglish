@@ -2722,6 +2722,28 @@
         "reviewer": "Grace 寫稿助手",
         "reviewScope": "Grace 寫稿助手 2026-12-02 看過 grade1-prep cover.webp 原圖與 320/390/768/1440 渲染：「小一先修」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
       }
+    },
+    "/blog/kids-travel-packing-list/": {
+      "identity": "出國行李清單",
+      "image": "/assets/guides/kids-travel-packing-list/cover.webp",
+      "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+      "source": "/assets/guides/kids-travel-packing-list/cover-source.html",
+      "sourceSha256": "1c1de332378aba359bb28d5435a43c3055e3c6c73fa81da514c3d2d0c63f4107",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+        "mobileCardLegible": true,
+        "note": "站內 Ki ET LA 一家出遊照完整保留在左側，右側卡片「帶孩子出國行李清單」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
