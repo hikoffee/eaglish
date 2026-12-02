@@ -986,12 +986,20 @@
   ],
   "Playzu": [
    {
-    "src": "/assets/playzu/pattern-08.webp",
-    "alt": "PLAYZU 摩洛哥系列 濛霧之影，灰色地墊的鋪設搭配"
+    "src": "/assets/playzu/pattern-01.webp",
+    "alt": "PLAYZU 花園系列 綠野仙蹤，尤加利綠色地墊的鋪設搭配"
    },
    {
-    "src": "/assets/playzu/pattern-09.webp",
-    "alt": "PLAYZU 摩洛哥系列 鹽梅之寄，淺灰色地墊的鋪設搭配"
+    "src": "/assets/playzu/pattern-02.webp",
+    "alt": "PLAYZU 花園系列 粉黛花海，桔梗粉色地墊的鋪設搭配"
+   },
+   {
+    "src": "/assets/playzu/pattern-03.webp",
+    "alt": "PLAYZU 花園系列 落羽松林，蒲葦米色地墊的鋪設搭配"
+   },
+   {
+    "src": "/assets/playzu/pattern-04.webp",
+    "alt": "PLAYZU 花園系列 初雪紛飛，雪松灰色地墊的鋪設搭配"
    }
   ],
   "hereu 智慧定位器": [
