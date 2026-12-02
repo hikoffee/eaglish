@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "7498426090d126a870123e0d02b1350ddd486f3dfb930925c6b0addd524e6456"
+      "sourceHash": "f3021a83ca9027515a02a227db732b1ba2339ea51553f82e0229dbcb5ba22385"
     },
     {
       "slug": "aisenuo-scissors",
@@ -378,7 +378,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-09-24",
-      "sourceHash": "c6e33678633b8ad9589057fee35c5033da55abc95d808f7e27be113bbd4988b1"
+      "sourceHash": "7c4a7451a44ce3ddd2dd23452a455eba2855629f429c0d4776a0f52bede22f87"
     },
     {
       "slug": "breast-pump",
@@ -556,7 +556,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "48f3023a62196148029fc21b8c465cb5ce1fe1847bf6a4c6492c77501bcfa26e"
+      "sourceHash": "d9783d051521d5e10e1ddba146d8327cbdbbbc4e9102ff1b7f5c013a9112a068"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -1131,7 +1131,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "13b073fa34dee1063ac55d85713f933b708adebaff8ea2a0aaea79e7037aa3f0"
+      "sourceHash": "0320dd87adcf617535ac62cf4e82970f45a9cacfb5bbfbf178f61762325e50fe"
     },
     {
       "slug": "fushan-gifts",
@@ -1264,7 +1264,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "d8d33bb22345c68dd0b322914e969eae54544e40705a722010e6de9639d6f08b"
+      "sourceHash": "bb0d855144c6aee2c26aeca97ffb2a2c26586c9ac83afb304e600122162f7680"
     },
     {
       "slug": "happymoon",
@@ -1310,7 +1310,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "03baba83c888185d3f64ddb3e09f3a7329a68034967630ed589a5662e148f884"
+      "sourceHash": "778cd098c07a3ad7bbefd2383d84b78e61939d498669895daea7d623d2ebf409"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1429,12 +1429,12 @@
     {
       "slug": "insta360-ezway",
       "url": "https://www.eaglish.store/blog/insta360-ezway/",
-      "title": "Insta360 官網買相機，FedEx 要你填 EZ WAY：清單空白不用等，自己按「新增」",
+      "title": "Insta360 官網台灣清關攻略：EZ WAY、關稅與 NCC 切結書怎麼做",
       "mode": "explainer",
-      "intent": "How to complete EZ WAY self-use declaration, real-name delegation and paper delegation for Insta360 official-store imports to Taiwan.",
+      "intent": "Taiwan customs guide for Insta360 official-store imports: EZ WAY self-use declaration, real-name and paper delegation, duty and VAT, carriers, delivery time, returns and warranty.",
       "productNames": [],
       "productId": null,
-      "description": "從 Insta360 官方商城買相機寄到台灣，要在 EZ WAY 完成 NCC 自用切結書、海關實名委任、紙本委任書三件事。切結書和紙本委任書清單空白是正常的，要自己按「新增」；實名委任等推播後點「申報相符」。附數量限制、課稅與保固常見問題。",
+      "description": "從 Insta360 官方商城寄到台灣：收到 EZ WAY 推播先核對再確認委任，需要 NCC 自用切結書時依通知補件，表單清單空白就按「新增」。另整理關稅與營業稅怎麼算、被代收怎麼辦、FedEx 和 DHL 差在哪、到貨時程、退貨與保固維修。",
       "image": "/assets/insta360-ezway/cover.webp",
       "alt": "Insta360 官網直營 EZ WAY 報關教學：切結書清單空白，自己按新增",
       "cluster": "travel",
@@ -1444,18 +1444,19 @@
       "publicationState": "published",
       "datePrepared": "2026-11-17",
       "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-02",
       "topics": [
+        "Insta360 清關",
         "EZ WAY",
-        "Insta360 官網",
-        "自用切結書",
+        "Insta360 關稅",
+        "NCC 自用切結書",
         "海關實名委任",
         "紙本委任書"
       ],
       "prepared": "2026-11-17",
       "published": "2026-11-17",
-      "modified": "2026-11-17",
-      "sourceHash": "442ee6965d98b569a5c815226775d0bb124709b2a45a1f076102f7be2f9f1d0b"
+      "modified": "2026-12-02",
+      "sourceHash": "3cc138e0bff7603977096fda76f7af2c426119984ba56ee5f61377623e1fdbae"
     },
     {
       "slug": "jan-jul-winter",
@@ -1478,7 +1479,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "c118f00fcc42ca3010b559feb01e63c69b06591c78858e19d295ff3d3cdf78ce"
+      "sourceHash": "99d6a3bebf619ad0fabe0325277da7240bc67757e1f521cd92b5c470c72f61b6"
     },
     {
       "slug": "janod-magnetibook",
@@ -1564,7 +1565,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-11-16",
-      "sourceHash": "4e30293671bdc0d21722294057200d81000f9e99cc7faa62ba4ac4507034f05c"
+      "sourceHash": "cecc0f350521f944b41bbb3ee9fd076c42cf11845e4595d90ba37fa5b16c6f1b"
     },
     {
       "slug": "kamee",
@@ -1746,38 +1747,6 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "daffc096b1a5b56c29749e19c851079874ec54019cd2fd727550cc46bb7f231d"
-    },
-    {
-      "slug": "kids-sunglasses-guide",
-      "url": "https://www.eaglish.store/blog/kids-sunglasses-guide/",
-      "title": "兒童太陽眼鏡怎麼選？鏡片、鏡腳、適合年齡一次看",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡 怎麼選, 寶寶 太陽眼鏡, 兒童太陽眼鏡 UV",
-      "productNames": [],
-      "productId": null,
-      "description": "兒童太陽眼鏡怎麼選：先確認能擋紫外線（UV400 或 100% UVA／UVB），再看孩子戴不戴得住。整理寶寶幾個月可以戴、鏡片深淺分類和偏光差在哪、一體成型軟框與可折鏡腳怎麼挑，散步、海邊、雪地的需求，以及 Ki ET LA 各系列怎麼對年齡。",
-      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
-      "alt": "兒童太陽眼鏡怎麼選：鏡片、鏡腳、適合年齡",
-      "cluster": "family",
-      "relatedArticles": [
-        "kietla-kids-sunglasses"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "兒童太陽眼鏡 怎麼選",
-        "寶寶 太陽眼鏡",
-        "兒童太陽眼鏡 UV",
-        "兒童太陽眼鏡 偏光",
-        "kietla 太陽眼鏡",
-        "Ki ET LA"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "82f4ec265fc351e73f0f7bad521aa307004d572a837f0345d3fbe8c13fe6d234"
     },
     {
       "slug": "kidsread",
@@ -2033,7 +2002,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "27920bb3c71a7f28c5d2bb71a09d3070a60df2b24e8d99c16c37fa6ea83386e2"
+      "sourceHash": "5a6f59a23ee8d1b001b6e83133019093d0955a5c67d8abb15af0720559aaee86"
     },
     {
       "slug": "kinyo-adapter",
@@ -2056,7 +2025,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "1d81c9400479d15e998f086ffb5fcd0c87a17a275307c78a8f9e896feb33263f"
+      "sourceHash": "10045903d576d525fbfe57454abb38a0e5d421cd43b011557a92681f441a74e5"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2079,7 +2048,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "48711967d90ac5d4f4dca94380fd8992af0dbe7fef8b65e741af7a8b746b6af5"
+      "sourceHash": "e42d55d0e3985249330f018a6c687c1998f5da9eddf7793187f17e2e2c24d7ac"
     },
     {
       "slug": "knsh",
@@ -2186,7 +2155,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6d39357266b5355b976bab28f1d796392b8fff749281f116dea830159edba3df"
+      "sourceHash": "16814478f26965212596cb3e050274c3758988bf08b4a1c510fe6f7a7e2ea9c4"
     },
     {
       "slug": "leofoo",
@@ -2232,7 +2201,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-10-08",
-      "sourceHash": "3fec83338cfea5a22525b83fda99a48386db362712ac4c45ab557c29e5b5ceba"
+      "sourceHash": "a92efc037509f28245f11eb5071064ee81a4f1ba86311f7d4706590ddf8155e8"
     },
     {
       "slug": "luk",
@@ -2472,7 +2441,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "ac033571c729c6491779b5be2c8595975548ac67a1846f8463043f3e4a6d6a4d"
+      "sourceHash": "eb747dc9fb96692433f730fe1cc0ad8df9dc25a5eb279cf8d4046d72a5ecd365"
     },
     {
       "slug": "mr-living",
@@ -2560,7 +2529,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "2ff8644295c552497f652c8dc00ef06d6666ba88ee40e2dc4a920a2d5fa53eba"
+      "sourceHash": "3e19975cf80b94f1431b4156a7db0d48705d7a265fcd54b080961cd2a66aa408"
     },
     {
       "slug": "play-mat-guide",
