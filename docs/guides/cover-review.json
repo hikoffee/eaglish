@@ -929,6 +929,21 @@
       1440
     ]
   },
+  "baby-feeding-gear": {
+    "identityVisible": true,
+    "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+    "mobileCardLegible": true,
+    "note": "孩子拿叉子自己吃飯的站內家庭照完整保留在左側，右側卡片「寶寶餐具怎麼選」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "yilan-rainy-day-kids": {
     "identityVisible": true,
     "imageSha256": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
