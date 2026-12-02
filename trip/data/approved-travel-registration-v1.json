@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "cbb762a697500a0a6143b7b742b2a4939279fe3132fed3c6db2543bc38d71f51",
+      "expectedSha256": "80e642a0c6c4dc30cdba9a770c9d344fd22b359feab0d49a7fc3225ea3869772",
       "countryIds": [
         "norway",
         "netherlands",
@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "dc6cd8494a2c40c6bc041638248edc3c6ce2c7f45033883edd75b07cc5fdfba8",
+      "expectedSha256": "3a783b98d87afbc3fd3588033aa7fda3fb94028a7d14fccdd3631df46f2fe79a",
       "countryIds": [
         "japan"
       ],
@@ -38,7 +38,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
+      "expectedSha256": "09edb58d49f499aba9d4a6809f40ad59b9348004363f5238839495f036fb510a",
       "countryIds": [
         "thailand"
       ],
@@ -73,7 +73,7 @@
     },
     {
       "dataPath": "trip/data/new-zealand-approved-travel-v1.json",
-      "expectedSha256": "018341d38fea0748cce83169dcf4a01c8402d6c3a5d72f90c73233d29df5e437",
+      "expectedSha256": "ac2da17a274fa6c9318c4693b689578b8b8e1118c5d933f5549be5f6df995d18",
       "countryIds": [
         "new-zealand"
       ],

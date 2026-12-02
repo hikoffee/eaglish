@@ -17,7 +17,7 @@
 - **Wellington Zoo：**戶外看動物，建議半天。
 - **Cable Car：**體驗坡地鐵路與城市視野，建議一到一個半小時。
 
-以上是含短暫休息的建議停留，不是官方參觀時限。市集有星期條件，動物園看天氣，博物館則可以放在需要室內活動的那一天。
+時間是含休息的大概停留，不是館方規定你只能待多久。市集要看星期，動物園看天氣，下雨就把博物館放在那一天。
 
 ## 周日港口市集：把早餐和海港放在一起
 
@@ -101,4 +101,4 @@ Wellington Cable Car 是沿坡道行駛的纜索鐵路，不是懸在空中的�
 - [Te Papa 05:31](https://www.youtube.com/watch?v=Y3ad6Z2NACk&t=331s) · [動物園 24:09](https://www.youtube.com/watch?v=Y3ad6Z2NACk&t=1449s) · [Cable Car 35:40](https://www.youtube.com/watch?v=Y3ad6Z2NACk&t=2140s)
 - [紐西蘭南北島旅行總覽](new-zealand-family-travel-overview.md) · [Kaikōura 海岸玩法](kaikoura-with-kids.md) · [皇后鎮與箭鎮](queenstown-arrowtown-with-kids.md)
 
-營運資訊核對：2026 年 9 月 28 日；班次、特殊日期與臨時調整以各站官方公告為準。
+班次我們 2026 年 9 月 28 日對過。特殊日期或臨時調整，出發前再看各站公告。
