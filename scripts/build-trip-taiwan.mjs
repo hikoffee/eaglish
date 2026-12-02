@@ -170,7 +170,7 @@ export function renderTaiwanHub(root){
  // List items follow the visible county order; only reviewed articles carry a URL.
  const listItems=groups.flatMap(g=>g.items).map((r,i)=>({'@type':'ListItem',position:i+1,name:r.place.name,...(r.link.kind==='article'?{url:new URL(r.link.href,origin).href}:{})}));
  const jsonld={'@context':'https://schema.org','@graph':[
-  {'@type':'CollectionPage','@id':canonical+'#page',name:title,description,url:canonical,inLanguage:'zh-Hant',isPartOf:{'@type':'WebSite',name:'鷹家遠行所',url:origin+'/trip/'},
+  {'@type':'CollectionPage','@id':canonical+'#page',name:title,description,url:canonical,inLanguage:'zh-Hant-TW',isPartOf:{'@type':'WebSite',name:'鷹家遠行所',url:origin+'/trip/'},
    breadcrumb:{'@id':canonical+'#breadcrumb'},mainEntity:{'@type':'ItemList',numberOfItems:total,itemListElement:listItems}},
   {'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:'鷹家遠行所',item:origin+'/trip/'},{'@type':'ListItem',position:2,name:'台灣',item:canonical}]}
  ]};

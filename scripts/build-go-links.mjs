@@ -103,7 +103,7 @@ export function renderGoPage(l){
  const hash=l.anchor?'#'+l.anchor:'',landing=l.destination+hash;
  return `<!doctype html>
 ${marker}
-<html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(l.title)}</title>
 <meta name="description" content="${esc(l.description)}">
 <meta name="robots" content="noindex,nofollow">
@@ -128,7 +128,7 @@ var url=d+"?"+q.toString()+h;document.getElementById("go").href=url;location.rep
 function head(l,url){
  return `<!doctype html>
 ${marker}
-<html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(l.title)}</title>
 <meta name="description" content="${esc(l.description)}">
 <meta name="robots" content="noindex,nofollow">
