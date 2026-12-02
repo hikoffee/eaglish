@@ -1,7 +1,7 @@
 {
   "sourceOwner": "Alma",
   "sourceArtifact": "alma-article-v6.md",
-  "sha256": "eefc57b1ea31b7c32b6377d6115f80984c57183b4f144384ce540c11d71f35d6",
+  "sha256": "68aab6c9576dd0f1ea9ccd5e5ffa227ab5835f7e753d198696ce2eefddcb2686",
   "sourceMapArtifact": "alma-hotel-sources-map-v3.md",
   "sourceMapSha256": "0b4dcb54345c25c6dea4b30a100d263473ffc2ed9910900180776e18beb23fcd",
   "freezeArtifact": "alma-hotel-publication-pack-v3.json",
