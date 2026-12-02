@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {createRequire} from 'node:module';
+
+// GB-079（Hiram 2026-12-02）：Yookidoo＋trixie、Maylily＋Copper Pearl 兩團選物誌，Janod Magnéti’book 產品介紹。
+const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const content = createRequire(import.meta.url)('../product-content.js');
+
+test('GB-079: both group-buy articles point their buttons at their own vendor page', () => {
+  for (const [slug, url] of [['yookidoo-trixie', 'https://groupbuy.tomali.com.tw/otkpt'], ['maylily-copper-pearl', 'https://groupbuy.tomali.com.tw/2ieci']]) {
+    const html = read(`blog/${slug}/index.html`);
+    assert.match(html, new RegExp(`<a class="offer-link" href="${url}" target="_blank" rel="sponsored nofollow noopener" data-sheet-offer`), slug);
+    assert.match(html.split('<noscript>')[1], new RegExp(url), `${slug} noscript`);
+    assert.doesNotMatch(html, /href="\/#catalog" data-sheet-offer/);
+  }
+});
+
+test('GB-079: Maylily card shows the current name, never the old travel/folding wording', () => {
+  const entry = content.entry('Maylily旅行小睡床&Copper Pearl');
+  assert.equal(entry.displayName, 'Maylily 竹纖雙面睡窩＋Copper Pearl');
+  assert.doesNotMatch(entry.description, /旅行|折疊/);
+  const home = read('index.html');
+  assert.doesNotMatch(home, /旅行小睡床|折疊小睡床/);
+  const article = read('blog/maylily-copper-pearl/index.html');
+  assert.match(article, /睡窩不是嬰兒床/);
+  assert.match(article, /平坦、堅實、獨立的嬰兒睡面上仰睡/);
+  assert.doesNotMatch(article, /旅行小睡床|折疊/);
+});
+
+test('GB-079: Janod is a product introduction with no purchase button, price or campaign date', () => {
+  const html = read('blog/janod-magnetibook/index.html');
+  assert.doesNotMatch(html, /id="offer"|offer-link|data-sheet-offer|groupbuy|NT\$/);
+  assert.doesNotMatch(html, /\d{1,2}\/\d{1,2}（[一二三四五六日]）/);
+  assert.match(html, /目前沒有開團/);
+});
+
+test('GB-079: no photo-source lines (Hiram 2026-12-02 16:43)', () => {
+  for (const slug of ['yookidoo-trixie', 'maylily-copper-pearl', 'janod-magnetibook']) {
+    const html = read(`blog/${slug}/index.html`);
+    assert.doesNotMatch(html, /實拍|實測|實訪|我們拍|圖由.{0,8}提供|照片由/, slug);
+  }
+});
