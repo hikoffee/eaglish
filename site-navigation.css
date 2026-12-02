@@ -95,3 +95,11 @@ header.site-header,.journal-chrome header.masthead,header.home-top .home-top-inn
 
 /* 下方三站導覽列（Hiram 2026-12-01）：左右再往內收，不要貼邊；加到主畫面（PWA）時再往上提 4px（底部留白 14px → 18px，見上方 PWA 段落）。 */
 @media(max-width:700px){.site-switcher{padding-left:22px;padding-right:22px}}
+
+/* 電腦版三站頁首左邊線統一（Hiram 2026-12-02 選 A：「網頁版還是會跑來跑去」）。
+   三站的字標、右側選單、選物誌分頁列與篩選列都從同一條線開始：1180px 內容寬置中，最窄留 40px。
+   百分比是相對於頁首自己的寬度（不含捲軸），所以三站在任何寬度都落在同一條線。手機版維持 12/1 的設定。 */
+@media(min-width:701px){
+  header.site-header,.journal-chrome header.masthead,header.masthead.wrap,.journal-chrome .status-tabs,.journal-chrome .article-filters{padding-left:max(40px,calc((100% - 1180px) / 2))!important;padding-right:max(40px,calc((100% - 1180px) / 2))!important}
+  header.home-top .home-top-inner{box-sizing:border-box;width:auto!important;max-width:none!important;margin:0!important;padding-left:max(40px,calc((100% - 1180px) / 2))!important;padding-right:max(40px,calc((100% - 1180px) / 2))!important}
+}
