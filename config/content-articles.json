@@ -1349,6 +1349,28 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "newborn-essentials": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 新生兒用品清單, 新生兒用品, 待產包",
+      "title": "新生兒用品清單：待產包到滿月，我們家真的用上的",
+      "description": "新生兒用品清單怎麼準備：待產包先問月子中心提供什麼；奶瓶準備 5 到 6 支、每天擠好幾次選雙邊擠乳器；分房睡的家庭再看嬰兒監視器；紅屁屁靠勤換尿布和隔離霜；包巾、拍嗝巾和澡盆怎麼挑，哪些東西可以晚點再買。",
+      "image": "/assets/guides/newborn-essentials/cover.webp",
+      "alt": "新生兒用品清單：待產包到滿月，真的用上的",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "baby-bottles",
+        "breast-pump",
+        "cubo-ai-baby-monitor",
+        "diaper-rash",
+        "maylily-copper-pearl",
+        "confinement-center"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
