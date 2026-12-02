@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 156,
+    "pages": 157,
     "blocking": 0,
     "warnings": 50,
     "total": 50
@@ -67,7 +67,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11947
+      "index": 11962
     },
     {
       "level": "warn",
