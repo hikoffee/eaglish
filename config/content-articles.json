@@ -3,9 +3,9 @@
   "articles": {
     "hummus-guide": {
       "mode": "explainer",
-      "intent": "Non-brand hummus definition, daily eating, nutrition/portion, DIY and storage.",
-      "title": "鷹嘴豆泥是什麼？Hummus 的吃法、營養與保存一次看懂",
-      "description": "鷹嘴豆泥 Hummus 怎麼吃、熱量怎麼看？從芝麻醬與中世紀食譜，整理早餐、捲餅、餐盤搭配，對照熟豆與豆泥的每100g營養，並說明自製、冷藏解凍與份量換算，連到 Wave 商品介紹與當期組合。",
+      "intent": "Non-brand hummus definition, Taiwan eating, calories/label reading, Taiwan-portion DIY (tahini vs roasted sesame paste, no-tahini), storage principles, kids/allergy, where to buy.",
+      "title": "鷹嘴豆泥是什麼？Hummus 怎麼吃、熱量、保存與哪裡買",
+      "description": "鷹嘴豆泥 Hummus 是熟鷹嘴豆加芝麻醬 Tahini、檸檬、蒜和橄欖油打成的鹹味豆泥。在台灣怎麼吃、熱量怎麼看標示、用台灣買得到的材料怎麼做（含不加芝麻醬的版本）、怎麼保存、小孩與芝麻過敏要注意什麼，以及哪裡買。",
       "image": "/assets/hummus-guide/cover-v1.webp",
       "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤，搭配鷹嘴豆泥吃法、營養與保存主題標題。",
       "productNames": [],
@@ -15,7 +15,7 @@
       ],
       "publicationState": "published",
       "datePublished": "2026-10-13",
-      "dateModified": "2026-10-13",
+      "dateModified": "2026-12-03",
       "datePrepared": "2026-10-13"
     },
     "insta360-ezway": {
@@ -77,6 +77,23 @@
       "dateModified": "2026-11-25",
       "datePrepared": "2026-11-23"
     },
+    "zhuyin-apps": {
+      "mode": "explainer",
+      "intent": "Zhuyin app comparison by goal: 問路 (ours), 注音學習卡, 零鴨蛋, 注音冒險王, 注音小學堂, Lumi; six dimensions from public store/official data. CTA: store downloads.",
+      "title": "注音 App 怎麼選：認符號、練拼讀、寫筆順，還是故事冒險",
+      "description": "注音 App 推薦不排名，先對目標：想認符號、練筆順、跟課本考試、免費闖關，還是在故事裡聽音讀下去。比較問路、注音學習卡、零鴨蛋、注音冒險王、注音小學堂、Lumi 注音星球的玩法、年齡、免費範圍，以及故事性、美術、RPG、教育內容、配音和課綱。",
+      "image": "/assets/zhuyin-apps/cover.webp",
+      "alt": "注音 App 怎麼選：認符號、寫筆順、跟課本、免費闖關、故事冒險五種目標，故事冒險一格放問路遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
     "kidsread-phonics-roadmap": {
       "mode": "explainer",
       "intent": "KidsRead series (reading): 自然發音怎麼教, 英文分級讀本, 點讀橋樑書",
@@ -97,6 +114,23 @@
       "datePublished": "2026-11-23",
       "dateModified": "2026-11-25",
       "datePrepared": "2026-11-23"
+    },
+    "when-to-learn-zhuyin": {
+      "mode": "explainer",
+      "intent": "When to start learning zhuyin: no fixed age, gentle pre-school contact aiming at familiarity; tutoring, materials and apps as tools; light mention of our 問路.",
+      "title": "幾歲開始學注音？小一前一定要先修嗎",
+      "description": "幾歲開始學注音沒有人人適用的答案：小一前可以溫和接觸，目標是熟悉，不是精熟，也不必當成搶跑。整理學前可以怎麼接觸注音、正音班和教材怎麼看、App 放在哪個位置，以及每天要練多久的原則。",
+      "image": "/assets/when-to-learn-zhuyin/cover.webp",
+      "alt": "幾歲開始學注音：正音班、紙本注音教材、遊戲 App 三種接觸方式，配上ㄅㄆㄇ注音學習套裝和問路遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
     },
     "kidsread-english": {
       "mode": "explainer",
@@ -140,6 +174,23 @@
       "dateModified": "2026-11-25",
       "datePrepared": "2026-11-23"
     },
+    "wenlu": {
+      "mode": "explainer",
+      "intent": "Product intro for 問路, our Zenk Studio zhuyin reading adventure: gameplay, units, age, parent features, free scope. CTA: store downloads, no prices.",
+      "title": "問路是什麼：用冒險故事學注音的閱讀遊戲",
+      "description": "問路 App 是給剛開始學注音的孩子玩的閱讀冒險：聽字音、選注音，答對就施法打怪，讀懂有聲故事才能往下走。整理玩法、注音以外的國字與邏輯單元、適合年齡、家長功能，以及免費能玩到哪。",
+      "image": "/assets/wenlu/cover.webp",
+      "alt": "問路 App 圖示與三張遊戲畫面：答對注音施法打怪、阿瑪老師教注音、讀有聲故事找路",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
     "kidsread-chinese": {
       "mode": "explainer",
       "intent": "KidsRead series (chinese): KidsRead 中文教材, 中文點讀書, 注音點讀",
@@ -160,6 +211,24 @@
       "datePublished": "2026-11-23",
       "dateModified": "2026-11-25",
       "datePrepared": "2026-11-23"
+    },
+    "kids-learning-apps": {
+      "mode": "explainer",
+      "intent": "Learning app/site table by subject: 問路 (ours) for zhuyin, Nessy, Beast Academy, Typing Land (in use), Duolingo ABC, Junyi, Khan Academy Kids. CTA: store downloads.",
+      "title": "兒童學習 App、網站推薦：數學、注音、英文打字怎麼挑",
+      "description": "兒童學習 App 推薦不做排行榜，先對科目再挑：注音和國字看問路，英文讀寫看 Nessy、Duolingo ABC、Khan Academy Kids，數學看 Beast Academy、均一，英文打字看 Typing Land。比較年齡、平台、免費範圍和語言，也寫我們家有在用哪幾樣。",
+      "image": "/assets/kids-learning-apps/cover.webp",
+      "alt": "兒童學習 App 總表：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin",
+        "english-reading-learning"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
     },
     "how-to-pick-english-name": {
       "mode": "explainer",
@@ -764,7 +833,7 @@
       ],
       "publicationState": "published",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-11-29",
+      "dateModified": "2026-12-02",
       "datePrepared": "2026-11-29"
     },
     "magnetic-tiles": {
@@ -1350,20 +1419,316 @@
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
     },
-    "klook-discount-code": {
+    "solid-state-power-bank": {
       "mode": "explainer",
-      "intent": "Migrated guide (折扣碼): klook 折扣碼, Klook 折扣碼, klook 優惠碼 怎麼用",
-      "title": "Klook 折扣碼怎麼用？ZZKLOOK 使用方式與常見問題",
-      "description": "說明 Klook 折扣碼 ZZKLOOK 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準。",
-      "image": "/assets/guides/klook-discount-code/cover.webp",
-      "alt": "Klook折扣碼：ZZKLOOK 在結帳頁輸入",
+      "intent": "Migrated guide (選購指南): 固態電池 行動電源, 半固態 行動電源, 固態電解質 行動電源",
+      "title": "固態電池行動電源是什麼？和一般鋰電池差在哪、怎麼挑",
+      "description": "固態電池行動電源和一般鋰電池行動電源，差在電解質是液體還是固體、膠狀，不是容量。整理半固態是什麼、廠商說的不易漏液怎麼讀，以及挑行動電源要看的 Wh、重量、自帶線、輸出和 BSMI 認證，以 GUXON 極方塊為例。",
+      "image": "/assets/guides/solid-state-power-bank/cover.webp",
+      "alt": "固態電池行動電源：差在電解質，不在容量",
       "productNames": [],
       "cluster": "family",
       "relatedArticles": [
+        "guxon"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "lunar-new-year-trip-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (旅遊比較): 春節 親子 出國, 過年帶小孩出國, 春節出國 推薦",
+      "title": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜怎麼選",
+      "description": "春節親子出國去哪：清邁看大象紙園、逛週末市集和穿泰服；檳城吃老街早餐、光大大樓室內館和蝴蝶園，台北直飛約四個半到五小時；札幌上 iSKI 滑雪課、白色戀人做巧克力，課程期間涵蓋春節；杜拜冬天去最舒服，法拉利樂園全室內、沙漠度假村騎駱駝。四個我們去過的地方，附比較表和票券怎麼訂。",
+      "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
+      "alt": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "chiang-mai-chiang-rai-6-days": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 清邁 清萊 親子行程, 清邁清萊 6 天, 泰北親子自由行",
+      "title": "清邁＋清萊親子 6 天：大象、市集、白廟一次排好",
+      "description": "清邁清萊親子行程 6 天怎麼排：清邁 3 天去大象紙園做紙、週末早上逛 Jing Jai 市集、在古城穿泰服拍全家照、週日晚上逛步行市集；第 4 天移動到清萊，晚上吃夜市；第 5 天白廟加 Singha Park；第 6 天 Lalitta 花園咖啡廳後回清邁。附每天時間表、兩城住哪區、周邊推薦和票券怎麼訂。",
+      "image": "/assets/guides/chiang-mai-chiang-rai-6-days/cover.webp",
+      "alt": "清邁＋清萊親子 6 天：大象、市集、白廟一次排好",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "baby-feeding-gear": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 寶寶餐具推薦, 寶寶餐具, 副食品餐具",
+      "title": "寶寶餐具怎麼選：副食品到自己吃，湯匙、碗、水杯照階段挑",
+      "description": "寶寶餐具推薦怎麼挑：約滿 6 個月、看寶寶準備好了再開始副食品；大人餵用的湯匙和孩子自己拿的湯匙不一樣；練自己吃先用手抓，再用好握的短湯匙從米飯開始；學習杯挑不用咬、防漏、好洗的。附我們家用過的 Meroware、這一團怎麼買，和清洗收納的注意事項。",
+      "image": "/assets/guides/baby-feeding-gear/cover.webp",
+      "alt": "寶寶餐具怎麼選：副食品到自己吃，照階段挑",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "meroware",
+        "when-to-have-solid-food",
+        "eat-by-self",
+        "unilove-feed-me",
+        "camelbak-eddy"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "yilan-rainy-day-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 宜蘭 雨天 親子, 宜蘭下雨天去哪, 宜蘭室內景點 親子",
+      "title": "宜蘭下雨天帶孩子去哪：室內 DIY、親子館一天排法",
+      "description": "宜蘭下雨天帶孩子去哪：上午到五結的台灣足鞋健康知識館做石膏腳彩繪（要先預約），下午去員山勝洋看水草溫室、做水草生態瓶，傍晚入住宜蘭市悅川酒店，房客玩綠野仙蹤親子館到晚上。附一天時間表、晚餐怎麼改、周邊室內備案和票券住宿怎麼訂。",
+      "image": "/assets/guides/yilan-rainy-day-kids/cover.webp",
+      "alt": "宜蘭下雨天：室內 DIY、親子館一天排法",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n",
+        "yilan-walden-hotel"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "newborn-essentials": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 新生兒用品清單, 新生兒用品, 待產包",
+      "title": "新生兒用品清單：待產包到滿月，我們家真的用上的",
+      "description": "新生兒用品清單怎麼準備：待產包先問月子中心提供什麼；奶瓶準備 5 到 6 支、每天擠好幾次選雙邊擠乳器；分房睡的家庭再看嬰兒監視器；紅屁屁靠勤換尿布和隔離霜；包巾、拍嗝巾和澡盆怎麼挑，哪些東西可以晚點再買。",
+      "image": "/assets/guides/newborn-essentials/cover.webp",
+      "alt": "新生兒用品清單：待產包到滿月，真的用上的",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "baby-bottles",
+        "breast-pump",
+        "cubo-ai-baby-monitor",
+        "diaper-rash",
+        "maylily-copper-pearl",
+        "confinement-center"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kenting-kids-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 墾丁親子兩天一夜, 墾丁親子, 墾丁兩天一夜",
+      "title": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐，白天去哪",
+      "description": "墾丁親子兩天一夜怎麼排：第一天下午入住墾丁凱撒大飯店，先玩泳池和兒童館，晚上在二樓發現西餐廳吃自助晚餐；第二天吃完早餐到小灣海邊走走，退房後去海生館、鵝鑾鼻或後壁湖。附時間表、一泊二食值不值得、下雨怎麼改和住宿怎麼訂。",
+      "image": "/assets/guides/kenting-kids-2d1n/cover.webp",
+      "alt": "墾丁親子兩天一夜：住凱撒、在飯店吃晚餐",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "christmas-gifts-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
+      "title": "聖誕禮物怎麼挑：小孩禮物依年齡推薦，積木、相機、攀爬架和體驗",
+      "description": "聖誕禮物給小孩怎麼挑：0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。附預算怎麼分、出貨時間和團購價。",
+      "image": "/assets/guides/christmas-gifts-kids/cover.webp",
+      "alt": "聖誕禮物怎麼挑：依年齡挑，玩具、相機到體驗",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "mitoy-rice-blocks",
+        "zoofamily-kids-camera",
+        "happymoon",
+        "shinwa-living",
+        "kids-books"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "leofoo-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 六福莊 六福村 兩天一夜, 六福村 六福莊, 六福村兩天一夜",
+      "title": "六福村＋六福莊兩天一夜：樂園和動物飯店怎麼排",
+      "description": "六福村加六福莊兩天一夜怎麼排：第一天白天玩六福村，設施和動物區分開排，下午 4 點入住關西六福莊；第二天早上排動物體驗、走木棧道看動物，11 點退房再順路去內灣老街。附時間表、動物體驗場次和年齡、周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/leofoo-2d1n/cover.webp",
+      "alt": "六福村＋六福莊：樂園玩一天，晚上住動物飯店",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "leofoo"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "winter-break-north-taiwan-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (季節專題): 寒假親子旅遊 北部, 寒假親子旅遊, 北部親子景點",
+      "title": "寒假帶孩子玩北部：樂園、動物飯店、溫泉住宿怎麼排（2027 寒假）",
+      "description": "2027 寒假親子旅遊北部怎麼排：先決定一天來回還是住一晚。一天來回看桃園小人國、萬里野柳海洋世界加北海岸；住一晚看六福村加六福莊動物飯店、三峽大板根森林溫泉、煙波新竹湖濱館。整理每個地方適合怎麼玩、下雨怎麼辦，附周邊推薦和票券住宿怎麼訂。",
+      "image": "/assets/guides/winter-break-north-taiwan-kids/cover.webp",
+      "alt": "寒假玩北部怎麼排：樂園、動物飯店、溫泉住宿",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
         "leofoo",
-        "e-long-farm",
-        "yehliu-ocean-world",
-        "yilan-kids-2d1n"
+        "window-on-world",
+        "yehliu-ocean-world"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "wenlu-price": {
+      "mode": "explainer",
+      "intent": "Pricing explainer for Wenlu (our Zenk Studio app): free scope, monthly/annual/lifetime unlock differences without price figures, family sharing, parental gate and auto-renew.",
+      "title": "問路免費能玩到哪？月訂、年訂、一次買斷怎麼選",
+      "description": "《問路》可以免費下載：第一部故事全部、第二部序章、注音第 1～5 章等內容免費玩，其餘章節用內購解鎖。整理免費範圍、月訂、年訂、一次買斷差在哪、購買與自動續訂怎麼管理；方案和價格寫在商店頁。",
+      "image": "/assets/wenlu-price/cover.webp",
+      "alt": "問路免費能玩到哪：左邊是標題，右邊是問路 App 圖示和遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "zhuyin-game-vs-flashcards": {
+      "mode": "explainer",
+      "intent": "Knowledge article: why learn zhuyin with a story game vs flashcards and handwriting; where Wenlu (our Zenk Studio app) fits; when flashcards or stroke practice fit better.",
+      "title": "為什麼用遊戲學注音，而不是只背字卡",
+      "description": "字卡、描寫、故事遊戲都能學注音，差在目標：字卡認符號、描寫練筆順，遊戲把聽音、選注音和讀句子串在一起。整理遊戲幫得上忙的地方、什麼時候字卡和筆順練習比較合適，以及我們做的《問路》怎麼設計。",
+      "image": "/assets/zhuyin-game-vs-flashcards/cover.webp",
+      "alt": "為什麼用遊戲學注音：左邊是標題，右邊是《問路》聽字音選注音、讀有聲故事的遊戲畫面",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kids-typing": {
+      "mode": "explainer",
+      "intent": "How kids start typing: zhuyin first, then keyboard; English vs zhuyin typing; Typing Land; Wenlu only as a zhuyin option.",
+      "title": "小孩學打字怎麼開始：先會注音，再練鍵盤",
+      "description": "小孩學打字，先會注音、再練鍵盤，比較不會同時卡在認音和找鍵。英文打字和注音打字是兩條路：英文指法可以用 Typing Land 在電腦上練，需要實體鍵盤；注音還不熟，先把聽音和拼讀練起來。",
+      "image": "/assets/kids-typing/cover.webp",
+      "alt": "小孩學打字怎麼開始：左邊是標題，右邊列出先會注音、再練鍵盤兩個步驟",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kids-english-apps": {
+      "mode": "explainer",
+      "intent": "Preschool English apps by goal: Nessy (we use it), Duolingo ABC, Khan Academy Kids; Wenlu only as a separate zhuyin path.",
+      "title": "幼兒英文 App 怎麼選：磨耳朵、自然發音，還是課程型",
+      "description": "幼兒英文 App 先對目標再挑：想磨耳朵、想學字母和自然發音，還是想要有評量和進度的系統課程。整理我們家在用的 Nessy，以及 Duolingo ABC、Khan Academy Kids 的年齡、費用和介面語言，還有選之前要看的自動續訂與適齡。",
+      "image": "/assets/kids-english-apps/cover.webp",
+      "alt": "幼兒英文 App 怎麼選：左邊是標題，右邊是在恩和在熙並排坐著、各戴一副耳機",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kids-books",
+        "english-reading-learning"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "grade1-prep": {
+      "mode": "explainer",
+      "intent": "Knowledge article on grade-1 preparation: routines first, gentle zhuyin exposure (Wenlu by our Zenk Studio as one option), one set of materials, tablet time principles.",
+      "title": "小一先修先準備什麼：注音、生活常規、平板，不必一次全學完",
+      "description": "小一先修不必一次全學完。作息、生活自理、聽完指令再動作，加上對注音有點熟悉，比先買一堆 App 重要。整理注音怎麼溫和接觸、實體教材和 App 怎麼選、平板時間怎麼分開看。",
+      "image": "/assets/grade1-prep/cover.webp",
+      "alt": "小一先修先準備什麼：左邊是標題，右邊依序列出作息與自理、熟悉注音、平板分開看三件事",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin",
+        "knsh"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "kids-travel-packing-list": {
+      "mode": "explainer",
+      "intent": "Migrated guide (出國清單): 帶小孩出國 行李清單, 帶小孩出國, 親子出國行李清單",
+      "title": "帶孩子出國行李清單：推車、收納袋、小睡床、太陽眼鏡怎麼帶",
+      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶，和這幾樣團購的價格與運費。",
+      "image": "/assets/guides/kids-travel-packing-list/cover.webp",
+      "alt": "帶孩子出國行李清單：推車、收納、睡覺、防曬",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "miamily",
+        "shoumaji",
+        "flying-with-baby",
+        "kietla-kids-sunglasses",
+        "kinyo-adapter"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
+    },
+    "english-picture-books": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 英文繪本推薦, 英文繪本, 幼兒英文繪本",
+      "title": "英文繪本推薦：我們家真的在讀的，照階段挑",
+      "description": "英文繪本推薦怎麼挑：先有興趣、天天接觸、反覆讀。寶寶期從字母歌謠和有聲積木開始；3 到 6 歲讀角色多、口音多的英文點讀繪本和英文童話，搭配每月一本的英文雜誌；開始自己讀，照字母、自然發音、拼讀、分階讀本到橋樑書一階一階走。附點讀筆要不要買，和英文童書去哪買。",
+      "image": "/assets/guides/english-picture-books/cover.webp",
+      "alt": "英文繪本怎麼挑：我們家真的在讀的，照階段挑",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kids-books",
+        "english-reading-learning",
+        "kidsread-phonics-roadmap",
+        "kidsread-english",
+        "6-kids-ytchannel"
       ],
       "publicationState": "published",
       "datePublished": "2026-12-03",
