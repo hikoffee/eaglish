@@ -1,9 +1,9 @@
 {
   "counts": {
     "pages": 157,
-    "blocking": 4,
+    "blocking": 0,
     "warnings": 50,
-    "total": 54
+    "total": 50
   },
   "findings": [
     {
@@ -96,34 +96,6 @@
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
       "index": 13899
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/kids-learning-apps/",
-      "file": "blog/wenlu/index.html",
-      "index": 9697
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/when-to-learn-zhuyin/",
-      "file": "blog/wenlu/index.html",
-      "index": 12082
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/zhuyin-apps/",
-      "file": "blog/wenlu/index.html",
-      "index": 13066
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/kids-learning-apps/",
-      "file": "blog/wenlu/index.html",
-      "index": 13122
     },
     {
       "level": "warn",
