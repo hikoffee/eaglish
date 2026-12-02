@@ -928,5 +928,20 @@
       768,
       1440
     ]
+  },
+  "kenting-kids-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+    "mobileCardLegible": true,
+    "note": "站內凱撒椰林泳池與小木橋照片完整保留在左側，右側卡片「墾丁親子兩天一夜」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
