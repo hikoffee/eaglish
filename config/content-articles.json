@@ -1349,6 +1349,27 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "english-picture-books": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 英文繪本推薦, 英文繪本, 幼兒英文繪本",
+      "title": "英文繪本推薦：我們家真的在讀的，照階段挑",
+      "description": "英文繪本推薦怎麼挑：先有興趣、天天接觸、反覆讀。寶寶期從字母歌謠和有聲積木開始；3 到 6 歲讀角色多、口音多的英文點讀繪本和英文童話，搭配每月一本的英文雜誌；開始自己讀，照字母、自然發音、拼讀、分階讀本到橋樑書一階一階走。附點讀筆要不要買，和英文童書去哪買。",
+      "image": "/assets/guides/english-picture-books/cover.webp",
+      "alt": "英文繪本怎麼挑：我們家真的在讀的，照階段挑",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kids-books",
+        "english-reading-learning",
+        "kidsread-phonics-roadmap",
+        "kidsread-english",
+        "6-kids-ytchannel"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
