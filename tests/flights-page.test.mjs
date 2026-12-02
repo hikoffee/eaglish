@@ -42,5 +42,7 @@ test('flights page reads approved fare and published activity sheets', () => {
 test('flights page labels empty and reference-price states honestly', () => {
   assert.match(js, /目前沒有仍在有效時間內的機票/);
   assert.match(js, /Klook 目錄參考價起/);
-  assert.match(html, /價格變動時請到供應商重新確認/);
+  // 全站審查 2026-12-02 C-10：meta 拿掉「以供應商為準」免責句；參考價的說明留在頁內 FAQ。
+  assert.match(html, /為什麼點進去，價格可能不一樣？/);
+  assert.doesNotMatch(html, /content="[^"]*以供應商為準/);
 });

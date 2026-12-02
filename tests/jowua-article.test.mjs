@@ -32,8 +32,10 @@ test('jowua: percentage discounts are validated', () => {
 
 test('jowua: article targets 「Jowua 折扣碼」 and states the code, value and link plainly', () => {
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
-  assert.match(html, /<title>Jowua 折扣碼 eagle 全館 95 折/);
-  assert.match(html, /<h1>Jowua 折扣碼 eagle 全館 95 折/);
+  // 全站審查 2026-12-02 C-4：Hiram 12/2 保留品牌碼 eagle，但不放標題；拿掉「實測」與日期整理句。
+  assert.match(html, /<title>Jowua 評價：Tesla 配件怎麼選？/);
+  assert.match(html, /<h1>Jowua 評價：Tesla 配件怎麼選？/);
+  assert.doesNotMatch(html, /<title>[^<]*eagle|實測|2026\/11\/16/);
   assert.match(html, /<strong class="offer-code">eagle<\/strong>/);
   assert.match(html, /data-jowua-copy="eagle"/);
   assert.ok((html.match(/href="https:\/\/global\.jowua-life\.com\/eagle"/g) || []).length >= 2);
