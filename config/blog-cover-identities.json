@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/weekday-breakfast-prep/": {
+      "identity": "早餐怎麼準備",
+      "image": "/assets/guides/weekday-breakfast-prep/cover.webp",
+      "imageSha256": "e402013e9237574d349826c836499e42bd4cb30d4e0e8e0bfe8b1371e820fe57",
+      "source": "/assets/guides/weekday-breakfast-prep/cover-source.html",
+      "sourceSha256": "2e09776a023a16a3e82756924e5ac091acab3dc77f1ec013a2d1b1f4204a12bd",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e402013e9237574d349826c836499e42bd4cb30d4e0e8e0bfe8b1371e820fe57",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為紐登斯賣場優格碗圖、Wave 抹麵包圖、初鹿調味乳商品圖。"
+      }
     }
   }
 }
