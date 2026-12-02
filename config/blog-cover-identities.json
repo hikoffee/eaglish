@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/baby-feeding-gear/": {
+      "identity": "寶寶餐具",
+      "image": "/assets/guides/baby-feeding-gear/cover.webp",
+      "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+      "source": "/assets/guides/baby-feeding-gear/cover-source.html",
+      "sourceSha256": "766194a153b66d74f99d49d8883feed73ebdfec23caef2110dba4d923c53764f",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+        "mobileCardLegible": true,
+        "note": "孩子拿叉子自己吃飯的站內家庭照完整保留在左側，右側卡片「寶寶餐具怎麼選」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }

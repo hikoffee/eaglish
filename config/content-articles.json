@@ -1349,6 +1349,27 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "baby-feeding-gear": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購清單): 寶寶餐具推薦, 寶寶餐具, 副食品餐具",
+      "title": "寶寶餐具怎麼選：副食品到自己吃，湯匙、碗、水杯照階段挑",
+      "description": "寶寶餐具推薦怎麼挑：約滿 6 個月、看寶寶準備好了再開始副食品；大人餵用的湯匙和孩子自己拿的湯匙不一樣；練自己吃先用手抓，再用好握的短湯匙從米飯開始；學習杯挑不用咬、防漏、好洗的。附我們家用過的 Meroware、這一團怎麼買，和清洗收納的注意事項。",
+      "image": "/assets/guides/baby-feeding-gear/cover.webp",
+      "alt": "寶寶餐具怎麼選：副食品到自己吃，照階段挑",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "meroware",
+        "when-to-have-solid-food",
+        "eat-by-self",
+        "unilove-feed-me",
+        "camelbak-eddy"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
