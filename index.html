@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="/design/design.css?v=20261112-filter-design" />
     <link rel="stylesheet" href="/design/mobile-grid.css?v=20261112-filter-design" />
     <link rel="stylesheet" href="/design/complete-content.css?v=20261112-filter-design" />
-    <link rel="stylesheet" href="/design/travel-entry.css?v=20261021-calendar-g1" />
+    <link rel="stylesheet" href="/design/travel-entry.css?v=20261202-rail" />
     <link rel="stylesheet" href="/design/welcome-guide.css?v=20261112-design-align" />
     <script defer src="/design/papaparse.min.js?v=20261021-calendar-g1"></script>
     <script defer src="/product-content.js?v=20261021-calendar-g1"></script>
@@ -19,6 +19,7 @@
     <script defer src="/design/catalog-core.js?v=20261129-guozi"></script>
     <script defer src="/design/design.js?v=20261125-upcoming"></script>
     <script defer src="/design/mobile-grid.js?v=20261021-calendar-g1"></script>
+    <script defer src="/design/travel-entry.js?v=20261202-rail"></script>
     <script defer src="/design/complete-content.js?v=20261021-calendar-g1"></script>
     <script defer src="/design/campaign-banners.js?v=20261108-luna-link"></script>
     <script defer src="/design/welcome-guide.js?v=20261112-design-align"></script>
@@ -454,16 +455,40 @@
   <div class="travel-entry-copy">
    <p class="eyebrow">鷹家遠行所 · 旅行指南</p>
    <h2 id="travel-entry-title">下一趟，<br>想一起去哪裡？</h2>
-   <p>把一家人走過的風景，整理成你的下一站。<br>從實訪照片找靈感，再看景點、交通與行程。</p>
+   <p>滑滑看，我們一家走過的 9 個國家。<br>從實訪照片找靈感，再看景點、交通與行程。</p>
    <a class="button primary" href="/trip/">探索所有目的地 <span aria-hidden="true">→</span></a>
   </div>
-  <div class="travel-entry-places"><a class="travel-entry-place" href="/trip/thailand/">
-   <div class="travel-entry-photo"><img src="/trip/assets/cm-thai-dress-family.webp" srcset="/trip/assets/cm-thai-dress-family-640.webp 640w, /trip/assets/cm-thai-dress-family-960.webp 960w, /trip/assets/cm-thai-dress-family.webp 1280w" sizes="(max-width: 700px) calc((100vw - 52px) / 2), (max-width: 1000px) calc((100vw - 100px) / 2), 350px" width="1280" height="853" alt="一家四口穿著泰服，站在清邁塔佩門的紅磚城牆前合照" style="object-position:50% 62%" loading="lazy" fetchpriority="low" decoding="async"></div>
-   <div class="travel-entry-caption"><span>THAILAND</span><h3>泰國 <span aria-hidden="true">→</span></h3><p>3 份城市・區域指南</p></div>
-  </a><a class="travel-entry-place" href="/trip/new-zealand/">
-   <div class="travel-entry-photo"><img src="/trip/assets/nz-wanaka-tree.webp" srcset="/trip/assets/nz-wanaka-tree-640.webp 640w, /trip/assets/nz-wanaka-tree-960.webp 960w, /trip/assets/nz-wanaka-tree.webp 1440w" sizes="(max-width: 700px) calc((100vw - 52px) / 2), (max-width: 1000px) calc((100vw - 100px) / 2), 350px" width="1440" height="960" alt="一家人在 Wānaka 湖畔合照，後方是湖中樹與群山" style="object-position:50% 60%" loading="lazy" fetchpriority="low" decoding="async"></div>
-   <div class="travel-entry-caption"><span>NEW ZEALAND</span><h3>紐西蘭 <span aria-hidden="true">→</span></h3><p>8 份城市・區域指南</p></div>
-  </a></div>
+  <div class="travel-entry-rail-wrap">
+   <div class="travel-entry-rail" data-travel-rail role="list" aria-label="遠行所目的地，左右滑動"><a class="travel-entry-place" role="listitem" data-country="japan" href="/trip/japan/">
+    <div class="travel-entry-photo"><img src="/trip/assets/hokkaido-g3-teine-child-board-v1-640.webp" srcset="/trip/assets/hokkaido-g3-teine-child-board-v1-640.webp 640w, /trip/assets/hokkaido-g3-teine-child-board-v1-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="孩子戴著頭盔和雪鏡，雙腳固定在單板上，站在樹林旁的雪坡。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>JAPAN</span><h3>日本 <span aria-hidden="true">→</span></h3><p>4 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="thailand" href="/trip/thailand/">
+    <div class="travel-entry-photo"><img src="/trip/assets/cm-thai-dress-family-640.webp" srcset="/trip/assets/cm-thai-dress-family-640.webp 640w, /trip/assets/cm-thai-dress-family-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1280" height="853" alt="一家四口穿著泰服，站在清邁塔佩門的紅磚城牆前合照" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>THAILAND</span><h3>泰國 <span aria-hidden="true">→</span></h3><p>3 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="malaysia" href="/trip/malaysia/">
+    <div class="travel-entry-photo"><img src="/trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-640.webp" srcset="/trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-640.webp 640w, /trip/assets/my-penang-george-town-bicycle-social-g5-r1-card-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="秀秀站在喬治市的腳踏車壁畫旁；壁畫裡是兩個孩子，前方有實體腳踏車。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>MALAYSIA</span><h3>馬來西亞 <span aria-hidden="true">→</span></h3><p>2 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="philippines" href="/trip/guides/cebu-bohol-with-kids/">
+    <div class="travel-entry-photo"><img src="/trip/assets/ph-cebu-bohol-06-chocolate-hills-family-640.webp" srcset="/trip/assets/ph-cebu-bohol-06-chocolate-hills-family-640.webp 640w, /trip/assets/ph-cebu-bohol-06-chocolate-hills-family-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1280" height="853" alt="一家四口在巧克力山紅色欄杆旁合照，後方延伸綠色山丘" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>PHILIPPINES</span><h3>菲律賓 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="singapore" href="/trip/singapore/">
+    <div class="travel-entry-photo"><img src="/trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-640.webp" srcset="/trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-640.webp 640w, /trip/assets/singapore/sg-ig-DX_y4WhE3EF-01-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="1798" alt="一家七口在星耀樟宜室內瀑布前合照，背景是圓形玻璃屋頂和綠色植栽" style="object-position:50% 30%" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>SINGAPORE</span><h3>新加坡 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="uae" href="/trip/guides/dubai-with-kids/">
+    <div class="travel-entry-photo"><img src="/trip/assets/ae24-l-183-640.webp" srcset="/trip/assets/ae24-l-183-640.webp 640w, /trip/assets/ae24-l-183-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="810" alt="媽媽牽著孩子走在清真寺的白色迴廊，柱子上有彩色花卉圖案，另一個孩子跟在後面。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>UNITED ARAB EMIRATES</span><h3>阿聯酋 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="norway" href="/trip/norway/">
+    <div class="travel-entry-photo"><img src="/trip/assets/eu-tromso-fjellheisen-1-hero-g14-640.webp" srcset="/trip/assets/eu-tromso-fjellheisen-1-hero-g14-640.webp 640w, /trip/assets/eu-tromso-fjellheisen-1-hero-g14-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="一家人在特羅姆瑟山頂眺望城市與海灣" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NORWAY</span><h3>挪威 <span aria-hidden="true">→</span></h3><p>3 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="netherlands" href="/trip/netherlands/">
+    <div class="travel-entry-photo"><img src="/trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-640.webp" srcset="/trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-640.webp 640w, /trip/assets/eu-amsterdam-artis-clean-main-social-refresh-g1-r1-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="兩個孩子在大型岩石上，一人站著，一人雙手撐著岩面。" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NETHERLANDS</span><h3>荷蘭 <span aria-hidden="true">→</span></h3><p>1 份指南</p></div>
+   </a><a class="travel-entry-place" role="listitem" data-country="new-zealand" href="/trip/new-zealand/">
+    <div class="travel-entry-photo"><img src="/trip/assets/nz-wanaka-tree-640.webp" srcset="/trip/assets/nz-wanaka-tree-640.webp 640w, /trip/assets/nz-wanaka-tree-960.webp 960w" sizes="(max-width: 700px) 72vw, 260px" width="1440" height="960" alt="一家人在 Wānaka 湖畔合照，後方是湖中樹與群山" loading="lazy" decoding="async"></div>
+    <div class="travel-entry-caption"><span>NEW ZEALAND</span><h3>紐西蘭 <span aria-hidden="true">→</span></h3><p>8 份指南</p></div>
+   </a></div>
+   <div class="travel-entry-rail-controls" hidden><button type="button" data-rail-prev aria-label="上一個目的地">←</button><button type="button" data-rail-next aria-label="下一個目的地">→</button></div>
+  </div>
  </section>
       <section class="calendar-section wrap" id="calendar">
         <header class="section-heading">

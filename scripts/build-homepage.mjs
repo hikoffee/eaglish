@@ -87,6 +87,9 @@ html = html.replace(`src="/design/campaign-banners.js?v=${release}"`, `src="/des
 html = html.replace(`src="/design/permanent-offers.js?v=${release}"`, `src="/design/permanent-offers.js?v=${permanentOffersRelease}"`);
 html = html.replace(`src="/design/welcome-guide.js?v=${release}"`, `src="/design/welcome-guide.js?v=${welcomeGuideRelease}"`)
   .replace(`href="/design/welcome-guide.css?v=${release}"`, `href="/design/welcome-guide.css?v=${welcomeGuideRelease}"`);
+// Hiram 2026-12-02 ADH travel rail: its own version so phones drop the old two-card styles.
+html = html.replace(`href="/design/travel-entry.css?v=${release}"`, 'href="/design/travel-entry.css?v=20261202-rail"')
+  .replace(`src="/design/travel-entry.js?v=${release}"`, 'src="/design/travel-entry.js?v=20261202-rail"');
 for (const file of ['design.css','mobile-grid.css','complete-content.css']) {
   html = html.replace(`href="/design/${file}?v=${release}"`, `href="/design/${file}?v=${productMediaRelease}"`);
 }
