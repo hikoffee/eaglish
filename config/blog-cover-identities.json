@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/hummus-breakfast/": {
+      "identity": "鷹嘴豆泥早餐",
+      "image": "/assets/guides/hummus-breakfast/cover.webp",
+      "imageSha256": "908cc05a5034484e802f04977e69bb3343b38079123446dac913e6db79d1727f",
+      "source": "/assets/guides/hummus-breakfast/cover-source.html",
+      "sourceSha256": "98c54f594d2658494429e7867d7fd19e1b85815d8dea22fd541afa97fd8b13aa",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "908cc05a5034484e802f04977e69bb3343b38079123446dac913e6db79d1727f",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 Wave 商品圖（抹麵包、配炒菇）。"
+      }
     }
   }
 }
