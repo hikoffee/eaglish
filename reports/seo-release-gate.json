@@ -53,7 +53,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 15168
+      "index": 15152
     },
     {
       "level": "warn",
@@ -95,7 +95,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 85763
+      "index": 85761
     },
     {
       "level": "warn",
@@ -340,7 +340,7 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 46513
+      "index": 46493
     },
     {
       "level": "warn",
