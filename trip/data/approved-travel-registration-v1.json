@@ -38,7 +38,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "0dfa6068862e33f52f20ffc39a653529c809e8ffe70e3eff3fb0c4bcfb97cda0",
+      "expectedSha256": "63fb73fd4370a25cc227110e5719191dcf50bfd3a91972f3008b8ad4daa5dce5",
       "countryIds": [
         "thailand"
       ],
@@ -91,7 +91,7 @@
     },
     {
       "dataPath": "trip/data/uae-approved-travel-v1.json",
-      "expectedSha256": "61f0287af9963937e5733081e8c0c16a8dcfa691a4efd06e5e435812b92b8e47",
+      "expectedSha256": "1cee2b3e3448a7a966d9583469cc3d9ffb43616247d99f153e142b9021fc69ba",
       "countryIds": [
         "uae"
       ],

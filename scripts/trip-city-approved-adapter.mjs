@@ -15,7 +15,9 @@ export const escapeTravel=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'
 export const travelScriptJson=value=>JSON.stringify(value).replaceAll('<','\\u003c');
 const esc=escapeTravel;
 export const paragraphs=approvedParagraphs;
-export const travelLink=({url,label})=>`<a href="${esc(publicUrl(url))}"${url.startsWith('https://')?' target="_blank" rel="noopener noreferrer"':''}>${esc(label)}</a>`;
+// Klook／KKday／Agoda links carrying our affiliate id are always marked sponsored, even as a cited source.
+export const affiliateUrl=url=>/^https:\/\/www\.(klook|kkday|agoda)\.com\/.*[?&](aid|cid)=/.test(url);
+export const travelLink=({url,label})=>`<a href="${esc(publicUrl(url))}"${url.startsWith('https://')?` target="_blank" rel="${affiliateUrl(url)?'sponsored nofollow noopener':'noopener noreferrer'}"`:''}>${esc(label)}</a>`;
 export function approvedPicture(asset,{sizes='(max-width:700px) calc(100vw - 40px), 760px',focal,card=false}={}){
  if(card&&asset.cardPhoto)asset={...asset,...asset.cardPhoto};
  const v=asset.variants,src=v.find(v=>v.width===960)||v.at(-1);
@@ -35,7 +37,7 @@ export function approvedAttractionGallery(images){
  return `<div class="city-attraction-gallery"><div class="city-gallery-lead">${approvedFigure(images[0])}</div><div class="city-gallery-pair" style="--city-pair-columns:${columns(images.slice(1))}">${images.slice(1).map(a=>approvedFigure(a,{sizes:'(max-width:700px) calc(50vw - 24px), 380px'})).join('')}</div></div>`;
 }
 // Legacy booking boxes keep rel="sponsored" on affiliate links and their disclosure.
-const placeBooking=b=>b?`<aside class="bkk-booking"><h3>${esc(b.title)}</h3><p>${esc(b.intro)}</p><div class="actions">${b.links.map(l=>`<a class="button" href="${esc(l.url)}" target="_blank" rel="${l.sponsored?'sponsored ':''}noopener">${esc(l.label)} ↗</a>`).join('')}</div><p class="affiliate-note">${esc(b.note)}</p></aside>`:'';
+const placeBooking=(b,level=3)=>b?`<aside class="bkk-booking"><h${level}>${esc(b.title)}</h${level}><p>${esc(b.intro)}</p><div class="actions">${b.links.map(l=>`<a class="button" href="${esc(l.url)}" target="_blank" rel="${l.sponsored?'sponsored nofollow ':''}noopener">${esc(l.label)} ↗</a>`).join('')}</div><p class="affiliate-note">${esc(b.note)}</p></aside>`:'';
 const links=value=>`<div class="actions">${(value||[]).map(travelLink).join('')}</div>`;
 export function renderApprovedFactsStory(place,{level=3,storyTitle='我們那次的小記錄'}={}){
  if(![3,4].includes(level))throw Error('Invalid practical heading level');
@@ -63,7 +65,7 @@ function moduleHtml(id,value,assets,{level=2}={}){
 }
 function chapterDetails(city,assets){
  const places=new Map(city.places.map(p=>[p.id,p]));
- return city.chapters.map(chapter=>`<section id="${chapter.id}" class="city-editorial-chapter"><h2>${esc(chapter.title)}</h2>${paragraphs(chapter.paragraphs||[])}${chapter.placeIds.map(id=>{const p=places.get(id);return `<section id="${p.id}" class="city-editorial-place" data-place-id="${p.stableId}"><h3>${esc(p.sectionTitle||p.title)}</h3>${paragraphs(p.paragraphs)}${approvedAttractionGallery(p.images.map(a=>assets.get(a)))}${renderApprovedFactsStory(p,{level:4,storyTitle:p.story?.title||'我們這次怎麼玩'})}${links(p.links)}</section>`;}).join('')}</section>`).join('');
+ return city.chapters.map(chapter=>`<section id="${chapter.id}" class="city-editorial-chapter"><h2>${esc(chapter.title)}</h2>${paragraphs(chapter.paragraphs||[])}${chapter.placeIds.map(id=>{const p=places.get(id);return `<section id="${p.id}" class="city-editorial-place" data-place-id="${p.stableId}"><h3>${esc(p.sectionTitle||p.title)}</h3>${paragraphs(p.paragraphs)}${approvedAttractionGallery(p.images.map(a=>assets.get(a)))}${renderApprovedFactsStory(p,{level:4,storyTitle:p.story?.title||'我們這次怎麼玩'})}${links(p.links)}${placeBooking(p.booking,4)}</section>`;}).join('')}</section>`).join('');
 }
 export function approvedTravelMetadata(page,country,faq,{publication=false,imageUrl,relatedPages=[]}={}){
  const url=origin+page.path,isCountry=page===country;

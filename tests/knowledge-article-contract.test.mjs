@@ -73,6 +73,10 @@ function legacyFixture(){
     if(entry.name==='hummus-guide')continue;
     fs.symlinkSync(join(legacyRoot,'assets',entry.name),join(value,'assets',entry.name));
   }
+  // Built product pages show a small hummus-guide thumbnail in their related-reading shelf
+  // (2026-12-02). Keep only that thumbnail; every other hummus asset stays a real fixture copy.
+  fs.mkdirSync(join(value,'assets','hummus-guide'));
+  fs.symlinkSync(join(legacyRoot,'assets','hummus-guide','cover-v1-480.webp'),join(value,'assets','hummus-guide','cover-v1-480.webp'));
   fs.mkdirSync(join(value,'blog'));
   for(const entry of fs.readdirSync(join(legacyRoot,'blog'),{withFileTypes:true})){
     if(entry.isFile()&&entry.name!=='index.html')fs.symlinkSync(join(legacyRoot,'blog',entry.name),join(value,'blog',entry.name));

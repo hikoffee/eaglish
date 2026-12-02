@@ -1,8 +1,8 @@
 import {matchingApprovedRoutes,assessApprovedCityRoute,feasibleApprovedDates,approvedPlanParameters,approvedPlanShareUrl} from './approved-plan-model.mjs';
-import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton} from './approved-plan-export.mjs';
+import {mountPlanExport,placeForExport,dayRouteLink,allDaysButton,timeZoneFor} from './approved-plan-export.mjs';
 import {renderDayLine} from './approved-day-line.mjs';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:'';
+const link=(url,label)=>url?`<a href="${esc(url)}" target="_blank" rel="${/^https:\/\/www\.(klook|kkday|agoda)\.com\/.*[?&](aid|cid)=/.test(url)?'sponsored nofollow noopener':'noopener noreferrer'}">${esc(label)}</a>`:'';
 export const renderPlanIssues=items=>items.length?`<ul class="approved-plan-warnings">${items.map(i=>`<li>${esc(i.message)} ${link(i.url,i.linkLabel||'查官方日期與條件')}</li>`).join('')}</ul>`:'';
 export const renderPlanShareLink=url=>`<label>行程連結<input readonly value="${esc(url)}"></label>`;
 export function renderApprovedPlanDay(city,day,assessment,{page='' }={}){
@@ -17,7 +17,7 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
  let activeDay=0,invalidShare='',showAll=false,lastModel=null,exporter=null;
  const places=new Map(city.places.map(p=>[p.id,p])),exportPlace=id=>placeForExport(places.get(id),city.name);
  const exportNotes=a=>[...a.blocked,...a.unknown].filter(i=>!['no-rule','date-required'].includes(i.kind)).map(i=>i.message);
- const exportModel=(chosen,state,days)=>({title:`${city.name}親子行程`,subtitle:[chosen.label,state.startDate?`${state.startDate} 出發`:'' ].filter(Boolean).join('・'),url:approvedPlanShareUrl(location.href,{...current(),day:activeDay}),days:days.map(d=>({heading:`第 ${d.index+1} 天`,date:d.date,title:d.title,description:d.description,items:(d.blocks||[]).map(b=>({start:b.start,end:b.end,text:b.description,places:b.placeIds.map(exportPlace).filter(Boolean)})),stops:d.blocks?.length?[]:d.stops.map(exportPlace).filter(Boolean),notes:exportNotes(d.assessment)}))});
+ const exportModel=(chosen,state,days)=>({timeZone:timeZoneFor(city.id),title:`${city.name}親子行程`,subtitle:[chosen.label,state.startDate?`${state.startDate} 出發`:'' ].filter(Boolean).join('・'),url:approvedPlanShareUrl(location.href,{...current(),day:activeDay}),days:days.map(d=>({heading:`第 ${d.index+1} 天`,date:d.date,title:d.title,description:d.description,items:(d.blocks||[]).map(b=>({start:b.start,end:b.end,text:b.description,places:b.placeIds.map(exportPlace).filter(Boolean)})),stops:d.blocks?.length?[]:d.stops.map(exportPlace).filter(Boolean),notes:exportNotes(d.assessment)}))});
  // 使用者改選項後，網址跟著記住目前的選擇（重新整理或傳連結都還在）；初次載入不改網址。
  const syncUrl=()=>{try{history.replaceState(history.state,'',approvedPlanShareUrl(location.href,{...current(),day:activeDay}));}catch{}};
  for(const[key,value]of Object.entries(params)){

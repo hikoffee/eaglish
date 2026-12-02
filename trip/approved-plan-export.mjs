@@ -26,14 +26,16 @@ export function placeForExport(place, cityName = '') {
 
 export const mapsSearchUrl = query => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
 
-// 一天的 Google 地圖路線：依序串起當天地點（重複的只算一次）。
-export function dayRouteUrl(day) {
+// 一天的地點，依序、重複的只算一次。
+const dayStops = day => {
   const seen = new Set(), stops = [];
   for (const p of [...(day.items || []).flatMap(i => i.places || []), ...(day.stops || [])]) {
     if (!p?.query || seen.has(p.query)) continue;
     seen.add(p.query); stops.push(p.query);
   }
-  if (stops.length < 2) return stops.length ? mapsSearchUrl(stops[0]) : '';
+  return stops;
+};
+const directionsUrl = stops => {
   const url = new URL('https://www.google.com/maps/dir/');
   url.searchParams.set('api', '1');
   url.searchParams.set('destination', stops[stops.length - 1]);
@@ -41,6 +43,23 @@ export function dayRouteUrl(day) {
   if (stops.length > 2) url.searchParams.set('waypoints', stops.slice(1, -1).join('|'));
   url.searchParams.set('travelmode', 'driving');
   return url.href;
+};
+// Google 地圖在手機瀏覽器最多只接 3 個中途點（一條連結 5 站）。超過就分段，每段接著上一段的最後一站；
+// 每段都寫出實際是第幾站到第幾站，文字匯出仍列出全部地點。
+export const ROUTE_STOPS_PER_LINK = 5;
+export function dayRouteSegments(day) {
+  const stops = dayStops(day);
+  if (stops.length < 2) return stops.length ? [{from: 1, to: 1, url: mapsSearchUrl(stops[0])}] : [];
+  const out = [];
+  for (let start = 0; start < stops.length - 1; start += ROUTE_STOPS_PER_LINK - 1) {
+    const end = Math.min(start + ROUTE_STOPS_PER_LINK, stops.length);
+    out.push({from: start + 1, to: end, url: directionsUrl(stops.slice(start, end))});
+  }
+  return out;
+}
+// 一天的 Google 地圖路線（5 站以內是一條連結；更多站時是第一段）。
+export function dayRouteUrl(day) {
+  return dayRouteSegments(day)[0]?.url || '';
 }
 
 // 複製成文字：貼到 LINE、備忘錄、Google 文件都能讀。
@@ -59,8 +78,11 @@ export function planText(model) {
       lines.push(day.stops.map(p => p.title).join(' → '));
       for (const p of day.stops) lines.push(`　📍 ${p.title} ${p.mapUrl}`);
     }
-    const route = dayRouteUrl(day);
-    if (route && (day.items?.flatMap(i => i.places || []).length || day.stops?.length) > 1) lines.push(`　🗺 當天路線 ${route}`);
+    const segments = dayRouteSegments(day);
+    if (segments.length && (day.items?.flatMap(i => i.places || []).length || day.stops?.length) > 1) {
+      if (segments.length === 1) lines.push(`　🗺 當天路線 ${segments[0].url}`);
+      else segments.forEach(seg => lines.push(`　🗺 當天路線（第 ${seg.from}–${seg.to} 站）${seg.url}`));
+    }
     for (const note of day.notes || []) lines.push(`　・${note}`);
   }
   if (model.url) lines.push('', `行程連結：${model.url}`);
@@ -82,14 +104,38 @@ const compactDate = date => date.replaceAll('-', '');
 const nextDate = date => { const d = new Date(date + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); };
 const clock = value => /^\d{2}:\d{2}$/.test(value || '') ? value.replace(':', '') + '00' : '';
 
+// 規劃器的時間是當地時間；行事曆檔寫成 UTC，匯入任何時區的行事曆都會換算正確（全天項目不換算）。
+export const CITY_TIME_ZONES = {
+  bangkok: 'Asia/Bangkok', 'chiang-mai': 'Asia/Bangkok', 'chiang-rai': 'Asia/Bangkok',
+  sapporo: 'Asia/Tokyo', asahikawa: 'Asia/Tokyo', otaru: 'Asia/Tokyo', yoichi: 'Asia/Tokyo',
+  oslo: 'Europe/Oslo', tromso: 'Europe/Oslo', svalbard: 'Arctic/Longyearbyen', amsterdam: 'Europe/Amsterdam',
+  penang: 'Asia/Kuala_Lumpur', 'kuala-lumpur': 'Asia/Kuala_Lumpur', singapore: 'Asia/Singapore', dubai: 'Asia/Dubai',
+  'cebu-bohol': 'Asia/Manila', 'north-island': 'Pacific/Auckland', wellington: 'Pacific/Auckland', 'christchurch-akaroa': 'Pacific/Auckland',
+  'mid-canterbury': 'Pacific/Auckland', kaikoura: 'Pacific/Auckland', otago: 'Pacific/Auckland', 'queenstown-arrowtown': 'Pacific/Auckland', 'wanaka-tekapo': 'Pacific/Auckland'
+};
+export const timeZoneFor = cityId => CITY_TIME_ZONES[cityId] || '';
+const pad = n => String(n).padStart(2, '0');
+// 當地 YYYY-MM-DD HH:MM（timeZone）→ UTC 的 iCalendar 時間 YYYYMMDDTHHMMSSZ。
+export function localToUtcStamp(date, time, timeZone) {
+  const [y, mo, d] = date.split('-').map(Number), [h, mi] = time.split(':').map(Number);
+  const wall = Date.UTC(y, mo - 1, d, h, mi);
+  const fmt = new Intl.DateTimeFormat('en-US', {timeZone, hourCycle: 'h23', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit'});
+  const offsetAt = t => { const p = Object.fromEntries(fmt.formatToParts(new Date(t)).map(x => [x.type, x.value])); return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - t; };
+  let utc = wall - offsetAt(wall); utc = wall - offsetAt(utc);
+  const t = new Date(utc);
+  return `${t.getUTCFullYear()}${pad(t.getUTCMonth() + 1)}${pad(t.getUTCDate())}T${pad(t.getUTCHours())}${pad(t.getUTCMinutes())}00Z`;
+}
+
 export function planIcs(model, {stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z')} = {}) {
   const dated = model.days.filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d.date || ''));
   if (!dated.length) return '';
-  const events = [];
+  const events = [], zone = day => day.timeZone || model.timeZone || '';
   dated.forEach((day, di) => {
     const timed = (day.items || []).filter(i => clock(i.start) && clock(i.end) && i.end !== '24:00');
     if (timed.length) timed.forEach((item, ii) => events.push({
-      uid: `${compactDate(day.date)}-${di}-${ii}`, start: `${compactDate(day.date)}T${clock(item.start)}`, end: `${compactDate(day.date)}T${clock(item.end)}`,
+      uid: `${compactDate(day.date)}-${di}-${ii}`,
+      start: zone(day) ? localToUtcStamp(day.date, item.start, zone(day)) : `${compactDate(day.date)}T${clock(item.start)}`,
+      end: zone(day) ? localToUtcStamp(day.date, item.end, zone(day)) : `${compactDate(day.date)}T${clock(item.end)}`,
       summary: (item.places?.[0]?.title || item.text).slice(0, 80), description: [item.text, ...(item.places || []).map(p => `${p.title} ${p.mapUrl}`)].join('\n'),
       location: item.places?.[0]?.query || ''
     }));
@@ -117,7 +163,7 @@ export function printHtml(model) {
 async function copyText(text, status) {
   try { await navigator.clipboard.writeText(text); status.textContent = '已複製，可以直接貼到 LINE、備忘錄或 Google 文件。'; return true; }
   catch {
-    status.innerHTML = '<label>按住全選後複製<textarea readonly rows="8"></textarea></label>';
+    status.innerHTML = '<label>無法自動複製，請全選下方文字後手動複製。<textarea readonly rows="8"></textarea></label>';
     const area = status.querySelector('textarea'); area.value = text; area.focus(); area.select(); return false;
   }
 }
@@ -147,9 +193,11 @@ export const icon = name => `<svg class="approved-plan-icon" viewBox="0 0 24 24"
 
 // 這天的地圖路線：放在當天行程最後一行，跟著那一天走。
 export function dayRouteLink(day, label = '在 Google 地圖開這天的路線') {
-  const url = day && dayRouteUrl(day);
-  if (!url) return '';
-  return `<p class="approved-plan-route"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon('route')}<span>${esc(label)}</span></a></p>`;
+  const segments = day ? dayRouteSegments(day) : [];
+  if (!segments.length) return '';
+  const a = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${icon('route')}<span>${esc(text)}</span></a>`;
+  if (segments.length === 1) return `<p class="approved-plan-route">${a(segments[0].url, label)}</p>`;
+  return `<p class="approved-plan-route approved-plan-route--segments">${segments.map(seg => a(seg.url, `${label}（第 ${seg.from}–${seg.to} 站）`)).join('')}</p>`;
 }
 
 // 「全部天數」放在選天的那一排，跟第 1 天、第 2 天並排。
@@ -166,7 +214,7 @@ export function mountPlanExport(host, after, {getModel, fileName = 'trip'}) {
   if (!host || !after || host.querySelector('[data-plan-export]')) return null;
   const bar = document.createElement('section');
   bar.className = 'approved-plan-export'; bar.setAttribute('data-plan-export', ''); bar.setAttribute('aria-label', '帶走這份行程');
-  bar.innerHTML = `<h3 class="approved-plan-export-title">帶走這份行程</h3><p class="approved-plan-export-lead">複製後貼到 LINE 或備忘錄，會是下面這樣，每個地點都附 Google 地圖。</p><div class="approved-plan-export-slip" data-export-preview aria-hidden="true"></div><div class="approved-plan-export-actions"><button type="button" class="approved-plan-export-primary" data-export="text">${icon('copy')}<span>複製整份行程</span></button><div class="approved-plan-export-more"><button type="button" data-export="share">${icon('share')}<span>傳給家人</span></button><button type="button" data-export="ics">${icon('calendar')}<span>加到行事曆</span></button><button type="button" data-export="print">${icon('print')}<span>列印或存 PDF</span></button></div></div><p class="approved-plan-export-status" data-export-status role="status" aria-live="polite"></p>`;
+  bar.innerHTML = `<h3 class="approved-plan-export-title">帶走這份行程</h3><p class="approved-plan-export-lead">下方先預覽部分行程。複製整份行程後，可貼到 LINE 或備忘錄，也會附上各地點的 Google 地圖連結。</p><div class="approved-plan-export-slip" data-export-preview aria-hidden="true"></div><div class="approved-plan-export-actions"><button type="button" class="approved-plan-export-primary" data-export="text">${icon('copy')}<span>複製整份行程</span></button><div class="approved-plan-export-more"><button type="button" data-export="share">${icon('share')}<span>傳給家人</span></button><button type="button" data-export="ics">${icon('calendar')}<span>加到行事曆</span></button><button type="button" data-export="print">${icon('print')}<span>列印或存 PDF</span></button></div></div><p class="approved-plan-export-status" data-export-status role="status" aria-live="polite"></p>`;
   after.after(bar);
   const status = bar.querySelector('[data-export-status]'), preview = bar.querySelector('[data-export-preview]'), ics = bar.querySelector('[data-export="ics"]'), primary = bar.querySelector('[data-export="text"]');
   let doneTimer = 0;
@@ -179,7 +227,7 @@ export function mountPlanExport(host, after, {getModel, fileName = 'trip'}) {
     bar.hidden = !model?.days?.length;
     if (!model?.days?.length) return;
     preview.textContent = planPreview(model);
-    ics.title = model.days.some(d => d.date) ? '' : '先選第一個遊玩日（出發日期），才能放進行事曆';
+    ics.title = model.days.some(d => d.date) ? '' : '請先選「第一個遊玩日」，再加入行事曆。';
   };
   bar.addEventListener('click', async event => {
     const button = event.target.closest('button[data-export]'); if (!button) return;
@@ -193,9 +241,9 @@ export function mountPlanExport(host, after, {getModel, fileName = 'trip'}) {
     }
     if (kind === 'ics') {
       const body = planIcs(model);
-      if (!body) { status.textContent = '先選「第一個遊玩日」，行程才有日期，才能放進行事曆。'; return; }
+      if (!body) { status.textContent = '請先選「第一個遊玩日」，再加入行事曆。'; return; }
       download(`${fileName}.ics`, body, 'text/calendar;charset=utf-8');
-      status.textContent = '已下載行事曆檔，打開後選擇加入行事曆。時間以當地時間為準。';
+      status.textContent = '請開啟下載的行事曆檔，再選擇加入行事曆。';
     }
     if (kind === 'print') { printModel(model); status.textContent = ''; }
   });

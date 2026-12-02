@@ -41,3 +41,10 @@ test('the list card has one primary action and labelled icon controls', () => {
   const css = read('trip/trip-home.css');
   assert.doesNotMatch(css.replace(/:root\{[\s\S]*?\}/, '').replace(/\/\*[\s\S]*?\*\//g, ''), /#[0-9a-f]{3,6}\b/i, 'colours come from :root tokens');
 });
+
+test('the copied list text uses the same route segments as the buttons (no leftover routeUrl)', () => {
+  const js = read('trip/trip-home.js');
+  assert.doesNotMatch(js, /\brouteUrl\b/);
+  assert.match(js, /Google 地圖路線（第 \$\{seg\.from\}–\$\{seg\.to\} 站）/);
+  assert.doesNotMatch(js, /前 10 站/);
+});

@@ -115,7 +115,14 @@ function renderMap(model){
  return `<svg class="hub-map-svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" aria-hidden="true" focusable="false"><g class="counties">${shapes.join('')}</g>${insets.join('')}<g class="labels">${labels.join('')}</g></svg>`;
 }
 
-function renderCard(record,index){
+// 沒有團購時，卡片下方放線上訂票／訂房的聯盟連結（Hiram 2026-12-02）；資料在 trip/data/taiwan-booking-links.json。
+const AFF_REL='sponsored nofollow noopener';
+function renderBooking(links){
+ if(!links?.length)return '';
+ return `<p class="hub-card-book"><span>線上訂</span>${links.map(([label,url])=>`<a href="${escape(url)}" target="_blank" rel="${AFF_REL}">${escape(label)} ↗</a>`).join('')}</p>`;
+}
+
+function renderCard(record,index,booking){
  const {place,link}=record,category=categories.find(([id])=>id===place.category)[1];
  const media=place.photo
   ?`<div class="hub-card-media"><img src="${escape(place.photo.src)}" width="${place.photo.width}" height="${place.photo.height}" alt="${escape(place.photo.alt)}" ${index<3?'fetchpriority="high"':'loading="lazy"'} decoding="async"></div>`
@@ -123,7 +130,7 @@ function renderCard(record,index){
  const label=link.kind==='article'?'看完整文章':'看地點資訊';
  const hint=link.kind==='article'?'':'（Google 地圖，另開新分頁）';
  const attrs=link.external?' target="_blank" rel="noopener noreferrer"':'';
- return `<li class="hub-card" data-category="${place.category}" data-place-id="${escape(place.id)}">${media}<h3 class="hub-card-title">${escape(place.name)}</h3><p class="hub-card-cat">${category}</p><p class="hub-card-text">${escape(place.whatToExpect)}</p><div class="hub-card-foot"><a class="hub-card-link" href="${escape(link.href)}"${attrs} data-link-kind="${link.kind}">${label}<span class="sr-only">：${escape(place.name)}${hint}</span></a><button type="button" class="hub-card-save" data-save-place="${escape(place.id)}" aria-pressed="false" aria-label="把${escape(place.name)}加入旅程清單" hidden>加入清單</button></div></li>`;
+ return `<li class="hub-card" data-category="${place.category}" data-place-id="${escape(place.id)}">${media}<h3 class="hub-card-title">${escape(place.name)}</h3><p class="hub-card-cat">${category}</p><p class="hub-card-text">${escape(place.whatToExpect)}</p>${renderBooking(booking?.[place.id])}<div class="hub-card-foot"><a class="hub-card-link" href="${escape(link.href)}"${attrs} data-link-kind="${link.kind}">${label}<span class="sr-only">：${escape(place.name)}${hint}</span></a><button type="button" class="hub-card-save" data-save-place="${escape(place.id)}" aria-pressed="false" aria-label="把${escape(place.name)}加入旅程清單" hidden>加入清單</button></div></li>`;
 }
 
 // The reviewed 鷹家遠行所 wordmark, shared by the /trip/ home and this hub. Each copy
@@ -150,8 +157,13 @@ export function renderTaiwanHub(root){
  const share=places.find(p=>p.id==='place-tw-taipei101'&&p.photo)||places.find(p=>p.photo);
  const countyText=groups.map(g=>`${g.county.name} ${g.items.length} 個`).join('、');
  const regionText=regionRows.map(r=>`${r.region.name} ${r.count} 個`).join('、');
+ const booking=JSON.parse(read('trip/data/taiwan-booking-links.json')).places;
+ for(const [id,links] of Object.entries(booking)){
+  if(!places.some(p=>p.id===id))throw Error('Booking links for unknown Taiwan place: '+id);
+  for(const [,url] of links)if(!/^https:\/\/www\.(klook|kkday|agoda)\.com\//.test(url))throw Error('Unexpected booking link: '+url);
+ }
  let cardIndex=0;
- const sections=groups.map(g=>`<section class="hub-county" data-region="${regionSlugs[g.county.regionId]}" aria-labelledby="county-${g.county.id}"><div class="hub-county-head"><h2 id="county-${g.county.id}">${escape(g.county.name)}</h2><span class="hub-county-count" data-total="${g.items.length}">${g.items.length} 個</span></div><ul class="hub-grid">${g.items.map(r=>renderCard(r,cardIndex++)).join('')}</ul></section>`).join('');
+ const sections=groups.map(g=>`<section class="hub-county" data-region="${regionSlugs[g.county.regionId]}" aria-labelledby="county-${g.county.id}"><div class="hub-county-head"><h2 id="county-${g.county.id}">${escape(g.county.name)}</h2><span class="hub-county-count" data-total="${g.items.length}">${g.items.length} 個</span></div><ul class="hub-grid">${g.items.map(r=>renderCard(r,cardIndex++,booking)).join('')}</ul></section>`).join('');
  const regionButtons=[`<li><button type="button" data-region-filter="all" aria-pressed="true"><span class="hub-region-name">全台</span><span class="hub-region-counties"></span><span class="hub-region-count">${total}</span></button></li>`,
   ...regionRows.map(r=>`<li><button type="button" data-region-filter="${r.slug}" aria-pressed="false"${r.count?'':' class="is-empty"'}><span class="hub-region-name">${escape(r.region.name)}</span><span class="hub-region-counties">${r.count?escape(r.counties.join('、')):'還沒有紀錄'}</span><span class="hub-region-count">${r.count}</span></button></li>`)].join('');
  const chips=[`<button type="button" data-category-filter="all" aria-pressed="true">全部</button>`,...categories.map(([id,label])=>`<button type="button" data-category-filter="${id}" aria-pressed="false">${label} ${categoryCounts[id]}</button>`)].join('');
@@ -179,6 +191,7 @@ export function renderTaiwanHub(root){
 <p class="sr-only" id="hub-save-status" role="status" aria-live="polite"></p>
 <p class="hub-empty" id="hub-empty" hidden></p>
 ${sections}
+<p class="hub-aff-note">部分地點附 Klook、KKday、Agoda 的聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 <b>ZZKLOOK</b>，以結帳頁為準；部分商品結帳可用折扣碼 <b>KKDAYZZ</b>，以結帳頁為準。</p>
 </div>
 </div>
 </main>

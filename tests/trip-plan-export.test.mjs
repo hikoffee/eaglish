@@ -84,3 +84,27 @@ test('each day carries its own map route link; all-days lives with the day tabs'
     assert.ok(src.includes('allDaysButton(') && src.includes('dayRouteLink('), file);
   }
 });
+
+// GRACE-1130-TRIP-UI-COPY（Alma 第 5、8、11 項的功能條件）：手機瀏覽器一條路線最多 5 站；.ics 定時項目照當地時區換成 UTC。
+import {dayRouteSegments, localToUtcStamp, timeZoneFor} from '../trip/approved-plan-export.mjs';
+test('routes longer than five stops split into labelled segments that share their joining stop', () => {
+  const stop = n => ({title: `站${n}`, query: `站${n}`});
+  const day = {items: [{start: '09:00', end: '18:00', text: 'x', places: [1, 2, 3, 4, 5, 6].map(stop)}], stops: []};
+  const segs = dayRouteSegments(day);
+  assert.deepEqual(segs.map(s => [s.from, s.to]), [[1, 5], [5, 6]]);
+  for (const seg of segs) assert.ok((new URL(seg.url).searchParams.get('waypoints') || '').split('|').filter(Boolean).length <= 3);
+  const html = dayRouteLink(day);
+  assert.match(html, /（第 1–5 站）/); assert.match(html, /（第 5–6 站）/);
+  assert.match(planText({title: 't', subtitle: '', days: [{heading: '第 1 天', ...day}]}), /當天路線（第 5–6 站）/);
+});
+test('timed calendar events are written in UTC from the destination time zone; all-day items keep their date', () => {
+  assert.equal(timeZoneFor('chiang-mai'), 'Asia/Bangkok');
+  assert.equal(localToUtcStamp('2026-12-19', '08:30', 'Asia/Bangkok'), '20261219T013000Z');
+  assert.equal(localToUtcStamp('2026-07-01', '10:00', 'Europe/Oslo'), '20260701T080000Z');
+  const ics = planIcs({title: '清邁', timeZone: 'Asia/Bangkok', days: [
+    {heading: '第 1 天', date: '2026-12-19', items: [{start: '08:30', end: '10:30', text: 'Jing Jai', places: []}]},
+    {heading: '第 2 天', date: '2026-12-20', items: [], stops: []}]}, {stamp: '20261201T000000Z'});
+  assert.match(ics, /DTSTART:20261219T013000Z/);
+  assert.match(ics, /DTEND:20261219T033000Z/);
+  assert.match(ics, /DTSTART;VALUE=DATE:20261220/);
+});
