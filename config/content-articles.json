@@ -1349,6 +1349,25 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "yilan-rainy-day-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (組合行程): 宜蘭 雨天 親子, 宜蘭下雨天去哪, 宜蘭室內景點 親子",
+      "title": "宜蘭下雨天帶孩子去哪：室內 DIY、親子館一天排法",
+      "description": "宜蘭下雨天帶孩子去哪：上午到五結的台灣足鞋健康知識館做石膏腳彩繪（要先預約），下午去員山勝洋看水草溫室、做水草生態瓶，傍晚入住宜蘭市悅川酒店，房客玩綠野仙蹤親子館到晚上。附一天時間表、晚餐怎麼改、周邊室內備案和票券住宿怎麼訂。",
+      "image": "/assets/guides/yilan-rainy-day-kids/cover.webp",
+      "alt": "宜蘭下雨天：室內 DIY、親子館一天排法",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n",
+        "yilan-walden-hotel"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
