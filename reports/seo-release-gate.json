@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 177,
+    "pages": 178,
     "blocking": 0,
     "warnings": 51,
     "total": 51
@@ -39,7 +39,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 13917
+      "index": 13910
     },
     {
       "level": "warn",
@@ -53,14 +53,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 15164
+      "index": 15161
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14766
+      "index": 14763
     },
     {
       "level": "warn",
@@ -74,21 +74,21 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9607
+      "index": 9600
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13333
+      "index": 13330
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13852
+      "index": 13849
     },
     {
       "level": "warn",

@@ -1734,6 +1734,24 @@
       "datePublished": "2026-12-03",
       "dateModified": "2026-12-03",
       "datePrepared": "2026-12-03"
+    },
+    "taiwan-kids-hotels": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 親子飯店推薦, 親子飯店 怎麼選, 台灣 親子飯店",
+      "title": "台灣親子飯店怎麼選？依年齡挑動物、樂園、溫泉和海邊",
+      "description": "帶孩子住台灣，先依年齡和度假類型挑：動物飯店、樂園旁、溫泉、海邊和露營車。整理六福莊、墾丁凱撒、宜蘭悅川、花蓮黑屋 camp、大板根與三富，細節連回各篇攻略。",
+      "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
+      "alt": "親子飯店怎麼選：動物、樂園、溫泉、海邊",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
     }
   }
 }
