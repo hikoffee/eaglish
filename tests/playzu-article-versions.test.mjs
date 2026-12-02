@@ -38,11 +38,10 @@ test('Playzu public version is the current garden campaign',()=>{
   assert.ok(html.includes('"keywords":["Playzu 地墊","Playzu 花園系列","花園系列地墊","地墊尺寸與清潔"]'));
   assert.ok(config.versions.garden.description.length<=180);
 });
-test('Playzu garden shipping threshold arithmetic is correct',()=>{
-  const [mat,balls,total]=html.match(/([\d,]+)＋([\d,]+)＝([\d,]+)/).slice(1).map(n=>Number(n.replaceAll(',','')));
-  assert.deepEqual([mat,balls],[2394,703]);
-  assert.equal(mat+balls,total);
-  assert.ok(total>=3000);
+// 運費與免運門檻每團會變，不寫死（Elio 12/2）；原本的「湊滿 NT$3,000 免運」算式已拿掉。
+test('Playzu garden leaves shipping to the vendor page',()=>{
+  assert.ok(html.includes('運費依團購頁為準'));
+  assert.ok(!/免運/.test(html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'')),'no hard-coded free-shipping threshold');
 });
 test('Playzu version builder is deterministic and preserves the complete original',()=>{
   // The related-reading shelf and its stylesheet version belong to build-content-hubs, which rewrites them after this builder.
