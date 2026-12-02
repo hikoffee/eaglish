@@ -380,10 +380,6 @@ export const LEGACY_ALLOWLIST = {
     "這一檔團購到 12/27：XS 每包 3 片 298", // 團購日期
     "本島運費 110 元，滿 2,000 元免運", // 運費金額、免運門檻
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/wave-hummus/index.html 這幾句後，刪掉這組條目。免運與 9/1 已在跟進 PR（Elio #81 指定）清掉；「下週週間出貨」是相對出貨時間，待另案決定。
-  "blog/wave-hummus/index.html": [
-    "黑貓冷凍宅配，當週下單、下週週間出貨", // 出貨日期
-  ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/yookidoo-trixie/index.html 這幾句後，刪掉這組條目。
   "blog/yookidoo-trixie/index.html": [
     "滿 NT$3,000 免運送疊疊杯", // 免運門檻

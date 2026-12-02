@@ -33,6 +33,7 @@ const isItinerary = g => g.kind === 'itinerary';
 const isTrip = g => isTravel(g) || isItinerary(g);
 // AFF-004 商品比較／清單（kind:"picks"）：選物誌知識版型＋「去哪買」（團購頁、聯盟連結）＋文末一行揭露。
 const isPicks = g => g.kind === 'picks';
+// faq 每題 [問, 答]；需要站內連結時加第三格 HTML 版答案 [問, 答, html]（文字要和答一致，結構化資料取畫面文字）。
 const published = g => g.published && !g.legacy ? g.published : PUBLISHED;
 const AFF_DISCLOSURE = '本文含聯盟連結，透過連結購買我們可能獲得分潤，價格不變。';
 const AFF_REL = 'sponsored nofollow noopener';
@@ -56,7 +57,7 @@ function page(g) {
   // 旅遊文：地址、交通、營業與票價摘要放在 FAQ 前，連 Google 地圖、官網與遠行所台灣專頁。
   const P = g.place || {};
   const plan = isTravel(g) ? `<section id="plan" data-editorial-section><p class="section-label">${n(S.length)}・出發前</p><h2>出發前看一下</h2><dl class="guide-facts">${P.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="guide-plan-links"><a href="${attr(mapsUrl(P.mapsQuery))}" target="_blank" rel="noopener noreferrer">Google 地圖 ↗</a>${P.officialUrl ? `<a href="${attr(P.officialUrl)}" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>` : ''}<a href="/trip/taiwan/">更多台灣親子景點 →</a></p><p class="guide-aff-note">${P.note ? esc(P.note) : `營業時間和票價是 ${esc(P.checkedOn)} 對照官網整理。`}</p></section>` : '';
-  const faq = `<section id="faq" data-editorial-section><p class="section-label">${n(S.length + (isTravel(g) ? 1 : 0) + off + (g.nearby ? 1 : 0) + (g.book ? 1 : 0))}・常見問題</p><h2>常見問題</h2>${g.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
+  const faq = `<section id="faq" data-editorial-section><p class="section-label">${n(S.length + (isTravel(g) ? 1 : 0) + off + (g.nearby ? 1 : 0) + (g.book ? 1 : 0))}・常見問題</p><h2>常見問題</h2>${g.faq.map(([q, a, html]) => `<details><summary>${esc(q)}</summary><p>${html || esc(a)}</p></details>`).join('')}</section>`;
   const related = (g.related || []).length ? `<section id="series" data-editorial-section><p class="section-label">延伸閱讀</p><h2>接著讀</h2><ul class="guide-related">${g.related.map(([href, t]) => `<li><a href="${attr(href)}">${esc(t)}</a></li>`).join('')}</ul></section>` : '';
   // 沒有綁團購的知識文：底部放 LINE 開團提醒和買物社入口（floating-offer.js 讓它在讀到一半時浮起來）。
   const offer = `<section id="offer" class="purchase" data-editorial-section><p class="section-label">開團提醒</p><h2>想等我們下一次開團？</h2><p>我們會把用過、覺得值得的東西整理成團購。加入 LINE 社群，開團時第一時間通知你；也可以先到買物社看現在正在開團的好物。</p><a class="line-notify" href="${LINE_COMMUNITY}" target="_blank" rel="noopener noreferrer" data-line-notify="guide_offer" data-line-product="${attr(g.slug)}">開團通知我・加入 LINE<span aria-hidden="true">↗</span></a><a class="offer-link" href="/#catalog">看正在開團的好物 ↗</a></section>`;
