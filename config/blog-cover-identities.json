@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/solid-state-power-bank/": {
+      "identity": "固態電池行動電源",
+      "image": "/assets/guides/solid-state-power-bank/cover.webp",
+      "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+      "source": "/assets/guides/solid-state-power-bank/cover-source.html",
+      "sourceSha256": "5a4226b1b03e0d8c983c613f0f8085707c2f452173749d252c95911345ffb77e",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 GUXON 七色商品圖與四格選購重點。"
+      }
     }
   }
 }
