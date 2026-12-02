@@ -41,3 +41,16 @@ test('GB-079: no photo-source lines (Hiram 2026-12-02 16:43)', () => {
     assert.doesNotMatch(html, /實拍|實測|實訪|我們拍|圖由.{0,8}提供|照片由/, slug);
   }
 });
+
+test('GB-079 review (Elio 2026-12-02): title has no size claim, names spelled right, payment limits stated', () => {
+  const y = read('blog/yookidoo-trixie/index.html');
+  assert.doesNotMatch(y.match(/<title>[^<]*<\/title>/)[0] + y.match(/<h1>[^<]*<\/h1>/)[0], /尺寸/);
+  assert.equal(content.entry('Yookido 水玩具＋trixie 背包').displayName, 'Yookidoo 戲水玩具＋trixie 背包');
+  for (const f of ['guides/index.html', 'blog/yookidoo-trixie/index.html', 'blog/maylily-copper-pearl/index.html']) assert.doesNotMatch(read(f), /Yookido 水玩具/, f);
+  assert.match(y, /團購到 12\/15（二）23:59/);
+  const m = read('blog/maylily-copper-pearl/index.html');
+  assert.match(m, /團購到 12\/31（四）23:59/);
+  assert.match(m, /不收大來（Diners）、美國運通（AmEx）和銀聯/);
+  assert.match(read('blog/janod-magnetibook/index.html'), /<h1>[^<]*<span class="nowrap">Magnéti’book<\/span>/);
+  assert.match(read('design/design.js'), /alt="\$\{esc\(p\.displayName \|\| p\.brand\)\}"/);
+});
