@@ -118,8 +118,20 @@
   ],
   "Happymoon": [
    {
+    "src": "/assets/happymoon/climb-rungs.webp",
+    "alt": "哥哥抓著三角攀爬架的木橫桿往上爬"
+   },
+   {
+    "src": "/assets/happymoon/toddler-rungs.webp",
+    "alt": "弟弟扶著攀爬架的橫桿，從架子另一側探頭"
+   },
+   {
     "src": "/assets/happymoon/folded-size.webp",
     "alt": "Happymoon 攀爬架折疊收合與攤開的樣子，收納大小約 78×55.5×40 公分"
+   },
+   {
+    "src": "/assets/happymoon/star-knobs.webp",
+    "alt": "攀爬架兩片側板接合處的木色星形卡榫"
    },
    {
     "src": "/assets/happymoon/five-sets.webp",
@@ -132,18 +144,6 @@
    {
     "src": "/assets/happymoon/two-sided-board.webp",
     "alt": "Happymoon 雙面攀岩溜滑板：一面溜滑梯、另一面攀岩"
-   },
-   {
-    "src": "/assets/happymoon/arch-poses.webp",
-    "alt": "孩子站在 Happymoon 拱形架上和趴著爬過拱形架"
-   },
-   {
-    "src": "/assets/happymoon/arch-rocking.webp",
-    "alt": "Happymoon 拱形架翻過來當搖籃，三個孩子一起搖"
-   },
-   {
-    "src": "/assets/happymoon/peltes-disc.webp",
-    "alt": "Peltes 感覺統合平衡圓盤"
    }
   ],
   "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭": [
