@@ -48,4 +48,11 @@ test('group-buy buttons are marked sponsored nofollow (site audit 2026-12-02)', 
     const s = fs.readFileSync(new URL(f, import.meta.url), 'utf8');
     assert.doesNotMatch(s, /rel="noopener noreferrer">前往團購</, f);
   }
+  // Elio 複審 #35：書店／通路連結與三富 bbnet 訂房按鈕也要 sponsored nofollow。
+  const design = fs.readFileSync(new URL('../design/design.js', import.meta.url), 'utf8');
+  assert.match(design, /<a class="retailer-link" [^`]*rel="sponsored nofollow noopener noreferrer"/);
+  const sanfu = fs.readFileSync(new URL('../go/sanfu-farm/index.html', import.meta.url), 'utf8');
+  const booking = sanfu.match(/<a [^>]*bbnet\.com\.tw[^>]*>/g) || [];
+  assert.ok(booking.length > 0);
+  for (const a of booking) assert.match(a, /rel="sponsored nofollow noopener noreferrer"/);
 });
