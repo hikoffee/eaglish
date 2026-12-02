@@ -1330,5 +1330,13 @@
   "/assets/wenlu-price/cover-960.webp": {
     "source": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
     "variant": "e76c034d74efc03dc15d4c8e2b52d474fdc052d54fc2bc1392e2600078655b65"
+  },
+  "/assets/zhuyin-game-vs-flashcards/cover-480.webp": {
+    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+    "variant": "7e510f01da0cc2cb06ae83cc1a39b1c2d1674386ff843a4ec8b0968c3ff3141e"
+  },
+  "/assets/zhuyin-game-vs-flashcards/cover-960.webp": {
+    "source": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+    "variant": "5fc7fd80a29e2b81dc5968fd040ba514b65c60bd64585e0a009726c62b11a267"
   }
 }

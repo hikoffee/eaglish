@@ -2638,6 +2638,27 @@
         "reviewer": "Grace 寫稿助手",
         "reviewScope": "Grace 寫稿助手 2026-12-02 看過 wenlu-price cover.webp 原圖與 320/390/768/1440 渲染：「問路」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路 App 圖示與遊戲畫面（assets/works/wenlu）。"
       }
+    },
+    "/blog/zhuyin-game-vs-flashcards/": {
+      "identity": "遊戲學注音",
+      "image": "/assets/zhuyin-game-vs-flashcards/cover.webp",
+      "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+      "source": "/assets/zhuyin-game-vs-flashcards/cover-source.html",
+      "sourceSha256": "c63c7f6a0d1b983699ee71baab0583d24ce8d730e4a032623ee7a154b62c7ec2",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 zhuyin-game-vs-flashcards cover.webp 原圖與 320/390/768/1440 渲染：「遊戲學注音」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路遊戲畫面（assets/works/wenlu）。"
+      }
     }
   }
 }
