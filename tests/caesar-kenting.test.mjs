@@ -22,8 +22,10 @@ test('Caesar has 20-plus real images, five room sections and useful FAQs',()=>{
  assert.ok(new Set(imgs.map(m=>m[1])).size>=21);
  for(const m of imgs){assert.ok(existsSync(new URL('..'+m[1],import.meta.url)),m[1]);assert.match(m[0],/width="\d+"/);assert.match(m[0],/height="\d+"/);assert.match(m[0],/alt="[^"]+"/);}
  for(const id of ['superior','scenic','garden','poolside','suite'])assert.ok(html.includes('id="'+id+'"'));
- assert.equal([...html.matchAll(/<details>/g)].length,12);
- assert.ok(!html.includes('NT$7,499')&&html.includes('那一檔的房價這裡就不再列'));
+ // 全站審查 2026-12-02 C-2：改成長青房型指南，拿掉 9 月專案條件與試算段，FAQ 11 題。
+ assert.equal([...html.matchAll(/<details>/g)].length,11);
+ assert.ok(!html.includes('NT$7,499')&&!html.includes('9 月專案')&&html.includes('目前沒有開放中的團購'));
+ assert.match(html,/<title>墾丁凱撒大飯店房型怎麼選？/);
  assert.ok(!html.includes('FAQPage'));
  assert.ok(html.includes('data-current-offer disabled'));
 });
