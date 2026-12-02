@@ -7,7 +7,7 @@ test('Caesar reading navigation has one opt-in source and every section in docum
   assert.equal((html.match(/data-reading-nav/g) || []).length, 1);
   const nav = html.match(/<nav[^>]*data-reading-nav[^>]*>(.*?)<\/nav>/s)[1];
   const targets = [...nav.matchAll(/href="#([^"]+)"/g)].map(match => match[1]);
-  assert.deepEqual(targets, ['room-guide', 'family-memory', 'superior', 'scenic', 'garden', 'poolside', 'suite', 'meals', 'around', 'offer-details', 'questions']);
+  assert.deepEqual(targets, ['room-guide', 'family-memory', 'superior', 'scenic', 'garden', 'poolside', 'suite', 'meals', 'around', 'questions'] /* 全站審查 2026-12-02 C-2：拿掉 9 月專案試算段 */);
   const positions = targets.map(id => html.indexOf(`id="${id}"`));
   assert.ok(positions.every((position, i) => position >= 0 && (!i || position > positions[i - 1])));
   assert.match(html, /\/blog\/reading-nav\.css\?v=/);

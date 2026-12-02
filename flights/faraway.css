@@ -1,6 +1,8 @@
 /* 鷹家遠行所: B composition, A sky imagery; warm accents are controls, never section fills. */
 :root { --signal-bright: #f47752; --sky: #f1f7ff; }
-.wrap { width: min(1320px, 100%); }
+.wrap { width: min(1260px, 100%); }
+/* 電腦版內容線和三站頁首同一條 1180 線，最窄留 40px（Hiram 2026-12-02 選 A）。 */
+@media (min-width: 701px) { .wrap { padding-inline: 40px; } }
 h1, h2, h3 { font-weight: 700; }
 .masthead { min-height: 90px; }
 .brand { flex-basis: 230px; }

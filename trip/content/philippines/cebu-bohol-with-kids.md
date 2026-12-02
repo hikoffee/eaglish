@@ -1,6 +1,6 @@
 ---
 title: 宿霧、薄荷島親子自由行：景點、餐廳與住宿，跨島怎麼排？
-description: 從鷹式一家實訪的巧克力山、buggy、Bilar眼鏡猴、Loboc午餐船與Lila鯨鯊，搭配MIST、Ubeco及薄荷島住宿，按兩島交通、用餐和休息安排親子旅行。
+description: 從鷹式一家去過的巧克力山、buggy、Bilar眼鏡猴、Loboc午餐船與Lila鯨鯊，搭配MIST、Ubeco及薄荷島住宿，按兩島交通、用餐和休息安排親子旅行。
 author: 鷹式一家
 updated: 2026-09-30
 hero_source_id: photo-06
