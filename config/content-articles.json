@@ -140,6 +140,23 @@
       "dateModified": "2026-11-25",
       "datePrepared": "2026-11-23"
     },
+    "wenlu": {
+      "mode": "explainer",
+      "intent": "Product intro for 問路, our Zenk Studio zhuyin reading adventure: gameplay, units, age, parent features, free scope. CTA: store downloads, no prices.",
+      "title": "問路是什麼：用冒險故事學注音的閱讀遊戲",
+      "description": "問路 App 是給剛開始學注音的孩子玩的閱讀冒險：聽字音、選注音，答對就施法打怪，讀懂有聲故事才能往下走。整理玩法、注音以外的國字與邏輯單元、適合年齡、家長功能，以及免費能玩到哪。",
+      "image": "/assets/wenlu/cover.webp",
+      "alt": "問路 App 圖示與三張遊戲畫面：答對注音施法打怪、阿瑪老師教注音、讀有聲故事找路",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kidsread-zhuyin"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
+    },
     "kidsread-chinese": {
       "mode": "explainer",
       "intent": "KidsRead series (chinese): KidsRead 中文教材, 中文點讀書, 注音點讀",
