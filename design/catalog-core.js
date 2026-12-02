@@ -118,6 +118,7 @@
         ].filter(Boolean);
         return {
           brand,
+          displayName: ProductContent.entry(brand)?.displayName || brand,
           key: String(r["商品ID"] || r["ProductID"] || [brand, r["商品描述"] || "", imageUrl(r["圖片網址"] || r.image) || urls[0] || ""].join("|")),
           source: r,
           description: ProductContent.entry(brand)?.description || r["商品描述"] || "",

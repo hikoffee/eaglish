@@ -1,0 +1,73 @@
+{
+  "schema": "eaglish.article-package/v1",
+  "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-079（Bingo，mykingdom requests/2026-12-02-GB-079-…md）：Hiram 2026-12-02 確認開這篇。",
+  "identity": {
+    "slug": "maylily-copper-pearl",
+    "title": "Maylily 竹纖雙面睡窩＋Copper Pearl 包巾、圍兜怎麼挑：新生兒禮這團怎麼買"
+  },
+  "sources": [
+    {
+      "kind": "vendor-groupbuy-page",
+      "url": "https://groupbuy.tomali.com.tw/2ieci",
+      "readAt": "2026-12-02",
+      "facts": [
+        "這團開放中，結束日依團購頁為準",
+        "運費 NT$80，滿 NT$3,000 免運；偏遠／外島 NT$250；限台澎金馬",
+        "核帳後 7 個工作天內出貨",
+        "Maylily 滿 NT$1,500 可 NT$1,600 加購柔雲／雪柔毯；滿 NT$500 可 NT$850 加購 Itzy Ritzy 置物掛袋",
+        "Copper Pearl 依圖案分兩價位，取最低價寫「起」",
+        "拆封、試穿、下水、洗滌、剪標後不退換"
+      ]
+    }
+  ],
+  "notStated": [
+    "睡窩、枕頭的使用月齡與承重（賣場未標）"
+  ],
+  "media": "文內商品圖取自廠商團購賣場（cdn.groupbuyforms.tw）；Copper Pearl 的 Hiram 照片待 GB-079 補件後替換",
+  "technicalSeo": {
+    "author": {
+      "type": "Organization",
+      "name": "鷹式一家",
+      "url": "https://www.eaglish.store/"
+    },
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "social": {
+      "ogImage": "https://www.eaglish.store/assets/maylily-copper-pearl/cover.webp",
+      "width": 1600,
+      "height": 1000
+    },
+    "structuredData": [
+      "Article",
+      "BreadcrumbList"
+    ],
+    "crawlableOfferFallback": "/"
+  },
+  "siteIntegration": {
+    "brand": "Maylily旅行小睡床&Copper Pearl",
+    "category": "新生兒織品",
+    "journalCategory": "母嬰",
+    "excerpt": "Maylily 竹纖雙面睡窩、織毯和 Copper Pearl 包巾、扭結帽、三角兜怎麼挑，新生兒禮怎麼搭；睡窩不是嬰兒床。結束日依團購頁為準。",
+    "readLabel": "看新生兒禮怎麼搭 →",
+    "cover": "/assets/maylily-copper-pearl/cover.webp",
+    "card": "/assets/maylily-copper-pearl/cover.webp",
+    "coverSource": "/assets/maylily-copper-pearl/cover-source.html",
+    "coverIdentity": "Maylily",
+    "coverReview": {
+      "identityVisible": true,
+      "realPhotoPreserved": true,
+      "mobileCardLegible": true,
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "reviewer": "Grace",
+      "reviewScope": "Grace 2026-12-02 看過 maylily-copper-pearl cover.webp 原圖與 320/390/768/1440 渲染：Maylily 字樣與標題可讀，右欄單行不換行。"
+    },
+    "catalogKey": "maylilyCopperPearl",
+    "displayName": "Maylily 竹纖雙面睡窩＋Copper Pearl",
+    "description": "波蘭 Maylily 竹纖維睡窩、織毯、浴巾，和美國 Copper Pearl 包巾、扭結帽、三角兜，新生兒禮可以配成一套。"
+  }
+}
