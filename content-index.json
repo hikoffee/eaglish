@@ -1971,7 +1971,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "a6ab6b99d281a21a1956ffa196e3d7bbc0b8b7cc357f52d5b04dac88b50825cb"
+      "sourceHash": "f82ebdbdf86020a8b30e6046e6dd287f56e319eb08e4a9ef2305ac80e5a59e87"
     },
     {
       "slug": "kinyo-adapter",
@@ -1994,7 +1994,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "847f58b6d4988f03d1fe5f838890c1fe4af58ff9a31e006a6e585980e08bfef3"
+      "sourceHash": "0fd2aa720874ae1cb966dbd06f4242d09f63582206ebe18f18ccb136081e7daa"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2017,7 +2017,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "f1908549bdaea48ae7374d19eb37e565ddfb5d6d72aa48b3cc8dc21f85c23f11"
+      "sourceHash": "7aad1c8207867d1d45c8099038c5b6211d3edbaa5a7303b2738ba170965e296e"
     },
     {
       "slug": "knsh",
