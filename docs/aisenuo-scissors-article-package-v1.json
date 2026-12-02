@@ -14,7 +14,7 @@
  ],
  "notStated": ["團購價、組合、運費、出貨（賣場未公布；Sheet 連結欄空白）", "食物剪的完整品名、尺寸、重量、產地（momoshop、eezee.sg 在本環境連不到）", "萬用剪刀是否可用洗碗機、煮沸", "保固"],
  "media": "封面與 lineup 圖為團購 Sheet image 欄（Hiram Drive 愛森諾剪刀.png，500×375）；食物剪段落的商品並排圖為 Hiram Drive IMG_9680（2026-12-02）",
- "technicalSeo": {"author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"}, "datePublished": "2026-11-30", "dateModified": "2026-12-02", "social": {"ogImage": "https://www.eaglish.store/assets/aisenuo-scissors/cover.webp", "width": 1600, "height": 1000}, "structuredData": ["Article", "BreadcrumbList"], "crawlableOfferFallback": "/#catalog"},
+ "technicalSeo": {"author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "social": {"ogImage": "https://www.eaglish.store/assets/aisenuo-scissors/cover.webp", "width": 1600, "height": 1000}, "structuredData": ["Article", "BreadcrumbList"], "crawlableOfferFallback": "/#catalog"},
  "siteIntegration": {
   "brand": "愛森諾剪刀",
   "category": "廚房剪刀",
