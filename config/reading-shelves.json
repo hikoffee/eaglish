@@ -131,10 +131,8 @@
   "hummus-guide": "table",
   "ilovekids-rotating-bookcase": "learning",
   "insta360-ezway": "howto",
-  "janod-magnetibook": "learning",
-  "maylily-copper-pearl": "baby",
-  "yookidoo-trixie": "baby",
   "jan-jul-winter": "gear",
+  "janod-magnetibook": "learning",
   "jews-education": "baby",
   "jowua": "gear",
   "kamee": "table",
@@ -160,8 +158,10 @@
   "leofoo": "stay",
   "locknlock": "gear",
   "luk": "learning",
+  "lunar-new-year-trip-kids": "places",
   "magnetic-tiles": "learning",
   "mamayo-clay": "learning",
+  "maylily-copper-pearl": "baby",
   "melissa-doug": "learning",
   "meroware": "baby",
   "miamily": "gear",
@@ -195,6 +195,7 @@
   "yilan-kids-2d1n": "places",
   "yilan-kids-3d2n": "places",
   "yilan-walden-hotel": "stay",
+  "yookidoo-trixie": "baby",
   "zoofamily-kids-camera": "learning"
  }
 }
