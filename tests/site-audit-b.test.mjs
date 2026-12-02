@@ -72,3 +72,18 @@ test('_redirects sends each legacy travel URL to the page its meta refresh alrea
     assert.match(read(to.replace(/^\//, '') + 'index.html'), /<meta name="robots" content="index/, to);
   }
 });
+
+// Elio 審 #60（2026-12-02）：Kamee 的碼留在本文，延伸閱讀、選物指南與選物誌索引不再帶 ZZ100。
+test('Kamee code stays out of related-reading rows, the guides hub and the journal index card', () => {
+  const rows = [];
+  for (const dir of readdirSync(join(root, 'blog'))) {
+    let html; try { html = read(`blog/${dir}/index.html`); } catch { continue; }
+    if (dir === 'kamee') continue;
+    for (const m of html.matchAll(/<span class="rr-title">([^<]*)<\/span>/g)) rows.push([dir, m[1]]);
+  }
+  assert.ok(rows.some(([, t]) => t.startsWith('Kamee')), 'Kamee still appears in related reading');
+  for (const [dir, t] of rows) assert.doesNotMatch(t, /ZZ100/, dir);
+  const card = read('blog/index.html').match(/<article class="article-card" data-article="kamee"[\s\S]*?<\/article>/)[0];
+  assert.doesNotMatch(card.replace(/<img\b[^>]*>/g, ''), /ZZ100/);
+  assert.doesNotMatch(read('guides/index.html'), /ZZ100/);
+});
