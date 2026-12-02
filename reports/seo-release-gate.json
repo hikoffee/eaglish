@@ -1,9 +1,9 @@
 {
   "counts": {
     "pages": 157,
-    "blocking": 3,
+    "blocking": 0,
     "warnings": 50,
-    "total": 53
+    "total": 50
   },
   "findings": [
     {
@@ -103,27 +103,6 @@
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
       "index": 13699
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/wenlu/",
-      "file": "blog/zhuyin-apps/index.html",
-      "index": 15662
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/when-to-learn-zhuyin/",
-      "file": "blog/zhuyin-apps/index.html",
-      "index": 17806
-    },
-    {
-      "level": "blocking",
-      "category": "links",
-      "message": "Broken internal link, no destination document: /blog/kids-learning-apps/",
-      "file": "blog/zhuyin-apps/index.html",
-      "index": 19680
     },
     {
       "level": "warn",
