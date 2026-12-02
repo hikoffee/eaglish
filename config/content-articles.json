@@ -1349,6 +1349,24 @@
       "datePublished": "2026-12-02",
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
+    },
+    "kids-english-apps": {
+      "mode": "explainer",
+      "intent": "Buying guide for preschool English apps by goal (listening, phonics, structured course): Nessy (family uses online), Duolingo ABC and Khan Academy Kids from official/store data; zhuyin (Wenlu) only as a separate path at the end.",
+      "title": "幼兒英文 App 怎麼選：磨耳朵、自然發音，還是課程型",
+      "description": "幼兒英文 App 先對目標再挑：想磨耳朵、想學字母和自然發音，還是想要有評量和進度的系統課程。整理我們家在用的 Nessy，以及 Duolingo ABC、Khan Academy Kids 的年齡、費用和介面語言，還有選之前要看的自動續訂與適齡。",
+      "image": "/assets/kids-english-apps/cover.webp",
+      "alt": "幼兒英文 App 怎麼選：左邊是標題，右邊是在恩和在熙並排坐著、各戴一副耳機",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "kids-books",
+        "english-reading-learning"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
