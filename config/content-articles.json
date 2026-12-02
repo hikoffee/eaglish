@@ -1419,6 +1419,23 @@
       "dateModified": "2026-12-02",
       "datePrepared": "2026-12-02"
     },
+    "lunar-new-year-trip-kids": {
+      "mode": "explainer",
+      "intent": "Migrated guide (旅遊比較): 春節 親子 出國, 過年帶小孩出國, 春節出國 推薦",
+      "title": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜怎麼選",
+      "description": "春節親子出國去哪：清邁看大象紙園、逛週末市集和穿泰服；檳城吃老街早餐、光大大樓室內館和蝴蝶園，台北直飛約四個半到五小時；札幌上 iSKI 滑雪課、白色戀人做巧克力，課程期間涵蓋春節；杜拜冬天去最舒服，法拉利樂園全室內、沙漠度假村騎駱駝。四個我們去過的地方，附比較表和票券怎麼訂。",
+      "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
+      "alt": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
+    },
     "chiang-mai-chiang-rai-6-days": {
       "mode": "explainer",
       "intent": "Migrated guide (組合行程): 清邁 清萊 親子行程, 清邁清萊 6 天, 泰北親子自由行",

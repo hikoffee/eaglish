@@ -2314,6 +2314,28 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
+    "/blog/lunar-new-year-trip-kids/": {
+      "identity": "春節",
+      "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
+      "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+      "source": "/assets/guides/lunar-new-year-trip-kids/cover-source.html",
+      "sourceSha256": "f9fff4c055f70071c70daa31a5515e9c72a100467dc8e309e0dfdf5dff002f08",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+        "mobileCardLegible": true,
+        "note": "手稻雪場孩子學單板的站內家庭照完整保留在左側，右側卡片「春節帶孩子出國去哪」兩行可見、副標一行，不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/chiang-mai-chiang-rai-6-days/": {
       "identity": "清邁",
       "image": "/assets/guides/chiang-mai-chiang-rai-6-days/cover.webp",
