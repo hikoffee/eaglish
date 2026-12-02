@@ -2313,6 +2313,28 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/leofoo-2d1n/": {
+      "identity": "六福",
+      "image": "/assets/guides/leofoo-2d1n/cover.webp",
+      "imageSha256": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+      "source": "/assets/guides/leofoo-2d1n/cover-source.html",
+      "sourceSha256": "25faa814748cf44c5e9df5e6a364f9c5d3596f11b751abe05a9a5a94857c69de",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+        "mobileCardLegible": true,
+        "note": "六福莊客房外木棧道的站內影片截圖完整保留在左側，右側卡片「六福村＋六福莊」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
