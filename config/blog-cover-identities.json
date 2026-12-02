@@ -2313,6 +2313,27 @@
         "reviewer": "Grace",
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
+    },
+    "/blog/zhuyin-apps/": {
+      "identity": "注音App",
+      "image": "/assets/zhuyin-apps/cover.webp",
+      "imageSha256": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+      "source": "/assets/zhuyin-apps/cover-source.html",
+      "sourceSha256": "466f29abfcd384bc9adb36f34d28fa738e376b16cda4026684162e8ea1d80222",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 zhuyin-apps cover.webp 原圖與 320/390/768/1440 渲染：左欄「注音 App 怎麼選」與右欄單行「認符號、寫筆順，還是讀故事」不重複、可讀；故事冒險格為站上既有的問路商店截圖，其他 App 只列名稱、不放他牌圖片。"
+      }
     }
   }
 }
