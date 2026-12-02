@@ -237,7 +237,7 @@ export function renderTravelHomeR24(){
  const shareSrc=share.variants.at(-1).url;
  const jsVersion=hash(read('trip/trip-home.js'));
  const runtimeVersion=hash(read('site-runtime.js'));
- const jsonld={'@context':'https://schema.org','@type':'CollectionPage',name:title,description,url:canonical,inLanguage:'zh-Hant',
+ const jsonld={'@context':'https://schema.org','@type':'CollectionPage',name:title,description,url:canonical,inLanguage:'zh-Hant-TW',
   mainEntity:{'@type':'ItemList',numberOfItems:countries.length+1,itemListElement:[{name:'台灣',href:'/trip/taiwan/'},...countries].map((c,i)=>({'@type':'ListItem',position:i+1,name:c.name,url:origin+c.href}))},
   hasPart:countries.flatMap(c=>c.guides).map(g=>({'@type':'WebPage',name:g.name,url:origin+g.href}))};
  const brand=(n,width)=>travelWordmark(root,{className:'home-wordmark',idPrefix:'home-wordmark-title-',n,width});

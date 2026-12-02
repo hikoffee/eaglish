@@ -69,7 +69,7 @@ export function auditSite(root = DEFAULT_ROOT) {
     check(`required-file:${path}`, existsSync(join(root, path)), `Required file ${path} exists.`);
   }
 
-  check('html-lang', /<html[^>]*\blang=["']zh-TW["']/i.test(html), 'Homepage declares Traditional Chinese locale.');
+  check('html-lang', /<html[^>]*\blang=["']zh-Hant-TW["']/i.test(html), 'Homepage declares Traditional Chinese locale.');
   check('viewport', Boolean(matchContent(html, 'name', 'viewport')), 'Homepage includes a responsive viewport.');
 
   const title = html.match(/<title>([^<]+)<\/title>/i)?.[1].trim() || '';

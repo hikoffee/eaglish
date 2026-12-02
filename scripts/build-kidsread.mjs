@@ -335,7 +335,7 @@ ${nextReads(p.id)}
 // ---------- 封面（--covers） ----------
 function coverSource(p) {
   // 實拍照滿版；標題放在左下角的紙色小框，綠色只當點綴（Hiram 2026-11-23：「綠色都是點綴用的，不需要這麼大塊」）
-  return `<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>${esc(p.nav)}封面原稿</title><style>*{box-sizing:border-box}body{margin:0}p,h1{margin:0}
+  return `<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>${esc(p.nav)}封面原稿</title><style>*{box-sizing:border-box}body{margin:0}p,h1{margin:0}
 .stage{position:relative;width:1600px;height:1000px;overflow:hidden;background:#faf9f3;font-family:"Noto Serif CJK TC","Noto Serif TC","Songti TC",serif;color:#333b32}
 .photo{position:absolute;inset:0}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
