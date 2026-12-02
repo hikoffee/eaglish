@@ -143,7 +143,7 @@ export function scanSite() {
 // ---------- 白名單（只對 main；跟進 PR 清掉後刪條目） ----------
 // 以「檔案 → 片段」列出：片段＝命中處前後各 12 字（不跨句），要完全一樣才放行。
 // 所以舊頁新加一句寫死的運費或日期、或改動了白名單那句，都會被擋下來。
-// 2026-12-02 在 origin/main e754fed 上產生；其他 PR 改掉某句後，「白名單沒有過期」測試會要求刪掉對應條目。
+// 2026-12-02 在 origin/main e754fed 上產生，併入 95ebcdd（#75、合併列車 1）後更新；其他 PR 改掉某句後，「白名單沒有過期」測試會要求刪掉對應條目。
 // 重新產生：先把要清的條目刪掉跑 `node --test tests/no-hardcoded-shipping.test.mjs`，失敗訊息會列出所有未放行的片段。
 export const LEGACY_ALLOWLIST = {
   // TODO：等「移除結束日／運費」跟進 PR 清掉 data/guides/play-mat-guide.json 這幾句後，刪掉這組條目。
@@ -163,10 +163,6 @@ export const LEGACY_ALLOWLIST = {
     "先決定孩子的年齡階段，團購到 12/02", // 團購日期
     "團購 2026/11/23～12/02 23:59", // 團購日期
     "Baby 兒童電動牙刷（團購到 12/02 23:59）", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/chulu-aomori-drinks/index.html 這幾句後，刪掉這組條目。
-  "blog/chulu-aomori-drinks/index.html": [
-    "是長期合作，團購按月開，這一檔開到 11 月 30 日", // 團購日期
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/elodie-inchblue/index.html 這幾句後，刪掉這組條目。
   "blog/elodie-inchblue/index.html": [
@@ -202,10 +198,6 @@ export const LEGACY_ALLOWLIST = {
     "單筆運費 NT$100，同地址滿 NT$3,000 免運，寄台灣本島、澎湖、金門", // 運費金額、免運門檻
     "同地址滿 NT$3,000 免運，滿 NT$12,000", // 免運門檻
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/hummus-guide/index.html 這幾句後，刪掉這組條目。
-  "blog/hummus-guide/index.html": [
-    "15 盒和香料烤蔬菜 8 盒免運，用黑貓冷凍宅配，當週訂", // 免運門檻
-  ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/ilovekids-rotating-bookcase/index.html 這幾句後，刪掉這組條目。
   "blog/ilovekids-rotating-bookcase/index.html": [
     "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出", // 團購日期
@@ -230,6 +222,7 @@ export const LEGACY_ALLOWLIST = {
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/jowua/index.html 這幾句後，刪掉這組條目。
   "blog/jowua/index.html": [
+    "滿 NT$2,000 免運，用折扣後的金額算", // 免運門檻
     "小提醒：官網滿 NT$2,000 免運，是用折扣後的金額算", // 免運門檻
     "單筆滿 NT$2,000 免運，未滿酌收 NT$80（", // 免運門檻
     "單筆滿 NT$2,000 免運，用的是折扣後金額", // 免運門檻
@@ -333,13 +326,13 @@ export const LEGACY_ALLOWLIST = {
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/meroware/index.html 這幾句後，刪掉這組條目。
   "blog/meroware/index.html": [
-    "這一檔團購開到 12/31 晚上 11:59", // 團購日期
     "本島運費 100 元，單筆滿 1,500 元免運，外島運費 250 元", // 運費金額、免運門檻
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/mitoy-rice-blocks/index.html 這幾句後，刪掉這組條目。
   "blog/mitoy-rice-blocks/index.html": [
     "過 MiToy 官網滿 $999 免運的門檻", // 免運門檻
-    "積木組合都達到滿 $999 免運", // 免運門檻
+    "積木組合都達滿 $999 免運", // 免運門檻
+    "NT$2,048，滿 $999 免運", // 免運門檻
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/momax-locator/index.html 這幾句後，刪掉這組條目。
   "blog/momax-locator/index.html": [
@@ -365,11 +358,14 @@ export const LEGACY_ALLOWLIST = {
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/wave-hummus/index.html 這幾句後，刪掉這組條目。
   "blog/wave-hummus/index.html": [
-    "15 盒一組、香料烤蔬菜 8 盒一組免運", // 免運門檻
-    "經典款 1 盒或 6 盒運費 NT$160，10 盒運費 NT$215", // 運費金額
-    "兩組 15 盒一樣免運", // 免運門檻
-    "Wave 的團購從 9/1 開始，長期開到合作結束", // 團購日期
-    "15 盒和香料烤蔬菜 8 盒免運，其他組合運費 NT$160 或 NT$215", // 運費金額、免運門檻
+    "15 盒和香料烤蔬菜 8 盒免運，其他組合另付運費", // 免運門檻
+    "團購從 9/1 開始、長期開到合作結束", // 團購日期
+    "盒、10 盒、15 盒（15 盒免運）", // 免運門檻
+    "這一團的組合8 盒一組（免運）", // 免運門檻
+    "15 盒或香料烤蔬菜 8 盒（都免運）", // 免運門檻
+    "15 盒一組、香料烤蔬菜 8 盒一組免運，訂兩組經典 15 盒也", // 免運門檻
+    "15 盒、香料烤蔬菜 8 盒免運，其他組合運費依團購頁為", // 免運門檻
+    "15 盒和香料烤蔬菜 8 盒免運", // 免運門檻
   ],
   // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/yookidoo-trixie/index.html 這幾句後，刪掉這組條目。
   "blog/yookidoo-trixie/index.html": [
