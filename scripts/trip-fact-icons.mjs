@@ -1,7 +1,16 @@
 // 遠行所「實用資料」左欄的小圖示（Hiram 2026-12-03：左小標、右內容的表格，左欄用圖示加文字輔助）。
 // 線條圖示依 Lucide（ISC 授權）的路徑手寫，不引入套件；顏色跟標籤同色（currentColor），標籤文字照舊保留。
-// 各套資料的 fact key 與標籤不一定一致（有一套把「建議停留」放在 arrival、「交通」放在 duration），
-// 所以先看標籤字面判斷是哪一種，認不出來才用 key。
+// 圖示先看標籤字面，認不出來才用 key（conditions 依標籤分雨天／炎熱／同行條件）。
+// 歐洲 16 個景點原本把「建議停留」放在 arrival、「交通」放在 duration，12/3 已從資料包改正；
+// FACT_KEY_LABELS 是每個 key 可用的標籤，tests/trip-fact-icons.test.mjs 用它擋住以後再放反。
+export const FACT_KEY_LABELS = Object.freeze({
+  what: /^(這)?是什麼$/,
+  play: /^(怎麼玩|玩什麼)$/,
+  arrival: /^(交通|怎麼去)$/,
+  duration: /^(建議停留|遊玩時長|留多久)$/,
+  availability: /^(營業／場次|開放與預約|何時能去)$/,
+  conditions: /^(雨天與天候|雨天或特殊條件|炎熱或特殊情況|同行條件)$/
+});
 const ICONS = {
   what: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
   play: '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><path d="M4 22v-7"/>',

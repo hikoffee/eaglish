@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {factKind, factRows} from '../scripts/trip-fact-icons.mjs';
+import {factKind, factRows, FACT_KEY_LABELS} from '../scripts/trip-fact-icons.mjs';
 import {renderApprovedFactsStory} from '../scripts/trip-city-approved-adapter.mjs';
 import {singaporePracticalCss} from '../scripts/trip-singapore-practical-style.mjs';
 
@@ -36,4 +36,32 @@ test('phones keep the two-column facts table', () => {
   assert.match(mobile, /\.bkk-facts>div\{grid-template-columns:6\.4em minmax\(0,1fr\)\}/);
   assert.doesNotMatch(mobile, /grid-template-columns:minmax\(0,1fr\)[;}]/);
   assert.doesNotMatch(readFileSync(new URL('../trip/bangkok.css', import.meta.url), 'utf8'), /\.bkk-facts>div\{grid-template-columns:1fr;/);
+});
+
+test('every published fact key matches its label (Hiram 12/3: 放反的資料清掉)', () => {
+  const reg = JSON.parse(readFileSync(new URL('../trip/data/approved-travel-registration-v1.json', import.meta.url), 'utf8'));
+  const files = [...new Set([...reg.packages.map(p => p.dataPath), 'trip/data/europe-approved-travel-v1.json'])];
+  const wrong = [];
+  let checked = 0;
+  const walk = (o, file) => {
+    if (Array.isArray(o)) return o.forEach(x => walk(x, file));
+    if (!o || typeof o !== 'object') return;
+    if (o.facts && !Array.isArray(o.facts) && o.facts.what) {
+      assert.deepEqual(Object.keys(o.facts).sort(), Object.keys(FACT_KEY_LABELS).sort(), `${file} ${o.id}`);
+      for (const [key, fact] of Object.entries(o.facts)) {
+        checked++;
+        if (!FACT_KEY_LABELS[key].test(fact.label)) wrong.push(`${file} ${o.id} ${key}=${fact.label}`);
+      }
+    }
+    Object.values(o).forEach(v => walk(v, file));
+  };
+  for (const file of files) walk(JSON.parse(readFileSync(new URL('../' + file, import.meta.url), 'utf8')), file);
+  assert.ok(checked > 700, `checked ${checked} facts`);
+  assert.deepEqual(wrong, []);
+});
+
+test('practical facts show 交通 before 建議停留 on every page (多數頁面的既有順序)', () => {
+  const place = {facts: {what: {label: '是什麼', value: 'a'}, play: {label: '怎麼玩', value: 'b'}, arrival: {label: '交通', value: 'c'}, duration: {label: '建議停留', value: 'd'}, availability: {label: '營業／場次', value: 'e'}, conditions: {label: '雨天與天候', value: 'f'}}};
+  const order = [...renderApprovedFactsStory(place).matchAll(/data-fact="([a-z]+)"/g)].map(m => m[1]);
+  assert.deepEqual(order, ['what', 'play', 'arrival', 'duration', 'availability', 'rain']);
 });

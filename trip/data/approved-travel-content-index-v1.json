@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "publication": true
     },
     {
@@ -40,7 +40,7 @@
   "pages": [
     {
       "path": "/trip/norway/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "挪威旅行，這次想往哪裡走？",
       "description": "挪威親子旅行怎麼排：比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的玩法，怎麼飛到斯瓦巴、季節與衣物，再串機票、住宿與跨城移動日。",
       "updatedOn": "2026-10-04",
@@ -145,7 +145,7 @@
     },
     {
       "path": "/trip/netherlands/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "荷蘭旅行，城市與近郊怎麼搭？",
       "description": "荷蘭親子旅行：阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋可以加選，附往返交通、訂位與住宿安排。",
       "updatedOn": "2026-10-04",
@@ -184,7 +184,7 @@
     },
     {
       "path": "/trip/malaysia/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "馬來西亞親子旅行",
       "description": "從爸爸熟悉的檳城吃食，到孩子想見朋友的吉隆坡，整理鷹式一家的照片、旅行故事、景點與住宿經驗，搭配兩城交通及親子行程規劃。",
       "updatedOn": "2026-10-12",
@@ -206,7 +206,7 @@
     },
     {
       "path": "/trip/guides/oslo-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "奧斯陸親子攻略：恐龍、維京展品與極地船",
       "description": "整理奧斯陸自然史博物館、歷史博物館與 Fram 博物館的親子玩法，加上機場進城、住宿位置，以及一到兩個完整城市日、雨天與時差的排法。",
       "updatedOn": "2026-10-04",
@@ -237,11 +237,11 @@
         "photo-oslo-fram-2",
         "photo-oslo-fram-3"
       ],
-      "sha256": "9daf0e5bff4a4ebf4a82783ce226de4526f02bb6809918a958b47dad1986afb1"
+      "sha256": "681c7742711b76d41b0a663b5d7c19292081fff224e31e84022d64b14ada4677"
     },
     {
       "path": "/trip/guides/svalbard-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "斯瓦巴親子攻略：長年鎮、種子庫與冰川船行",
       "description": "帶孩子在長年鎮住五天：輪式狗車、博物館、全球種子庫與冰川船行的紀錄，搭配種子備份的故事、Radisson住宿及SAS航線。",
       "updatedOn": "2026-10-05",
@@ -289,11 +289,11 @@
         "photo-svalbard-glacier-cruise-2",
         "photo-svalbard-glacier-cruise-3"
       ],
-      "sha256": "51575f70729d57f7b20ba928a348219a188982036121cfbd9f338ebda9ca2f27"
+      "sha256": "f2cc8384225abd49beeef0fc6caf00b57d4a2fe9307b7180b670430ebabe29eb"
     },
     {
       "path": "/trip/guides/tromso-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "特羅姆瑟親子攻略：海豹、馴鹿與山頂景色",
       "description": "整理特羅姆瑟 Polaria 海豹、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法，附餐食、住宿、市區交通，雨天和極光分開安排。",
       "updatedOn": "2026-10-04",
@@ -328,11 +328,11 @@
         "photo-tromso-polarmuseet-2",
         "photo-tromso-polarmuseet-3"
       ],
-      "sha256": "61ba513d77c395c4e340442bdf43bffc13b2b20d8370048e7813c55b0ad257dc"
+      "sha256": "b3446abc1845cd2d1cefe8c572b60ecf791d3086a5c3a2d21d9eef1e763668f7"
     },
     {
       "path": "/trip/guides/amsterdam-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "阿姆斯特丹親子攻略：ARTIS 與羊角村日遊",
       "description": "以阿姆斯特丹為基地，ARTIS 城市日與羊角村船遊分天安排，Zeewolde 的 Hans & Grietje 另作加選；整理交通、住宿與親子玩法。",
       "updatedOn": "2026-10-04",
@@ -366,11 +366,11 @@
         "photo-hans-grietje-2",
         "photo-hans-grietje-3"
       ],
-      "sha256": "adbd7c2f11a521bb37b2f334e54c1a17e9cb86a27efbb6f25f061525d0cb9aa4"
+      "sha256": "0efa434a8fdc459711fdf654486195a2387308ad042b7281a6e64a4196bcb3f9"
     },
     {
       "path": "/trip/guides/penang-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "檳城親子旅行",
       "description": "跟著鷹式一家逛喬治市與姓氏橋、聽娘惹宅邸導覽、試榴槤，再到光大、Entopia 與升旗山。包含照片、食宿故事、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
@@ -385,7 +385,7 @@
     },
     {
       "path": "/trip/guides/kuala-lumpur-with-kids/",
-      "packageSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "title": "吉隆坡親子旅行",
       "description": "為了孩子與朋友相見出發，整理吉隆坡塔、Petrosains、老城、REXKL 與 KidZania 的家庭行程，搭配 Skyline 公寓經驗、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
