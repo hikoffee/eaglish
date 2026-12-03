@@ -19,7 +19,7 @@ test('BRANDEN separates two families, true video frames and non-numeric choice g
  const html=fs.readFileSync(new URL('../blog/branden/index.html',import.meta.url),'utf8');
  for(const file of ['frame-10','frame-15','frame-20','gen2-1','lite-7'])assert.ok(html.includes('/assets/branden/'+file+'.webp'));
  for(const section of ['packing','types','series','sizes','chooser','questions'])assert.ok(html.includes('id="'+section+'"'));
- assert.ok(html.includes('不換算固定天數或保證袋數'));
+ assert.ok(html.includes('不換算固定天數或袋數')); // 全站審查 2026-12-02 B-2：拿掉「保證」字樣
  assert.ok(html.includes('BRANDEN'));
  assert.ok(!html.includes('縮小50%'));
 });

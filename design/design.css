@@ -79,8 +79,9 @@ h3 {
   font-family: var(--serif);
   font-weight: 600;
 }
+/* 內容線（Hiram 2026-12-02 選 A）：和三站頁首同一條 1180px 線，最窄留 40px（1180 + 左右 40）。 */
 .wrap {
-  max-width: 1320px;
+  max-width: 1260px;
   margin: auto;
   padding: 0 40px;
 }
@@ -1060,21 +1061,21 @@ details iframe {
 [hidden] {
   display: none !important;
 }
-@media (min-width: 1500px) {
+/* 首屏文案也從同一條 1180 線開始。首屏最寬 1600px 置中，所以用首屏自己的寬度（cqw）換算；
+   不支援容器單位的瀏覽器沿用上面的 vw 寫法。 */
+@media (min-width: 701px) {
+  .hero {
+    container-type: inline-size;
+  }
   .hero-copy {
-    padding-left: 90px;
+    padding-left: max(40px, calc((100cqw - 1180px) / 2));
   }
 }
 @media (max-width: 1100px) {
   .site-header {
     padding: 0 28px;
   }
-  .wrap {
-    padding-left: 28px;
-    padding-right: 28px;
-  }
   .hero-copy {
-    padding-left: 36px;
     padding-right: 28px;
   }
   .hero,
