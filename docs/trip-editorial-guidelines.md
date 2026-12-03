@@ -190,6 +190,13 @@ Hiram 於 2026-10-04 明確核准新加坡上線，並要求此後只需一句�
 
 這條流程由原負責對話判斷與推進，問題回到實際 owner 內部修到通過，Hiram 提供城市與特殊需求，不作日常校稿關卡。Alma 修語意與長文；Terra 修身份與現況；Luca 補圖與來源；Kira 修樣式、接線和互動；Eliora 重驗受影響版位／操作。來源、文案或照片變動後另存 revision、更新精確 hash 與映射，舊審核不覆蓋新版本。凍結候選後禁止其他作者靜默修改；發布 metadata／public path 的必要差異須記錄，reader body 變動回候選審核。
 
+### 每篇必過：Hallmark ＋ UI UX Pro Max（2026-12-03 SOP）
+
+Hiram 2026-12-03 19:57：「以後 hallmark 跟 UI/UX Pro Max 的檢查是每篇都要有的 SOP」「在寫之前也要參照」。城市、國家、行程頁一律照這兩步，這條不改「實用資料」的內容與欄位：
+
+1. **動筆前**：先參照 Hallmark（gates、review）與 UI UX Pro Max（quick-reference §1–§6）的規範，再排版與起稿。
+2. **交件時**：PR 內文附手機版兩項檢查結果與改前改後截圖（Kingdom `skills/eaglish-mobile-gate/gate.sh`，報告放 Kingdom `results/GATE/<PR>/`）。這次新增的 FAIL／⚠️ 要修掉或寫明原因。沒附，審稿一律退回。
+
 ### 每次必帶的驗收紀錄
 
 沿用 Project 與既有派工回條，不另建 runtime：城市與工作版本、來源／權利覆蓋、官方核對日、全文與圖說 hash、每站三圖／首屏／卡片對應、build／tests 結果、實際候選網址及 viewport／截圖／首次操作結果、Root 親驗判斷、正式 commit／部署／可開網址、實際 Ezra provider 回條。可選功能或素材缺口與「尚未支援」分開記錄；例如現行清邁與新加坡重新整理會重設、分享還原尚未提供，文章只呈現實際能力。

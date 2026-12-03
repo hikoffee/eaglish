@@ -94,12 +94,12 @@
     "alt": "Yookidoo 小漁夫釣魚桶：橘色桶子、釣竿和三隻小魚"
    },
    {
-    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
-    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
-   },
-   {
     "src": "/assets/yookidoo-trixie/yookidoo-pirate.webp",
     "alt": "Yookidoo 冒險海盜鴨與可替換的帽子、眼罩、船錨配件"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
+    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
    },
    {
     "src": "/assets/yookidoo-trixie/yookidoo-fountain.webp",
