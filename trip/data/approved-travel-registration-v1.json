@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "42d68ea3cc61125ae22fb9a417b1ddc4636ab2e3e3c07239003fad3c2ddaac7f",
+      "expectedSha256": "06cd46a46a673d948f7a684fd5dcfecc0a79fc6ae044823d0efc17807b913754",
       "countryIds": [
         "japan"
       ],

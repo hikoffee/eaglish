@@ -3,8 +3,9 @@
 //    a Narita layover day) and November 2025 (oW11RmnePOg, Mum and the two boys while Dad
 //    flew Narita turns): Sawara, the Museum of Aeronautical Sciences, Naritasan Shinshoji
 //    and its park, the Omotesando, AEON MALL Narita.
-//  - /trip/guides/echigo-yuzawa-with-kids/: January 2025 (IrPrgGnoQgs), lessons at
-//    Ishiuchi Maruyama and the heated dome tent. The lessons (iSKI) and the gear rental
+//  - /trip/guides/echigo-yuzawa-with-kids/: January 2025 (IrPrgGnoQgs), lessons at a ski
+//    area around Echigo-Yuzawa and the heated dome tent. Which ski area it was is not
+//    confirmed (the ASR is unclear), so the pages do not name it. The lessons (iSKI) and the gear rental
 //    (雪物嚴選) were a partnership; the video's Taiwan indoor-slope part (1757s on) is left out.
 //  - /trip/guides/kumamoto-aso-with-kids/: the early-2024 winter self-drive trip
 //    (c5PeWjiSR8w: Cuddly Dominion and the helicopter, Kusasenri, the Nakadake crater;
@@ -128,7 +129,7 @@ const c={
  hot:clip('b3-c-na-hot',V.na24,177,'夏天來真的超熱'),
  cash:clip('b3-c-na-cash',V.na24,294,'鰻魚店只收現金'),
  fishy:clip('b3-c-na-fishy',V.na24,314,'怕魚腥味的人可能不能吃'),
- taiwanEel:clip('b3-c-na-taiwan-eel',V.na24,365,'老闆說鰻魚是從台灣來的'),
+ taiwanEel:clip('b3-c-na-taiwan-eel',V.na24,365,'以前來排隊時聽老闆提過鰻魚的來源'),
  pricey:clip('b3-c-na-pricey',V.na24,395,'很貴的鰻魚飯'),
  photo:clip('b3-c-na-photo',V.na24,419,'比淺草雷門好拍'),
  omamori:clip('b3-c-na-omamori',V.na24,443,'幸福、航空、戀愛的護身符都在這裡'),
@@ -166,7 +167,6 @@ const c={
  twinTip:clip('b3-c-yz-ski',V.yz,757,'孩子學雙板比較穩'),
  lessonHours:clip('b3-c-yz-lesson-hours',V.yz,769,'課程五到六小時，中間吃午餐'),
  sweater:clip('b3-c-yz-sweater',V.yz,878,'雪衣裡穿毛衣太熱'),
- meltdown:clip('b3-c-yz-meltdown',V.yz,895,'弟弟累到崩潰'),
  heated:clip('b3-c-yz-heated',V.yz,915,'纜車有加熱'),
  sunny:clip('b3-c-yz-sunny',V.yz,949,'第一天天氣超好'),
  sightsee:clip('b3-c-yz-sightsee',V.yz,964,'不滑雪也可以來玩雪'),
@@ -185,7 +185,7 @@ const c={
  heliZooFee:clip('b3-c-aso-zoo-fee',V.aso,51,'在動物園搭要多付入園費'),
  heliNoBook:clip('b3-c-aso-no-book',V.aso,67,'直升機不能預約，現場排'),
  heliTime:clip('b3-c-aso-heli-time',V.aso,74,'動物園 10 點開，直升機 11 點開始飛'),
- scared:clip('b3-c-aso-scared',V.aso,96,'弟弟怕高不敢坐'),
+ scared:clip('b3-c-aso-scared',V.aso,96,'弟弟選擇不搭直升機'),
  bears:clip('b3-c-aso-bears',V.aso,136,'熊真的很多'),
  weight:clip('b3-c-aso-weight',V.aso,172,'搭乘要誠實填體重'),
  fewPeople:clip('b3-c-aso-few',V.aso,203,'直升機比想像中少人'),
@@ -235,6 +235,7 @@ const c={
  lp:clip('b3-c-hk-lp',V.hk,126,'只有函館吃得到的漢堡店'),
  lpOnly:clip('b3-c-hk-lp-only',V.hk,404,'只在這裡吃得到，不開分店'),
  lpTime:clip('b3-c-hk-lp-time',V.hk,417,'1 點人超多，2 點就沒人'),
+ lpHamb:clip('b3-c-hk-lp-hamb',V.hk,265,'漢堡排很鬆軟，和蛋、醬汁拌在一起'),
  slopes:clip('b3-c-hk-slopes',V.hk,323,'這一帶有 19 條坂道'),
  conan:clip('b3-c-hk-conan',V.hk,469,'名偵探電影的場景'),
  breeze:clip('b3-c-hk-breeze',V.hk,566,'陽台的海風很舒服'),
@@ -367,10 +368,7 @@ const o={
  sawaraBoat:official('b3-o-sawara-boat','https://maruchiba.jp/spot/detail_12514.html','佐原小野川遊船（千葉縣觀光物產協會）'),
  aeon:official('b3-o-aeon','https://narita.aeonmall.jp/','AEON MALL 成田 營業時間'),
  aeonAccess:official('b3-o-aeon-access','https://narita.aeonmall.jp/access','AEON MALL 成田 交通'),
- ishAccess:official('b3-o-ish-access','https://ishiuchi.or.jp/winter/access/','石打丸山 交通'),
- ishTop:official('b3-o-ish-top','https://ishiuchi.or.jp/winter/','石打丸山 冬季營業'),
- ishSunrise:official('b3-o-ish-sunrise','https://ishiuchi.or.jp/winter/facilities/sunrise-express/','石打丸山 Sunrise Express'),
- ishVeranda:official('b3-o-ish-veranda','https://ishiuchi.or.jp/tips/snowterrace/','石打丸山 展望露台與圓頂帳篷'),
+ yzAccess:official('b3-o-yz-access','https://www.e-yuzawa.gr.jp/access/','越後湯澤 交通（湯澤町觀光まちづくり機構）'),
  iskiYz:official('b3-o-iski-yz','https://www.iski.com.tw/index.php?route=common/snowing_buy','iSKI 越後湯澤團體課'),
  cudSchedule:official('b3-o-cud-schedule','https://www.cuddly.co.jp/schedule.html','阿蘇 Cuddly Dominion 營業時間與入園費'),
  cudAccess:official('b3-o-cud-access','https://www.cuddly.co.jp/access.html','阿蘇 Cuddly Dominion 交通'),
@@ -466,7 +464,7 @@ const naritaPlaces=[
    ['看 747 駕駛艙和機身剖面，坐舊座椅、玩飛行模擬遊戲，再上展望台看起降。付費體驗有 DC-8 飛行體驗、747 大型模型操縱、747 機首導覽和 B737-MAX、B777 模擬機。',[c.dc10,c.papi,c.deck,o.aeroExp,o.aeroInfo]],
    ['成田機場第 1 航廈 30 號站牌搭 JR 巴士約 20 分鐘、240 日圓；第 2 航廈 4 號站牌約 22 分鐘；JR 成田站東口搭 JR 巴士約 35–45 分鐘、570 日圓。有免費停車場。我們等公車等到遲到，也考慮過搭計程車。',[o.aeroBus,o.aeroGuide,c.bus]],
    ['我們從下午待到黃昏，看完展望台才離開，抓半天。',[c.simBook,c.deck]],
-   ['10:00–17:00（入館到 16:30），週一休（遇假日改隔天），12/29–31 休，8 月每天開。大人 900、國高中 400、4 歲以上兒童 300 日圓。DC-8 飛行體驗要拿整理券，駕駛座 700 日圓（2 席）、約 30 分鐘；B737-MAX 小學 4 年級以上 1,000 日圓，B777 小學生以上 500 日圓。',[o.aeroGuide,o.aeroExp]],
+   ['10:00–17:00（入館到 16:30），週一休（遇假日改隔天），12/29–31 休，8 月每天開。大人 900、國高中 400、4 歲以上兒童 300 日圓。DC-8 飛行體驗要拿整理券，駕駛座 700 日圓（2 席）、約 30 分鐘；747 機首導覽 4 歲以上、1 人 500 日圓、約 50 分鐘；B737-MAX 小學 4 年級以上 1,000 日圓，B777 小學生以上 500 日圓。',[o.aeroGuide,o.aeroExp]],
    ['展示和模擬機在室內，下雨也能來。館內有授乳室、兒童廁所，可以借嬰兒車。',[o.aeroGuide,o.aeroInfo]]]),
   story:story(['2025 年 11 月這天，我們在網路上先買好票，大人 900 日圓。一進門就看到 DC-10 的開門訓練機，爸爸說這是空服員練習開艙門逃生用的。',
    '飛行體驗要先登記，我們到的時候只剩下午的班，想玩的人要早點來。孩子在模擬遊戲前坐好，爸爸教他們看進場燈：兩紅兩白代表高度剛好，四紅太低、四白太高。最後上展望台看飛機起飛，旁邊還有講成田機場抗爭歷史的紀念館。'],[c.aeroTicket,c.dc10,c.simBook,c.simEarly,c.papi,c.deck,c.history]),
@@ -495,7 +493,7 @@ const naritaPlaces=[
    ['川豐本店 10:00–17:00，無休（千葉縣觀光物產協會的資料）。',[o.kawatoyo]],
    ['參道在戶外，夏天很熱。我們那天等位子時躲進沒冷氣的遊戲攤，熱到後悔。',[c.hot]]]),
   story:story(['2024 年夏天，孩子沿路認石雕：我看到 Pig、我看到 Dragon。川豐現在要抽號碼，以前來還不用排，我們先帶孩子去旁邊玩遊戲攤等。',
-   '鰻魚飯很貴，那天只收現金；菜單有簡體中文，店裡只賣鰻魚飯。老闆說他們的鰻魚是從台灣來的，我們聽了都笑了。怕魚腥味的人可能吃不習慣。','2025 年 11 月是晚上來，表參道亮了燈，我們找八年前來過的老餐廳，現在改成平板點餐，中文版比較好用。'],[c.zodiac,c.number,c.hot,c.pricey,c.cash,c.taiwanEel,c.fishy,c.night,c.ipad]),
+   '鰻魚飯很貴，那天只收現金；菜單有簡體中文，店裡只賣鰻魚飯。我們以前來排隊時，聽老闆提過鰻魚的來源。怕魚腥味的人可能吃不習慣。','2025 年 11 月是晚上來，表參道亮了燈，我們找八年前來過的老餐廳，現在改成平板點餐，中文版比較好用。'],[c.zodiac,c.number,c.hot,c.pricey,c.cash,c.taiwanEel,c.fishy,c.night,c.ipad]),
   links:[{label:'川豐本店（千葉縣觀光物產協會）',url:'https://maruchiba.jp/spot/detail_12594.html'}]}),
  place({id:'aeon-mall-narita',stableId:'jp-narita-aeon-mall',title:'AEON MALL 成田：回國前補貨與兒童遊戲區',locality:'千葉縣成田市',
   paragraphs:['AEON MALL 成田在成田市區，附近還有 UNIQLO、唐吉訶德、西松屋，是我們回國前的補貨站。',
@@ -514,32 +512,32 @@ const naritaPlaces=[
 
 // ---------- Echigo-Yuzawa ----------
 const yuzawaPlaces=[
- place({id:'ishiuchi-maruyama',stableId:'jp-echigo-ishiuchi-maruyama',title:'石打丸山與 iSKI：孩子學雙板、爸爸學單板',locality:'新潟縣南魚沼市',
-  paragraphs:['石打丸山在越後湯澤北邊，看得到整片魚沼平野。2025 年 1 月我們在這裡上了兩天 iSKI 的中文滑雪課：兩個孩子上教練課學雙板，爸爸學單板，媽媽也跟著上團體課。',
-   '主纜車 Sunrise Express 一條線上有 10 人座車廂和有頂罩的 6 人座吊椅，吊椅還有座椅加熱。我們坐上去才發現，連纜車都是熱的。'],
+ place({id:'ski-lessons',stableId:'jp-echigo-ski-lessons',title:'越後湯澤一帶的雪場與 iSKI：孩子學雙板、爸爸學單板',locality:'新潟縣（越後湯澤一帶）',
+  paragraphs:['2025 年 1 月我們在越後湯澤一帶的雪場上了兩天 iSKI 的中文滑雪課：兩個孩子上教練課學雙板，爸爸學單板，媽媽也跟著上團體課。雪具店的專車到飯店接我們，直接送到雪場。',
+   '那裡的纜車吊椅有座椅加熱。我們坐上去才發現，連纜車都是熱的。'],
   facts:facts([
-   ['南魚沼市的大型雪場，主纜車 Sunrise Express 是 10 人座車廂加 6 人座加熱吊椅的混合纜車。',[o.ishSunrise]],
-   ['上滑雪課、坐纜車上中段的展望點看魚沼平野；不滑雪的人也能坐車廂上山。我們的孩子學雙板，比較穩。',[o.ishSunrise,c.twinTip]],
-   ['東京站到越後湯沢站上越新幹線最短約 80 分鐘，越後湯沢站東口有免費接駁巴士，或搭計程車約 10 分鐘。我們是雪具店的專車到飯店接送。',[o.ishAccess,c.rentalCar]],
+   ['越後湯澤一帶的雪場，我們在這裡上 iSKI 的中文滑雪課，纜車吊椅有座椅加熱。',[o.iskiYz,c.chinese,c.heated]],
+   ['上滑雪課；不滑雪的人來看風景、玩雪也不錯。我們的孩子學雙板，比較穩。',[c.sightsee,c.twinTip]],
+   ['東京站到越後湯沢站搭上越新幹線，湯澤町的觀光官網寫最短 66 分鐘。我們是雪具店的專車到飯店接送。',[o.yzAccess,c.rentalCar]],
    ['一整天。iSKI 的團體課時段是 09:00–11:00、11:30–13:30、14:30–16:30，我們一天上兩堂，中間吃午餐。',[o.iskiYz,c.lessonHours]],
-   ['官網寫 2026–27 冬季預定 12 月 18 日開始營業；iSKI 在越後湯澤的團體課有湯澤中里和石打丸山兩座雪場。冬季平日停車免費。',[o.ishTop,o.iskiYz,o.ishAccess]],
+   ['iSKI 在越後湯澤的團體課有兩座雪場可選，報名時看官網當季的雪場和時段。我們是 1 月去的。',[o.iskiYz,c.january]],
    ['山上和山下天氣常常不一樣。我們第二天在山下遇到大雪，上了山反而在下雨；雪衣裡別穿毛衣，會熱。',[c.rainTop,c.sweater]]]),
-  story:story(['這趟是為了孩子的生日來學滑雪。光是幫孩子穿雪具和護具就很累。第一天天氣超好，孩子練了一下就累了，弟弟還累到崩潰，辛苦教練了；孩子說下次不要來了。',
-   '教練講中文真的有差，教練說大概要三天的課才能自己滑，我們覺得一天三堂太硬，可以拆成幾天。媽媽學雙板學到膝蓋痛。我們的結論是一定要上教練課，不然都在亂學。'+discYz],[c.gearTired,c.sunny,c.meltdown,c.chinese,c.threeDays,c.threeLessons,c.knee,c.coach,c.pretty]),
-  links:[{label:'石打丸山 交通',url:'https://ishiuchi.or.jp/winter/access/'},{label:'Sunrise Express',url:'https://ishiuchi.or.jp/winter/facilities/sunrise-express/'},{label:'iSKI 越後湯澤團體課',url:'https://www.iski.com.tw/index.php?route=common/snowing_buy'}]}),
- place({id:'veranda-dome-tent',stableId:'jp-echigo-ishiuchi-dome-tent',title:'石打丸山的圓頂帳篷：坐纜車上山野餐',locality:'新潟縣南魚沼市（石打丸山中段）',
-  paragraphs:['坐 Sunrise Express 約 7 分鐘到中段，那裡有展望露台、咖啡館和一排透明的圓頂帳篷，石打丸山把這一區叫 The Veranda。',
-   '帳篷有暖氣和桌椅，要先預約。我們點了野餐籃，帶進帳篷裡邊吃邊看雪景，上完課在這裡休息剛剛好。'],
+  story:story(['這趟是為了孩子的生日來學滑雪。光是幫孩子穿雪具和護具就很累。第一天天氣超好，孩子練了一下就累了，我們中間多休息。',
+   '教練講中文真的有差，教練說大概要三天的課才能自己滑，我們覺得一天三堂太硬，可以拆成幾天。媽媽學雙板學到膝蓋痛。我們的結論是一定要上教練課，不然都在亂學。'+discYz],[c.gearTired,c.sunny,c.chinese,c.threeDays,c.threeLessons,c.knee,c.coach,c.pretty]),
+  links:[{label:'iSKI 越後湯澤團體課',url:'https://www.iski.com.tw/index.php?route=common/snowing_buy'}]}),
+ place({id:'dome-tent',stableId:'jp-echigo-dome-tent',title:'雪場的圓頂帳篷：坐纜車上山野餐',locality:'新潟縣（越後湯澤一帶的雪場）',
+  paragraphs:['雪場中段有一排透明的圓頂帳篷，我們上完一堂課坐纜車上去，在帳篷裡吃午餐。',
+   '爸爸先去點餐，店家把餐點裝成野餐籃，我們帶進帳篷裡邊吃邊看雪景。帳篷裡有暖氣，有使用時間限制。'],
   facts:facts([
-   ['石打丸山中段的展望區，有露台、咖啡館、圓頂帳篷和不穿雪板也能玩的雪上活動。',[o.ishVeranda]],
-   ['在有暖氣的圓頂帳篷裡吃東西、休息，看魚沼平野和越後三山；孩子可以在旁邊的活動區玩雪橇。',[o.ishVeranda,c.tent]],
-   ['從山下坐 Sunrise Express 的車廂約 7 分鐘。',[o.ishVeranda]],
+   ['雪場中段的透明圓頂帳篷，裡面有暖氣，可以坐著吃東西、看雪景。',[c.tent,c.tentWarm]],
+   ['在帳篷裡吃午餐、休息，看外面的雪道和吊椅；餐點裝成野餐籃帶進去。',[c.tent]],
+   ['我們上完課坐纜車到中段。',[c.tent]],
    ['我們上午的課結束後進帳篷吃午餐，帳篷有使用時間限制。',[c.tentWarm]],
-   ['帳篷要預約，在咖啡館 1 樓報到，官網建議體驗時間前 30 分鐘到；咖啡館賣可以帶進帳篷吃的外帶餐點。',[o.ishVeranda]],
-   ['帳篷有暖氣，下雪天也能坐。官網寫積雪狀況不同時，部分區域可能不能用。',[o.ishVeranda]]]),
+   ['我們把帳篷排在兩堂課中間；iSKI 的團體課時段是 09:00–11:00、11:30–13:30、14:30–16:30。',[o.iskiYz,c.tentWarm]],
+   ['帳篷裡有暖氣，很暖，孩子穿著雪衣就坐進去了。',[c.tentWarm,c.tent]]]),
   story:story(['上完一堂課，我們在中段的帳篷吃午餐。打開野餐籃，孩子穿著雪衣就坐進去了。',
    '帳篷裡很暖，外面是雪道和吊椅，看出去整片都是白的。爸爸說，不滑雪的人上來看看風景也很值得。'+discYz],[c.tent,c.tentWarm,c.sightsee]),
-  links:[{label:'石打丸山 展望露台與圓頂帳篷',url:'https://ishiuchi.or.jp/tips/snowterrace/'}]})
+  links:[]})
 ];
 
 // ---------- Kumamoto and Aso ----------
@@ -552,10 +550,10 @@ const asoPlaces=[
    ['看熊、買點心餵熊，看動物表演。我們 2024 年在園裡搭了直升機。',[o.cudBear,c.feed,c.heliPrice]],
    ['JR 豐肥本線阿蘇站約 1.5 公里，計程車約 3 分鐘；熊本 IC 走國道 57 號約 36 公里；熊本往大分、別府的都市間巴士在動物園前停；阿蘇熊本機場搭計程車約 40 分鐘。我們是自駕。',[o.cudAccess,c.drive]],
    ['我們早上 10 點開園就進去，看熊、搭直升機、餵熊，中午前後離開。',[c.heliTime,c.fewPeople]],
-   ['冬時間 10:00–16:30（2026/10/13–2027/3/19），夏時間 9:30–17:00；12–2 月的週三休園（寒假、假日除外）。平日大人 2,600、小人 1,400 日圓，週末假日大人 2,900 日圓。',[o.cudSchedule]],
+   ['冬時間 10:00–16:30（2026/10/13–2027/3/19），夏時間 9:30–17:00；12–2 月的週三休園（寒假、假日除外）。大人（高中生以上）平日 2,600、週末假日 2,900 日圓，小人（小中學生）1,400 日圓，3 歲以上幼兒 800 日圓。',[o.cudSchedule]],
    ['熊的區域有屋頂，下雨也能看。冬天的阿蘇很冷，要穿厚外套。',[o.cudBear,c.cold]]]),
   story:story(['這趟是在恩的生日之旅。早上我們打電話問直升機能不能預約，對方說不能，直接來現場排。10 點開園後先去看熊，熊多到孩子看到就一直叫。10 點 35 分去買票，結果人比想像少，我們包了一台，5 萬日圓飛 15 分鐘，一次最多坐 3 個人，登記時體重要誠實填，不然直升機會不平衡。',
-   '弟弟在熙怕高，說什麼都不坐，哭著留在地上。爸爸、媽媽和在恩上了直升機，在空中一直聞到硫磺味；媽媽的心得是：好恐怖，但是很值得。下來之後奶奶自己去餵熊，熊站起來比孩子還高。'],[c.heliNoBook,c.heliTime,c.bears,c.fewPeople,c.heliPrice,c.weight,c.scared,c.sulfur,c.worth,c.feed,c.tall,c.heliCost]),
+   '弟弟這次選擇不搭，留在地面和奶奶一起。爸爸、媽媽和在恩上了直升機，在空中一直聞到硫磺味；媽媽的心得是：好恐怖，但是很值得。下來之後奶奶自己去餵熊，熊站起來比孩子還高。'],[c.heliNoBook,c.heliTime,c.bears,c.fewPeople,c.heliPrice,c.weight,c.scared,c.sulfur,c.worth,c.feed,c.tall,c.heliCost]),
   links:[{label:'阿蘇 Cuddly Dominion 營業時間與入園費',url:'https://www.cuddly.co.jp/schedule.html'},{label:'Cuddly Dominion 交通',url:'https://www.cuddly.co.jp/access.html'}]}),
  place({id:'kusasenri',stableId:'jp-aso-kusasenri',title:'草千里：4 度的太陽和馬肉串',locality:'熊本縣阿蘇市',
   paragraphs:['草千里是阿蘇山上的一片大草原，環境省的介紹寫，這裡是直徑約 1 公里的火口裡又生出新火口的雙重火口地形，有兩座池，可以看到冒煙的中岳。',
@@ -610,7 +608,7 @@ const hakodatePlaces=[
    ['吃一餐抓 1 小時。',[c.lpTime]],
    ['我們 13 點進去人超多，14 點就沒人了，避開正午比較好。',[c.lpTime]],
    ['在室內，下雨天可以排。',[c.lpTime]]]),
-  story:story(['導遊說，這家只有在函館才吃得到，不開分店到別的地方。我們進去時剛好 1 點，人爆多；吃完 2 點，店裡就空了。','孩子拆開漢堡就說：好豐富。'+discHost],[c.lp,c.lpOnly,c.lpTime]),
+  story:story(['導遊說，這家只有在函館才吃得到，不開分店到別的地方。我們進去時剛好 1 點，人爆多；吃完 2 點，店裡就空了。','我們點的漢堡排飯，漢堡排很鬆軟，和蛋、醬汁拌在一起很好吃。'+discHost],[c.lp,c.lpOnly,c.lpTime,c.lpHamb]),
   links:[{label:'Lucky Pierrot 店舖介紹',url:'https://luckypierrot.jp/shop/'}]}),
  place({id:'kokaido-motomachi',stableId:'jp-hakodate-kokaido-motomachi',title:'舊函館區公會堂與元町：洋館陽台看港口',locality:'北海道函館市元町',
   paragraphs:['舊函館區公會堂是 1910 年蓋好的洋館，是國家重要文化財。官網寫，1907 年函館大火燒掉了原本的會所，市民才在這裡重建。陽台可以看函館港，館內還有租洋裝拍照的洋裝租借。',
@@ -798,33 +796,33 @@ const cardsOf=(places,short,play,time)=>places.map(p=>({target:p.id,assetId:p.im
 {
  const places=ready(yuzawaPlaces),has=id=>places.some(p=>p.id===id),d=day(has),hero=heroOf('echigo-yuzawa');
  if(places.length&&hero.length===3)cities.push({id:'echigo-yuzawa',countryId:'japan',path:'/trip/guides/echigo-yuzawa-with-kids/',name:'越後湯澤',englishName:'Echigo-Yuzawa',destinationKind:'region',
-  title:'越後湯澤親子攻略：石打丸山學滑雪與雪上圓頂帳篷',
-  metadataTitle:'越後湯澤親子滑雪攻略｜東京搭新幹線、石打丸山 iSKI 中文滑雪課、圓頂帳篷、雪具租借｜鷹家遠行所',
-  description:'鷹式一家 2025 年 1 月從東京搭新幹線到越後湯澤，在石打丸山上兩天 iSKI 中文滑雪課，孩子學雙板、爸爸學單板，午餐在有暖氣的圓頂帳篷野餐。附 2026 年官網交通、課程時段與注意事項。'+discYz,
+  title:'越後湯澤親子攻略：中文滑雪課與雪上圓頂帳篷',
+  metadataTitle:'越後湯澤親子滑雪攻略｜東京搭新幹線、iSKI 中文滑雪課、圓頂帳篷、雪具租借｜鷹家遠行所',
+  description:'鷹式一家 2025 年 1 月從東京搭新幹線到越後湯澤，在越後湯澤一帶的雪場上兩天 iSKI 中文滑雪課，孩子學雙板、爸爸學單板，午餐在有暖氣的圓頂帳篷野餐。附 2026 年官網交通、課程時段與注意事項。'+discYz,
   leadFormat:'longform-context/v1',
   intro:['2025 年 1 月，為了孩子的生日，我們從羽田機場搭電車轉上越新幹線，一個多小時就到越後湯澤。前一站還跟東京一樣，一過隧道，整片都是雪。',
-   '這趟在石打丸山上了兩天 iSKI 的中文滑雪課，雪具在站前的雪物嚴選租，店家專車到飯店接送；中午在纜車上去的圓頂帳篷野餐。',
+   '這趟在越後湯澤一帶的雪場上了兩天 iSKI 的中文滑雪課，雪具在站前的雪物嚴選租，店家專車到飯店接送；中午在纜車上去的圓頂帳篷野餐。',
    '每站附現在官網的交通、時段和注意事項，住宿和交通放在後面。'+discYz],
   author:'鷹式一家',updatedOn,sourceIds:[v.yz,c.yzWhy,c.yzSnow,c.january],
   hero,places,
-  cards:cardsOf(places,{'ishiuchi-maruyama':'石打丸山與 iSKI','veranda-dome-tent':'圓頂帳篷'},{'ishiuchi-maruyama':'中文滑雪課','veranda-dome-tent':'暖氣帳篷野餐'},{'ishiuchi-maruyama':'一整天','veranda-dome-tent':'1 小時'}),
+  cards:cardsOf(places,{'ski-lessons':'雪場與 iSKI','dome-tent':'圓頂帳篷'},{'ski-lessons':'中文滑雪課','dome-tent':'暖氣帳篷野餐'},{'ski-lessons':'一整天','dome-tent':'1 小時'}),
   stay:withImages({title:'住宿：雪季的越後湯澤飯店',paragraphs:[
     '雪季的越後湯澤很搶手，我們住的飯店一晚約台幣一萬五，含早餐；平常大概五到七千。訂房時是不指定房型，到了入住時間房間還沒好，等了一下。房間很大，窗外堆滿了雪。',
     '站前的餐廳每天都在排隊，三四十分鐘起跳，我們找到一間只排 15 分鐘的拉麵。孩子一下車就衝去玩雪，帽子手套記得放隨身行李，到站馬上戴。'],
    sourceIds:[c.yzHotel,c.yzBreakfast,c.yzAgoda,c.yzWait,c.yzQueue,c.yzHats],links:[]},'stay-yuzawa'),
   arrival:{title:'交通與雪具：新幹線和站前租借',paragraphs:[
-    '東京站到越後湯沢站搭上越新幹線最短約 80 分鐘；石打丸山從越後湯沢站東口有免費接駁巴士，或搭計程車約 10 分鐘。東京站進站時，我們一個人要放兩張票再刷 Suica，有點複雜，好在站務都很有耐心。',
+    '東京站到越後湯沢站搭上越新幹線，湯澤町的觀光官網寫最短 66 分鐘，我們坐了一個多小時。東京站進站時，我們一個人要放兩張票再刷 Suica，有點複雜，好在站務都很有耐心。',
     '雪具在站前的雪物嚴選租，從車站走一分鐘；在台灣先線上填身高體重預約，店員講中文，到了直接配雪板和雪鞋，再由專車到飯店接我們去雪場。幫孩子穿雪具和護具真的很累，預留時間。'+discYz],
-   sourceIds:[o.ishAccess,c.yzTrain,c.rental,c.rentalForm,c.rentalWalk,c.rentalSize,c.rentalCar,c.gearTired],links:[{label:'石打丸山 交通',url:'https://ishiuchi.or.jp/winter/access/'}]},
+   sourceIds:[o.yzAccess,c.yzTrain,c.rental,c.rentalForm,c.rentalWalk,c.rentalSize,c.rentalCar,c.gearTired],links:[{label:'越後湯澤 交通（湯澤町觀光官網）',url:'https://www.e-yuzawa.gr.jp/access/'}]},
   faq:[
-   {question:'從東京去越後湯澤滑雪要多久？',answer:'東京站搭上越新幹線到越後湯沢站最短約 80 分鐘，石打丸山再坐免費接駁巴士或計程車約 10 分鐘。我們從羽田機場搭電車轉新幹線，一個多小時就到雪國。',sourceIds:[o.ishAccess,c.yzWhy,c.yzTrain]},
+   {question:'從東京去越後湯澤滑雪要多久？',answer:'東京站搭上越新幹線到越後湯沢站，湯澤町的觀光官網寫最短 66 分鐘；我們是雪具店的專車到飯店接去雪場。我們從羽田機場搭電車轉新幹線，一個多小時就到雪國。',sourceIds:[o.yzAccess,c.rentalCar,c.yzWhy,c.yzTrain]},
    {question:'第一次帶孩子學滑雪要上幾天課？',answer:'教練說大概要三天的課才能自己滑。iSKI 的團體課一堂兩小時，一天上三堂很硬，我們建議拆成幾天。',sourceIds:[c.threeDays,c.threeLessons,o.iskiYz]},
-   {question:'不滑雪的家人可以做什麼？',answer:'可以坐 Sunrise Express 的車廂上中段的展望區，看魚沼平野、在咖啡館或圓頂帳篷休息，旁邊還有不穿雪板也能玩的雪上活動。',sourceIds:[o.ishSunrise,o.ishVeranda,c.sightsee]}],
+   {question:'不滑雪的家人可以做什麼？',answer:'不滑雪的人來這裡看風景、玩雪也不錯；中午可以一起進有暖氣的圓頂帳篷吃東西，看外面的雪道。',sourceIds:[c.sightsee,c.tent,c.tentWarm]}],
   videoSourceIds:[v.yz],
   planner:{title:'越後湯澤怎麼排',paragraphs:['我們第一天到站、租雪具、玩雪，下面是接著上課的兩天。課程時段是 2026 年 12 月 3 日對照 iSKI 官網寫的。'],sourceIds:[c.yzWhy,o.iskiYz,c.lessonHours],
-   routes:[routeOf({id:'echigo-yuzawa-3-days',label:'兩天：滑雪課',pace:'leisure',note:'一天上兩堂課比較剛好；帳篷要先預約。',sourceIds:[c.threeLessons,o.ishVeranda],
-    days:[d('上課第一天','上午上一堂課，中午坐纜車到中段的圓頂帳篷野餐，下午再上一堂。',['ishiuchi-maruyama','veranda-dome-tent']),
-     d('上課第二天','繼續上課，山上山下天氣不同，多帶一層衣服。',['ishiuchi-maruyama'])]})]},
+   routes:[routeOf({id:'echigo-yuzawa-3-days',label:'兩天：滑雪課',pace:'leisure',note:'一天上兩堂課比較剛好；帳篷有使用時間限制。',sourceIds:[c.threeLessons,c.tentWarm],
+    days:[d('上課第一天','上午上一堂課，中午坐纜車到中段的圓頂帳篷野餐，下午再上一堂。',['ski-lessons','dome-tent']),
+     d('上課第二天','繼續上課，山上山下天氣不同，多帶一層衣服。',['ski-lessons'])]})]},
   extension:{title:'延伸閱讀',paragraphs:['北海道的滑雪，我們在札幌手稻也上過兩天 iSKI 單板課；回國前的成田一兩天，可以看成田篇。'+discYz],sourceIds:[v.yz],links:[{label:'札幌親子攻略',url:'/trip/guides/sapporo-with-kids/'},{label:'成田・佐原親子攻略',url:'/trip/guides/narita-sawara-with-kids/'},{label:'日本親子旅行總覽',url:'/trip/japan/'}]}
  });
  else console.warn('Echigo-Yuzawa not added: places with photos',places.length,'hero frames',hero.length);
@@ -991,7 +989,7 @@ Object.assign(japan,{
  title:`日本親子旅行：${regions.join('、')}攻略`,
  subtitle:['北海道的動物園、雪場和函館洞爺湖',has('narita-sawara')&&'成田的航空博物館',has('echigo-yuzawa')&&'越後湯澤的滑雪課',kansai&&'關西的 USJ、奈良的鹿和鳴門的漩渦',(has('fukuoka')||has('kumamoto-aso'))&&'九州的 KidZania 和阿蘇火山',has('okinawa-north')&&'北沖繩的水族館與 Junglia'].filter(Boolean).join('，'),
  metadataTitle:`日本親子旅行｜北海道${has('hakodate')?'、函館':''}${has('toya')?'、洞爺湖':''}${has('narita-sawara')?'、成田':''}${has('echigo-yuzawa')?'、越後湯澤':''}${has('osaka')?'、大阪':''}${has('kyoto-nara')?'、京都奈良':''}${has('awaji-naruto')?'、淡路島鳴門':''}${has('fukuoka')?'、福岡':''}${has('kumamoto-aso')?'、熊本阿蘇':''}${has('okinawa-north')?'、北沖繩':''}親子行程｜鷹家遠行所`,
- description:'日本親子旅行整理：北海道旭川動物園、札幌滑雪與圓山動物園、小樽運河、余市海邊度假屋'+(has('hakodate')?'、函館五稜郭':'')+(has('toya')?'、洞爺湖中島與 Upopoy':'')+(has('narita-sawara')?'；成田航空科學博物館、成田山與佐原老街':'')+(has('echigo-yuzawa')?'；越後湯澤石打丸山滑雪課':'')+(has('osaka')?'；大阪環球影城、LEGOLAND 與黑門市場':'')+(has('kyoto-nara')?'；奈良餵鹿、清水寺與嵯峨野小火車':'')+(has('awaji-naruto')?'；淡路島採草莓與德島鳴門漩渦':'')+(has('fukuoka')?'；福岡 KidZania、太宰府天滿宮與能古島':'')+(has('kumamoto-aso')?'；阿蘇搭直升機與九州自然動物公園':'')+(has('okinawa-north')?'；北沖繩美麗海水族館、Junglia 與古宇利島':'')+'，附照片、交通和官網資訊。',
+ description:'日本親子旅行整理：北海道旭川動物園、札幌滑雪與圓山動物園、小樽運河、余市海邊度假屋'+(has('hakodate')?'、函館五稜郭':'')+(has('toya')?'、洞爺湖中島與 Upopoy':'')+(has('narita-sawara')?'；成田航空科學博物館、成田山與佐原老街':'')+(has('echigo-yuzawa')?'；越後湯澤滑雪課':'')+(has('osaka')?'；大阪環球影城、LEGOLAND 與黑門市場':'')+(has('kyoto-nara')?'；奈良餵鹿、清水寺與嵯峨野小火車':'')+(has('awaji-naruto')?'；淡路島採草莓與德島鳴門漩渦':'')+(has('fukuoka')?'；福岡 KidZania、太宰府天滿宮與能古島':'')+(has('kumamoto-aso')?'；阿蘇搭直升機與九州自然動物公園':'')+(has('okinawa-north')?'；北沖繩美麗海水族館、Junglia 與古宇利島':'')+'，附照片、交通和官網資訊。',
  intro:['我們的日本親子旅行從北海道開始：旭川看動物、玩科學，札幌帶孩子上雪場，小樽沿著運河散步，余市住進海邊的度假屋。'+(has('hakodate')||has('toya')?'2026 年夏天帶著阿婆去了函館和洞爺湖，冬天再到千歲玩雪、看圓山動物園的北極熊。':''),
   [has('narita-sawara')&&'爸爸常飛成田，我們跟著在機場周邊看航空博物館、逛成田山和佐原',has('echigo-yuzawa')&&'冬天從東京搭新幹線到越後湯澤學滑雪',kansai&&'關西是帶長輩包車去奈良餵鹿、淡路島採草莓、德島鳴門看漩渦，另一趟住在 USJ 旁邊',has('fukuoka')&&'福岡的孩子在 KidZania 上班、到太宰府吃一蘭',has('kumamoto-aso')&&'熊本阿蘇搭直升機看火山，再到大分的動物公園自駕看獅子',has('okinawa-north')&&'沖繩北部住名護，看美麗海水族館、下雨天玩 Junglia'].filter(Boolean).join('；')+'。'+years+disclosure],
  updatedOn
@@ -1000,7 +998,7 @@ japan.sourceIds=[...new Set([...japan.sourceIds,...cities.flatMap(c=>c.videoSour
 const p=japan.presentation;
 p.overviewText='先挑想去的地區和玩法：北海道的動物園、雪場和湖邊健行，成田的航空博物館，越後湯澤的滑雪課，關西的 USJ 和奈良的鹿，九州的職業體驗和阿蘇火山，或北沖繩的水族館與樂園，再按停留時間安排。';
 const summaries={'narita-sawara':{cityId:'narita-sawara',tag:'飛機與老街',intro:'航空科學博物館玩模擬機、看跑道，成田山公園餵魚看紅葉，表參道吃鰻魚飯，搭 JR 去佐原老街。',sourceIds:[c.papi,c.fishFood,c.number,c.sawaraTrain]},
- 'echigo-yuzawa':{cityId:'echigo-yuzawa',tag:'滑雪課',intro:'東京搭新幹線一個多小時到雪國，在石打丸山上中文滑雪課，中午在有暖氣的圓頂帳篷野餐。',sourceIds:[c.yzTrain,c.chinese,c.tent]},
+ 'echigo-yuzawa':{cityId:'echigo-yuzawa',tag:'滑雪課',intro:'東京搭新幹線一個多小時到雪國，在越後湯澤一帶的雪場上中文滑雪課，中午在有暖氣的圓頂帳篷野餐。',sourceIds:[c.yzTrain,c.chinese,c.tent]},
  'kumamoto-aso':{cityId:'kumamoto-aso',tag:'火山與動物',intro:'阿蘇搭直升機看火山、到草千里和中岳火口，再到大分的九州自然動物公園自駕看獅子。',sourceIds:[c.heliPrice,c.cold,c.crater,c.safAgain]},
  hakodate:{cityId:'hakodate',tag:'洋館與五稜郭',intro:'吃 Lucky Pierrot、在舊函館區公會堂陽台看港口、逛元町，跟著導遊走五稜郭、上五稜郭塔。',sourceIds:[c.lp,c.breeze,c.war]},
  toya:{cityId:'toya',tag:'火山與湖',intro:'坐有珠山纜車、到熊牧場餵熊，坐船上洞爺湖中島走森林步道，在白老認識愛努文化。',sourceIds:[c.usu6,c.bearFeed,c.twoHours,c.archery]}};
@@ -1008,7 +1006,7 @@ p.citySummaries=p.citySummaries.filter(s=>!CITY_IDS.includes(s.cityId)).concat(i
 const sapporoSummary=p.citySummaries.find(s=>s.cityId==='sapporo'),zooLine='冬天另一趟去圓山動物園看北極熊、在千歲玩雪。';
 if(sapporoSummary){sapporoSummary.intro=sapporoSummary.intro.replace(zooLine,'');sapporoSummary.sourceIds=stripB3(sapporoSummary.sourceIds);
  if(sapporoAdded.length){sapporoSummary.intro+=zooLine;sapporoSummary.sourceIds.push(c.zooBear,c.nslAgain);}}
-const theme={aeromuseum:'hands-on',naritasan:'local-history','ishiuchi-maruyama':'snow','aso-cuddly-dominion':'animals','kyushu-african-safari':'animals','kokaido-motomachi':'local-history',goryokaku:'local-history','nachu-no-mori':'hands-on','showa-shinzan-bear-ranch':'animals',upopoy:'local-history'};
+const theme={aeromuseum:'hands-on',naritasan:'local-history','ski-lessons':'snow','aso-cuddly-dominion':'animals','kyushu-african-safari':'animals','kokaido-motomachi':'local-history',goryokaku:'local-history','nachu-no-mori':'hands-on','showa-shinzan-bear-ranch':'animals',upopoy:'local-history'};
 p.placeThemes=p.placeThemes.filter(t=>!CITY_IDS.includes(t.cityId)&&!(t.cityId==='sapporo'&&SAPPORO_PLACES.includes(t.placeId)))
  .concat(cities.flatMap(city=>city.places.filter(pl=>theme[pl.id]).map(pl=>({cityId:city.id,placeId:pl.id,themeIds:[theme[pl.id]]}))))
  .concat(sapporoAdded.map(pl=>({cityId:'sapporo',placeId:pl.id,themeIds:[pl.id==='maruyama-zoo'?'animals':'snow']})));
@@ -1027,7 +1025,7 @@ japan.related.links=japan.related.links.filter(l=>!cities.some(c=>c.path===l.url
 japan.related.sourceIds=stripB3(japan.related.sourceIds);
 linkSet(japan.related,cities.map(c=>({label:c.name+'篇',url:c.path})),cities.flatMap(c=>c.videoSourceIds));
 const faqs={'narita-sawara':{question:'成田機場附近帶孩子可以玩什麼？',answer:'航空科學博物館看得到跑道、可以玩模擬機；成田山新勝寺和公園離成田站走 10 分鐘；時間多一點可以搭 JR 去佐原老街。',sourceIds:[c.deck,o.nsAccess,c.sawaraTrain]},
- 'echigo-yuzawa':{question:'從東京帶孩子去哪裡滑雪最近？',answer:'我們去越後湯澤：東京站搭上越新幹線最短約 80 分鐘，在石打丸山上中文滑雪課，雪具在站前租。',sourceIds:[o.ishAccess,c.chinese,c.rentalWalk]},
+ 'echigo-yuzawa':{question:'從東京帶孩子去哪裡滑雪最近？',answer:'我們去越後湯澤：東京站搭上越新幹線，湯澤町的觀光官網寫最短 66 分鐘；在那一帶的雪場上中文滑雪課，雪具在站前租。',sourceIds:[o.yzAccess,c.chinese,c.rentalWalk]},
  'kumamoto-aso':{question:'熊本阿蘇帶孩子怎麼玩？',answer:'我們自駕：一天在阿蘇看熊、搭直升機、走草千里和中岳火口，另一天到大分的九州自然動物公園自駕看獅子、坐叢林巴士餵動物。',sourceIds:[c.heliPrice,c.allDay,c.safAgain]},
  hakodate:{question:'夏天帶長輩去北海道，函館怎麼排？',answer:'我們 2026 年夏天帶阿婆去，函館大概 23 到 25 度：一天吃 Lucky Pierrot、逛公會堂和元町，一天走五稜郭、上五稜郭塔。',sourceIds:[c.hkTemp,c.lp,c.parkHour]},
  toya:{question:'洞爺湖帶孩子有什麼可以玩？',answer:'坐有珠山纜車上活火山、到昭和新山熊牧場餵熊，夏天坐船上中島走森林步道，晚上看湖上煙火；順路到白老的 Upopoy 認識愛努文化。',sourceIds:[c.usu6,c.bearFeed,c.nkHike,c.fireworks]}};
