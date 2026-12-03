@@ -24,6 +24,8 @@ body.trip-home{margin:0;overflow-x:clip;background:var(--th-paper);color:var(--t
 .trip-home .skip{position:fixed;left:12px;top:-100px;z-index:100;background:var(--th-white);color:var(--th-navy);padding:12px 16px;border-radius:8px}
 .trip-home .skip:focus{top:12px}
 .wrap{width:min(var(--th-wrap),100% - 2*var(--th-gutter));margin-inline:auto}
+/* 電腦版內容線和三站頁首同一條：1180px 置中、最窄留 40px（Hiram 2026-12-02 選 A）。手機版不變。 */
+@media (min-width:701px){body.trip-home{--th-gutter:40px}}
 
 /* Header: the page's only sticky element. */
 .home-top{position:sticky;top:0;z-index:60;background:var(--th-paper);border-bottom:1px solid var(--th-line)}

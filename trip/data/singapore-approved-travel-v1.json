@@ -4608,7 +4608,20 @@
           "v-youtube-com-shorts-qtq-clsixyu",
           "v-youtube-com-shorts-w8tdslk-trc"
         ],
-        "links": [],
+        "links": [
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/kinyo-adapter/",
+            "label": "出國插頭不同：萬國轉接頭怎麼選"
+          }
+        ],
         "subsections": [
           {
             "id": "supertree",

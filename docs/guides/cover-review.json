@@ -929,6 +929,171 @@
       1440
     ]
   },
+  "hummus-breakfast": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "908cc05a5034484e802f04977e69bb3343b38079123446dac913e6db79d1727f",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace 寫稿助手（Claude）",
+    "reviewedOn": "2026-12-02",
+    "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 Wave 商品圖（抹麵包、配炒菇）。"
+  },
+  "solid-state-power-bank": {
+    "identityVisible": true,
+    "realPhotoPreserved": true,
+    "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "mobileCardLegible": true,
+    "reviewedBy": "Grace 寫稿助手（Claude）",
+    "reviewedOn": "2026-12-02",
+    "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 GUXON 七色商品圖與四格選購重點。"
+  },
+  "lunar-new-year-trip-kids": {
+    "identityVisible": true,
+    "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+    "mobileCardLegible": true,
+    "note": "手稻雪場孩子學單板的站內家庭照完整保留在左側，右側卡片「春節帶孩子出國去哪」兩行可見、副標一行，不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "chiang-mai-chiang-rai-6-days": {
+    "identityVisible": true,
+    "imageSha256": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+    "mobileCardLegible": true,
+    "note": "清邁塔佩門前一家人穿泰服的站內家庭照完整保留在左側，右側卡片「清邁＋清萊／親子 6 天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "baby-feeding-gear": {
+    "identityVisible": true,
+    "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+    "mobileCardLegible": true,
+    "note": "孩子拿叉子自己吃飯的站內家庭照完整保留在左側，右側卡片「寶寶餐具怎麼選」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "yilan-rainy-day-kids": {
+    "identityVisible": true,
+    "imageSha256": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+    "mobileCardLegible": true,
+    "note": "悅川親子館幼兒區的站內家庭照完整保留在左側，右側卡片「宜蘭下雨天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "newborn-essentials": {
+    "identityVisible": true,
+    "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+    "mobileCardLegible": true,
+    "note": "小獅王奶瓶的站內家庭照完整保留在左側，右側卡片「新生兒用品清單」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "kenting-kids-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+    "mobileCardLegible": true,
+    "note": "站內凱撒椰林泳池與小木橋照片完整保留在左側，右側卡片「墾丁親子兩天一夜」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "christmas-gifts-kids": {
+    "identityVisible": true,
+    "imageSha256": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+    "mobileCardLegible": true,
+    "note": "站內兩兄弟玩 MiToy 米積木的照片完整保留在左側，右側卡片「聖誕禮物怎麼挑」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "leofoo-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+    "mobileCardLegible": true,
+    "note": "六福莊客房外木棧道的站內影片截圖完整保留在左側，右側卡片「六福村＋六福莊」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "winter-break-north-taiwan-kids": {
+    "identityVisible": true,
+    "imageSha256": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+    "mobileCardLegible": true,
+    "note": "六福莊動物區一家人穿探險背心的站內照完整保留在左側，右側卡片「寒假玩北部怎麼排」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "living-room-play-space": {
     "identityVisible": true,
     "imageSha256": "c84440f1ed8b79765716a04548274c675707cf474d60b5e207b49a18ca66b094",

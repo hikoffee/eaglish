@@ -33,10 +33,28 @@ test('key-facts card: open campaigns get facts written from the article itself; 
 
 test('closed key facts offer affiliate booking links plus LINE when the catalog item has them', async () => {
   const { readFileSync } = await import('node:fs');
-  const src = readFileSync(new URL('../product-content.js', import.meta.url), 'utf8');
+  const src = fs.readFileSync(new URL('../product-content.js', import.meta.url), 'utf8');
   const assert = (await import('node:assert/strict')).default;
   assert.match(src, /affiliate:\[\{platform:'agoda',label:'Agoda 查房價',url:'https:\/\/www\.agoda\.com\/partners\/partnersearch\.aspx\?pcs=1&cid=1957330&hl=zh-tw&hid=2842'\}\]/);
-  assert.match(src, /rel="sponsored noopener noreferrer" data-affiliate=/);
+  assert.match(src, /rel="sponsored nofollow noopener noreferrer" data-affiliate=/);
   assert.match(src, /等下次開團・加入 LINE/);
   assert.match(src, /kf-aff-note">上面的訂房、票券連結是聯盟連結/);
+});
+
+test('group-buy buttons are marked sponsored nofollow (site audit 2026-12-02)', () => {
+  const src = fs.readFileSync(new URL('../product-content.js', import.meta.url), 'utf8');
+  assert.match(src, /<a class="kf-buy" href="\$\{escape\(buy\.href\)\}" target="_blank" rel="sponsored nofollow noopener noreferrer"/);
+  for (const f of ['../design/design.js', '../everyday/play.js']) {
+    const s = fs.readFileSync(new URL(f, import.meta.url), 'utf8');
+    assert.doesNotMatch(s, /rel="noopener noreferrer">前往團購</, f);
+  }
+  // Elio 複審 #35：書店／通路連結與三富 bbnet 訂房按鈕也要 sponsored nofollow。
+  const design = fs.readFileSync(new URL('../design/design.js', import.meta.url), 'utf8');
+  assert.match(design, /<a class="retailer-link" [^`]*rel="sponsored nofollow noopener noreferrer"/);
+  const sanfu = fs.readFileSync(new URL('../go/sanfu-farm/index.html', import.meta.url), 'utf8');
+  const booking = sanfu.match(/<a [^>]*bbnet\.com\.tw[^>]*>/g) || [];
+  assert.ok(booking.length > 0);
+  for (const a of booking) assert.match(a, /rel="sponsored nofollow noopener noreferrer"/);
+  const sanfuArticle = fs.readFileSync(new URL('../blog/sanfufarm/index.html', import.meta.url), 'utf8');
+  for (const a of sanfuArticle.match(/<a class="offer-cta"[^>]*>/g)) assert.match(a, /rel="sponsored nofollow"/);
 });

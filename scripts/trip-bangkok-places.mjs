@@ -57,7 +57,7 @@ export const film=(second,label='看我們的體驗片段',video=bangkokCatalog.
 export function placeCard(p){
  return `<article class="place-card" data-place-id="${p.id}">${scene(p.image,{card:true})}<div class="place-copy"><p class="eyebrow">${p.area} <span class="origin-tag">我們去過</span></p><h3><a href="${bangkokGuide}#${p.anchor}">${p.name}</a></h3><p>${p.summary}</p><p class="place-facts">${p.duration}<br>${p.weather}</p><div class="actions">${maps(p)}<a class="text-link" href="${bangkokGuide}#${p.anchor}">看景點攻略 ↓</a></div></div></article>`;
 }
-export function cardsSection(){return `<section class="section wrap" id="places"><p class="eyebrow"><b>01</b> / BANGKOK PLACES</p><h2>${bangkokCatalog.places.length} 個實訪地點，挑喜歡的排進行程</h2><p class="section-intro">恰圖恰、Siam、河畔與郊區分開安排。先看玩法、停留時間與雨天條件，再搭配適合的日程。</p><div class="place-grid">${bangkokCatalog.places.map(placeCard).join('')}</div></section>`;}
+export function cardsSection(){return `<section class="section wrap" id="places"><p class="eyebrow"><b>01</b> / BANGKOK PLACES</p><h2>${bangkokCatalog.places.length} 個去過的地點，挑喜歡的排進行程</h2><p class="section-intro">恰圖恰、Siam、河畔與郊區分開安排。先看玩法、停留時間與雨天條件，再搭配適合的日程。</p><div class="place-grid">${bangkokCatalog.places.map(placeCard).join('')}</div></section>`;}
 export function gallery(ids){
  return [false,true].map(portrait=>{const group=ids.filter(id=>!!media[id].portrait===portrait);return group.length?`<div class="bkk-gallery ${portrait?'bkk-photo-gallery':''} ${group.length===1?'single':''}">${group.map(id=>`<figure>${scene(id,{sizes:group.length>1?'(max-width:700px) 44vw, 370px':portrait?'(max-width:700px) 90vw, 360px':undefined})}<figcaption>${media[id].caption}</figcaption></figure>`).join('')}</div>`:'';}).join('');
 }

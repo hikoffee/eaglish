@@ -70,7 +70,7 @@ test('every card links to a reviewed article or the place’s own Maps search',(
    assert.match(card,new RegExp(`<img src="${place.photo.src}" width="${place.photo.width}" height="${place.photo.height}" alt="[^"]+"`));
    assert.ok([480,640].includes(place.photo.width)&&place.photo.height===480,place.id);
    assert.ok(existsSync(resolve(root,place.photo.src.slice(1))),place.photo.src);
-  }else assert.match(card,/<div class="hub-card-media is-empty"><span>照片待補<\/span><\/div>/);
+  }else{assert.match(card,/<div class="hub-card-media is-empty" aria-hidden="true"><\/div>/);assert.doesNotMatch(card,/照片待補/);} // 全站審查 2026-12-02 B-10：不把內部狀態露給讀者
  }
  for(const id of ['place-tw-caesar-kenting','place-tw-leofoo-resort-guanshi','place-tw-sanfu-farm'])assert.equal(placeLink(places.find(p=>p.id===id)).kind,'article',id);
  // Below-the-fold photos are lazy; only the first row loads eagerly.
@@ -111,4 +111,15 @@ test('no runtime network fetch for page content; JS filters the static page and 
  const [page,crumbs]=ld['@graph'];
  assert.equal(page['@type'],'CollectionPage');assert.equal(page.mainEntity.itemListElement.length,53);
  assert.deepEqual(crumbs.itemListElement.map(i=>i.item),['https://www.eaglish.store/trip/','https://www.eaglish.store/trip/taiwan/']);
+});
+
+test('Taiwan hub FAQ answers only from its own data and is mirrored in FAQPage (site audit 2026-12-02 B-10)',()=>{
+ const html=readFileSync(resolve(root,'trip/taiwan/index.html'),'utf8');
+ const faq=html.slice(html.indexOf('<section class="hub-faq"'),html.indexOf('</section>',html.indexOf('<section class="hub-faq"')));
+ assert.equal((faq.match(/<details>/g)||[]).length,3);
+ assert.match(faq,/href="\/blog\/yilan-kids-2d1n\/"/);assert.match(faq,/href="\/blog\/yilan-kids-3d2n\/"/);
+ const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
+ const page=graph.find(n=>n['@type']==='FAQPage');assert.equal(page.mainEntity.length,3);
+ for(const q of page.mainEntity)assert.ok(faq.includes(q.name),q.name);
+ assert.doesNotMatch(html,/照片待補/);
 });

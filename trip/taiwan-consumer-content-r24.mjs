@@ -7,7 +7,7 @@ export function renderConsumerDetail(p){
  const visits=[...(p.visitLinks??[])];
  if(p.articleUrl&&!visits.some(v=>v.url===p.articleUrl))visits.unshift({label:'閱讀完整文章',url:p.articleUrl});
  const uniqueVisits=[...new Map(visits.map(v=>[v.url,v])).values()];
- return `${p.detail?.paragraphs.map(t=>`<p class="place-detail-copy">${escape(t)}</p>`).join('')??''}<section><h3>位置與行程資訊</h3>${facts.length?`<dl class="place-planning-facts">${facts.map(f=>`<div><dt>${escape(f.label)}</dt><dd>${escape(f.value)}</dd></div>`).join('')}</dl>`:''}<div class="detail-links">${link('Google Maps 查看位置',p.maps.search)}${link('Google Maps 路線',p.maps.directions)}${p.officialUrl?link('官方資訊',p.officialUrl):''}</div></section><section><h3>我們的實訪紀錄</h3>${uniqueVisits.map(v=>`<p>${link(v.label,v.url)}</p>`).join('')}</section>`;
+ return `${p.detail?.paragraphs.map(t=>`<p class="place-detail-copy">${escape(t)}</p>`).join('')??''}<section><h3>位置與行程資訊</h3>${facts.length?`<dl class="place-planning-facts">${facts.map(f=>`<div><dt>${escape(f.label)}</dt><dd>${escape(f.value)}</dd></div>`).join('')}</dl>`:''}<div class="detail-links">${link('Google Maps 查看位置',p.maps.search)}${link('Google Maps 路線',p.maps.directions)}${p.officialUrl?link('官方資訊',p.officialUrl):''}</div></section><section><h3>我們去過的紀錄</h3>${uniqueVisits.map(v=>`<p>${link(v.label,v.url)}</p>`).join('')}</section>`;
 }
 export function selectRegionalFilms(state,data){
  if(state.top!=='taiwan')return [];
