@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "1ffed0ad4b28be17f2742d2756c21289f6354b21c36fd19611d37d0eb0a7632b"
+      "sourceHash": "c702207cfdf2872929bb707ebbd99ec59dd7a2cedc0f7316cb49dc235cc164ed"
     },
     {
       "slug": "aisenuo-scissors",
@@ -419,7 +419,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "e354cb86e8c414d6e1ff7c9a300058e25c084b6488e7fafacbd90a85a0444967"
+      "sourceHash": "9a760e5de19597905f7659a4e8d9da984bb585d3a89550dfa614fdbfcd181ed4"
     },
     {
       "slug": "breast-pump",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "5c85c9b27730343b28d946a70e5ceaa47a800d5cad8d4233d9f39632ff9afda4"
+      "sourceHash": "27e58888c5f3a5f78263aa33bfd91147b5948d96294e88eea4f062340f1538a6"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1438,7 +1438,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "e86f0cb90dbf8b3c8ea62dba1daac3fed3dd7ac2a9096a66b30402139474cc99"
+      "sourceHash": "f6a9c0ac777acaa620a1a03de804bafdb9d62d005a5c133e44294ffde593879c"
     },
     {
       "slug": "happymoon",
@@ -1548,7 +1548,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "7c345d9d7b25c9796d65ba098f322a1529426ad9be6ca8b6f4f3ee4db7d56c85"
+      "sourceHash": "6bb87d690e3c22cd0b7c0db42e7760847b45d3b75789f29ed882665c945a49ac"
     },
     {
       "slug": "hummus-breakfast",
@@ -1688,7 +1688,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "3d52e034e72233a3edb47159bb8795852fb57c03b2d16e374dee4ef9b082760d"
+      "sourceHash": "488810ce4655dc699736d54dc1a59901d023d1c606b48d9bcf6929f7a02088db"
     },
     {
       "slug": "janod-magnetibook",
@@ -1774,7 +1774,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "f8667e237bc9ce7d8de7731de66baef434ed99db7801b97c650a913210d704c4"
+      "sourceHash": "10d999f5749bfa7cb37cf3bb08a180e2ee3c68ebcbebcf9053bb04fef1b16c1a"
     },
     {
       "slug": "kamee",
@@ -2086,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "849d3a9770ea20239cd61e94af66d55912b59a5db2dbb04f032c07420b69f7af"
+      "sourceHash": "fd291d4487366ab47917cef13e307e5bfb0986a55adca97ee3aaa457ad2ebe2b"
     },
     {
       "slug": "kids-typing",
@@ -2372,7 +2372,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "35f5a3a3208bdf61a55462b9b1b827a7f675b5ca2b23a69d4407b9e8eb5c1458"
+      "sourceHash": "7a91e3597269c0955d6243d006a11186ac937e88c101aee32f3998548b3d7da3"
     },
     {
       "slug": "kinyo-adapter",
@@ -2395,7 +2395,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "a5af0b1ab82f93adb0d2454c40825cb8be3e2429a84e72b1dc8fe91a97e8d903"
+      "sourceHash": "aeff7292605e82a00d9527176b466e906e41c0d80d41c7ac8aedc5867ab65aac"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2418,7 +2418,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "4c948ceafdefe734a5fe96f24a15fd3860d26cea62ca9ec276e693060e0eae67"
+      "sourceHash": "b736ff3f0209f9886027b123af7419c1fa963f203279794e3bd8d780cd7e8c14"
     },
     {
       "slug": "knsh",
@@ -2502,7 +2502,7 @@
       "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 飛機",
       "productNames": [],
       "productId": null,
-      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，和 2026 年搭飛機帶行動電源的規定：只能隨身、不能託運、容量用 Wh 算，台灣從 2026 年 4 月 8 日起每人最多帶 2 個、機上不能使用也不能充電；再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
+      "description": "全家出國，手機、相機、平板都要充電。這篇整理行動電源怎麼挑和 2026 年搭飛機規定：只能隨身不能託運、每人最多 2 個、容量用 Wh 算，超過 100Wh 要先查執飛航空收不收（華航不收）；再講 Lapo 10,000mAh 的功能和我們的使用心得。",
       "image": "/assets/guides/lapo/cover.webp",
       "alt": "行動電源怎麼選：搭飛機規定與 Lapo 心得",
       "cluster": "family",
@@ -2527,7 +2527,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "ea0c7edef09db74eda831c3cb048a76d5d64107602466194040009edd0555d8a"
+      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
     },
     {
       "slug": "leofoo",
@@ -2604,7 +2604,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "64e761858b22757d7a31b1bc0553781491e3d4c8c5bf32b5c44b1685de9b0bfb"
+      "sourceHash": "ec926d9f03e2fe0e1cb208fb28cbb318f48b6d3ef8ce61b34ddf3a58f9b91304"
     },
     {
       "slug": "luk",
@@ -2868,7 +2868,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "d9b4c787068f5c6ec296c6f7875af9180d13711d86206e998e38048244636415"
+      "sourceHash": "85072dff5614e7c9d0011b67647e77be8594140ba946bee66d5a3d46619c9931"
     },
     {
       "slug": "mr-living",
@@ -2993,7 +2993,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "9a569c5852d05706c86547567a8ea7d0e2f866f734cad9c383a90179f1c9d219"
+      "sourceHash": "81b561a3457d273d1b6268b459f9c197565594c59f4e8fac5b61cca10af5a807"
     },
     {
       "slug": "play-mat-guide",
@@ -3402,7 +3402,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7fc9ba3f8664921a6ab81583ff66a8ebafcd9456e55629a8535cd902bb75a894"
+      "sourceHash": "32d1c70c29d25000907cd4a153190640ce2e7364d045371aa183e523d15fa402"
     },
     {
       "slug": "storytime-toys",
@@ -3437,38 +3437,6 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "d0422d507974772a470b6fe83b5d0f1527988d6dea1c3912a005c15f21e233f3"
-    },
-    {
-      "slug": "taiwan-kids-hotels",
-      "url": "https://www.eaglish.store/blog/taiwan-kids-hotels/",
-      "title": "台灣親子飯店怎麼選？依年齡挑動物、樂園、溫泉和海邊",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 親子飯店推薦, 親子飯店 怎麼選, 台灣 親子飯店",
-      "productNames": [],
-      "productId": null,
-      "description": "帶孩子住台灣，先依年齡和度假類型挑：動物飯店、樂園旁、溫泉、海邊和露營車。整理六福莊、墾丁凱撒、宜蘭悅川、花蓮黑屋 camp、大板根與三富，細節連回各篇攻略。",
-      "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
-      "alt": "親子飯店怎麼選：動物、樂園、溫泉、海邊",
-      "cluster": "family",
-      "relatedArticles": [
-        "leofoo",
-        "caesar-kenting"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-03",
-      "datePublished": "2026-12-03",
-      "dateModified": "2026-12-03",
-      "topics": [
-        "親子飯店推薦",
-        "親子飯店 怎麼選",
-        "台灣 親子飯店",
-        "親子飯店 北部",
-        "親子飯店 宜蘭"
-      ],
-      "prepared": "2026-12-03",
-      "published": "2026-12-03",
-      "modified": "2026-12-03",
-      "sourceHash": "9f6389426ff8996b5523b5e99071428294a36cc48662889441febff9ab294d2b"
     },
     {
       "slug": "teach-english-baby-bottle",
