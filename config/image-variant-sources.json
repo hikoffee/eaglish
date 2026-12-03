@@ -612,12 +612,12 @@
     "variant": "629a0682a4ff14c4a4101a1aaefb8e4e668ada4fb653f4cdca99ce78e82cc320"
   },
   "/assets/guides/luk/cover-480.webp": {
-    "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
-    "variant": "91284696f9e2cb791ab2ba991f6be0545d3fd62b18ed3ec5cde43dba93cf4286"
+    "source": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
+    "variant": "479d16e327b84b45d17a67a36ca3b231e343bb67f7e6f5221e5046172615cb7d"
   },
   "/assets/guides/luk/cover-960.webp": {
-    "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
-    "variant": "1d6581cc6f847b8196df778b5ca62cda59e0ef7550d1d6f83399e5cdf6cac6e3"
+    "source": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
+    "variant": "a8f0ed392ee7ddbf19e86731abe30599e62e1a059645140c1beacde81cbf1b2e"
   },
   "/assets/guides/lunar-new-year-trip-kids/cover-480.webp": {
     "source": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
@@ -1242,6 +1242,14 @@
   "/assets/parakito/cover-960.webp": {
     "source": "bc16169fac7de0e85b28112909a803c4ad36bf1a68bb3487ff2ac7e75dcd6a3e",
     "variant": "06287ff2224d3eede1e84b422c4dd81ad2faf323c243865c2382b0cb8f2ba5b7"
+  },
+  "/assets/playmobil/cover-480.webp": {
+    "source": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+    "variant": "41d141a6c816e34608f89b6fffa73dd5e81b0a24e3340bc0208fc5fa236fa527"
+  },
+  "/assets/playmobil/cover-960.webp": {
+    "source": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+    "variant": "0b750c6d212bea9db66c96359825b370c1c1cd323bab190a86fe4e884a802100"
   },
   "/assets/playzu/cover-480.webp": {
     "source": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",

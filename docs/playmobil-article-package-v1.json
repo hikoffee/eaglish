@@ -1,0 +1,78 @@
+{
+  "schema": "eaglish.article-package/v1",
+  "editorialStatus": "Grace 新寫 /blog/playmobil/（Kingdom GB-081）；與 /blog/luk/ 分開、互相內連；沒有家用紀錄，不寫第一手經驗。",
+  "identity": {
+    "slug": "playmobil",
+    "title": "Playmobil 聖誕特賣怎麼挑？降臨曆、1.2.3 幼幼款和場景盒整理"
+  },
+  "sources": [
+    {
+      "kind": "vendor-groupbuy-page",
+      "url": "https://gbf.tw/jazmj",
+      "readAt": "2026-12-03 12:10（台北，Bingo 核對）",
+      "facts": [
+        "兩區：降臨曆 12 款、小朋友的最佳夥伴 44 款；團購價與原價見正文表格",
+        "賣場年齡色帶：黃 1.2.3 歲、藍 4–99 歲、粉 4–99 歲",
+        "滿額贈五級（1,000／2,000／3,000／5,000／10,000），未寫是否累加，正文不寫累加",
+        "降臨曆 24 格，從 12 月 1 日到平安夜",
+        "盒面年齡取自賣場盒照：71088、6624、6625、9262 為 4–10；6773、6765 為 1½+；70910 為 3–5；5160 為 6–10"
+      ]
+    }
+  ],
+  "notStated": [
+    "開團日、結束日（只寫「結束日依團購頁為準」）",
+    "運費、免運門檻、出貨天數、配送範圍（賣場未載明，整句不寫）",
+    "各 SKU 的色帶歸屬",
+    "70267、70179 賣場所稱獎項（無官方來源，不寫）",
+    "賣場「AI 時代六大能力」講座文案（不搬）",
+    "家裡的使用經驗（沒有，不寫）",
+    "Sheet 現正開團品牌欄原文（brand 暫定，待 Bingo 對齊）"
+  ],
+  "media": "Hiram 2026-12-03 上傳 Drive「鷹家團購元素/Playmobil」的實拍：IMG_2040、IMG_2043、IMG_2047（DNG，6765 諾亞方舟）取內嵌預覽轉 WebP（長邊 1200、去 EXIF/GPS），放在「1.2.3 幼幼款」章，取代賣場 6765 盒照；0D5EED17…mov（5160 開盒）第 1 秒、IMG_1707.MOV（5160 組裝）第 5 秒取幀，放在「提盒與隨身帶」章，取代賣場 5160 盒照。孩子正臉照 Hiram 授權（decisions/2026-11-23-hiram-kidsread-migration.md；rejected.md #40）照用、不裁臉。其餘為賣場盒照（cdn.groupbuyforms.com：71088、6624、6625、9262、6773、70910）。圖說只寫畫面看得到的，不寫使用經驗。",
+  "technicalSeo": {
+    "author": {
+      "type": "Organization",
+      "name": "鷹式一家",
+      "url": "https://www.eaglish.store/"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03",
+    "social": {
+      "ogImage": "https://www.eaglish.store/assets/playmobil/cover.webp",
+      "width": 1600,
+      "height": 1000
+    },
+    "structuredData": [
+      "Article",
+      "FAQPage",
+      "BreadcrumbList"
+    ],
+    "crawlableOfferFallback": "/"
+  },
+  "siteIntegration": {
+    "brand": "Playmobil聖誕特賣",
+    "category": "扮演玩具",
+    "journalCategory": "母嬰",
+    "excerpt": "德國 Playmobil 聖誕特賣：降臨曆 12 款 NT$888 起，1.2.3 幼幼款、車子救援、城堡和提盒 44 款 NT$444 起，滿 NT$1,000 起有滿額贈。",
+    "readLabel": "看降臨曆和場景盒怎麼挑 →",
+    "cover": "/assets/playmobil/cover.webp",
+    "card": "/assets/playmobil/cover.webp",
+    "coverSource": "/assets/playmobil/cover-source.html",
+    "coverIdentity": "Playmobil",
+    "coverReview": {
+      "identityVisible": true,
+      "realPhotoPreserved": true,
+      "mobileCardLegible": true,
+      "viewportWidths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "reviewer": "Grace",
+      "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765 諾亞方舟、5160 開盒），左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
+    },
+    "catalogKey": "playmobil",
+    "displayName": "德國 Playmobil 聖誕特賣"
+  }
+}

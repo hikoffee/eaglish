@@ -304,25 +304,6 @@
       "dateModified": "2026-11-29",
       "datePrepared": "2026-11-29"
     },
-    "luk": {
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): LUK 洛可, 洛可教具, 腦力開發教具",
-      "title": "LUK 洛可教具怎麼選？德國腦力開發教具各系列介紹與我們家的玩法",
-      "description": "德國 LUK（洛可）腦力開發教具是用操作板對答案的邏輯練習本。這篇介紹它怎麼玩、VA 翻翻書、VP 口袋書、VB 班比諾到 VC、VD、VE、VX、VDA、VDB 各系列的適合年齡和練習重點，以及我們家兩兄弟實際玩的方式和挑選建議。",
-      "image": "/assets/guides/luk/cover.webp",
-      "alt": "LUK 洛可教具怎麼選：德國腦力開發教具各系列",
-      "productNames": [],
-      "cluster": "family",
-      "relatedArticles": [
-        "kidsread",
-        "6-kids-ytchannel",
-        "playzu"
-      ],
-      "publicationState": "published",
-      "datePublished": "2026-11-29",
-      "dateModified": "2026-11-29",
-      "datePrepared": "2026-11-29"
-    },
     "sobble-mat": {
       "mode": "explainer",
       "intent": "Migrated guide (選購指南): Sobble, 折疊地墊推薦, 兒童地墊",
