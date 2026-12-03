@@ -2180,6 +2180,14 @@
       "rights": "第一方公開資訊摘要；照片不採用"
     },
     {
+      "id": "fo-o-jg-ticket-en",
+      "kind": "official",
+      "url": "https://www.junglia.jp/en/ticket",
+      "label": "Junglia 票券（英文，海外旅客價格）",
+      "checkedOn": "2026-12-03",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
       "id": "fo-o-jg-hours",
       "kind": "official",
       "url": "https://junglia.jp/opening-hours",
@@ -2200,14 +2208,6 @@
       "kind": "official",
       "url": "https://junglia.jp/attractions/dinosaur-safari",
       "label": "Junglia Dinosaur Safari",
-      "checkedOn": "2026-12-03",
-      "rights": "第一方公開資訊摘要；照片不採用"
-    },
-    {
-      "id": "fo-o-jg-finding",
-      "kind": "official",
-      "url": "https://junglia.jp/attractions/finding-dinosaurs",
-      "label": "Junglia Finding Dinosaurs",
       "checkedOn": "2026-12-03",
       "rights": "第一方公開資訊摘要；照片不採用"
     },
@@ -5648,22 +5648,22 @@
           "url": "/trip/assets/jp-fo-kz25-555-640.webp",
           "width": 640,
           "height": 360,
-          "bytes": 38174,
-          "sha256": "ce1da8fb5de239c3e86b0dd9c4a5e5494c91436ddd98b83b55dae4d4c0c3a536"
+          "bytes": 37200,
+          "sha256": "8755a92748106296be5fb01b3e89881c871f92f62f215c819a1970257bea7d73"
         },
         {
           "url": "/trip/assets/jp-fo-kz25-555-960.webp",
           "width": 960,
           "height": 540,
-          "bytes": 64434,
-          "sha256": "1ce3272a79ed2b3fcfb8aaeba536599b1c5a43f039bf831bf5809eb3c6b92ccf"
+          "bytes": 61408,
+          "sha256": "da1118f44f8047c70926bcdfca065a31f975935b7ad99cb7cee89ff69ae370fb"
         },
         {
           "url": "/trip/assets/jp-fo-kz25-555-1440.webp",
           "width": 1440,
           "height": 810,
-          "bytes": 103584,
-          "sha256": "990227bbb60da6a1da72156e3d54a6e97f436871b1501b5d7c04a5ed91d20b93"
+          "bytes": 97372,
+          "sha256": "d6fd03b7b28edc82012afb62c894d4e57fbbfef9f8d8745e6f85a89db2bd3698"
         }
       ],
       "lineage": {
@@ -5672,10 +5672,10 @@
         "sourceHeight": 1080,
         "kind": "video-frame",
         "activePicture": {
-          "x": 0,
+          "x": 220,
           "y": 0,
-          "width": 1920,
-          "height": 1080
+          "width": 1476,
+          "height": 830
         },
         "pts": 49951902,
         "timebase": "1/90000"
@@ -6209,22 +6209,22 @@
           "url": "/trip/assets/jp-fo-dz25-884-640.webp",
           "width": 640,
           "height": 360,
-          "bytes": 22420,
-          "sha256": "bbe436b3722201e94346ed73f9bade66bfab73e4db37d8a0df58e3a38cb45e30"
+          "bytes": 20980,
+          "sha256": "6e14687ee22094d067e237d92e77efce2e543727a5e9871885cb3ff2e6a2e835"
         },
         {
           "url": "/trip/assets/jp-fo-dz25-884-960.webp",
           "width": 960,
           "height": 540,
-          "bytes": 39068,
-          "sha256": "a07d962366a89998204be0cc2d52272f0ba9b687a9f476e28e9664c54276b6df"
+          "bytes": 35822,
+          "sha256": "cef6bf3648eb72470df3bbefe4f7e3bc150f952ff2a088547c9369298a85fbb0"
         },
         {
           "url": "/trip/assets/jp-fo-dz25-884-1440.webp",
           "width": 1440,
           "height": 810,
-          "bytes": 66868,
-          "sha256": "9efb6a1efeaab70f88a5fdf72c8150a1a8f6c08a36c8c9df48948ee51e18b818"
+          "bytes": 60054,
+          "sha256": "b0140638505c94d13b42a23d412af0151fd8cffbc4325529c9e77aeff7d4cb58"
         }
       ],
       "lineage": {
@@ -6233,10 +6233,10 @@
         "sourceHeight": 1080,
         "kind": "video-frame",
         "activePicture": {
-          "x": 0,
+          "x": 124,
           "y": 0,
-          "width": 1920,
-          "height": 1080
+          "width": 1671,
+          "height": 940
         },
         "pts": 79561482,
         "timebase": "1/90000"
@@ -7016,7 +7016,7 @@
       "flag": "🇯🇵",
       "title": "日本親子旅行：北海道、福岡、北沖繩攻略",
       "subtitle": "北海道的動物園與雪場，福岡的 KidZania 和太宰府，北沖繩的水族館與 Junglia",
-      "metadataTitle": "日本親子旅行｜北海道旭川、札幌、小樽、余市，福岡，北沖繩親子行程｜鷹家遠行所",
+      "metadataTitle": "日本親子旅行｜北海道旭川、札幌、小樽、余市、福岡、北沖繩親子行程｜鷹家遠行所",
       "description": "日本親子旅行整理：北海道旭川動物園、札幌滑雪、小樽運河、余市海邊度假屋；福岡 KidZania、太宰府天滿宮、九州國立博物館與能古島；北沖繩美麗海水族館、Junglia 與古宇利島，附照片、交通和官網資訊。",
       "intro": [
         "我們的日本親子旅行從北海道開始：旭川看動物、玩科學，札幌帶孩子上雪場，小樽沿著運河散步，余市住進海邊的度假屋。",
@@ -12371,7 +12371,7 @@
             },
             "arrival": {
               "label": "交通",
-              "value": "官網寫從博多搭地鐵到天神，換西鐵在二日市轉太宰府線，約 60 分鐘，太宰府站下車走 5 分鐘；福岡機場國際線有直行巴士「旅人」約 25 分鐘。我們從市區搭西鐵。",
+              "value": "官網寫從福岡機場國內線航廈搭地鐵到天神，換西鐵在二日市轉太宰府線，約 60 分鐘，太宰府站下車走 5 分鐘；福岡機場國際線有直行巴士「旅人」約 25 分鐘。我們從市區搭西鐵到二日市換車。",
               "sourceIds": [
                 "fo-o-tm-access",
                 "fo-c-nishitetsu"
@@ -12701,7 +12701,7 @@
             },
             "duration": {
               "label": "建議停留",
-              "value": "我們上午出發，中午在園內吃飯，下午回到碼頭；能古島可以玩半天到一天。",
+              "value": "我們爸媽兩人上午出發，中午在園內吃飯，下午回到碼頭；能古島可以玩半天到一天。",
               "sourceIds": [
                 "fo-c-ferry",
                 "fo-c-bbq",
@@ -12891,7 +12891,7 @@
         "title": "交通：Suica、西鐵、巴士與渡輪",
         "paragraphs": [
           "2025 年那趟我們用手機裡的 Suica 搭地鐵、西鐵，買飲料也刷它，其他消費用行動支付或信用卡。去太宰府搭西鐵，去 LaLaport 搭計程車。",
-          "2026 年秋天那趟原本要直飛福岡，員工票候補不到位子，改飛熊本住一晚，隔天搭列車到博多。我們買了指定席反而被分開坐，旁邊的日本乘客主動跟我們換位子。博多站的置物櫃全滿，最後用車站的行李寄放。",
+          "2026 年秋天那趟原本要直飛福岡，候補不到位子，改飛熊本住一晚，隔天搭列車到博多。我們買了指定席反而被分開坐，旁邊的日本乘客主動跟我們換位子。博多站的置物櫃全滿，最後用車站的行李寄放。",
           "去能古島要先到姪濱渡船場：能古島アイランドパーク官網寫，從博多站或天神有西鐵巴士直達，也可以搭地鐵到姪濱站再轉巴士約 15 分鐘。"
         ],
         "sourceIds": [
@@ -13024,7 +13024,7 @@
               },
               {
                 "title": "能古島",
-                "description": "從姪濱渡船場搭渡輪上島，在アイランドパーク看花、吃飯、玩遊具和滑草。",
+                "description": "從姪濱渡船場搭渡輪上島，在アイランドパーク看花、吃飯，園裡有遊具和滑草。這天是我們爸媽兩人去的，孩子沒有同行。",
                 "stops": [
                   "nokonoshima-island-park"
                 ]
@@ -13239,7 +13239,6 @@
               "value": "沖繩北部的主題樂園，以恐龍和叢林探險為主題。",
               "sourceIds": [
                 "fo-o-jg-safari",
-                "fo-o-jg-finding",
                 "fo-c-jg-play"
               ],
               "kind": "source_based_and_experience",
@@ -13247,10 +13246,9 @@
             },
             "play": {
               "label": "怎麼玩",
-              "value": "坐 Dinosaur Safari 越野車看恐龍、在 Finding Dinosaurs 鑽叢林和洞窟；大一點的孩子可以坐 Buggy Voltage 越野車。",
+              "value": "坐 Dinosaur Safari 越野車看恐龍，也有要戴安全帽、彎腰走的洞窟設施；大一點的孩子可以坐 Buggy Voltage 越野車。",
               "sourceIds": [
                 "fo-o-jg-safari",
-                "fo-o-jg-finding",
                 "fo-o-jg-buggy",
                 "fo-c-jg-safari",
                 "fo-c-jg-cave"
@@ -13280,9 +13278,10 @@
             },
             "availability": {
               "label": "營業／場次",
-              "value": "官網每月底公布四個月內的營業時間；2027 年 1 月起原則上每週一定期維護休園（假日、旺季除外）。1Day 票的日本國內居住者價格，大人（12 歲以上）含稅 6,930 日圓、兒童（4–11 歲）4,950 日圓，3 歲以下免費。",
+              "value": "官網每月底公布接下來四個月的營業時間。英文官網的 1Day 票（海外旅客價格），大人（12 歲以上）含稅 8,800 日圓、兒童（4–11 歲）5,940 日圓；3 歲以下（含 3 歲）免入園門票。",
               "sourceIds": [
                 "fo-o-jg-hours",
+                "fo-o-jg-ticket-en",
                 "fo-o-jg-ticket"
               ],
               "kind": "source_based",
@@ -13301,9 +13300,9 @@
           },
           "story": {
             "title": "我們這次怎麼玩",
-            "text": "Dinosaur Safari 4 歲以下不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。另一項要戴安全帽、彎著腰走的洞窟，媽媽背著舟夏撞到頭三次。中午雨太大，我們先去吃飯，座位像一個個鳥巢；我們 2026 年點的主餐，魚 2,800 日圓、雞 3,000 日圓，以樂園來說可以接受，甜點做得很精緻。下午爸爸帶在恩去坐 Buggy Voltage，在熙還不夠大。要離開時雨剛好停了，在熙一直說「我喜歡 Junglia」，問下次能不能再來；他最喜歡的是 Dinosaur Safari。",
+            "text": "Dinosaur Safari 未滿 4 歲不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。另一項要戴安全帽、彎著腰走的洞窟，媽媽背著舟夏撞到頭三次。中午雨太大，我們先去吃飯，座位像一個個鳥巢；我們 2026 年點的主餐，魚 2,800 日圓、雞 3,000 日圓，以樂園來說可以接受，甜點做得很精緻。下午爸爸帶在恩去坐 Buggy Voltage，在熙還不夠大。要離開時雨剛好停了，在熙一直說「我喜歡 Junglia」，問下次能不能再來；他最喜歡的是 Dinosaur Safari。",
             "paragraphs": [
-              "Dinosaur Safari 4 歲以下不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。",
+              "Dinosaur Safari 未滿 4 歲不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。",
               "另一項要戴安全帽、彎著腰走的洞窟，媽媽背著舟夏撞到頭三次。中午雨太大，我們先去吃飯，座位像一個個鳥巢；我們 2026 年點的主餐，魚 2,800 日圓、雞 3,000 日圓，以樂園來說可以接受，甜點做得很精緻。",
               "下午爸爸帶在恩去坐 Buggy Voltage，在熙還不夠大。要離開時雨剛好停了，在熙一直說「我喜歡 Junglia」，問下次能不能再來；他最喜歡的是 Dinosaur Safari。"
             ],
@@ -13317,8 +13316,8 @@
           },
           "links": [
             {
-              "label": "Junglia 票券",
-              "url": "https://junglia.jp/ticket"
+              "label": "Junglia 票券（英文）",
+              "url": "https://www.junglia.jp/en/ticket"
             },
             {
               "label": "Junglia 交通",
@@ -13332,7 +13331,6 @@
           ],
           "sourceIds": [
             "fo-o-jg-safari",
-            "fo-o-jg-finding",
             "fo-c-jg-play",
             "fo-o-jg-buggy",
             "fo-c-jg-safari",
@@ -13341,6 +13339,7 @@
             "fo-c-jg-rain",
             "fo-c-jg-end",
             "fo-o-jg-hours",
+            "fo-o-jg-ticket-en",
             "fo-o-jg-ticket",
             "fo-c-jg-lunch",
             "fo-c-jg-buggy"
@@ -13561,11 +13560,10 @@
         },
         {
           "question": "帶嬰兒去 Junglia 可以玩什麼？",
-          "answer": "Dinosaur Safari 要 4 歲以上，我們用 rider switch 讓大人輪流陪舟夏，換手的人不用重新排隊。Finding Dinosaurs 沒有身高限制，未滿 10 歲要 16 歲以上的人陪。",
+          "answer": "Dinosaur Safari 要 4 歲以上，我們用 rider switch 讓大人輪流陪舟夏，換手的人不用重新排隊。",
           "sourceIds": [
             "fo-c-jg-safari",
-            "fo-o-jg-safari",
-            "fo-o-jg-finding"
+            "fo-o-jg-safari"
           ]
         }
       ],
@@ -13605,7 +13603,7 @@
               },
               {
                 "title": "Junglia",
-                "description": "早上從名護開去 Junglia，玩 Dinosaur Safari、Finding Dinosaurs，雨天也照常玩。",
+                "description": "早上從名護開去 Junglia，玩 Dinosaur Safari，還有戴安全帽走洞窟的設施，雨天也照常玩。",
                 "stops": [
                   "junglia"
                 ]

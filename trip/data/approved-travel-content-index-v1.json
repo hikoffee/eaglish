@@ -8,7 +8,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "publication": true
     },
     {
@@ -397,7 +397,7 @@
     },
     {
       "path": "/trip/japan/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "日本親子旅行：北海道、福岡、北沖繩攻略",
       "description": "日本親子旅行整理：北海道旭川動物園、札幌滑雪、小樽運河、余市海邊度假屋；福岡 KidZania、太宰府天滿宮、九州國立博物館與能古島；北沖繩美麗海水族館、Junglia 與古宇利島，附照片、交通和官網資訊。",
       "updatedOn": "2026-12-03",
@@ -414,11 +414,11 @@
         "fo-v-two",
         "fo-v-oki"
       ],
-      "sha256": "67eb6e316c17c5c4216577da7e17c809c4130d8e837e421d7b611a3dabf34d43"
+      "sha256": "0230d1f2716d4ef7c685bc899efc7747014729b4a4e22a65ffccd0949475cc30"
     },
     {
       "path": "/trip/guides/asahikawa-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "旭川親子攻略：旭山動物園、科學館與博物館",
       "description": "帶嬰兒玩旭川：旭山動物園、旭川市科學館、旭川市博物館、拉麵村與成吉思汗烤羊肉，記下各站玩法，附住宿、轉城行李與室內備案。",
       "updatedOn": "2026-10-22",
@@ -436,7 +436,7 @@
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "札幌親子攻略：手稻滑雪、白色戀人與 AOAO 水族館",
       "description": "札幌親子玩法：手稻 iSKI 滑雪分組課、白色戀人做巧克力、AOAO SAPPORO 水族館與 Ario 補給，附 Airbnb 住宿、滑雪接送與市區移動。",
       "updatedOn": "2026-10-22",
@@ -456,7 +456,7 @@
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "小樽親子散步：音樂盒、運河遊船與三角市場",
       "description": "滑雪摔傷的隔天，我們帶著嬰兒從南小樽一路逛到小樽站：音樂盒、六花亭、炸雞午餐、運河館與運河遊船，晚上在三角市場吃螃蟹；另附 2023–24 年冬天的水族館一日。",
       "updatedOn": "2026-10-21",
@@ -470,7 +470,7 @@
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "余市親子攻略：海邊度假屋、Kiroro 玩雪與 Nikka 酒廠",
       "description": "冬天住在余市海邊的度假屋五天四夜：Kiroro 雪場、雪上活動、えびす岩・大黒岩、在地迴轉壽司和 Nikka 余市蒸餾所的商店。住宿與 Family Tour 為受邀體驗。",
       "updatedOn": "2026-10-24",
@@ -485,7 +485,7 @@
     },
     {
       "path": "/trip/guides/fukuoka-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "福岡親子攻略：KidZania、太宰府天滿宮、九州國立博物館與能古島",
       "description": "鷹式一家的福岡紀錄：2025 年帶兩兄弟玩 KidZania 福岡、LaLaport，搭西鐵到太宰府吃一蘭、逛天滿宮和九州國立博物館；2026 年爸媽兩人搭渡輪去能古島看花。附 2026 年官網票價、營業時間和交通。",
       "updatedOn": "2026-12-03",
@@ -495,11 +495,11 @@
         "fo-v-two",
         "fo-c-hub"
       ],
-      "sha256": "16da4073958185dd39917cab68970a5ed11a70991e0dfd83b41fee5a57503b26"
+      "sha256": "1f79865c336202c912472d30586c251416f41051b7660dda798c4169fdcde447"
     },
     {
       "path": "/trip/guides/okinawa-north-with-kids/",
-      "packageSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "packageSha256": "664fe08ed5df026245f77a59f709ff423feaa4cb337d98bd4a12edb121b13850",
       "title": "北沖繩親子攻略：美麗海水族館、Junglia 與古宇利島",
       "description": "鷹式一家帶三個孩子和阿婆玩北沖繩三天兩夜：住名護的 Airbnb，古宇利島看心形岩、上海洋塔，美麗海水族館看大水槽，下雨天玩 Junglia。附 2026 年官網票價、營業時間、身高年齡限制與租車兒童座椅經驗。",
       "updatedOn": "2026-12-03",
@@ -508,7 +508,7 @@
         "fo-c-flight",
         "fo-o-geo-nago"
       ],
-      "sha256": "b6506ab252b2af4f90eaa3565d6bef4a81659e51df7f1591a34587b5a746d006"
+      "sha256": "21c25f8d0ae5fef9b5dec05e2ba4f62ca195a84229cd3328cf6106c4ca6990a0"
     },
     {
       "path": "/trip/thailand/",

@@ -165,10 +165,10 @@ const o={
  churaAccess:official('fo-o-chura-access','https://churaumi.okinawa/guide/access/','沖繩美麗海水族館 交通'),
  churaBaby:official('fo-o-chura-baby','https://churaumi.okinawa/guide/baby/','沖繩美麗海水族館 帶嬰幼兒'),
  jgTicket:official('fo-o-jg-ticket','https://junglia.jp/ticket','Junglia 票券'),
+ jgTicketEn:official('fo-o-jg-ticket-en','https://www.junglia.jp/en/ticket','Junglia 票券（英文，海外旅客價格）'),
  jgHours:official('fo-o-jg-hours','https://junglia.jp/opening-hours','Junglia 營業時間'),
  jgAccess:official('fo-o-jg-access','https://junglia.jp/access','Junglia 交通'),
  jgSafari:official('fo-o-jg-safari','https://junglia.jp/attractions/dinosaur-safari','Junglia Dinosaur Safari'),
- jgFinding:official('fo-o-jg-finding','https://junglia.jp/attractions/finding-dinosaurs','Junglia Finding Dinosaurs'),
  jgBuggy:official('fo-o-jg-buggy','https://junglia.jp/attractions/buggy-voltage-fun-adventure-course','Junglia Buggy Voltage'),
  kotTop:official('fo-o-kot-top','https://www.kouri-oceantower.com/','古宇利海洋塔 介紹'),
  kotFacility:official('fo-o-kot-facility','https://www.kouri-oceantower.com/facility.html','古宇利海洋塔 營業時間、入園費與交通'),
@@ -243,7 +243,7 @@ const fukuokaPlaces=[
   facts:facts([
    ['供奉菅原道真的天滿宮總本宮，考生會來祈求合格。',[o.tmAbout,c.shrine]],
    ['走參道吃梅枝餅、排隊摸神牛、在手水舍洗手。',[c.umegae,c.ox,o.tmFaq]],
-   ['官網寫從博多搭地鐵到天神，換西鐵在二日市轉太宰府線，約 60 分鐘，太宰府站下車走 5 分鐘；福岡機場國際線有直行巴士「旅人」約 25 分鐘。我們從市區搭西鐵。',[o.tmAccess,c.nishitetsu]],
+   ['官網寫從福岡機場國內線航廈搭地鐵到天神，換西鐵在二日市轉太宰府線，約 60 分鐘，太宰府站下車走 5 分鐘；福岡機場國際線有直行巴士「旅人」約 25 分鐘。我們從市區搭西鐵到二日市換車。',[o.tmAccess,c.nishitetsu]],
    ['我們中午到太宰府，吃拉麵、逛參道和天滿宮，再去遊園地和博物館，整個下午都在這一帶。',[c.gokaku,c.park,c.museum]],
    ['開門時間春分起 6:00、秋分起 6:30；關門 4–5 月與 9–11 月 19:00、6–8 月 19:30、12–3 月 18:30。正月期間另外公布。',[o.tmTop,o.tmFaq]],
    ['參道和境內都在戶外；下雨時可以把時間多留給室內的九州國立博物館。',[o.tmFaq,o.kyuhaku]]]),
@@ -283,7 +283,7 @@ const fukuokaPlaces=[
    ['能古島上的花園公園，看花、看海，也有給孩子玩的遊具和滑草。',[o.nokoFlowers,c.families]],
    ['看季節花田、在海景座位吃 BBQ，孩子可以玩體能遊具、看繪本、滑草。我們 10 月去是大理花和大波斯菊。',[c.bbq,c.flowers,c.books,c.sled]],
    ['從博多站、天神有西鐵巴士直達姪濱渡船場；渡輪約 10 分鐘，官網寫單程大人 230 日圓、小孩 140 日圓，平常一小時一班；下船搭巴士約 13 分鐘到園區，巴士配合船班。',[o.nokoAccess]],
-   ['我們上午出發，中午在園內吃飯，下午回到碼頭；能古島可以玩半天到一天。',[c.ferry,c.bbq,c.halfDay]],
+   ['我們爸媽兩人上午出發，中午在園內吃飯，下午回到碼頭；能古島可以玩半天到一天。',[c.ferry,c.bbq,c.halfDay]],
    ['全年無休，9:00–17:30，週日與假日到 18:30（冬季週日假日也是 17:30）。入園費高中以上 1,500 日圓、國中小 800 日圓、3 歲以上幼兒 500 日圓。',[o.nokoInfo]],
    ['園區大多在戶外，要走坡道。滑草的道具在櫃台借，我們 2026 年去時是 15 分鐘 300 日圓。',[c.sled,c.bus]]]),
   story:story(['原本媽媽排了整天逛街，爸爸說能古島剛好是花季，硬是把她拉來。週末渡輪加開，我們趕上那班船；下船等巴士時看了一下地圖，走到公園要 51 分鐘，最後還是等巴士。',
@@ -311,16 +311,16 @@ const okinawaPlaces=[
   paragraphs:['Junglia（ジャングリア沖縄）是沖繩北部山林裡的主題樂園，很多設施跟恐龍和叢林探險有關。我們住名護，第三天去。',
    '那天剛好下大雨，我們照原計畫入園，設施大多照常可以玩。這裡的設施偏互動體驗，不是排隊坐一下就結束。'],
   facts:facts([
-   ['沖繩北部的主題樂園，以恐龍和叢林探險為主題。',[o.jgSafari,o.jgFinding,c.jgPlay]],
-   ['坐 Dinosaur Safari 越野車看恐龍、在 Finding Dinosaurs 鑽叢林和洞窟；大一點的孩子可以坐 Buggy Voltage 越野車。',[o.jgSafari,o.jgFinding,o.jgBuggy,c.jgSafari,c.jgCave]],
+   ['沖繩北部的主題樂園，以恐龍和叢林探險為主題。',[o.jgSafari,c.jgPlay]],
+   ['坐 Dinosaur Safari 越野車看恐龍，也有要戴安全帽、彎腰走的洞窟設施；大一點的孩子可以坐 Buggy Voltage 越野車。',[o.jgSafari,o.jgBuggy,c.jgSafari,c.jgCave]],
    ['官網寫從那霸機場開車約 90 分鐘，直行巴士約 120 分鐘；園區停車場一台 2,000 日圓。我們從名護的住處開車過去。',[o.jgAccess,c.jgRain]],
    ['我們早上入園，下午雨停了才離開，玩了一整天。',[c.jgRain,c.jgEnd]],
-   ['官網每月底公布四個月內的營業時間；2027 年 1 月起原則上每週一定期維護休園（假日、旺季除外）。1Day 票的日本國內居住者價格，大人（12 歲以上）含稅 6,930 日圓、兒童（4–11 歲）4,950 日圓，3 歲以下免費。',[o.jgHours,o.jgTicket]],
+   ['官網每月底公布接下來四個月的營業時間。英文官網的 1Day 票（海外旅客價格），大人（12 歲以上）含稅 8,800 日圓、兒童（4–11 歲）5,940 日圓；3 歲以下（含 3 歲）免入園門票。',[o.jgHours,o.jgTicketEn,o.jgTicket]],
    ['Dinosaur Safari 上不能撐傘，下雨要穿雨衣；要 4 歲以上、身高 95 公分以上，未滿 10 歲要 16 歲以上的人陪。Buggy Voltage 自己開要 10 歲以上、132 公分以上，同乘要 6 歲以上、120 公分以上。',[o.jgSafari,o.jgBuggy]]]),
-  story:story(['Dinosaur Safari 4 歲以下不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。',
+  story:story(['Dinosaur Safari 未滿 4 歲不能坐，阿婆先陪舟夏在外面；這裡可以用 rider switch，大人輪流陪，換手的人不用重新排隊。車上不能手持攝影。爸爸說今天下雨，反而很像恐龍電影裡的場景。',
    '另一項要戴安全帽、彎著腰走的洞窟，媽媽背著舟夏撞到頭三次。中午雨太大，我們先去吃飯，座位像一個個鳥巢；我們 2026 年點的主餐，魚 2,800 日圓、雞 3,000 日圓，以樂園來說可以接受，甜點做得很精緻。',
    '下午爸爸帶在恩去坐 Buggy Voltage，在熙還不夠大。要離開時雨剛好停了，在熙一直說「我喜歡 Junglia」，問下次能不能再來；他最喜歡的是 Dinosaur Safari。'],[c.jgSafari,c.jgCave,c.jgLunch,c.jgBuggy,c.jgEnd]),
-  links:[{label:'Junglia 票券',url:'https://junglia.jp/ticket'},{label:'Junglia 交通',url:'https://junglia.jp/access'}]}),
+  links:[{label:'Junglia 票券（英文）',url:'https://www.junglia.jp/en/ticket'},{label:'Junglia 交通',url:'https://junglia.jp/access'}]}),
  place({id:'kouri-island',stableId:'jp-okinawa-kouri-island',title:'古宇利島：心形岩、海洋塔和蒜味蝦飯',locality:'今歸仁村',
   paragraphs:['古宇利島在沖繩北部，我們第二天早上開車上島，先在海灘玩水，再去看心形岩，接著上古宇利海洋塔，中午吃島上的蒜味蝦飯。',
    '海洋塔是島上最高的建築，官網寫塔頂海拔 82 公尺，看得到古宇利大橋；從入口坐電動車穿過亞熱帶庭園上去，塔裡有一萬多個貝殼的展示。'],
@@ -373,7 +373,7 @@ const cities=[];
     sourceIds:[c.honten,c.hontenWait,o.ichiranHonten,o.ichiranSando,c.motsu,c.motsuPrice,c.sweets,c.brunch],links:[{label:'一蘭 本社總本店',url:'https://ichiran.com/shop/kyushu/souhonten/'}]},'food'),
    arrival:{title:'交通：Suica、西鐵、巴士與渡輪',paragraphs:[
      '2025 年那趟我們用手機裡的 Suica 搭地鐵、西鐵，買飲料也刷它，其他消費用行動支付或信用卡。去太宰府搭西鐵，去 LaLaport 搭計程車。',
-     '2026 年秋天那趟原本要直飛福岡，員工票候補不到位子，改飛熊本住一晚，隔天搭列車到博多。我們買了指定席反而被分開坐，旁邊的日本乘客主動跟我們換位子。博多站的置物櫃全滿，最後用車站的行李寄放。',
+     '2026 年秋天那趟原本要直飛福岡，候補不到位子，改飛熊本住一晚，隔天搭列車到博多。我們買了指定席反而被分開坐，旁邊的日本乘客主動跟我們換位子。博多站的置物櫃全滿，最後用車站的行李寄放。',
      '去能古島要先到姪濱渡船場：能古島アイランドパーク官網寫，從博多站或天神有西鐵巴士直達，也可以搭地鐵到姪濱站再轉巴士約 15 分鐘。'],
     sourceIds:[c.suica,c.nishitetsu,c.taxi,c.reroute,c.train,c.locker,o.nokoAccess],links:[{label:'太宰府天滿宮 交通',url:'https://www.dazaifutenmangu.or.jp/access'},{label:'能古島交通',url:'https://nokonoshima.com/access'}]},
    rain:{title:'下雨天：KidZania、博物館與天神地下街',paragraphs:['福岡第一天就下雨，我們整天待在 LaLaport 和 KidZania。太宰府那天，九州國立博物館也在室內，孩子在投影展區玩了很久。'],sourceIds:[c.rain,c.kidsRoom],links:[],
@@ -388,7 +388,7 @@ const cities=[];
      route({id:'fukuoka-3-days',label:'三天：KidZania、太宰府與能古島',pace:'leisure',note:'KidZania 要先在官網預約；能古島的渡輪平常一小時一班。',sourceIds:[o.kzFaq,o.nokoAccess,c.kzStay],
       days:[day('LaLaport 與 KidZania','上午到 LaLaport 福岡，孩子在 KidZania 待 3 到 4 小時，大人逛街，晚上在館內吃完再回市區。',['kidzania-fukuoka','lalaport-fukuoka']),
        day('太宰府一日','搭西鐵到太宰府，參道吃一蘭和梅枝餅，逛天滿宮、九州國立博物館，再去だざいふ遊園地。',['ichiran-dazaifu','dazaifu-tenmangu','kyushu-national-museum','dazaifu-amusement-park']),
-       day('能古島','從姪濱渡船場搭渡輪上島，在アイランドパーク看花、吃飯、玩遊具和滑草。',['nokonoshima-island-park'])]}),
+       day('能古島','從姪濱渡船場搭渡輪上島，在アイランドパーク看花、吃飯，園裡有遊具和滑草。這天是我們爸媽兩人去的，孩子沒有同行。',['nokonoshima-island-park'])]}),
      route({id:'fukuoka-2-days',label:'兩天：KidZania 與太宰府',pace:'compact',note:'只有兩天，就把天神逛街排在回程前的空檔。',sourceIds:[c.kzStay,c.nishitetsu,c.donki],
       days:[day('LaLaport 與 KidZania','整天在 LaLaport 福岡，下雨也不影響。',['kidzania-fukuoka','lalaport-fukuoka']),
        day('太宰府一日','一蘭、天滿宮、九州國立博物館與だざいふ遊園地。',['ichiran-dazaifu','dazaifu-tenmangu','kyushu-national-museum','dazaifu-amusement-park'])]})
@@ -408,7 +408,7 @@ const cities=[];
   const cardTime={'churaumi-aquarium':'半天','junglia':'一整天','kouri-island':'半天'};
   const day=(title,description,stops)=>({title,description,stops:stops.filter(has)});
   const days=[day('古宇利島與美麗海水族館','上午在古宇利島玩水、看心形岩、上海洋塔，中午吃蒜味蝦飯，下午開去美麗海水族館。',['kouri-island','churaumi-aquarium']),
-   day('Junglia','早上從名護開去 Junglia，玩 Dinosaur Safari、Finding Dinosaurs，雨天也照常玩。',['junglia'])].filter(d=>d.stops.length);
+   day('Junglia','早上從名護開去 Junglia，玩 Dinosaur Safari，還有戴安全帽走洞窟的設施，雨天也照常玩。',['junglia'])].filter(d=>d.stops.length);
   cities.push({id:'okinawa-north',countryId:'japan',path:'/trip/guides/okinawa-north-with-kids/',name:'北沖繩',englishName:'Northern Okinawa',destinationKind:'region',
    title:'北沖繩親子攻略：美麗海水族館、Junglia 與古宇利島',
    metadataTitle:'北沖繩親子旅遊攻略｜美麗海水族館、Junglia、古宇利島、名護住宿｜鷹家遠行所',
@@ -432,7 +432,7 @@ const cities=[];
    faq:[
     {question:'北沖繩要住哪裡？',answer:'我們三天兩夜都住名護，去美麗海水族館、Junglia 和古宇利島都方便，住處附近也有海灘讓孩子玩沙。挑浪小、看起來安全的沙灘就好。',sourceIds:[c.airbnb,c.beach,c.okiWrap]},
     {question:'Junglia 下雨還能玩嗎？',answer:'我們就是下雨天去的，設施大多照常玩。Dinosaur Safari 上不能撐傘，要穿雨衣；下雨反而不熱，在熙玩完還說下次要再來。',sourceIds:[c.jgRain,c.jgEnd,o.jgSafari]},
-    {question:'帶嬰兒去 Junglia 可以玩什麼？',answer:'Dinosaur Safari 要 4 歲以上，我們用 rider switch 讓大人輪流陪舟夏，換手的人不用重新排隊。Finding Dinosaurs 沒有身高限制，未滿 10 歲要 16 歲以上的人陪。',sourceIds:[c.jgSafari,o.jgSafari,o.jgFinding]}],
+    {question:'帶嬰兒去 Junglia 可以玩什麼？',answer:'Dinosaur Safari 要 4 歲以上，我們用 rider switch 讓大人輪流陪舟夏，換手的人不用重新排隊。',sourceIds:[c.jgSafari,o.jgSafari]}],
    videoSourceIds:[v.oki],
    planner:{title:'北沖繩怎麼排',paragraphs:['下面是我們實際走的三天兩夜：第一天抵達、租車到名護，第二天古宇利島和美麗海水族館，第三天 Junglia。文中的票價和營業時間是 2026 年 12 月 3 日對照各官網寫的。'],sourceIds:[c.okiWrap,o.churaHour,o.jgHours],
     routes:[{id:'okinawa-north-3-days',label:'三天兩夜：住名護',pace:'leisure',note:'第一天抵達租車、開到名護，只在住處附近的海灘走走。',sourceIds:[c.carSeat,c.beach,c.okiWrap],sightseeingDays:days.length,days}]},
@@ -456,7 +456,7 @@ const names=['北海道',...(has('fukuoka')?['福岡']:[]),...(has('okinawa-nort
 Object.assign(japan,{
  title:`日本親子旅行：${names.join('、')}攻略`,
  subtitle:'北海道的動物園與雪場，'+[has('fukuoka')&&'福岡的 KidZania 和太宰府',has('okinawa-north')&&'北沖繩的水族館與 Junglia'].filter(Boolean).join('，'),
- metadataTitle:`日本親子旅行｜北海道旭川、札幌、小樽、余市${has('fukuoka')?'，福岡':''}${has('okinawa-north')?'，北沖繩':''}親子行程｜鷹家遠行所`,
+ metadataTitle:`日本親子旅行｜北海道旭川、札幌、小樽、余市${has('fukuoka')?'、福岡':''}${has('okinawa-north')?'、北沖繩':''}親子行程｜鷹家遠行所`,
  description:'日本親子旅行整理：北海道旭川動物園、札幌滑雪、小樽運河、余市海邊度假屋'+(has('fukuoka')?'；福岡 KidZania、太宰府天滿宮、九州國立博物館與能古島':'')+(has('okinawa-north')?'；北沖繩美麗海水族館、Junglia 與古宇利島':'')+'，附照片、交通和官網資訊。',
  intro:['我們的日本親子旅行從北海道開始：旭川看動物、玩科學，札幌帶孩子上雪場，小樽沿著運河散步，余市住進海邊的度假屋。',
   [has('fukuoka')&&'後來我們去了福岡，孩子在 KidZania 上班、到太宰府吃一蘭',has('okinawa-north')&&'也在沖繩北部住名護，看美麗海水族館、下雨天玩 Junglia'].filter(Boolean).join('；')+'。北海道兩趟都是冬天；福岡是 2025 年夏天，沖繩是 2026 年的雨季。'],
