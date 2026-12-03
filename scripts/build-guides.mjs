@@ -35,6 +35,8 @@ const isTrip = g => isTravel(g) || isItinerary(g);
 const isPicks = g => g.kind === 'picks';
 // faq 每題 [問, 答]；需要站內連結時加第三格 HTML 版答案 [問, 答, html]（文字要和答一致，結構化資料取畫面文字）。
 const published = g => g.published && !g.legacy ? g.published : PUBLISHED;
+// 已上線的文章有實質改寫（例如法規更新）時，在 data 寫 modified: 'YYYY-MM-DD'，dateModified、byline、sitemap lastmod 都跟著走。
+const modified = g => g.modified && g.modified > published(g) ? g.modified : published(g);
 const AFF_DISCLOSURE = '本文含聯盟連結，透過連結購買我們可能獲得分潤，價格不變。';
 const AFF_REL = 'sponsored nofollow noopener';
 const mapsUrl = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
@@ -64,7 +66,7 @@ function page(g) {
   const canonical = ORIGIN + url(g);
   const titleTag = `${g.title}｜鷹家選物誌`;
   const ld = {'@context': 'https://schema.org', '@graph': [
-    {'@type': 'Article', headline: g.title, description: g.desc, image: [ORIGIN + coverPath(g)], datePublished: published(g), dateModified: published(g), inLanguage: 'zh-Hant-TW',
+    {'@type': 'Article', headline: g.title, description: g.desc, image: [ORIGIN + coverPath(g)], datePublished: published(g), dateModified: modified(g), inLanguage: 'zh-Hant-TW',
       author: {'@type': 'Organization', name: '鷹式一家', url: ORIGIN + '/'}, publisher: {'@type': 'Organization', '@id': ORIGIN + '/#organization', name: '鷹式一家', url: ORIGIN + '/'},
       mainEntityOfPage: canonical, isAccessibleForFree: true, keywords: g.keywords},
     {'@type': 'BreadcrumbList', itemListElement: [
@@ -78,7 +80,7 @@ function page(g) {
 <section class="opening" id="intro" data-editorial-section data-answer-block>
 <p class="guide-crumb">${isTrip(g) ? `<a href="${attr((g.crumb || [])[0] || '/trip/taiwan/')}">${esc((g.crumb || [])[1] || '遠行所・台灣')}</a> › ${esc(g.county)}` : `<a href="/blog/#guides">知識指南</a> › ${esc(g.subcat)}`}</p><p class="eyebrow">${esc(g.eyebrow)}</p>
 <h1>${g.h1}</h1>
-<p class="byline">鷹式一家｜${esc(g.meta)}｜${!g.legacy ? `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>` : `<time datetime="${PUBLISHED}">2026/11/29</time> 改寫（原刊於鷹式家庭 ${ym(g.legacy.published)}）`}</p>
+<p class="byline">鷹式一家｜${esc(g.meta)}｜${!g.legacy ? `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>` : `<time datetime="${modified(g)}">${modified(g).replaceAll('-', '/')}</time> 改寫（原刊於鷹式家庭 ${ym(g.legacy.published)}）`}</p>
 <div class="answer">${g.answer}</div><img class="article-cover" src="${coverPath(g)}" alt="${attr(coverAlt(g))}" width="1600" height="1000" fetchpriority="high">
 </section>
 ${toc}
@@ -135,7 +137,7 @@ function registerArticles() {
   for (const g of GUIDES) box[g.slug] = {mode: 'explainer', intent: `Migrated guide (${g.subcat}): ${g.keywords.slice(0, 3).join(', ')}`,
     title: g.title, description: g.desc, image: coverPath(g), alt: coverAlt(g), productNames: [], cluster: isTrip(g) ? 'travel' : 'family',
     relatedArticles: (g.related || []).filter(([h]) => h.startsWith('/blog/')).map(([h]) => h.split('/').filter(Boolean).pop()).filter(s => s !== g.slug),
-    publicationState: 'published', datePublished: published(g), dateModified: published(g), datePrepared: published(g)};
+    publicationState: 'published', datePublished: published(g), dateModified: modified(g), datePrepared: published(g)};
   write(path, JSON.stringify(d, null, 2) + '\n');
 }
 const IT_LABEL = g => isItinerary(g) ? '閱讀組合行程' : isPicks(g) ? '閱讀選購比較' : '閱讀知識指南';
