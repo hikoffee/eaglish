@@ -1,0 +1,5 @@
+{
+  "note": "Video frames for the Fukuoka and northern Okinawa guides, from our own videos JA8u9hZ7_oY (LaLaport and KidZania Fukuoka, 2025), VuxP9r4kjpc (Dazaifu and Tenjin, 2025), 0HE3fNTPKvc (the 2026 couple trip: Ichiran and Nokonoshima) and JSXlCKDIkZ4 (northern Okinawa, 2026). Frames are the 1920px candidates Luca delivers for Kingdom results/TRIP-JP-002/frame-requests-batch1.md (EXIF removed); seconds are the decoded frame times. Each frame names the place (or food/stay module key) it belongs to; a place with no frame of its own is left out of the guide rather than borrowing another venue's picture. hero lists three assetIds per city.",
+  "hero": {},
+  "frames": []
+}

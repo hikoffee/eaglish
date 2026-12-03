@@ -31,6 +31,7 @@ export const guidePins={
  'cebu-bohol':[123.89,10.32],singapore:[103.82,1.35],
  penang:[100.33,5.41],'kuala-lumpur':[101.69,3.14],
  asahikawa:[142.37,43.77],sapporo:[141.35,43.06],otaru:[141.00,43.19],yoichi:[140.78,43.19],
+ fukuoka:[130.40,33.59],'okinawa-north':[127.98,26.59],
  oslo:[10.75,59.91],svalbard:[15.63,78.22],tromso:[18.96,69.65],amsterdam:[4.90,52.37],
  'north-island':[174.76,-36.85],wellington:[174.78,-41.29],'christchurch-akaroa':[172.64,-43.53],
  'mid-canterbury':[171.75,-43.90],kaikoura:[173.68,-42.40],otago:[170.97,-45.10],
