@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 184,
+    "pages": 189,
     "blocking": 0,
     "warnings": 53,
     "total": 53
@@ -95,7 +95,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-luk",
       "file": "blog/luk/index.html",
-      "index": 19434
+      "index": 22259
     },
     {
       "level": "warn",
@@ -109,7 +109,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-playmobil",
       "file": "blog/playmobil/index.html",
-      "index": 14540
+      "index": 25743
     },
     {
       "level": "warn",
@@ -130,28 +130,28 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#north",
       "file": "trip/index.html",
-      "index": 95687
+      "index": 96699
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#central",
       "file": "trip/index.html",
-      "index": 95862
+      "index": 96874
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#south",
       "file": "trip/index.html",
-      "index": 96018
+      "index": 97030
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
       "file": "trip/index.html",
-      "index": 96330
+      "index": 97342
     },
     {
       "level": "warn",
@@ -312,56 +312,56 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9323
+      "index": 9330
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9437
+      "index": 9444
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9551
+      "index": 9558
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9664
+      "index": 9671
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9778
+      "index": 9785
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66908
+      "index": 66916
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66908
+      "index": 66916
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
-      "index": 87910
+      "index": 88609
     },
     {
       "level": "warn",
