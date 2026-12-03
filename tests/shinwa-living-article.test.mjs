@@ -38,7 +38,7 @@ test('article uses the frozen seven-section structure and one public H1', () => 
   assert.equal(editorialCount(visible), 1834); // 1873 → 1834 after GB-082 (Hiram 2026-12-03, Bingo 決定) removed the five official prices. 1960 before 2026-12-02 included the old 85-character related-reading list; 1875 → 1873 after 全站審查 C-9 replaced the opening AI paragraph with an item guide and retitled the H1.
   const css = readFileSync(resolve(root, 'blog/shinwa-living/shinwa.css'), 'utf8');
   assert.match(css, /\[data-article-key="shinwaLiving"\] \.story-photo\{padding:0;border:0;background:transparent;box-shadow:none\}/);
-  assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:1\.347fr 1\.705fr 1\.544fr;align-items:start/);
+  assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:minmax\(0,1\.347fr\) minmax\(0,1\.705fr\) minmax\(0,1\.544fr\);align-items:start/);
   assert.match(css, /\.cat-gallery img\{display:block;width:100%;height:auto;max-height:none;object-fit:contain\}/);
 });
 
