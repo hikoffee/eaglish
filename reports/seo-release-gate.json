@@ -95,7 +95,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-luk",
       "file": "blog/luk/index.html",
-      "index": 19575
+      "index": 19434
     },
     {
       "level": "warn",
@@ -109,7 +109,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-playmobil",
       "file": "blog/playmobil/index.html",
-      "index": 14604
+      "index": 14540
     },
     {
       "level": "warn",
