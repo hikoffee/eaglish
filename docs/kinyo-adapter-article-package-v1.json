@@ -1,6 +1,6 @@
 {
  "schema": "eaglish.article-package/v1",
- "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-078（Bingo，mykingdom requests/2026-12-02-GB-078-Grace-KINYO選物誌與卡片拆成兩篇.md）：Hiram 2026-12-02 要求 KINYO 選物誌與卡片拆成兩篇、同一賣場；內容沿用 GB-074 已核對的賣場事實（12/02 重核）。",
+ "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-078（Bingo，mykingdom requests/2026-12-02-GB-078-Grace-KINYO選物誌與卡片拆成兩篇.md）：Hiram 2026-12-02 要求 KINYO 選物誌與卡片拆成兩篇、同一賣場；內容沿用 GB-074 已核對的賣場事實（12/02 重核）。；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格與規格表格／卡片，改寫成怎麼用、適合誰、值不值得買。",
  "identity": {
   "slug": "kinyo-adapter",
   "title": "KINYO 萬國轉接頭怎麼選：迷你款、17W 雙插座、多合一旅行款差在哪"
@@ -61,7 +61,7 @@
   "brand": "KINYO 萬國轉接頭",
   "category": "旅遊用品",
   "journalCategory": "旅遊",
-  "excerpt": "插頭對不上、一家人好幾台要充：KINYO 三款萬國轉接頭差在 USB 孔數、大小與功率，迷你款 NT$349 起；轉接頭只換插頭，不變壓。",
+  "excerpt": "插頭對不上、一家人好幾台要充：KINYO 三款萬國轉接頭差在 USB 孔數和大小，誰適合哪一款；轉接頭只換插頭，不變壓。",
   "readLabel": "看三款轉接頭差在哪 →",
   "cover": "/assets/kinyo-adapter/cover.webp",
   "card": "/assets/kinyo-adapter/product-card.webp",
