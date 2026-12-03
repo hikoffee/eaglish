@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 189,
+    "pages": 190,
     "blocking": 0,
     "warnings": 53,
     "total": 53
@@ -60,7 +60,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14001
+      "index": 14004
     },
     {
       "level": "warn",
