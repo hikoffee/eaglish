@@ -13,7 +13,7 @@
 - 動筆前先核對兩樣：
   - 當下賣場頁：檔期、品項、團購價、組合、贈品、免運門檻、物流、退換貨。
   - Sheet「現正開團」那一列：連結、開團日、結束日、類型。
-- 核對到的事實直接寫進正文。
+- 核對到的事實直接寫進正文。但結束日、運費、免運門檻、出貨天數不寫死（結束日只寫「結束日依團購頁為準」）；品項價格不攤開，見「選物誌不列品項價格、SKU、規格卡片」。
 - 賣場和 Sheet 或我們自己的備註不一致時，以廠商賣場頁為準（`decisions/2026-10-22-hiram-vendor-page-wins`）。正文照賣場寫，Sheet 的差異回報給營運（Bingo）。
 - 查不到的項目就去查，查不到就不寫。不要用一句免責話帶過。
 
@@ -47,7 +47,7 @@
 
 | 不要這樣寫 | 改成這樣 |
 |---|---|
-| 價格依 11/10 團購賣場整理，以賣場當下為準 | 團購價 NT$X，滿 NT$Y 免運 |
+| 價格依 11/10 團購賣場整理，以賣場當下為準 | 整句拿掉；價格至多一句「各款價格在團購頁」，交給購買鈕 |
 | 電池型號與續航，團購頁沒寫清楚，以賣場為準 | 寫我們查到的；查不到就整句不寫 |
 | 這次的出貨與退貨規則，請以開團後的賣場為準 | 黑貓／大榮配送、不送上樓、七天鑑賞期…（照當下賣場寫） |
 | 選好款式，開團後到賣場確認 | 選好款式就能下單，結束日依團購頁為準 |
@@ -83,9 +83,42 @@
 - 段落裡偶爾一句有助決策的價格可以（例如「這組團購價 NT$1,280，兩個孩子一起玩比單買划算」）；一段最多一個、整篇最多兩處，不寫原價對照。逐款價格寫成清單、拆成一款一段、或做成表格／卡片都不行；滿額門檻（滿 NT$…）不算品項價格。
 - `/blog/luk/`、`/blog/playmobil/`、`/blog/yookidoo-trixie/`、`/blog/maylily-copper-pearl/`、`/blog/elpheco/`、`/blog/zoofamily-kids-camera/`、`/blog/kinyo/`、`/blog/kinyo-adapter/`、`/blog/kinyo-travel-pot/`、`/blog/momax-locator/`、`/blog/guxon/`、`/blog/christmas-gifts-kids/`、`/blog/play-mat-guide/`、`/blog/kietla-kids-sunglasses/`、`/blog/newborn-essentials/`、`/blog/kids-travel-packing-list/`、`/blog/kids-english-apps/`、`/blog/kids-learning-apps/`、`/blog/kids-typing/`、`/blog/zhuyin-apps/`、`/blog/zhuyin-game-vs-flashcards/`、`/blog/mitoy-rice-blocks/`、`/blog/chulu-aomori-drinks/`、`/blog/kids-active-toys/`、`/blog/happymoon/`、`/blog/jan-jul-winter/`、`/blog/ilovekids-rotating-bookcase/`、`/blog/aisenuo-scissors/`：正文不能有表格或卡片表、「團購價」「原價」欄位、清單裡的品項價格、一段多個價格或整篇超過兩處價格；測試內附通過／不通過的範例。其他舊文改稿時一併改，改完把該篇加進這個測試。只測選物誌，不測 `/trip/`。
 
+## 選物誌文章形式（Hiram 2026-12-03 17:45、18:11、18:41）
+
+依據：Hiram 2026-12-03（台北）17:45、18:11、18:41，Bingo 轉入 Kingdom GB-083。他先通過七種形式當選物誌標準範本：新文必須對這幾種來寫；只有商品真的套不進現有形式時，才另寫一種，並經他點頭後才加進清單。18:41 第二輪五種候選全部通過，現在正式是十二種。
+
+新文、改寫成新結構的舊文，**動筆前先對這十二種**，對得上就照該篇範本的章節順序來寫。每一種的適合商品、範本、章節骨架、怎麼開頭、價格、禁止的寫法、照片需求，寫在 `docs/journal-article-framework.md`「三、文章形式：十二種」；清單（短碼＋中文名＋範本網址）在 `config/journal-forms.json`。
+
+| # | 形式 | 短碼 | 範本 |
+|---|---|---|---|
+| 一 | 單一商品長期心得 | `single-long-term` | `/blog/cubo-ai-baby-monitor/` |
+| 二 | 依年齡與程度分階段 | `staged-by-age` | `/blog/luk/` |
+| 三 | 同一品牌多款怎麼挑 | `brand-lineup` | `/blog/smart-games/`、`/blog/playmobil/` |
+| 四 | 旅行真正用到的裝備 | `travel-gear` | `/blog/lapo/` |
+| 五 | 穿上、戴上、量過的 | `worn-and-fitted` | `/blog/kietla-kids-sunglasses/` |
+| 六 | 吃喝：口味與場合 | `food-and-drink` | `/blog/eben-kombucha/` |
+| 七 | 家裡每天會碰到的 | `home-daily` | `/blog/mr-living/` |
+| 八 | 場合禮物怎麼挑 | `occasion-gifts` | `/blog/christmas-gifts-kids/` |
+| 九 | 跨品牌、先選類型 | `category-first` | `/blog/play-mat-guide/` |
+| 十 | 生活場景的用品清單 | `life-stage-list` | `/blog/newborn-essentials/`、`/blog/kids-travel-packing-list/` |
+| 十一 | 數位學習工具怎麼挑 | `learning-apps` | `/blog/kids-english-apps/` |
+| 十二 | 我們家的書單與閱讀路線 | `reading-route` | `/blog/english-picture-books/` |
+
+- 十二種都一樣要守上一節「選物誌不列品項價格、SKU、規格卡片」：價格至多一句，細節交給團購頁（例如「各款價格在團購頁」）；不做團購價／原價／盒裝內容／規格的卡片、表格或長清單，也不做手機上折成標籤卡的表格。一定要寫使用場景、適合誰、不適合誰、值不值得買。
+- 範本裡線上版還有價格表或規格清單的（`christmas-gifts-kids`、`play-mat-guide`、`kietla-kids-sunglasses` 文末清單），只照它的結構，價格與規格那部分不要照抄；拿掉的工作走 GB-082 後續 PR。
+- 款式多不算新形式，把多款依使用場景分群（形式三的「款式很多」寫法）。問題開頭、季節特賣、開箱／第一印象、操作教學、折扣碼與訂閱流程說明都不另立形式，見框架文件「這次不獨立成類」。
+
+**後備規則**：動筆前先對已通過的十二種。款式多的特賣，用第三種的場景分群，不要開新形式。
+
+1. 真的一種都套不進，先寫一篇新形式給 Hiram 看，說明為什麼現有十二種不夠。
+2. 他點頭之後，才把這種加進清單，變成常設形式（第十三種起），同時加進 `config/journal-forms.json` 和框架文件第三節。
+3. 沒點頭之前，不作為下一篇的範本。
+
+有文章包的文章可以在 `identity.form` 標形式；`tests/journal-forms.test.mjs` 擋清單外的值，失敗訊息會提示先送 Hiram 通過。
+
 ## 頁面框架
 
-文章長什麼樣（固定元件與可以自由發揮的內容區）見 `docs/journal-article-framework.md`。
+文章長什麼樣（固定元件、可以自由發揮的內容區、十二種文章形式）見 `docs/journal-article-framework.md`。
 
 ## 文章目錄（Hiram 2026-12-01）
 
@@ -102,10 +135,12 @@ Hiram 原話：「目錄方面，我覺得原本的這種就蠻不錯的」（�
 
 1. 用 grep 掃整頁，確認沒有這些字樣：`為準`、`上一檔`、`上一團`、`開團後`、`僅供參考`、`不保證`、`請自行`、`整理於.*賣場`、`依 20..\/..\/.. `。「結束日依團購頁為準」這一句是第三節的例外，掃的時候跳過，例如先把這一句拿掉再掃：`sed 's/結束日依團購頁為準//g' index.html | grep -oE '.{0,20}(為準|上一檔|上一團|開團後|僅供參考|不保證|請自行).{0,20}'`（頁面常常整頁一行，不要用 `grep -v` 整行濾掉）。逐一確認剩下的都屬於第三節「可以留的句子」。
    - 也掃寫死的結束日：`團購到 *1?[0-9]/`、`本期團購至`、`這團到`，有就改成「結束日依團購頁為準」。
-2. 檔期、價格、組合，和當下賣場、Sheet 逐項比對過；有差異的寫進交件說明。正文沒有品項價格卡片或價格清單（見「選物誌不列品項價格、SKU、規格卡片」）。
-3. 圖片、圖說、影片說明、外部連結，都確認是當下這一檔的。
-4. 手機 390 寬實看目錄：章名分開、不黏成一串字（見「文章目錄」）。
-5. 照常跑 `npm run verify`、開 PR、合併，再到正式站實點購買鈕。
+2. 檔期、價格、組合，和當下賣場、Sheet 逐項比對過；有差異的寫進交件說明。正文沒有品項價格卡片或價格清單（見「選物誌不列品項價格、SKU、規格卡片」），也沒有寫死運費、免運門檻、出貨天數。
+3. 文章對得上十二種形式之一，章節順序照該形式的範本；對不上的已走後備規則（見「選物誌文章形式」）。
+4. 圖片、圖說、影片說明、外部連結，都確認是當下這一檔的。
+5. 手機 390 寬實看目錄：章名分開、不黏成一串字（見「文章目錄」）。
+5a. 動筆前已參照 Hallmark 與 UI UX Pro Max；交件時 PR 內文附兩項手機檢查結果與改前改後截圖（Kingdom `skills/eaglish-mobile-gate/gate.sh`）。Hiram 2026-12-03 19:57：「以後 hallmark 跟 UI/UX Pro Max 的檢查是每篇都要有的 SOP」「在寫之前也要參照」。沒附，審稿一律退回。
+6. 照常跑 `npm run verify`、開 PR、合併，再到正式站實點購買鈕。
 
 ## 五、作廢的舊指示
 
