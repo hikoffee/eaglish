@@ -1,6 +1,6 @@
 {
  "schema": "eaglish.article-package/v1",
- "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；Hiram 2026-11-30：「你就先寫文，然後直接抓廠商的圖就可以用了因為我是幫他們開團，所以這些都是可以直接拿來用的圖片」（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）",
+ "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；Hiram 2026-11-30：「你就先寫文，然後直接抓廠商的圖就可以用了因為我是幫他們開團，所以這些都是可以直接拿來用的圖片」（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格與規格表格／卡片，改寫成怎麼用、適合誰、值不值得買。",
  "identity": {"slug": "guxon", "title": "GUXON 極方塊固態雙線行動電源：自帶 Type-C 和 Lightning 線，10000mAh、178g"},
  "sources": [
   {"kind": "vendor-groupbuy-page", "url": "https://www.kindays-1shop.com/ox2l81", "readAt": "2026-11-30", "facts": ["單入團購價 NT$1,150；雙入組 NT$2,180；皮革收納袋加購 NT$99；運費依團購頁為準", "HALO 支架 NT$649（兩入 NT$1,198）、巧拉線 TC-TC NT$249、65W 1A2C NT$790", "規格表圖（型號 GFC930）：輸入輸出、38.5Wh、80.9×50×31.5mm、178±5g、ABS/PC", "說明圖：90% 膠狀固態電解質、雙重電芯、30 分鐘 50%、回充 1.5–3 次、小電流模式長按 3 秒、雙股編織線一萬次彎折、BSMI、富邦產險 2000 萬產品責任險、無 CCC 勿帶中國境內航班、使用與儲存注意事項"]},
