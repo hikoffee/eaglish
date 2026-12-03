@@ -11,6 +11,7 @@ const write=process.argv.includes('--write');
 const runtimeVersion=createHash('sha256').update(readFileSync(resolve(root,'site-runtime.js'))).digest('hex').slice(0,12);
 const navigationVersion=createHash('sha256').update(readFileSync(resolve(root,'site-navigation.css'))).digest('hex').slice(0,12);
 const hallmarkVersion=createHash('sha256').update(readFileSync(resolve(root,'articles/hallmark-article.css'))).digest('hex').slice(0,12);
+const tripHallmarkVersion=createHash('sha256').update(readFileSync(resolve(root,'trip/approved-hallmark-desktop.css'))).digest('hex').slice(0,12);
 // Hiram 2026-12-03 23:16 選 A（Elio 經 Hugo 轉）：選物誌與遠行所的每篇文章都掛 Hallmark 桌機版型；列表頁與首頁不掛。
 // 遠行所文章＝/trip/ 下兩層以上（guides、stays、城市與行程頁）；/trip/ 與 /trip/<國家>/ 是列表頁。
 const isHallmarkArticle=path=>/^\/blog\/[a-z0-9-]+\/$/.test(path)||/^\/trip\/[^/]+\/[^/].*\/$/.test(path);
@@ -50,7 +51,7 @@ for(const page of collectIndexablePages(root)){
  html=html.replace(hallmarkMarker,'');
  if(isHallmarkArticle(page.path)){
   const up='../'.repeat(page.path.split('/').filter(Boolean).length);
-  html=html.replace('</head>',`<!-- hallmark-article-assets:start --><link rel="stylesheet" href="${up}articles/hallmark-article.css?v=${hallmarkVersion}"><!-- hallmark-article-assets:end -->\n</head>`);
+  html=html.replace('</head>',`<!-- hallmark-article-assets:start --><link rel="stylesheet" href="${up}articles/hallmark-article.css?v=${hallmarkVersion}">${page.path.startsWith('/trip/')?`<link rel="stylesheet" href="${up}trip/approved-hallmark-desktop.css?v=${tripHallmarkVersion}">`:''}<!-- hallmark-article-assets:end -->\n</head>`);
   if(!/<body\b[^>]*\bdata-hallmark-article\b/.test(html))html=html.replace(/<body\b([^>]*)>/,'<body$1 data-hallmark-article>');
  }
  if(html!==page.html){changed++;if(write)writeFileSync(resolve(root,page.file),html);}
