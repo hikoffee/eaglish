@@ -2578,13 +2578,13 @@
     "/blog/kids-learning-apps/": {
       "identity": "學習App",
       "image": "/assets/kids-learning-apps/cover.webp",
-      "imageSha256": "f8f2d70f06ef7e76a0981f36ae0d2b802fdf20b18d151494a8352d8b10ea9de5",
+      "imageSha256": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
       "source": "/assets/kids-learning-apps/cover-source.html",
-      "sourceSha256": "8b338ea35ba52f09ece6a7d0c832a09ce21a26bbc6187972bf68760091632deb",
+      "sourceSha256": "cde928f68cce38a3da9aec4d3599a66247210d1dddbf029e608aa7d0cef1231b",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "f8f2d70f06ef7e76a0981f36ae0d2b802fdf20b18d151494a8352d8b10ea9de5",
+        "imageSha256": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
         "viewportWidths": [
           320,
           390,
@@ -2593,7 +2593,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-03 GB-082（Elio #103 建議）：左上徽章由「總表」改成「怎麼挑」，其餘不動；看過 kids-learning-apps cover.webp 1600×1000 原圖與 320/390/768/1440 渲染：左欄「兒童學習 App 怎麼挑」與右欄單行「每一科，挑對工具就好」可讀、不換行；注音格為站上既有的問路商店截圖，其他科目只列名稱、不放他牌圖片。"
+        "reviewScope": "Grace 2026-12-03 GB-082（Elio #103 建議）：左上徽章由「總表」改成「先對科目」（Elio 指定，避免與主標題「怎麼挑」重複），其餘不動；看過 kids-learning-apps cover.webp 1600×1000 原圖與 320/390/768/1440 渲染：左欄「兒童學習 App 怎麼挑」與右欄單行「每一科，挑對工具就好」可讀、不換行；注音格為站上既有的問路商店截圖，其他科目只列名稱、不放他牌圖片。"
       }
     },
     "/blog/wenlu/": {
