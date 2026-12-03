@@ -1,6 +1,6 @@
 {
  "schema": "eaglish.article-package/v1",
- "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-078（Bingo，mykingdom requests/2026-12-02-GB-078-Grace-KINYO選物誌與卡片拆成兩篇.md）：Hiram 2026-12-02 要求 KINYO 選物誌與卡片拆成兩篇、同一賣場；內容沿用 GB-074 已核對的賣場事實（12/02 重核）。",
+ "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；GB-078（Bingo，mykingdom requests/2026-12-02-GB-078-Grace-KINYO選物誌與卡片拆成兩篇.md）：Hiram 2026-12-02 要求 KINYO 選物誌與卡片拆成兩篇、同一賣場；內容沿用 GB-074 已核對的賣場事實（12/02 重核）。；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格與規格表格／卡片，改寫成怎麼用、適合誰、值不值得買。",
  "identity": {
   "slug": "kinyo-adapter",
   "title": "KINYO 萬國轉接頭怎麼選：迷你款、17W 雙插座、多合一旅行款差在哪"
@@ -19,7 +19,7 @@
     "多合一旅行萬國轉接頭 MPP-3456-1 NT$599（原價 749）：100–240V、2 USB＋1 Type-C、總輸出 5V3.4A、LED、總功率 880W(110V)／1840W(230V)、保險絲 8A",
     "迷你萬國轉接頭 MPP-3500 NT$349（原價 449）：100–250V、三種插頭、雞蛋大小、雙 AC、總功率 2500W、備用 10A 保險絲",
     "運費依團購頁為準；國外不寄送",
-    "出貨：付款完成後約 2–3 個工作天（不含例假日）；付款：信用卡、虛擬帳號，下單後 3 天內付款",
+    "出貨時間依團購頁為準；付款：信用卡、虛擬帳號，下單後 3 天內付款",
     "保固：非人為因素之損壞，原廠保固一年"
    ]
   },
@@ -61,7 +61,7 @@
   "brand": "KINYO 萬國轉接頭",
   "category": "旅遊用品",
   "journalCategory": "旅遊",
-  "excerpt": "插頭對不上、一家人好幾台要充：KINYO 三款萬國轉接頭差在 USB 孔數、大小與功率，迷你款 NT$349 起；轉接頭只換插頭，不變壓。",
+  "excerpt": "插頭對不上、一家人好幾台要充：KINYO 三款萬國轉接頭差在 USB 孔數和大小，誰適合哪一款；轉接頭只換插頭，不變壓。",
   "readLabel": "看三款轉接頭差在哪 →",
   "cover": "/assets/kinyo-adapter/cover.webp",
   "card": "/assets/kinyo-adapter/product-card.webp",
@@ -78,7 +78,7 @@
     1440
    ],
    "reviewer": "Grace",
-   "reviewScope": "Grace 2026-12-02 看過 kinyo-adapter cover.webp 原圖、product-card.webp，以及封面在 320/390/768/1440 的渲染：KINYO 字樣與標題可讀；右側與商品卡為 GB-078 單品首圖（requests/assets/GB-078），未修改內容，只裁切。"
+   "reviewScope": "Grace 2026-12-03 清理二：商品卡原本是 GB-078 單品首圖裁切，印著「12/1－12/31…本島滿 1,200 免運」；改用 product-card-source.html 以不含文字的商品去背圖 product-src.png 重排（品名＋規格，不寫檔期、價格、運費），Playwright 截 1000×750 與 -480／-960。封面 cover.webp 未變。看過 cover.webp 原圖、新 product-card.webp，以及 /blog/kinyo/ 與首頁商品卡在 320/390/768/1440 的渲染：KINYO 字樣與品名可讀。"
   },
   "catalogKey": "kinyoAdapter"
  }
