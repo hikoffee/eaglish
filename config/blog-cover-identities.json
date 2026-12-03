@@ -199,13 +199,13 @@
     "/blog/branden/": {
       "identity": "旅行壓縮袋",
       "image": "/assets/branden/cover.webp",
-      "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+      "imageSha256": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
       "source": "/assets/branden/cover-source.html",
-      "sourceSha256": "6c2036e1f53a078ec7be2f239c42e0496ea8ac4c22478c009b35161cb3cde5dc",
+      "sourceSha256": "c37e939d29e754b3726635294547b9de2f3237d2cc48d7fa7b341254d9a9c129",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+        "imageSha256": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
         "viewportWidths": [
           320,
           390,
