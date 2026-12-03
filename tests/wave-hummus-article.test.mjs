@@ -40,7 +40,9 @@ const guideText=guide.replace(/<!-- related-reading:start -->[\s\S]*?<!-- relate
 test('wave-hummus: product prices are not frozen; the end date defers to the group-buy page',()=>{
  for(const price of ['NT$239','NT$1,320','NT$2,180','NT$3,225','NT$2,000','NT$160','NT$215'])assert.ok(!html.includes(price),price);
  assert.match(text,/價格與結束日依團購頁為準/);
- assert.match(text,/運費依團購頁為準/);
+ assert.match(text,/運費和免運條件依團購頁為準/);
+ // Elio 審 #81：免運不寫件數門檻、不寫開團日。
+ assert.doesNotMatch(text,/\d+ ?盒[^。；，]{0,3}免運|都免運|免運的 15 盒|9\/1/);
  assert.doesNotMatch(html,/info@asimonforyou\.com|10:00/);
 });
 test('wave-hummus: storage covers room temperature, chilled, frozen and after thawing',()=>{
@@ -51,4 +53,21 @@ test('hummus articles link each other and carry no photo-source or marketing cla
  assert.match(html,/href="\/blog\/hummus-guide\/#taiwan-ways"/);
  assert.match(guide,/href="\/blog\/wave-hummus\/#storage"/);
  for(const page of [text,guideText])for(const banned of ['圖／','示意','實拍','實測','實訪','低GI','低 GI','超級食物','減重','控糖','健身首選'])assert.ok(!page.includes(banned),banned);
+});
+
+// 2026-12-03 Elio：#62（SAT-10）的「買現成 vs 自己做」與「實體店／網路／團購」併進知識文第 07 章，#62 不另上。
+test('hummus-guide chapter 07 carries homemade-vs-ready and the three ways to buy',()=>{
+ const ch=guide.match(/<section id="where-to-buy">[\s\S]*?<\/section>/)?.[0]||'';
+ assert.match(ch,/<p class="section-label">07<\/p>/);
+ assert.match(ch,/<h3>買現成還是自己做<\/h3>/);
+ const table=ch.match(/<div id="homemade-or-ready"[\s\S]*?<\/table>/)?.[0]||'';
+ for(const cell of ['買現成','自己做','準備','味道','保存','適合'])assert.ok(table.includes(cell),cell);
+ assert.match(ch,/<h3>實體店、網路、團購：三種買法<\/h3>/);
+ for(const way of ['實體店的冷藏或冷凍櫃','網路商店','團購'])assert.ok(ch.includes(`<strong>${way}</strong>`),way);
+ assert.match(ch,/href="#make-at-home"/);
+ assert.match(ch,/href="\/blog\/wave-hummus\/"/);
+ const text=ch.replace(/<[^>]+>/g,' ');
+ assert.match(text,/結束日和運費依團購頁為準/);
+ assert.doesNotMatch(text,/NT\$|\d+\s*元|免運門檻|以賣場為準|僅供參考|請自行確認|烤過的吐司/);
+ for(const [,href] of ch.matchAll(/href="([^"]+)"/g))assert.ok(href.startsWith('#')||href==='/'||href==='/blog/wave-hummus/'||href==='https://www.asimonshop.com/one-page-stores/eaglishfamily-1',href);
 });

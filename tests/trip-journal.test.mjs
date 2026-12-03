@@ -29,7 +29,8 @@ test('Bangkok place identities, facts and media are reusable in the guide and ci
   }
  }
  const ids=[...article.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);assert.equal(ids.length,new Set(ids).size);
- assert.match(article,/Klook／KKday 連結為聯盟連結/);assert.equal((article.match(/rel="sponsored nofollow noopener"/g)||[]).length,bangkokCatalog.places.flatMap(p=>p.booking).filter(b=>b.affiliate).length);
+ assert.match(article,/本頁含 Klook、KKday 聯盟連結/); // 全站審查 2026-12-02 B-8：揭露移到文末一行
+ assert.equal((article.match(/rel="sponsored nofollow noopener"/g)||[]).length,bangkokCatalog.places.flatMap(p=>p.booking).filter(b=>b.affiliate).length);
  assert.doesNotMatch(article,/aid=1819|cid=15925/);
  for(const s of article.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))assert.doesNotThrow(()=>JSON.parse(s[1]));
 });

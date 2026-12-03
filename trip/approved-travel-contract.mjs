@@ -7,8 +7,9 @@ export const text=value=>{if(typeof value!=='string'||!value.trim())fail('non-em
 export const id=value=>{if(typeof value!=='string'||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value))fail('invalid stable ID');return value;};
 export const positive=value=>{if(!Number.isInteger(value)||value<1)fail('positive integer required');return value;};
 export const calendarDate=value=>typeof value==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(value)&&!Number.isNaN(Date.parse(value+'T00:00:00Z'))&&new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
+// 站內選物誌文章（/blog/<slug>/）也可以當延伸閱讀連結（全站審查 2026-12-02 B-11）。
 export function publicUrl(value){
- if(typeof value!=='string'||!/^(https:\/\/|\/trip\/|#[a-z0-9-]+$)/.test(value)||/[\\\s<>"']/.test(value)||/%(?:2e|2f|5c)/i.test(value.split(/[?#]/)[0])||/[?&](?:access_token|api_key|oauth_code)=/i.test(value))fail('unsafe public URL');
+ if(typeof value!=='string'||!/^(https:\/\/|\/trip\/|\/blog\/[a-z0-9-]+\/$|#[a-z0-9-]+$)/.test(value)||/[\\\s<>"']/.test(value)||/%(?:2e|2f|5c)/i.test(value.split(/[?#]/)[0])||/[?&](?:access_token|api_key|oauth_code)=/i.test(value))fail('unsafe public URL');
  const u=new URL(value,'https://www.eaglish.store');
  if(u.protocol!=='https:'||u.username||u.password||value.split(/[?#]/)[0].split('/').includes('..'))fail('unsafe public URL');
  return value;

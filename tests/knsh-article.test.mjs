@@ -18,7 +18,8 @@ test('康軒 uses only the live brand and keeps current offers in the Sheet',()=
  assert.equal(content.entry('康軒學習雜誌'),undefined);
  assert.equal(entry.cardImage,'/assets/knsh/product-card.webp');
  assert.equal(entry.url,undefined);assert.equal(entry.buyUrl,undefined);
- for(const t of ['2–6','6–10','10–12','6,480','7,920']) assert.ok(entry.details.includes(t));
+ // 全站審查 2026-12-02 B-5：年齡改成康軒官網雜誌簡介（top945.com.tw magazine1–3）的寫法。
+ for(const t of ['3–6','7–9','10–12','6,480','7,920']) assert.ok(entry.details.includes(t));
 });
 test('康軒 article exposes source-bound previews and local video without eager download',()=>{
  const html=readFileSync(new URL('../blog/knsh/index.html',import.meta.url),'utf8');
