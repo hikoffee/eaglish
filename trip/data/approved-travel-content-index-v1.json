@@ -8,7 +8,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "publication": true
     },
     {
@@ -397,7 +397,7 @@
     },
     {
       "path": "/trip/japan/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "日本親子旅行：北海道、福岡、北沖繩、關西攻略",
       "description": "日本親子旅行整理：北海道旭川動物園、札幌滑雪、小樽運河、余市海邊度假屋；福岡 KidZania、太宰府天滿宮與能古島；北沖繩美麗海水族館、Junglia 與古宇利島；大阪環球影城、LEGOLAND 與黑門市場；奈良餵鹿、清水寺與嵯峨野小火車；淡路島採草莓與德島鳴門漩渦，附照片、交通和官網資訊。",
       "updatedOn": "2026-12-03",
@@ -423,7 +423,7 @@
     },
     {
       "path": "/trip/guides/asahikawa-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "旭川親子攻略：旭山動物園、科學館與博物館",
       "description": "帶嬰兒玩旭川：旭山動物園、旭川市科學館、旭川市博物館、拉麵村與成吉思汗烤羊肉，記下各站玩法，附住宿、轉城行李與室內備案。",
       "updatedOn": "2026-10-22",
@@ -441,7 +441,7 @@
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "札幌親子攻略：手稻滑雪、白色戀人與 AOAO 水族館",
       "description": "札幌親子玩法：手稻 iSKI 滑雪分組課、白色戀人做巧克力、AOAO SAPPORO 水族館與 Ario 補給，附 Airbnb 住宿、滑雪接送與市區移動。",
       "updatedOn": "2026-10-22",
@@ -461,7 +461,7 @@
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "小樽親子散步：音樂盒、運河遊船與三角市場",
       "description": "滑雪摔傷的隔天，我們帶著嬰兒從南小樽一路逛到小樽站：音樂盒、六花亭、炸雞午餐、運河館與運河遊船，晚上在三角市場吃螃蟹；另附 2023–24 年冬天的水族館一日。",
       "updatedOn": "2026-10-21",
@@ -475,7 +475,7 @@
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "余市親子攻略：海邊度假屋、Kiroro 玩雪與 Nikka 酒廠",
       "description": "冬天住在余市海邊的度假屋五天四夜：Kiroro 雪場、雪上活動、えびす岩・大黒岩、在地迴轉壽司和 Nikka 余市蒸餾所的商店。住宿與 Family Tour 為受邀體驗。",
       "updatedOn": "2026-10-24",
@@ -490,7 +490,7 @@
     },
     {
       "path": "/trip/guides/fukuoka-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "福岡親子攻略：KidZania、太宰府天滿宮、九州國立博物館與能古島",
       "description": "鷹式一家的福岡紀錄：2025 年帶兩兄弟玩 KidZania 福岡、LaLaport，搭西鐵到太宰府吃一蘭、逛天滿宮和九州國立博物館；2026 年爸媽兩人搭渡輪去能古島看花。附 2026 年官網票價、營業時間和交通。",
       "updatedOn": "2026-12-03",
@@ -504,7 +504,7 @@
     },
     {
       "path": "/trip/guides/okinawa-north-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "北沖繩親子攻略：美麗海水族館、Junglia 與古宇利島",
       "description": "鷹式一家帶三個孩子和阿婆玩北沖繩三天兩夜：住名護的 Airbnb，古宇利島看心形岩、上海洋塔，美麗海水族館看大水槽，下雨天玩 Junglia。附 2026 年官網票價、營業時間、身高年齡限制與租車兒童座椅經驗。",
       "updatedOn": "2026-12-03",
@@ -517,7 +517,7 @@
     },
     {
       "path": "/trip/guides/osaka-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "大阪親子攻略：日本環球影城、LEGOLAND、通天閣、黑門市場與空庭溫泉",
       "description": "鷹式一家的大阪紀錄：2025 年冬天住 USJ 旁的飯店，用 Child Switch 輪流陪孩子玩，再去 LEGOLAND、通天閣、黑門市場和空庭溫泉；2024 年帶長輩包車，看心齋橋的貓頭鷹咖啡廳。附 2026 年官網票價、營業時間和身高限制。本文的豌豆包車為合作體驗；大阪環球影城的小孩視角影片是 Insta360 合作影片。",
       "updatedOn": "2026-12-03",
@@ -528,11 +528,11 @@
         "ks-c-hotel",
         "ks-c-charter"
       ],
-      "sha256": "f35083bd5947db1b614f0ea6ff30d8d10b028c6ea3c82075b47b8019a63c0782"
+      "sha256": "4f99404af26e742e308912ed366176d941300a1464fac075521ba0d322d7e6fa"
     },
     {
       "path": "/trip/guides/kyoto-nara-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "京都・奈良親子攻略：穿和服餵鹿、清水寺與嵯峨野小火車",
       "description": "鷹式一家 2024 年 11 月底帶長輩從大阪包車：在奈良換和服餵鹿，最後一天到清水寺、搭嵯峨野小火車看楓葉，再直接去關西機場。附 2026 年官網拜觀時間、小火車票價與訂票方式。本文的豌豆包車為合作體驗。",
       "updatedOn": "2026-12-03",
@@ -541,11 +541,11 @@
         "ks-c-drive",
         "ks-c-charter-far"
       ],
-      "sha256": "035c6b416b5b36ecf9cc2f24231379f38307e3bd4c4a6a65449c290dbe6e290e"
+      "sha256": "5a605dd611c88be5fa6feca9d7ffaea61abc2a8dde38ba9efd02459a6e6f3657"
     },
     {
       "path": "/trip/guides/awaji-naruto-with-kids/",
-      "packageSha256": "7596317a85b2a227d19c053c3383d27ccd580c6d9f757547ff136508011452aa",
+      "packageSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
       "title": "淡路島・鳴門親子攻略：採草莓、渦の道與觀潮船",
       "description": "鷹式一家 2024 年 11 月底從大阪包車一日：上午在淡路島採草莓替在熙慶生，下午過大鳴門橋到德島縣鳴門，走渦の道、搭 Aqua Eddy 從船底看漩渦。附 2026 年官網票價、營業時間與預約方式。本文的豌豆包車為合作體驗。",
       "updatedOn": "2026-12-03",
@@ -554,7 +554,7 @@
         "ks-c-awaji-drive",
         "ks-o-uz-access"
       ],
-      "sha256": "546cc3814d728d7beaf6b3c7717436d4d899ef7c7091b1207072d517a4d713b4"
+      "sha256": "451dbd1ec290c6835dba561eadcf25a136bbfad4b87fd116a12e3f94e04c6aba"
     },
     {
       "path": "/trip/thailand/",
