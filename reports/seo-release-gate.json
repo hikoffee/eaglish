@@ -25,7 +25,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16842
+      "index": 13019
     },
     {
       "level": "warn",
@@ -102,7 +102,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 13806
+      "index": 12050
     },
     {
       "level": "warn",
@@ -116,7 +116,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13641
+      "index": 12136
     },
     {
       "level": "warn",
@@ -291,7 +291,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/zoofamily-kids-camera/index.html",
-      "index": 6866
+      "index": 5748
     },
     {
       "level": "warn",
