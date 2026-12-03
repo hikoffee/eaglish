@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "510c856f87cafaa3df59ae7f528d3a5d340dd6062a55d5212e891f4a4cfe5a7f",
+      "expectedSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "countryIds": [
         "norway",
         "netherlands",

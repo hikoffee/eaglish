@@ -7,16 +7,19 @@
   {"kind": "media-review", "url": "https://www.cool3c.com/article/244205", "readAt": "2026-11-30", "facts": ["鋸齒夾能開秋蟹、側面刀能拆包裹；握把可放四根手指；軸心可拆開清洗（搜尋摘要）"]},
   {"kind": "retail-listing", "url": "https://en.pinkoi.com/product/5xGd6Ave", "readAt": "2026-11-30", "facts": ["Arsenal 為台灣手工具品牌，20 年國際品牌代工與加工經驗（搜尋摘要）"]},
   {"kind": "groupbuy-sheet", "url": "Sheet 即將開團 愛森諾剪刀", "readAt": "2026-11-30", "facts": ["檔期 2026-12-07～2026-12-13；描述「輕鬆俐落、舒適省力、讓你勤剪持家」；image 欄圖（紅綠黑三色、可拆式設計方便清洗）"]},
-  {"kind": "community", "url": "mykingdom library/groupbuy/qa.csv CQA-aisenuo-scissors-91", "readAt": "2026-11-30", "facts": ["社群問「舟夏用的食物剪刀什麼時候開？」小編回 12/7"]}
+  {"kind": "community", "url": "mykingdom library/groupbuy/qa.csv CQA-aisenuo-scissors-91", "readAt": "2026-11-30", "facts": ["社群問「舟夏用的食物剪刀什麼時候開？」小編回 12/7"]},
+  {"kind": "first-party-social", "url": "Hiram Drive 鷹家團購元素／愛森諾剪刀／IMG_9445.PNG（鷹式一家 IG 限動截圖）", "readAt": "2026-12-02", "facts": ["愛森諾食物剪：全不鏽鋼材質、可拆式清潔、可沸水清洗", "附多功用隨行袋，TPU 材質；收好剪刀可當零嘴袋，孩子長大可當餐具收納袋", "家庭使用：幫孩子剪比較多筋的牛排"]},
+  {"kind": "first-party-photo", "url": "Hiram Drive 鷹家團購元素／愛森諾剪刀／IMG_9680.AVIF", "readAt": "2026-12-02", "facts": ["商品並排圖：套保護套的紅色萬用剪刀、小型全不鏽鋼剪刀、米色收納袋（裁掉不在這團的藍綠色長剪刀）"]},
+  {"kind": "owner-decision", "url": "Hiram 2026-12-02 AEI 回覆 I（Grace 轉述）", "readAt": "2026-12-02", "facts": ["萬用剪刀和全不鏽鋼食物剪兩把都有賣，文章兩把都要寫"]}
  ],
- "notStated": ["團購價、組合、運費、出貨（賣場未公布）", "是否可用洗碗機、煮沸", "保固"],
- "media": "封面與內文圖為團購 Sheet image 欄（Hiram Drive 愛森諾剪刀.png，500×375）；Hiram 之後提供高解析圖再替換",
+ "notStated": ["團購價、組合、運費、出貨（賣場未公布；Sheet 連結欄空白）", "食物剪的完整品名、尺寸、重量、產地（momoshop、eezee.sg 在本環境連不到）", "萬用剪刀是否可用洗碗機、煮沸", "保固"],
+ "media": "封面與 lineup 圖為團購 Sheet image 欄（Hiram Drive 愛森諾剪刀.png，500×375）；食物剪段落的商品並排圖為 Hiram Drive IMG_9680（2026-12-02）",
  "technicalSeo": {"author": {"type": "Organization", "name": "鷹式一家", "url": "https://www.eaglish.store/"}, "datePublished": "2026-11-30", "dateModified": "2026-11-30", "social": {"ogImage": "https://www.eaglish.store/assets/aisenuo-scissors/cover.webp", "width": 1600, "height": 1000}, "structuredData": ["Article", "BreadcrumbList"], "crawlableOfferFallback": "/#catalog"},
  "siteIntegration": {
   "brand": "愛森諾剪刀",
   "category": "廚房剪刀",
   "journalCategory": "居家",
-  "excerpt": "日本不鏽鋼刀刃、台灣製造的可拆式萬用剪刀：剪肉剪蝦殼不打滑、鋸齒夾開蟹殼、側刀拆包裹，刀身拆開連軸心都洗得到。",
+  "excerpt": "愛森諾這團兩把：日本不鏽鋼刀刃的可拆式萬用剪刀，剪肉、開蟹殼、拆包裹；全不鏽鋼可拆食物剪附 TPU 隨行袋，帶出門幫孩子剪食物。",
   "readLabel": "看它能剪什麼 →",
   "cover": "/assets/aisenuo-scissors/cover.webp",
   "card": "/assets/aisenuo-scissors/product-card.webp",
