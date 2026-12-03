@@ -1,6 +1,6 @@
 {
  "schema": "eaglish.article-package/v1",
- "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；Kingdom GB-073（Bingo，12/02 18:00 前上線）；Hiram 2026-11-30：「你就先寫文，然後直接抓廠商的圖就可以用了因為我是幫他們開團，所以這些都是可以直接拿來用的圖片」（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）",
+ "editorialStatus": "Grace 撰寫（decisions/2026-11-06-hiram-grace-writes-journal-and-trip.md）；Kingdom GB-073（Bingo，12/02 18:00 前上線）；Hiram 2026-11-30：「你就先寫文，然後直接抓廠商的圖就可以用了因為我是幫他們開團，所以這些都是可以直接拿來用的圖片」（mykingdom decisions/2026-11-30-hiram-product-article-sop.md）；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格卡片與價格表，改寫成使用體驗、適合誰、值不值得買。",
  "identity": {"slug": "elpheco", "title": "ELPHECO 感應垃圾桶怎麼挑：9L 到 50L、除臭和小夜燈款比一比"},
  "sources": [
   {"kind": "vendor-groupbuy-page", "url": "https://kindays.my1shop.com/7hh8en（同一賣場 https://www.kindays-1shop.com/7hh8en）", "readAt": "2026-12-01", "facts": [
@@ -8,12 +8,12 @@
    "30L 雙開除臭 NT$2,480（原價 3,490）；15L 邊桌除臭 NT$2,290（2,990，鈦金／白色）；12L 小夜燈雙開 NT$1,290（1,790）；30L 小夜燈雙開 NT$1,990（2,490）；單格洗衣籃 NT$1,490（1,890，白／灰）；雙格洗衣籃 NT$1,990（2,390，白／灰）；50L 雙開除臭 NT$3,280（4,990）；9L 鎖扣式 NT$599（799）；20L 高腳除臭 NT$2,280（2,990，大麥白／水泥灰，保固一年，28×20.5×61cm 木腳／46cm 膠塞，2.5kg）；20L 雙開拉袋腳踏 NT$1,890（2,480）；9L 雙開蓋感應 銀 NT$980、鈦金色／白色 NT$1,080（22×15×36cm，1.3kg）；20L 雙開除臭 NT$2,380（3,090，鈦金色／白色）",
    "7L＋9L 雙開感應垃圾桶顯示售完（文中未列）",
    "結帳：運送方式只有「宅配（台灣本島）」，單買 NT$599 總計 NT$599（不另收運費）；付款：信用卡、虛擬帳號、超商代碼、LINE Pay",
-   "賣場說明圖：現貨 3–10 個工作天出貨；下單後 2 天未付款自動取消；7 天猶豫期，非瑕疵拆封退貨依包裝收整新費，須回復原狀",
+   "賣場說明圖：出貨時間依團購頁為準；下單後 2 天未付款自動取消；7 天猶豫期，非瑕疵拆封退貨依包裝收整新費，須回復原狀",
    "除臭款說明長圖：臭氧每 12–14 小時自動循環；兩種供電（乾電池／專用充電電池＋USB 線），換一次電池開關約 6000 次；20L ELPH9811U 20.6×28.4×49.2、30L ELPH7534U 23×31.5×54、50L ELPH5534U 27×40.4×55.3 公分",
    "9L 卡扣式說明長圖：16×26.4×30 公分、側邊卡扣",
    "洗衣籃說明長圖：單格 ELPH060BA 60L 67×42×32cm 1.5kg；雙格 ELPH100BA 100L 67×56×40cm 2.3kg；耐重 8kg、防潑水、支撐纖維棒、細滌麻布覆 PE／磨毛布"
   ]},
-  {"kind": "groupbuy-sheet", "url": "Sheet 現正開團「美國 ELPHECO 感應垃圾桶」", "readAt": "2026-12-01", "facts": ["檔期 2026-12-01～2026-12-31", "類型 短期，分類 居家，國家 美國", "描述：任選兩件再 95 折；本島宅配免運"]}
+  {"kind": "groupbuy-sheet", "url": "Sheet 現正開團「美國 ELPHECO 感應垃圾桶」", "readAt": "2026-12-01", "facts": ["檔期 2026-12-01～2026-12-31", "類型 短期，分類 居家，國家 美國", "描述：任選兩件再 95 折；運費依團購頁為準"]}
  ],
  "notStated": ["各款保固（只有 20L 高腳款標明一年，其他款未寫）", "小夜燈款與 9L 款的供電方式", "9L 雙開蓋款原價（賣場標 2,990／3,290，與其他款落差大，文中寫限時特價）"],
  "media": "內文圖取自廠商團購賣場（img.1shop.tw），Hiram 2026-11-30 授權直接使用；封面右側與商品卡為本團推播圖（requests/assets/GB-073/elpheco-01.png），未修改",
@@ -28,7 +28,7 @@
   "card": "/assets/elpheco/product-card.webp",
   "coverSource": "/assets/elpheco/cover-source.html",
   "coverIdentity": "ELPHECO",
-  "coverReview": {"identityVisible": true, "realPhotoPreserved": true, "mobileCardLegible": true, "viewportWidths": [320, 390, 768, 1440], "reviewer": "Grace", "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀；右側為本團推播圖，未修改。"},
+  "coverReview": {"identityVisible": true, "realPhotoPreserved": true, "mobileCardLegible": true, "viewportWidths": [320, 390, 768, 1440], "reviewer": "Grace", "reviewScope": "Grace 2026-12-03 GB-082：封面右側推播圖與商品卡上三款的價格列以白底遮掉（cover-source.html、product-card-source.html 加 .mask.price），檔期列沿用清理二的遮罩，左欄不放價格；看過 cover.webp 1600×1000、product-card.webp 1000×750，以及 320/390/768/1440 渲染：ELPHECO 字樣與標題可讀，圖上沒有價格、檔期與運費。"},
   "catalogKey": "elpheco"
  }
 }

@@ -1,0 +1,18 @@
+{
+  "note": "選物誌十二種文章形式（Hiram 2026-12-03 17:45、18:11、18:41 台北，Kingdom GB-083）。寫法見 docs/journal-article-framework.md「三、文章形式」，後備規則見 docs/journal-editorial-guidelines.md「選物誌文章形式」。清單只在 Hiram 通過新形式後才加（第十三種起）；沒通過前不要加進來。",
+  "approvedAt": "2026-12-03",
+  "forms": [
+    {"code": "single-long-term", "name": "單一商品長期心得", "templates": ["/blog/cubo-ai-baby-monitor/"]},
+    {"code": "staged-by-age", "name": "依年齡與程度分階段", "templates": ["/blog/luk/"]},
+    {"code": "brand-lineup", "name": "同一品牌多款怎麼挑", "templates": ["/blog/smart-games/", "/blog/playmobil/"]},
+    {"code": "travel-gear", "name": "旅行真正用到的裝備", "templates": ["/blog/lapo/"]},
+    {"code": "worn-and-fitted", "name": "穿上、戴上、量過的", "templates": ["/blog/kietla-kids-sunglasses/"]},
+    {"code": "food-and-drink", "name": "吃喝：口味與場合", "templates": ["/blog/eben-kombucha/"]},
+    {"code": "home-daily", "name": "家裡每天會碰到的", "templates": ["/blog/mr-living/"]},
+    {"code": "occasion-gifts", "name": "場合禮物怎麼挑", "templates": ["/blog/christmas-gifts-kids/"]},
+    {"code": "category-first", "name": "跨品牌、先選類型", "templates": ["/blog/play-mat-guide/"]},
+    {"code": "life-stage-list", "name": "生活場景的用品清單", "templates": ["/blog/newborn-essentials/", "/blog/kids-travel-packing-list/"]},
+    {"code": "learning-apps", "name": "數位學習工具怎麼挑", "templates": ["/blog/kids-english-apps/"]},
+    {"code": "reading-route", "name": "我們家的書單與閱讀路線", "templates": ["/blog/english-picture-books/"]}
+  ]
+}

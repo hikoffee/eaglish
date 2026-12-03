@@ -73,7 +73,7 @@ async function refreshOffer(navigate=false){
   finally{busy=false;}
 }
 offerButton.addEventListener('click',()=>{
-  if(lastState==='line'){window.SiteAnalytics?.track?.('join_line_click',{source_surface:'article_offer',group_name:article.brands[0],transport_type:'beacon'});window.open(ProductContent.LINE_COMMUNITY,'_blank','noopener');return;}
+  if(lastState==='line'){window.SiteAnalytics?.joinLine?.({sourceSurface:'article_offer',groupName:article.brands[0]});window.open(ProductContent.LINE_COMMUNITY,'_blank','noopener');return;}
   refreshOffer(true);
 });window.addEventListener('focus',()=>refreshOffer());document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshOffer();});refreshOffer();
 
