@@ -1,5 +1,5 @@
 {
-  "note": "Video frames for the Fukuoka and northern Okinawa guides, from our own videos JA8u9hZ7_oY (LaLaport and KidZania Fukuoka, 2025), VuxP9r4kjpc (Dazaifu and Tenjin, 2025), 0HE3fNTPKvc (the 2026 couple trip: Ichiran and Nokonoshima) and JSXlCKDIkZ4 (northern Okinawa, 2026). Frames are the 1920px candidates Luca delivers for Kingdom results/TRIP-JP-002/frame-requests-batch1.md (EXIF removed); seconds are the decoded frame times. Each frame names the place (or food/stay module key) it belongs to; a place with no frame of its own is left out of the guide rather than borrowing another venue's picture. hero lists three assetIds per city.",
+  "note": "Video frames for the Fukuoka and northern Okinawa guides, from our own videos JA8u9hZ7_oY (LaLaport and KidZania Fukuoka, 2025), VuxP9r4kjpc (Dazaifu and Tenjin, 2025), 0HE3fNTPKvc (the 2026 couple trip: Ichiran and Nokonoshima) and JSXlCKDIkZ4 (northern Okinawa, 2026). Frames are 1920px stills from those videos (EXIF removed); seconds are the decoded frame times. Each frame names the place (or food/stay module key) it belongs to; a place with no frame of its own is left out of the guide rather than borrowing another venue's picture. hero lists three assetIds per city.",
   "hero": {
     "fukuoka": [
       "jp-fo-kz25-416",
@@ -32,6 +32,12 @@
       "sourceSha256": "42eec4ed029694aa05a5230fd653fc868e11cff531a2c4576b6f98e6115ad59e",
       "sourceWidth": 1920,
       "sourceHeight": 1080,
+      "crop": {
+        "x": 220,
+        "y": 0,
+        "width": 1476,
+        "height": 830
+      },
       "assetId": "jp-fo-kz25-555",
       "place": "kidzania-fukuoka",
       "alt": "孩子們穿著綠色手術服，在模擬醫院的手術室裡跟著工作人員操作機器。",
@@ -164,6 +170,12 @@
       "sourceSha256": "991ee4910eba619601bda1e4d8917b5ef1b7395dca873b4c0fadd89f3e20917c",
       "sourceWidth": 1920,
       "sourceHeight": 1080,
+      "crop": {
+        "x": 124,
+        "y": 0,
+        "width": 1671,
+        "height": 940
+      },
       "assetId": "jp-fo-dz25-884",
       "place": "kyushu-national-museum",
       "alt": "九州國立博物館展廳裡的兩尊石雕佛像和後方展櫃。",
