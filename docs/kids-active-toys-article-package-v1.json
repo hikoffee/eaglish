@@ -1,6 +1,6 @@
 {
  "schema": "eaglish.article-package/v1",
- "editorialStatus": "Grace 撰寫；Bingo 工單 GB-038",
+ "editorialStatus": "Grace 撰寫；Bingo 工單 GB-038；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉五樣比較表的團購價欄與正文逐款價格、方案、規格數字，改寫成依年齡和場地怎麼挑、適合誰、值不值得買。",
  "identity": {
   "slug": "kids-active-toys",
   "title": "兒童放電神器怎麼選？平衡車、扭扭車、Vespa 電動車、滑板車與彈跳床，依年齡和場地挑"
@@ -72,7 +72,7 @@
     1440
    ],
    "reviewer": "Grace",
-   "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：放電神器字樣與標題可讀；左側為鷹家實拍，未修改。"
+   "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 320/390/768/1440 的渲染：放電神器字樣與標題可讀；左側為鷹家實拍，未修改。；2026-12-03 GB-082（Elio #97 必修）：拿掉「11/12 開團」徽章，封面不放團購日期，只留「5 款依年齡挑」；cover、product-card、share 重出，390／768／1440 實看可讀。"
   },
   "catalogKey": "kidsActiveToys"
  }

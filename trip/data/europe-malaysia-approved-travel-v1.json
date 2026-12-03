@@ -11937,7 +11937,7 @@
       "title": "挪威旅行，這次想往哪裡走？",
       "subtitle": "奧斯陸看展、特羅姆瑟看山與馴鹿，長年鎮再接極地活動。",
       "metadataTitle": "挪威旅行，這次想往哪裡走？｜鷹家遠行所",
-      "description": "比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的親子玩法，先選季節和目的地，再串機票、住宿與完整遊玩日。",
+      "description": "挪威親子旅行怎麼排：比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的玩法，怎麼飛到斯瓦巴、季節與衣物，再串機票、住宿與跨城移動日。",
       "intro": [
         "這裡收錄我們走過的奧斯陸、特羅姆瑟與斯瓦巴長年鎮：博物館、纜車、馴鹿、狗車和冰川船行，各有不同的安排。",
         "先選旅行主題，再決定城市、季節與移動日。"
@@ -13389,7 +13389,7 @@
       "discovery": {
         "region": "europe",
         "subregion": "northern-europe",
-        "summary": "比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的親子玩法，先選季節和目的地，再串機票、住宿與完整遊玩日。",
+        "summary": "挪威親子旅行怎麼排：比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的玩法，怎麼飛到斯瓦巴、季節與衣物，再串機票、住宿與跨城移動日。",
         "assetId": "tromso-fjellheisen-1-hero-g14",
         "sourceIds": [
           "editorial-source-167",
@@ -13504,7 +13504,7 @@
       "title": "荷蘭旅行，城市與近郊怎麼搭？",
       "subtitle": "阿姆斯特丹看動物，羊角村另排一天，Zeewolde 再作加選。",
       "metadataTitle": "荷蘭旅行，城市與近郊怎麼搭？｜鷹家遠行所",
-      "description": "阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋另作加選，包含往返交通、訂位與住宿考量。",
+      "description": "荷蘭親子旅行：阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋可以加選，附往返交通、訂位與住宿安排。",
       "intro": [
         "以阿姆斯特丹為基地，城市一天逛 ARTIS，另一天到羊角村乘船、散步。",
         "想去 Zeewolde 的 Hans & Grietje 吃鬆餅、玩遊具，再為這個區域加選另外留時間。"
@@ -14117,7 +14117,7 @@
       "discovery": {
         "region": "europe",
         "subregion": "western-europe",
-        "summary": "阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋另作加選，包含往返交通、訂位與住宿考量。",
+        "summary": "荷蘭親子旅行：阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋可以加選，附往返交通、訂位與住宿安排。",
         "assetId": "eu-amsterdam-artis-clean-main-social-refresh-g1-r1",
         "sourceIds": [
           "editorial-source-159",
@@ -14593,7 +14593,7 @@
       "title": "奧斯陸親子攻略：恐龍、維京展品與極地船",
       "subtitle": "把三座博物館拆成適合孩子的城市日。",
       "metadataTitle": "奧斯陸親子攻略：恐龍、維京展品與極地船｜鷹家遠行所",
-      "description": "整理三座博物館的親子玩法、機場進城、住宿選擇與一至兩個完整城市日的安排。",
+      "description": "整理奧斯陸自然史博物館、歷史博物館與 Fram 博物館的親子玩法，加上機場進城、住宿位置，以及一到兩個完整城市日、雨天與時差的排法。",
       "author": "鷹式一家",
       "updatedOn": "2026-10-04",
       "intro": [
@@ -14674,8 +14674,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "建議2–3小時；只排室內看展可先留2小時。",
+              "label": "交通",
+              "value": "Sars' gate 1／Monradsgate，Tøyen 一帶；交通依住宿位置查詢。",
               "sourceIds": [
                 "photo-oslo-natural-history-1",
                 "photo-oslo-natural-history-2",
@@ -14684,8 +14684,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Sars' gate 1／Monradsgate，Tøyen 一帶；交通依住宿位置查詢。",
+              "label": "建議停留",
+              "value": "建議2–3小時；只排室內看展可先留2小時。",
               "sourceIds": [
                 "photo-oslo-natural-history-1",
                 "photo-oslo-natural-history-2",
@@ -14795,8 +14795,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "建議90–120分鐘。",
+              "label": "交通",
+              "value": "Frederiks gate 2, 0164 Oslo；放在市中心的用餐與散步段。",
               "sourceIds": [
                 "photo-oslo-historical-museum-1",
                 "photo-oslo-historical-museum-2",
@@ -14805,8 +14805,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Frederiks gate 2, 0164 Oslo；放在市中心的用餐與散步段。",
+              "label": "建議停留",
+              "value": "建議90–120分鐘。",
               "sourceIds": [
                 "photo-oslo-historical-museum-1",
                 "photo-oslo-historical-museum-2",
@@ -14918,8 +14918,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "建議2–3小時，交通另留。",
+              "label": "交通",
+              "value": "Bygdøynesveien 39, 0286 Oslo；可查30號公車，水岸船班依日期確認。",
               "sourceIds": [
                 "photo-oslo-fram-1",
                 "photo-oslo-fram-2",
@@ -14928,8 +14928,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Bygdøynesveien 39, 0286 Oslo；可查30號公車，水岸船班依日期確認。",
+              "label": "建議停留",
+              "value": "建議2–3小時，交通另留。",
               "sourceIds": [
                 "photo-oslo-fram-1",
                 "photo-oslo-fram-2",
@@ -15703,6 +15703,18 @@
           {
             "url": "/trip/guides/tromso-with-kids/",
             "label": "特羅姆瑟攻略"
+          },
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/kinyo-adapter/",
+            "label": "出國插頭不同：萬國轉接頭怎麼選"
           }
         ]
       }
@@ -15826,8 +15838,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "1–2小時，也可拆成幾段。",
+              "label": "交通",
+              "value": "按住宿位置安排鎮內路線；鎮外使用當地導覽。",
               "sourceIds": [
                 "photo-svalbard-town-1",
                 "photo-svalbard-town-2",
@@ -15839,8 +15851,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "按住宿位置安排鎮內路線；鎮外使用當地導覽。",
+              "label": "建議停留",
+              "value": "1–2小時，也可拆成幾段。",
               "sourceIds": [
                 "photo-svalbard-town-1",
                 "photo-svalbard-town-2",
@@ -15967,8 +15979,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "目前 Svalbard Husky 的 Dogs on Wheels 約3.5小時，留半日。",
+              "label": "交通",
+              "value": "目前參考產品提供旅館接送，等候位置依確認信。",
               "sourceIds": [
                 "photo-svalbard-dog-cart-1",
                 "photo-svalbard-dog-cart-2",
@@ -15977,8 +15989,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "目前參考產品提供旅館接送，等候位置依確認信。",
+              "label": "建議停留",
+              "value": "目前 Svalbard Husky 的 Dogs on Wheels 約3.5小時，留半日。",
               "sourceIds": [
                 "photo-svalbard-dog-cart-1",
                 "photo-svalbard-dog-cart-2",
@@ -16088,8 +16100,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "基本展覽60–90分鐘；帶孩子慢慢看可留1–2小時。",
+              "label": "交通",
+              "value": "Vei 231-1, Forskningsparken, Longyearbyen；依住宿查鎮內路線。",
               "sourceIds": [
                 "photo-svalbard-museum-1",
                 "photo-svalbard-museum-2",
@@ -16099,8 +16111,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Vei 231-1, Forskningsparken, Longyearbyen；依住宿查鎮內路線。",
+              "label": "建議停留",
+              "value": "基本展覽60–90分鐘；帶孩子慢慢看可留1–2小時。",
               "sourceIds": [
                 "photo-svalbard-museum-1",
                 "photo-svalbard-museum-2",
@@ -16222,8 +16234,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "Arctic Footsteps 的 Out of Town and the Seed Vault 先預留約3小時，訂團時確認實際時長。",
+              "label": "交通",
+              "value": "從長年鎮參加車導，接送點依預訂確認信。",
               "sourceIds": [
                 "photo-svalbard-city-tour-1",
                 "photo-svalbard-city-tour-2",
@@ -16235,8 +16247,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "從長年鎮參加車導，接送點依預訂確認信。",
+              "label": "建議停留",
+              "value": "Arctic Footsteps 的 Out of Town and the Seed Vault 先預留約3小時，訂團時確認實際時長。",
               "sourceIds": [
                 "photo-svalbard-city-tour-1",
                 "photo-svalbard-city-tour-2",
@@ -16369,8 +16381,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "作為同一個城鎮車導的停點，和整團一起計算。",
+              "label": "交通",
+              "value": "選包含種子庫外觀停靠的當地導覽，集合點依確認信。",
               "sourceIds": [
                 "photo-svalbard-seed-vault-1",
                 "photo-svalbard-seed-vault-2",
@@ -16380,8 +16392,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "選包含種子庫外觀停靠的當地導覽，集合點依確認信。",
+              "label": "建議停留",
+              "value": "作為同一個城鎮車導的停點，和整團一起計算。",
               "sourceIds": [
                 "photo-svalbard-seed-vault-1",
                 "photo-svalbard-seed-vault-2",
@@ -16513,8 +16525,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "目前船行參考產品約7小時，留一整天。",
+              "label": "交通",
+              "value": "碼頭接送，集合地點依確認信。",
               "sourceIds": [
                 "photo-svalbard-glacier-cruise-1",
                 "photo-svalbard-glacier-cruise-2",
@@ -16525,8 +16537,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "碼頭接送，集合地點依確認信。",
+              "label": "建議停留",
+              "value": "目前船行參考產品約7小時，留一整天。",
               "sourceIds": [
                 "photo-svalbard-glacier-cruise-1",
                 "photo-svalbard-glacier-cruise-2",
@@ -17608,6 +17620,18 @@
           {
             "url": "/trip/guides/tromso-with-kids/",
             "label": "特羅姆瑟攻略"
+          },
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/kinyo-adapter/",
+            "label": "出國插頭不同：萬國轉接頭怎麼選"
           }
         ]
       },
@@ -17622,7 +17646,7 @@
       "path": "/trip/guides/tromso-with-kids/",
       "title": "特羅姆瑟親子攻略：海豹、馴鹿與山頂景色",
       "metadataTitle": "特羅姆瑟親子攻略：海豹、馴鹿與山頂景色｜鷹家遠行所",
-      "description": "整理 Polaria、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法、住宿與天候調整。",
+      "description": "整理特羅姆瑟 Polaria 海豹、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法，附餐食、住宿、市區交通，雨天和極光分開安排。",
       "author": "鷹式一家",
       "updatedOn": "2026-10-04",
       "intro": [
@@ -17713,8 +17737,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "約2小時。",
+              "label": "交通",
+              "value": "Hjalmar Johansens gate 12，市中心步行可達；無訪客專用停車場。",
               "sourceIds": [
                 "photo-tromso-polaria-1",
                 "photo-tromso-polaria-2",
@@ -17725,8 +17749,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Hjalmar Johansens gate 12，市中心步行可達；無訪客專用停車場。",
+              "label": "建議停留",
+              "value": "約2小時。",
               "sourceIds": [
                 "photo-tromso-polaria-1",
                 "photo-tromso-polaria-2",
@@ -17846,8 +17870,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "目前 Tromsø Arctic Reindeer 的餵食文化產品約4小時，包含往返接駁。",
+              "label": "交通",
+              "value": "目前參考產品在 Prostneset、Samuel Arnesens gate 5 集合，提早15分鐘報到。",
               "sourceIds": [
                 "photo-tromso-reindeer-sami-1",
                 "photo-tromso-reindeer-sami-2",
@@ -17856,8 +17880,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "目前參考產品在 Prostneset、Samuel Arnesens gate 5 集合，提早15分鐘報到。",
+              "label": "建議停留",
+              "value": "目前 Tromsø Arctic Reindeer 的餵食文化產品約4小時，包含往返接駁。",
               "sourceIds": [
                 "photo-tromso-reindeer-sami-1",
                 "photo-tromso-reindeer-sami-2",
@@ -17967,8 +17991,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "山上1–2小時，市區轉乘與排隊另留；纜車單程約4分鐘。",
+              "label": "交通",
+              "value": "下站 Solliveien 12，可查26號公車；2026年施工期間無遊客停車位。",
               "sourceIds": [
                 "photo-tromso-fjellheisen-1",
                 "photo-tromso-fjellheisen-2",
@@ -17977,8 +18001,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "下站 Solliveien 12，可查26號公車；2026年施工期間無遊客停車位。",
+              "label": "建議停留",
+              "value": "山上1–2小時，市區轉乘與排隊另留；纜車單程約4分鐘。",
               "sourceIds": [
                 "photo-tromso-fjellheisen-1",
                 "photo-tromso-fjellheisen-2",
@@ -18085,8 +18109,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "60–90分鐘。",
+              "label": "交通",
+              "value": "Søndre Tollbodgate 11，市中心港區可步行前往；無專用停車場。",
               "sourceIds": [
                 "photo-tromso-polarmuseet-1",
                 "photo-tromso-polarmuseet-2",
@@ -18095,8 +18119,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Søndre Tollbodgate 11，市中心港區可步行前往；無專用停車場。",
+              "label": "建議停留",
+              "value": "60–90分鐘。",
               "sourceIds": [
                 "photo-tromso-polarmuseet-1",
                 "photo-tromso-polarmuseet-2",
@@ -19011,6 +19035,18 @@
           {
             "url": "/trip/guides/oslo-with-kids/",
             "label": "奧斯陸攻略"
+          },
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/kinyo-adapter/",
+            "label": "出國插頭不同：萬國轉接頭怎麼選"
           }
         ]
       }
@@ -19115,8 +19151,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "3–5小時。",
+              "label": "交通",
+              "value": "Plantage Kerklaan 38–40；14號電車到 ARTIS，或從 Waterlooplein 步行約10分鐘。",
               "sourceIds": [
                 "photo-amsterdam-artis-1",
                 "photo-amsterdam-artis-2",
@@ -19127,8 +19163,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Plantage Kerklaan 38–40；14號電車到 ARTIS，或從 Waterlooplein 步行約10分鐘。",
+              "label": "建議停留",
+              "value": "3–5小時。",
               "sourceIds": [
                 "photo-amsterdam-artis-1",
                 "photo-amsterdam-artis-2",
@@ -19254,8 +19290,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "村內4–5小時，船行參考2–3小時，往返交通另算。",
+              "label": "交通",
+              "value": "自阿姆斯特丹自駕單程先留1.5–2小時；公共交通約2.5小時單程，再按 NS／9292 查完整轉乘。",
               "sourceIds": [
                 "photo-giethoorn-boat-1",
                 "photo-giethoorn-boat-2",
@@ -19265,8 +19301,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "自阿姆斯特丹自駕單程先留1.5–2小時；公共交通約2.5小時單程，再按 NS／9292 查完整轉乘。",
+              "label": "建議停留",
+              "value": "村內4–5小時，船行參考2–3小時，往返交通另算。",
               "sourceIds": [
                 "photo-giethoorn-boat-1",
                 "photo-giethoorn-boat-2",
@@ -19388,8 +19424,8 @@
               ]
             },
             "arrival": {
-              "label": "建議停留",
-              "value": "桌位2小時，可在訂位前1小時入園玩，整段先留約3小時。",
+              "label": "交通",
+              "value": "Sternweg 2A, 3898 LJ Zeewolde；另外安排去回程，查好交通再訂桌位。",
               "sourceIds": [
                 "photo-hans-grietje-1",
                 "photo-hans-grietje-2",
@@ -19399,8 +19435,8 @@
               ]
             },
             "duration": {
-              "label": "交通",
-              "value": "Sternweg 2A, 3898 LJ Zeewolde；另外安排去回程，查好交通再訂桌位。",
+              "label": "建議停留",
+              "value": "桌位2小時，可在訂位前1小時入園玩，整段先留約3小時。",
               "sourceIds": [
                 "photo-hans-grietje-1",
                 "photo-hans-grietje-2",
@@ -20110,6 +20146,18 @@
           {
             "url": "/trip/norway/",
             "label": "挪威旅行總覽"
+          },
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/kinyo-adapter/",
+            "label": "出國插頭不同：萬國轉接頭怎麼選"
           }
         ]
       }

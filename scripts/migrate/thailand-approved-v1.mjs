@@ -197,7 +197,7 @@ const chiangRai=cityFrom({id:'chiang-rai',name:'清萊',englishName:'Chiang Rai'
   paragraphs:[p.intro,...(p.tips||[]).map(([t,x])=>`${t}：${x}`),...(p.budget?[`費用：${p.budget}`]:[])],
   facts:{what:firstSentence(p.intro),play:p.activity,arrival:p.transport,duration:p.duration,availability:p.hours,conditions:p.weather},
   story:p.experience,images:[p.image,...(p.gallery||[])],sources:p.sources||[],mapsQuery:p.mapsQuery,mapsUrl:p.mapsUrl,
-  moment:p.reel?{url:`https://www.instagram.com/reel/${p.reel}/`,label:'看這站的 IG 實訪影片'}:null})),
+  moment:p.reel?{url:`https://www.instagram.com/reel/${p.reel}/`,label:'看這站的 IG 影片'}:null})),
  videoLinks:links(section(page('trip/guides/chiang-rai-with-kids'),'films')).map(l=>({url:l.url,label:l.label})),
  modules:[['arrival','transport',{}],['rain','rain',{}]],
  extensionHtml:(html,anchorMap,videoIds,guidePath)=>innerPlacesModule(html,'more',{guidePath,sourceIds:videoIds.slice(-1)}),

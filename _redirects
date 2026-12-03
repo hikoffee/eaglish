@@ -1,0 +1,12 @@
+# Cloudflare Pages 301（全站審查 2026-12-02 B-12）：舊旅遊網址仍有搜尋曝光，改成永久轉址，
+# 避免和新攻略搶同一組關鍵字。原本的 meta refresh 頁面保留，Pages 以外的環境照樣能轉。
+/trip/thailand/chiang-mai/   /trip/guides/chiang-mai-with-kids/   301
+/trip/thailand/chiang-mai    /trip/guides/chiang-mai-with-kids/   301
+/trip/thailand/bangkok/      /trip/guides/bangkok-with-kids/      301
+/trip/thailand/bangkok       /trip/guides/bangkok-with-kids/      301
+/trip/thailand/chiang-rai/   /trip/guides/chiang-rai-with-kids/   301
+/trip/thailand/chiang-rai    /trip/guides/chiang-rai-with-kids/   301
+/trip/new-zealand/akaroa/        /trip/new-zealand/christchurch/3-days/   301
+/trip/new-zealand/akaroa         /trip/new-zealand/christchurch/3-days/   301
+/trip/new-zealand/christchurch/  /trip/new-zealand/christchurch/3-days/   301
+/trip/new-zealand/christchurch   /trip/new-zealand/christchurch/3-days/   301
