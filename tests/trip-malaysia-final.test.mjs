@@ -72,9 +72,10 @@ test('reader-facing corrections keep whole English station words, one diagram he
 test('normal build emits a travel index bound to final normalized HTML rather than intermediate renderer bytes',()=>{
  const index=JSON.parse(read('trip/data/approved-travel-content-index-v1.json')),reg=JSON.parse(read('trip/data/approved-travel-registration-v1.json'));
  assert.deepEqual(index.packages,reg.packages.map(p=>({dataPath:p.dataPath,packageSha256:p.expectedSha256,publication:p.publication})));
- // Europe/Malaysia keeps its nine pages; Japan has its country page and two city guides (the route is indexed separately);
+ // Europe/Malaysia keeps its nine pages; Japan has its country page plus one page per registered city guide (the route is indexed separately);
  // Thailand has its country page and three city guides; Singapore and Cebu/Bohol are one guide each (no separate country page);
  // New Zealand has its country page and eight regional guides; the UAE is one guide (no separate country page).
- assert.deepEqual(reg.packages.map(p=>index.pages.filter(page=>page.packageSha256===p.expectedSha256).length),[9,5,4,1,1,9,1]);
+ const japanPages=1+reg.packages.find(p=>p.dataPath==='trip/data/japan-approved-travel-v1.json').cityIds.length;
+ assert.deepEqual(reg.packages.map(p=>index.pages.filter(page=>page.packageSha256===p.expectedSha256).length),[9,japanPages,4,1,1,9,1]);
  for(const p of index.pages)assert.equal(p.sha256,createHash('sha256').update(readFileSync(new URL(p.path.slice(1)+'index.html',root))).digest('hex'),p.path);
 });
