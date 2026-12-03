@@ -199,13 +199,13 @@
     "/blog/branden/": {
       "identity": "旅行壓縮袋",
       "image": "/assets/branden/cover.webp",
-      "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+      "imageSha256": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
       "source": "/assets/branden/cover-source.html",
-      "sourceSha256": "6c2036e1f53a078ec7be2f239c42e0496ea8ac4c22478c009b35161cb3cde5dc",
+      "sourceSha256": "c37e939d29e754b3726635294547b9de2f3237d2cc48d7fa7b341254d9a9c129",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
+        "imageSha256": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
         "viewportWidths": [
           320,
           390,
@@ -365,13 +365,13 @@
     "/blog/wave-hummus/": {
       "identity": "Wave 鷹嘴豆泥",
       "image": "/assets/wave/cover.webp",
-      "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+      "imageSha256": "02523909ec4aee07b31a96422c2e326ab160f55a6da95a0d4662d6a6ac663fcf",
       "source": "/assets/wave/cover-source.html",
-      "sourceSha256": "e365e108cdd6c0993ed1e255bfc17fe0ee3686fdd5a6de35b8c728a4bbd53303",
+      "sourceSha256": "ac1f5e90eec93e34b5d764ff57c2709121f0abf87934e0d5f5bf4bde142cb2f0",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "2ec70cbb21e6a3957b44ce498e0ad5b3f67dd1064b5c5dde4801373992449385",
+        "imageSha256": "02523909ec4aee07b31a96422c2e326ab160f55a6da95a0d4662d6a6ac663fcf",
         "viewportWidths": [
           320,
           390,
@@ -380,19 +380,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-06 看過 GB-021R cover／card 原圖與 288px 縮圖（Ophelia mobile-288px-review.png）及文章頁 320／390／768／1440 實際渲染：品牌字清楚、實拍菇類餐盤未重畫。"
+        "reviewScope": "Grace 2026-12-02 重寫時重截封面與商品卡：只把副標從「直接吃、沾蔬菜、配烤肉」改成「經典款與香料烤蔬菜」，菇類餐盤照片未重畫；看過 1600×1000 封面、1000×750 商品卡原圖與 320/390/768/1440 文章頁渲染，Wave 鷹嘴豆泥字樣清楚、副標單行。"
       }
     },
     "/blog/momax-locator/": {
       "identity": "Momax",
       "image": "/assets/momax-locator/cover.webp",
-      "imageSha256": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
+      "imageSha256": "28e6de02befc2c2d9eb11887b1f6e105a5265af33eae907f3464221c1419be7a",
       "source": "/assets/momax-locator/cover-source.html",
-      "sourceSha256": "82ee332e19b78f77db74812215642997ceb0480be89cdf04f424126628fc149d",
+      "sourceSha256": "59f37ecade5f8fc84ffc42e963ed42314eadd430848b48ac5d05b740f382c78d",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
+        "imageSha256": "28e6de02befc2c2d9eb11887b1f6e105a5265af33eae907f3464221c1419be7a",
         "viewportWidths": [
           320,
           390,
@@ -401,19 +401,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：左側大字標題「iPhone、Android 都能找」＋價格徽章，右側為賣場官方商品圖未修改；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與 Momax 字樣可讀。"
+        "reviewScope": "Grace 2026-12-03 GB-082：封面、商品卡、分享圖左欄的「團購 NT$699 起」徽章換成「可自己換電池」，只重畫徽章列（同一套 cover-source.html 樣式），標題、副標與右側賣場官方商品圖未動；看過 cover.webp、product-card.webp、share.webp 原圖與 320/390/768/1440 卡片寬度，Momax 字樣與標題可讀、左右不重複。"
       }
     },
     "/blog/kids-active-toys/": {
       "identity": "放電神器",
       "image": "/assets/kids-active-toys/cover.webp",
-      "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+      "imageSha256": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
       "source": "/assets/kids-active-toys/cover-source.html",
-      "sourceSha256": "c592df231872aa74dde37787d2a67047de10bb39502da5de43b34f413e2e7a85",
+      "sourceSha256": "1c817bbf7a424b35927f7ad831ff71532597a935553c4a3389560d80636d0e14",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+        "imageSha256": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
         "viewportWidths": [
           320,
           390,
@@ -422,19 +422,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：鷹家實拍 Vespa 電動車滿版＋大字標題「電力滿格的孩子這樣放電」＋開團徽章；照片未修改只加漸層；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與放電神器字樣可讀。"
+        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：鷹家實拍 Vespa 電動車滿版＋大字標題「電力滿格的孩子這樣放電」＋開團徽章；照片未修改只加漸層；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與放電神器字樣可讀。；2026-12-03 GB-082（Elio #97 必修）：拿掉「11/12 開團」徽章，封面不放團購日期，只留「5 款依年齡挑」；cover、product-card、share 重出，390／768／1440 實看標題與放電神器字樣可讀。"
       }
     },
     "/blog/ilovekids-rotating-bookcase/": {
       "identity": "旋轉書櫃",
       "image": "/assets/ilovekids-rotating-bookcase/cover.webp",
-      "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+      "imageSha256": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
       "source": "/assets/ilovekids-rotating-bookcase/cover-source.html",
-      "sourceSha256": "7c56b5e9486f1cb2218de66db7a2ac594bbd26ec8a109019ab7f1e1b6dbac280",
+      "sourceSha256": "c5222ac76fa8350618df0ecf5b76c5cb7c29aa71733d3a0ab0b94f2fb619077b",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+        "imageSha256": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
         "viewportWidths": [
           320,
           390,
@@ -443,7 +443,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 288/390/768/1440 的渲染：左欄大字「房間不炸書 孩子自己放回去」與旋轉書櫃字樣可讀；右側為鷹家實拍，未修改。；2026-11-20 GB-061 徽章檔期依賣場改 11/19–11/28，cover、product-card、share 重出後實看可讀。"
+        "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 288/390/768/1440 的渲染：左欄大字「房間不炸書 孩子自己放回去」與旋轉書櫃字樣可讀；右側為鷹家實拍，未修改。；2026-11-20 GB-061 徽章檔期依賣場改 11/19–11/28，cover、product-card、share 重出後實看可讀。；2026-12-03 GB-082：拿掉舊檔期徽章「11/19–11/28 團購」與「鷹家實拍」，改成「四面都能放書」「每格不深好拿」；cover、product-card、share 重出，390／768／1440 實看可讀。"
       }
     },
     "/blog/acer-luggage/": {
@@ -533,13 +533,13 @@
     "/blog/jan-jul-winter/": {
       "identity": "Jan",
       "image": "/assets/jan-jul-winter/cover.webp",
-      "imageSha256": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
+      "imageSha256": "9e0555fad917fb7f10f2ebc750c2e544f1eafd2edf823bb51e487c59b1e34c65",
       "source": "/assets/jan-jul-winter/cover-source.html",
-      "sourceSha256": "9da7f4e3233d7672a251daef07f522857bbe956b49b96c73cf5d2ce4b711fa70",
+      "sourceSha256": "b2e51b600474c07e568fd1e82c90e1332ab13bc3812523bca63d251b8b40e72b",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
+        "imageSha256": "9e0555fad917fb7f10f2ebc750c2e544f1eafd2edf823bb51e487c59b1e34c65",
         "viewportWidths": [
           320,
           390,
@@ -548,7 +548,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-22 看過 cover.webp、product-card.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Jan & Jul 字樣與標題可讀；右側為 Hiram 提供的家庭照片裁切，未修改。"
+        "reviewScope": "Grace 2026-11-22 看過 cover.webp、product-card.webp 原圖與文章、選物誌卡片在 320/390/768/1440 的渲染：Jan & Jul 字樣與標題可讀；右側為 Hiram 提供的家庭照片裁切，未修改。；2026-12-03 GB-082：封面徽章「鷹家實拍」換成「大人小孩都有」（不寫照片來源），cover、share 重出，390／768／1440 實看可讀。"
       }
     },
     "/blog/kidsread/": {
@@ -789,13 +789,13 @@
     "/blog/luk/": {
       "identity": "LUK",
       "image": "/assets/guides/luk/cover.webp",
-      "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+      "imageSha256": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
       "source": "/assets/guides/luk/cover-source.html",
-      "sourceSha256": "213ed89d3fef6613bc774956ada5905bcfdf428747f19fdb8617217f713b3b8f",
+      "sourceSha256": "dd8b44309605d0a216ef0d9ae6a757652425e3b30ea03ad438b671ebe234ea01",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+        "imageSha256": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
         "viewportWidths": [
           320,
           390,
@@ -803,9 +803,8 @@
           1440
         ],
         "mobileCardLegible": true,
-        "reviewedBy": "Grace",
-        "reviewedOn": "2026-11-29",
-        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「2 歲到小學、照程度一階一階挑」與「VA 到 VDB 八個系列」，不放價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     },
     "/blog/sobble-mat/": {
@@ -2127,13 +2126,13 @@
     "/blog/kinyo/": {
       "identity": "KINYO",
       "image": "/assets/kinyo/cover.webp",
-      "imageSha256": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
+      "imageSha256": "d6fbc140ea35c772df0729e86b1a67755e6170a800d5b60e64a8fd86de903b30",
       "source": "/assets/kinyo/cover-source.html",
-      "sourceSha256": "a3ea3e23cd6310dce4172eeabf5279f31e36f599d6ad9be6ae76c35c6734895a",
+      "sourceSha256": "638e0d35231d0e2cb8ba6a74f35c10b2a0eb83ba90dd079e4fb392823f6e06d6",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "254050aeee6b9329223ba64e8c17e27483066fd40725bd7b058c78f26534a678",
+        "imageSha256": "d6fbc140ea35c772df0729e86b1a67755e6170a800d5b60e64a8fd86de903b30",
         "viewportWidths": [
           320,
           390,
@@ -2142,19 +2141,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過索引頁新封面 cover.webp（左側 KINYO 標題、右側兩張單品卡）與 product-card.webp 在 320/390/768/1440 的渲染：KINYO 字樣可讀；舊合併封面已換掉。"
+        "reviewScope": "Grace 2026-12-03 換掉封面徽章「本島滿 1,200 免運」與右欄含檔期、運費字樣的單品卡，右欄改放兩張商品去背圖（不寫檔期、價格、運費）；看過 cover.webp 1600×1000 原圖與選物誌卡片在 320/390/768/1440 的渲染：KINYO 字樣可讀，左右內容不重複。"
       }
     },
     "/blog/happymoon/": {
       "identity": "Happymoon",
       "image": "/assets/happymoon/cover.webp",
-      "imageSha256": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
+      "imageSha256": "be7cbda27998a4425c0aeb997e2e2a975cd0ed5038d65e37ee82058dc8c743d4",
       "source": "/assets/happymoon/cover-source.html",
-      "sourceSha256": "d9a15ae90cb603026808863bd652b5cd3c90477285788c481278887716819cfd",
+      "sourceSha256": "9369218e2ada8dcab1a378239ca971a2671c60bdc9301c771d03639cb247ef8e",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
+        "imageSha256": "be7cbda27998a4425c0aeb997e2e2a975cd0ed5038d65e37ee82058dc8c743d4",
         "viewportWidths": [
           320,
           390,
@@ -2163,19 +2162,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖，以及文章頁在 320/390/768/1440 的渲染：左側「Happymoon 攀爬架」與標題可讀；右側為 GB-075 推播圖，未修改；商品卡用賣場攀爬架＋拱形架情境照（4:3）。"
+        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖，以及文章頁在 320/390/768/1440 的渲染：左側「Happymoon 攀爬架」與標題可讀；右側為 GB-075 推播圖，未修改；商品卡用賣場攀爬架＋拱形架情境照（4:3）。；2026-12-03 GB-082：右側原本的 GB-075 推播圖印有組合價格，封面不放價格，改用文章裡哥哥和弟弟爬上三角攀爬架的家庭照片（brothers-top.webp，構圖裁切保留兩人的臉），左欄文字不變；390／768／1440 實看可讀。"
       }
     },
     "/blog/elpheco/": {
       "identity": "ELPHECO",
       "image": "/assets/elpheco/cover.webp",
-      "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+      "imageSha256": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
       "source": "/assets/elpheco/cover-source.html",
-      "sourceSha256": "05e9187ecbb61d73bbf73448fee14f8ac35c869c3082286bc51bba9365cca43d",
+      "sourceSha256": "1c7d516cc1bf0fa44215d1f0504e4f620df2de320c491cbee0e3053da33e997a",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+        "imageSha256": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
         "viewportWidths": [
           320,
           390,
@@ -2184,7 +2183,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀；右側為本團推播圖，未修改。"
+        "reviewScope": "Grace 2026-12-03 GB-082：封面右側推播圖與商品卡上三款的價格列以白底遮掉（cover-source.html、product-card-source.html 加 .mask.price），檔期列沿用清理二的遮罩，左欄不放價格；看過 cover.webp 1600×1000、product-card.webp 1000×750，以及 320/390/768/1440 渲染：ELPHECO 字樣與標題可讀，圖上沒有價格、檔期與運費。"
       }
     },
     "/blog/yilan-kids-3d2n/": {
@@ -2254,13 +2253,13 @@
     "/blog/yookidoo-trixie/": {
       "identity": "Yookidoo",
       "image": "/assets/yookidoo-trixie/cover.webp",
-      "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+      "imageSha256": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
       "source": "/assets/yookidoo-trixie/cover-source.html",
-      "sourceSha256": "ada72152e5ce20007122aba4160559d5509b940377557bb479b3fe0acb3ae877",
+      "sourceSha256": "40ff7533f09ad9c6b6b9dd1356d91aea56fa8f67c2379a7c3b5a4bb68aa74397",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
+        "imageSha256": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
         "viewportWidths": [
           320,
           390,
@@ -2269,19 +2268,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 依 Hiram 回饋重做：右側分「浴缸裡玩／Yookidoo 戲水玩具」與「出門背／trixie 動物背包」兩格，全用賣場商品圖，不再出現滑板車；看過原圖與 320/390/768/1440 渲染，品牌字樣與標題可讀、不換行。"
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「洗澡時間玩得久一點、出門讓孩子自己背」與「照孩子怎麼玩水來挑」，不放價格；右欄「浴缸裡玩／Yookidoo 戲水玩具」與「出門背／trixie 動物背包」賣場商品圖；看過 1600 原圖與 320/390/768/1440 卡片寬度，品牌字樣與標題可讀、不換行。"
       }
     },
     "/blog/maylily-copper-pearl/": {
       "identity": "Maylily",
       "image": "/assets/maylily-copper-pearl/cover.webp",
-      "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+      "imageSha256": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
       "source": "/assets/maylily-copper-pearl/cover-source.html",
-      "sourceSha256": "5bdad29b2f408f7821b5885f497e344653c0b1a85ae6674bbbb12f27d7a68e68",
+      "sourceSha256": "0d77e0eb99c121925f7e275960d8c9a623612dc410333211e90fd7a79552413a",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
+        "imageSha256": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
         "viewportWidths": [
           320,
           390,
@@ -2290,7 +2289,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 maylily-copper-pearl cover.webp 原圖與 320/390/768/1440 渲染：Maylily 字樣與標題可讀，右欄單行不換行。"
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題、品項與「從出生用到吃副食品」，不放價格；右欄「包巾帽子圍兜，同花色一套」與包巾、睡窩商品圖；看過 1600 原圖與 320/390/768/1440 卡片寬度，Maylily 字樣與標題可讀，右欄單行不換行。"
       }
     },
     "/blog/janod-magnetibook/": {
@@ -2314,16 +2313,16 @@
         "reviewScope": "Grace 2026-12-02 看過 janod-magnetibook cover.webp 原圖與 320/390/768/1440 渲染：Janod 字樣與標題可讀；右欄為 Janod 官網商品圖，Hiram 照片補件後替換。"
       }
     },
-    "/blog/wenlu/": {
-      "identity": "問路",
-      "image": "/assets/wenlu/cover.webp",
-      "imageSha256": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
-      "source": "/assets/wenlu/cover-source.html",
-      "sourceSha256": "1c115b271ae5675eac273328efbd1026e6c592264dd767801de77c2818e134b6",
+    "/blog/solid-state-power-bank/": {
+      "identity": "固態電池行動電源",
+      "image": "/assets/guides/solid-state-power-bank/cover.webp",
+      "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
+      "source": "/assets/guides/solid-state-power-bank/cover-source.html",
+      "sourceSha256": "5a4226b1b03e0d8c983c613f0f8085707c2f452173749d252c95911345ffb77e",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
+        "imageSha256": "95b8af0e88ece1be8bce9f6865fb781e439ac28b6a35cc4299d5ea4d36806d37",
         "viewportWidths": [
           320,
           390,
@@ -2331,20 +2330,219 @@
           1440
         ],
         "mobileCardLegible": true,
-        "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 wenlu cover.webp 原圖與 320/390/768/1440 渲染：左欄「問路是什麼」與右欄單行「聽字音、選注音，答對就施法」不重複、可讀；右欄為站上既有的問路商店截圖（assets/works/wenlu）。"
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 GUXON 七色商品圖與四格選購重點。"
       }
     },
-    "/blog/kids-learning-apps/": {
-      "identity": "學習App",
-      "image": "/assets/kids-learning-apps/cover.webp",
-      "imageSha256": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
-      "source": "/assets/kids-learning-apps/cover-source.html",
-      "sourceSha256": "75f329032834306cfce18803d61700f9a7d656a259ce1b772026c4415971835d",
+    "/blog/lunar-new-year-trip-kids/": {
+      "identity": "春節",
+      "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
+      "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+      "source": "/assets/guides/lunar-new-year-trip-kids/cover-source.html",
+      "sourceSha256": "f9fff4c055f70071c70daa31a5515e9c72a100467dc8e309e0dfdf5dff002f08",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
+        "mobileCardLegible": true,
+        "note": "手稻雪場孩子學單板的站內家庭照完整保留在左側，右側卡片「春節帶孩子出國去哪」兩行可見、副標一行，不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/chiang-mai-chiang-rai-6-days/": {
+      "identity": "清邁",
+      "image": "/assets/guides/chiang-mai-chiang-rai-6-days/cover.webp",
+      "imageSha256": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+      "source": "/assets/guides/chiang-mai-chiang-rai-6-days/cover-source.html",
+      "sourceSha256": "4c02eff6d3fa5c848ae35bf02b868d441cb7c926f950c98d90a01010b296c21f",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "46b362a987c8b9557e55bbae000387de85f284c0469c2ccb236070c6686e9340",
+        "mobileCardLegible": true,
+        "note": "清邁塔佩門前一家人穿泰服的站內家庭照完整保留在左側，右側卡片「清邁＋清萊／親子 6 天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/baby-feeding-gear/": {
+      "identity": "寶寶餐具",
+      "image": "/assets/guides/baby-feeding-gear/cover.webp",
+      "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+      "source": "/assets/guides/baby-feeding-gear/cover-source.html",
+      "sourceSha256": "766194a153b66d74f99d49d8883feed73ebdfec23caef2110dba4d923c53764f",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "771a611a6a48d3d4d127af2aa79d637ea64f6bb220ee16e03df550f5740f0c68",
+        "mobileCardLegible": true,
+        "note": "孩子拿叉子自己吃飯的站內家庭照完整保留在左側，右側卡片「寶寶餐具怎麼選」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/yilan-rainy-day-kids/": {
+      "identity": "宜蘭",
+      "image": "/assets/guides/yilan-rainy-day-kids/cover.webp",
+      "imageSha256": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+      "source": "/assets/guides/yilan-rainy-day-kids/cover-source.html",
+      "sourceSha256": "2a42874f58686da4ca28d5933ccd8adb17ec92f3dbafb2eb90865daea5b2cc8a",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
+        "mobileCardLegible": true,
+        "note": "悅川親子館幼兒區的站內家庭照完整保留在左側，右側卡片「宜蘭下雨天」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/newborn-essentials/": {
+      "identity": "新生兒用品",
+      "image": "/assets/guides/newborn-essentials/cover.webp",
+      "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+      "source": "/assets/guides/newborn-essentials/cover-source.html",
+      "sourceSha256": "7eb9411fd2536e3f9814bcdcee3d8cedb30988200f93d843b7f01e83c20f7d71",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "54d856ec319a29516ce9960480ee12f301fd3a3a682118db04d9c6c6e7b26b1e",
+        "mobileCardLegible": true,
+        "note": "小獅王奶瓶的站內家庭照完整保留在左側，右側卡片「新生兒用品清單」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/kenting-kids-2d1n/": {
+      "identity": "墾丁",
+      "image": "/assets/guides/kenting-kids-2d1n/cover.webp",
+      "imageSha256": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+      "source": "/assets/guides/kenting-kids-2d1n/cover-source.html",
+      "sourceSha256": "045fe1d24fbbbc4f3353879754412c4521fb7361c2853cf69dd87e6fe0239e5f",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "bf99c7186b1567f18b348208c922f6ac6bf2c4e31e191a4b9a9c2dd87d48c5a2",
+        "mobileCardLegible": true,
+        "note": "站內凱撒椰林泳池與小木橋照片完整保留在左側，右側卡片「墾丁親子兩天一夜」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/christmas-gifts-kids/": {
+      "identity": "聖誕禮物",
+      "image": "/assets/guides/christmas-gifts-kids/cover.webp",
+      "imageSha256": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+      "source": "/assets/guides/christmas-gifts-kids/cover-source.html",
+      "sourceSha256": "9e5df8b6a555fca5bf464b0e76f5e77df1a9aee90febbbfee59d8609cbe9cd38",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "90c2d5783d129a9a5b0bc99630be4f7baa4d5beb964946246da457d393daf14a",
+        "mobileCardLegible": true,
+        "note": "站內兩兄弟玩 MiToy 米積木的照片完整保留在左側，右側卡片「聖誕禮物怎麼挑」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/leofoo-2d1n/": {
+      "identity": "六福",
+      "image": "/assets/guides/leofoo-2d1n/cover.webp",
+      "imageSha256": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+      "source": "/assets/guides/leofoo-2d1n/cover-source.html",
+      "sourceSha256": "25faa814748cf44c5e9df5e6a364f9c5d3596f11b751abe05a9a5a94857c69de",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "6c922cff5bdd280a32a744213feff3ba9a2e6d1e4d187fa472833ad5ac1d3f9c",
+        "mobileCardLegible": true,
+        "note": "六福莊客房外木棧道的站內影片截圖完整保留在左側，右側卡片「六福村＋六福莊」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/winter-break-north-taiwan-kids/": {
+      "identity": "寒假",
+      "image": "/assets/guides/winter-break-north-taiwan-kids/cover.webp",
+      "imageSha256": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+      "source": "/assets/guides/winter-break-north-taiwan-kids/cover-source.html",
+      "sourceSha256": "ff1e4ee2413914a48c2575304f0ed1182c069724c6ba783dc6a371a1768d7633",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "a0644e628d802bf11053648e563b115caaa42f14b67bcdbc8299670f5f313cf1",
+        "mobileCardLegible": true,
+        "note": "六福莊動物區一家人穿探險背心的站內照完整保留在左側，右側卡片「寒假玩北部怎麼排」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/when-to-learn-zhuyin/": {
+      "identity": "學注音",
+      "image": "/assets/when-to-learn-zhuyin/cover.webp",
+      "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+      "source": "/assets/when-to-learn-zhuyin/cover-source.html",
+      "sourceSha256": "57ed67364dfd364b8f5415a0a43c04b788d5f5812a4cf7ee24ebcc07a9a29096",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
+        "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
         "viewportWidths": [
           320,
           390,
@@ -2353,7 +2551,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 kids-learning-apps cover.webp 原圖與 320/390/768/1440 渲染：左欄「兒童學習 App 怎麼挑」與右欄單行「每一科，挑對工具就好」不重複、可讀；注音格為站上既有的問路商店截圖，其他科目只列名稱、不放他牌圖片。"
+        "reviewScope": "Grace 2026-12-02 看過 when-to-learn-zhuyin cover.webp 原圖與 320/390/768/1440 渲染：左欄「幾歲開始學注音？」與右欄單行「正音班、教材、App 怎麼看」不重複、可讀；紙本教材格為站上既有的ㄅㄆㄇ商店街套裝實拍（assets/kidsread），遊戲格為問路商店截圖。"
       }
     },
     "/blog/zhuyin-apps/": {
@@ -2377,16 +2575,16 @@
         "reviewScope": "Grace 2026-12-02 看過 zhuyin-apps cover.webp 原圖與 320/390/768/1440 渲染：左欄「注音 App 怎麼選」與右欄單行「認符號、寫筆順，還是讀故事」不重複、可讀；故事冒險格為站上既有的問路商店截圖，其他 App 只列名稱、不放他牌圖片。"
       }
     },
-    "/blog/when-to-learn-zhuyin/": {
-      "identity": "學注音",
-      "image": "/assets/when-to-learn-zhuyin/cover.webp",
-      "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
-      "source": "/assets/when-to-learn-zhuyin/cover-source.html",
-      "sourceSha256": "57ed67364dfd364b8f5415a0a43c04b788d5f5812a4cf7ee24ebcc07a9a29096",
+    "/blog/kids-learning-apps/": {
+      "identity": "學習App",
+      "image": "/assets/kids-learning-apps/cover.webp",
+      "imageSha256": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
+      "source": "/assets/kids-learning-apps/cover-source.html",
+      "sourceSha256": "cde928f68cce38a3da9aec4d3599a66247210d1dddbf029e608aa7d0cef1231b",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "5d08149338e248e21e3ebb65caa1bf19e7ab7646a73c5da2c795a46554db27e9",
+        "imageSha256": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
         "viewportWidths": [
           320,
           390,
@@ -2395,7 +2593,220 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-02 看過 when-to-learn-zhuyin cover.webp 原圖與 320/390/768/1440 渲染：左欄「幾歲開始學注音？」與右欄單行「正音班、教材、App 怎麼看」不重複、可讀；紙本教材格為站上既有的ㄅㄆㄇ商店街套裝實拍（assets/kidsread），遊戲格為問路商店截圖。"
+        "reviewScope": "Grace 2026-12-03 GB-082（Elio #103 建議）：左上徽章由「總表」改成「先對科目」（Elio 指定，避免與主標題「怎麼挑」重複），其餘不動；看過 kids-learning-apps cover.webp 1600×1000 原圖與 320/390/768/1440 渲染：左欄「兒童學習 App 怎麼挑」與右欄單行「每一科，挑對工具就好」可讀、不換行；注音格為站上既有的問路商店截圖，其他科目只列名稱、不放他牌圖片。"
+      }
+    },
+    "/blog/wenlu/": {
+      "identity": "問路",
+      "image": "/assets/wenlu/cover.webp",
+      "imageSha256": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
+      "source": "/assets/wenlu/cover-source.html",
+      "sourceSha256": "1c115b271ae5675eac273328efbd1026e6c592264dd767801de77c2818e134b6",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "3ce92c25c8e09c7fb60c2b9d71fc44d7d1a75459dfa3f956924d501475347997",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-02 看過 wenlu cover.webp 原圖與 320/390/768/1440 渲染：左欄「問路是什麼」與右欄單行「聽字音、選注音，答對就施法」不重複、可讀；右欄為站上既有的問路商店截圖（assets/works/wenlu）。"
+      }
+    },
+    "/blog/wenlu-price/": {
+      "identity": "問路",
+      "image": "/assets/wenlu-price/cover.webp",
+      "imageSha256": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+      "source": "/assets/wenlu-price/cover-source.html",
+      "sourceSha256": "b4dbe0f5e3e0d46b060c0d8a095b8e74bee0d9332f5da51bf16c6dc7103298f3",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d927651179580ff55daf3e8223325ab3434fda442acd5e9dbdf8c3f4b9828be7",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 wenlu-price cover.webp 原圖與 320/390/768/1440 渲染：「問路」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路 App 圖示與遊戲畫面（assets/works/wenlu）。"
+      }
+    },
+    "/blog/zhuyin-game-vs-flashcards/": {
+      "identity": "遊戲學注音",
+      "image": "/assets/zhuyin-game-vs-flashcards/cover.webp",
+      "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+      "source": "/assets/zhuyin-game-vs-flashcards/cover-source.html",
+      "sourceSha256": "c63c7f6a0d1b983699ee71baab0583d24ce8d730e4a032623ee7a154b62c7ec2",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "0883647abf9e6c7c7183e3b117d6706ab4f95d80b1956df58f40893776fac9fa",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 zhuyin-game-vs-flashcards cover.webp 原圖與 320/390/768/1440 渲染：「遊戲學注音」字樣與標題可讀，右欄單行不換行；右欄為站上既有的問路遊戲畫面（assets/works/wenlu）。"
+      }
+    },
+    "/blog/kids-typing/": {
+      "identity": "學打字",
+      "image": "/assets/kids-typing/cover.webp",
+      "imageSha256": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+      "source": "/assets/kids-typing/cover-source.html",
+      "sourceSha256": "92054061e81580c574736e87788c4712a7f9edc7f7e508fc0e999b4c68f7186c",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 kids-typing cover.webp 原圖與 320/390/768/1440 渲染：「學打字」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
+      }
+    },
+    "/blog/kids-english-apps/": {
+      "identity": "幼兒英文 App",
+      "image": "/assets/kids-english-apps/cover.webp",
+      "imageSha256": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+      "source": "/assets/kids-english-apps/cover-source.html",
+      "sourceSha256": "a13ab9a22643604a7ad0ef688e54f5f5cc75cb41b23a1fa582fd9b6b5f554a01",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 kids-english-apps cover.webp 原圖與 320/390/768/1440 渲染：「幼兒英文 App」字樣與標題可讀，右欄單行不換行；右欄照片沿用站上 BuddyPhones 文章的在恩、在熙照片，未裁到臉。"
+      }
+    },
+    "/blog/grade1-prep/": {
+      "identity": "小一先修",
+      "image": "/assets/grade1-prep/cover.webp",
+      "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+      "source": "/assets/grade1-prep/cover-source.html",
+      "sourceSha256": "3fbbd0368db703eec6a9ff7614abacf724f2885f68b47e2ee06b7cbd00a261e9",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "e45a41d279d308a666a347523b83ec2481a9f5680c2f62a6ea97ac6ac501a06a",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace 寫稿助手",
+        "reviewScope": "Grace 寫稿助手 2026-12-02 看過 grade1-prep cover.webp 原圖與 320/390/768/1440 渲染：「小一先修」字樣與標題可讀，右欄單行不換行；純文字封面，沒有照片。"
+      }
+    },
+    "/blog/hummus-breakfast/": {
+      "identity": "鷹嘴豆泥早餐",
+      "image": "/assets/guides/hummus-breakfast/cover.webp",
+      "imageSha256": "908cc05a5034484e802f04977e69bb3343b38079123446dac913e6db79d1727f",
+      "source": "/assets/guides/hummus-breakfast/cover-source.html",
+      "sourceSha256": "98c54f594d2658494429e7867d7fd19e1b85815d8dea22fd541afa97fd8b13aa",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "908cc05a5034484e802f04977e69bb3343b38079123446dac913e6db79d1727f",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 Wave 商品圖（抹麵包、配炒菇）。"
+      }
+    },
+    "/blog/kids-travel-packing-list/": {
+      "identity": "出國行李清單",
+      "image": "/assets/guides/kids-travel-packing-list/cover.webp",
+      "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+      "source": "/assets/guides/kids-travel-packing-list/cover-source.html",
+      "sourceSha256": "1c1de332378aba359bb28d5435a43c3055e3c6c73fa81da514c3d2d0c63f4107",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+        "mobileCardLegible": true,
+        "note": "站內 Ki ET LA 一家出遊照完整保留在左側，右側卡片「帶孩子出國行李清單」兩行、副標一行可見；左右內容不重複。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/english-picture-books/": {
+      "identity": "英文繪本",
+      "image": "/assets/guides/english-picture-books/cover.webp",
+      "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+      "source": "/assets/guides/english-picture-books/cover-source.html",
+      "sourceSha256": "3ca5cd8a36fa4670f0c76f28afce446a9f423600255bba0a981e88ec8d636328",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+        "mobileCardLegible": true,
+        "note": "兩兄弟在沙發上一起看書的站內家庭照完整保留在左側，右側卡片「英文繪本怎麼挑」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/playmobil/": {
+      "identity": "Playmobil",
+      "image": "/assets/playmobil/cover.webp",
+      "imageSha256": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
+      "source": "/assets/playmobil/cover-source.html",
+      "sourceSha256": "d6ec6ce76e5e35f69e26ea5cf50136eb9bd16b575073628503a1d495548a1289",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「人偶加場景」與「自己組、自己編故事」，不放價格；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765、5160）；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     }
   }

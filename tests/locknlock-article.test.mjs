@@ -43,7 +43,8 @@ test('unique real short clips are lazy, muted, inline, automatic loops without e
   assert.match(read('blog/locknlock/loops.js'),/visibilitychange/);
 });
 test('article titles name the reader choices directly and short loops remain two columns on mobile',()=>{
-  assert.match(html,/<em>兒童水壺、吸管杯與容量比較<\/em>/);
+  assert.match(html,/<em>450／500ml、吸管杯與不鏽鋼比較<\/em>/); // 全站審查 2026-12-02 B-6：標題改成「樂扣兒童水壺怎麼選」
+  assert.match(html,/<table><caption>七款容量、喝法一次比較<\/caption>/);
   assert.doesNotMatch(html,/先想誰喝/);
   const css=read('blog/locknlock/locknlock.css');
   assert.match(css,/\.loop-grid\{display:grid;grid-template-columns:repeat\(2,minmax\(0,1fr\)\)/);

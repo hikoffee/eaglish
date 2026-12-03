@@ -29,16 +29,16 @@ test('article uses the frozen seven-section structure and one public H1', () => 
   for (const sentence of [
     '我們和心窪生活的朋友，在教會認識很多年了，也常去宜蘭住他們家。',
     '做了三個半小時，<br>兩台木車還沒完成',
-    'NT$6,800 是一張桌板、兩張椅板的升級套件，不含木架',
+    '升級套件是一張桌板、兩張椅板，不含木架',
     '心窪生活是我們認識多年的朋友；使用本文推薦折扣碼購買，我們可能獲得分潤。',
   ]) assert.ok(html.includes(sentence), sentence);
   // The shared related-reading shelf (build-content-hubs) is not part of the frozen editorial text.
   const main = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '').replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g, '');
   const visible = main.replace(/<script\b[\s\S]*?<\/script>/gi, '').replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<[^>]*>/g, ' ');
-  assert.equal(editorialCount(visible), 1875); // 1960 before 2026-12-02 included the old 85-character related-reading list.
+  assert.equal(editorialCount(visible), 1817); // 1873 → 1834 after GB-082 (Hiram 2026-12-03, Bingo 決定) removed the five official prices; → 1817 after the Hallmark layer dropped the eyebrow and the 01–07 section labels. 1960 before 2026-12-02 included the old 85-character related-reading list; 1875 → 1873 after 全站審查 C-9 replaced the opening AI paragraph with an item guide and retitled the H1.
   const css = readFileSync(resolve(root, 'blog/shinwa-living/shinwa.css'), 'utf8');
   assert.match(css, /\[data-article-key="shinwaLiving"\] \.story-photo\{padding:0;border:0;background:transparent;box-shadow:none\}/);
-  assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:1\.347fr 1\.705fr 1\.544fr;align-items:start/);
+  assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:minmax\(0,1\.347fr\) minmax\(0,1\.705fr\) minmax\(0,1\.544fr\);align-items:start/);
   assert.match(css, /\.cat-gallery img\{display:block;width:100%;height:auto;max-height:none;object-fit:contain\}/);
 });
 
