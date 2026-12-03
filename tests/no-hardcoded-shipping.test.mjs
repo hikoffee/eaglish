@@ -180,211 +180,26 @@ export function scanSite() {
 // 以「檔案 → 片段」列出：片段＝命中處前後各 12 字（不跨句），要完全一樣才放行。
 // 所以舊頁新加一句寫死的運費或日期、或改動了白名單那句，都會被擋下來。
 // 2026-12-02 在 origin/main e754fed 上產生，併入 95ebcdd、5661cac 後更新；其他 PR 改掉某句後，測試會印警告列出要刪的條目（不 fail）。
+// 2026-12-03 grace/cleanup-hardcoded-1 清掉所有寫死的結束日、運費、免運門檻與出貨日；只剩下面「尚未開團／剛開團的開團日」，
+// Elio 12/2 跟進清單說 aisenuo、elodie 的開團日可留（結束日已改成「結束日依團購頁為準」），giaretti 同樣只留開團日。
+// 開團日過了之後，這幾句改寫或刪掉時一併刪條目。
 // 重新產生：先把要清的條目刪掉跑 `node --test tests/no-hardcoded-shipping.test.mjs`，失敗訊息會列出所有未放行的片段。
 export const LEGACY_ALLOWLIST = {
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 data/guides/play-mat-guide.json 這幾句後，刪掉這組條目。
-  "data/guides/play-mat-guide.json": [
-    "11/17 之後的訂單約 12 月中出貨", // 出貨日期
-  ],
-  // 開團日 12/7（尚未開團）；結束日已改成依團購頁為準（PR #41 併 main，Elio 12/2：aisenuo 開團日可留）。開團日過了改寫或刪句時一併刪。
+  // 開團日 12/7（尚未開團）；結束日已改成依團購頁為準。H2 是 PR #41 的「挑好要哪一把」（兩把剪刀）。
   "blog/aisenuo-scissors/index.html": [
     "12/7 開團，結束日依團購頁為準", // 團購日期（開團日）
     "挑好要哪一把，12/7 開團", // 團購日期（開團日）
     "2026/12/7 開團，結束日依團購頁為準", // 團購日期（開團日）
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/brush-baby/index.html 這幾句後，刪掉這組條目。
-  "blog/brush-baby/index.html": [
-    "11/23 開團，團購到 12/02", // 團購日期
-    "11/23 開團，團購到 12/02 23:59", // 團購日期
-    "先決定孩子的年齡階段，團購到 12/02", // 團購日期
-    "團購 2026/11/23～12/02 23:59", // 團購日期
-    "Baby 兒童電動牙刷（團購到 12/02 23:59）", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/elodie-inchblue/index.html 這幾句後，刪掉這組條目。
+  // 開團日 12/3；結束日已改成依團購頁為準。
   "blog/elodie-inchblue/index.html": [
-    "12/3 開團，團購到 12/9", // 團購日期
-    "先量好腳長，12/3 開團", // 團購日期
-    "團購 2026/12/3～12/9", // 團購日期
+    "12/3 開團，結束日依團購頁為準", // 團購日期（開團日）
+    "先量好腳長，12/3 開團", // 團購日期（開團日）
+    "2026/12/3 開團，結束日依團購頁為準", // 團購日期（開團日）
   ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/elpheco/index.html 這幾句後，刪掉這組條目。
-  "blog/elpheco/index.html": [
-    "ELPHECO 感應垃圾桶團購到 12/31：靠近就開蓋，30L 除", // 團購日期
-    "這次團購 12/01 到 12/31，30L", // 團購日期
-    "團購到 12/31", // 團購日期
-    "選好要放的位置，團購到 12/31", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/giaretti/index.html 這幾句後，刪掉這組條目。
+  // 開團日 12/31（尚未開團）；FAQ 原本的「2027/1/6 結束」已拿掉。
   "blog/giaretti/index.html": [
-    "這一檔 2026/12/31 開團、2027/1/6 結束", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/happymoon/index.html 這幾句後，刪掉這組條目。
-  "blog/happymoon/index.html": [
-    "攀爬架四色預計 12 月底前出貨", // 出貨日期
-    "架是預購，四個顏色預計 12 月底前出貨", // 出貨日期
-    "運費：單筆 NT$100，同一個地址滿 NT$3,000 免運", // 運費金額、免運門檻
-    "單筆運費 NT$100，同地址滿 NT$3,000 免運，寄台灣本島、澎湖、金門", // 運費金額、免運門檻
-    "同地址滿 NT$3,000 免運，滿 NT$12,000 起另有滿額贈", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/ilovekids-rotating-bookcase/index.html 這幾句後，刪掉這組條目。
-  "blog/ilovekids-rotating-bookcase/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-    "這一檔團購 2026/11/19～11/28 晚上 23:59，旋轉", // 團購日期
-    "轉書櫃和第四層都是預購，11/30 起陸續出貨，2～3 個工作天內寄完", // 出貨日期
-    "運費：台灣本島滿 NT$2,399 免運，單買書櫃就過門檻", // 免運門檻
-    "團購 2026/11/19～11/28 晚上 23:59", // 團購日期
-    "NT$2,099，本島滿 NT$2,399 免運", // 免運門檻
-    "量好位置，11/28 前下單", // 團購日期
-    "11/30 起陸續出貨", // 出貨日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kids-active-toys/index.html 這幾句後，刪掉這組條目。
-  "blog/kids-active-toys/index.html": [
-    "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
-    "整理五樣怎麼挑，台灣本島滿 $1,500 免運", // 免運門檻
-    "這檔放電神器團開到 11/22，這篇整理五樣：Nadle", // 團購日期
-    "團購 11/12～11/22，台灣本島滿 $1,500 免運，這五樣單買一樣就過門檻", // 免運門檻、團購日期
-    "是預購，12 月下旬陸續出貨", // 出貨日期
-    "是預購，12 月中下旬陸續出貨", // 出貨日期
-    "是預購，12 月中旬陸續出貨", // 出貨日期
-    "團購 11/12～11/22", // 團購日期
-    "台灣本島滿 $1,500 免運，未滿運費 $100", // 運費金額、免運門檻
-    "、Nadle S900 12 月下旬陸續出貨", // 出貨日期
-    "團購到 11/22，選好款式就能下單", // 團購日期
-    "團購 2026/11/12～11/22", // 團購日期
-    "台灣本島滿 $1,500 免運，外島要先問客服運費，這", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread/index.html": [
-    "11/30 開團套組：照年齡直接選一組", // 團購日期
-    "11/30（一）開團後到開團下單", // 團購日期
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread-chinese/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread-chinese/index.html": [
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread-english/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread-english/index.html": [
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread-pen/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread-pen/index.html": [
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread-phonics-roadmap/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread-phonics-roadmap/index.html": [
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kidsread-zhuyin/index.html 這幾句後，刪掉這組條目。
-  "blog/kidsread-zhuyin/index.html": [
-    "KidsRead 團購 11/30（一）開團", // 團購日期
-    "KidsRead 這一檔 2026/11/30（一）開團", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/kietla-kids-sunglasses/index.html 這幾句後，刪掉這組條目。
-  "blog/kietla-kids-sunglasses/index.html": [
-    "內（不含六日）出貨，本島運費 100 元，單筆滿 2,500 元免運", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/maylily-copper-pearl/index.html 這幾句後，刪掉這組條目。
-  "blog/maylily-copper-pearl/index.html": [
-    "滿 NT$3,000 免運", // 免運門檻
-    "每筆運費 NT$80、滿 NT$3,000 免運", // 運費金額、免運門檻
-    "想湊滿 NT$3,000 免運，可以和朋友一起挑", // 免運門檻
-    "每筆運費 NT$80，滿 NT$3,000 免運", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/meroware/index.html 這幾句後，刪掉這組條目。
-  "blog/meroware/index.html": [
-    "本島運費 100 元，單筆滿 1,500 元免運，外島運費 250 元", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/momax-locator/index.html 這幾句後，刪掉這組條目。
-  "blog/momax-locator/index.html": [
-    "這一檔 11/1–11/30", // 團購日期
-    "滿額免運：超商取貨滿 NT$699、宅配滿 NT$1,200", // 免運門檻
-    "賣場標示檔期 11/1–11/30，下單後五個工作天內寄出", // 團購日期
-    "貨滿 NT$699、宅配滿 NT$1,200 免運", // 免運門檻
-    "賣場標示本檔期 11/1–11/30，下單後五個工作天內寄出", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/play-mat-guide/index.html 這幾句後，刪掉這組條目。
-  "blog/play-mat-guide/index.html": [
-    "11/17 之後的訂單約 12 月中出貨", // 出貨日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/playzu/index.html 這幾句後，刪掉這組條目。
-  "blog/playzu/index.html": [
-    "麼搭，再確認拼接、清潔與滿 NT$3,000 免運", // 免運門檻
-    "本島訂單滿 NT$3,000 免運", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/shoumaji/index.html 這幾句後，刪掉這組條目。
-  "blog/shoumaji/index.html": [
-    "這一檔團購到 12/27：XS 每包 3 片 298", // 團購日期
-    "本島運費 110 元，滿 2,000 元免運", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/yookidoo-trixie/index.html 這幾句後，刪掉這組條目。
-  "blog/yookidoo-trixie/index.html": [
-    "滿 NT$3,000 免運送疊疊杯", // 免運門檻
-    "每筆運費 NT$80、滿 NT$3,000 免運，單筆滿 NT$3,000 再送一組 Yookidoo", // 運費金額、免運門檻
-    "每筆運費 NT$80，滿 NT$3,000 免運", // 運費金額、免運門檻
-    "滿 NT$3,000 免運並送捉迷藏疊疊杯", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 blog/zoofamily-kids-camera/index.html 這幾句後，刪掉這組條目。
-  "blog/zoofamily-kids-camera/index.html": [
-    "台灣本島同址運費 NT$100，不論件數", // 運費金額
-    "單筆滿 NT$2,500 免運，所以買任何一台相機都會", // 免運門檻
-    "台灣本島同址運費 NT$100，單筆滿 NT$2,500 免運", // 運費金額、免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261117-kids-active-toys-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261117-kids-active-toys-pm/index.html": [
-    "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
-    "整理五樣怎麼挑，台灣本島滿 $1,500 免運", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261119-ilovekids-am/index.html 這幾句後，刪掉這組條目。
-  "go/20261119-ilovekids-am/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261120-kids-active-toys-am/index.html 這幾句後，刪掉這組條目。
-  "go/20261120-kids-active-toys-am/index.html": [
-    "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
-    "整理五樣怎麼挑，台灣本島滿 $1,500 免運", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261121-ilovekids-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261121-ilovekids-pm/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261121-playzu-am/index.html 這幾句後，刪掉這組條目。
-  "go/20261121-playzu-am/index.html": [
-    "麼搭，再確認拼接、清潔與滿 NT$3,000 免運", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261122-ilovekids-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261122-ilovekids-pm/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261122-kids-active-toys-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261122-kids-active-toys-pm/index.html": [
-    "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
-    "整理五樣怎麼挑，台灣本島滿 $1,500 免運", // 免運門檻
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261123-brushbaby-am/index.html 這幾句後，刪掉這組條目。
-  "go/20261123-brushbaby-am/index.html": [
-    "11/23 開團，團購到 12/02", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261124-ilovekids-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261124-ilovekids-pm/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/20261125-ilovekids-pm/index.html 這幾句後，刪掉這組條目。
-  "go/20261125-ilovekids-pm/index.html": [
-    "間、孩子好拿的地方，以及這一檔 11/19～11/28 的價格、出貨與 DIY", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/elpheco/index.html 這幾句後，刪掉這組條目。
-  "go/elpheco/index.html": [
-    "ELPHECO 感應垃圾桶團購到 12/31：靠近就開蓋，30L 除", // 團購日期
-  ],
-  // TODO：等「移除結束日／運費」跟進 PR 清掉 go/kids-active-toys/index.html 這幾句後，刪掉這組條目。
-  "go/kids-active-toys/index.html": [
-    "兒童放電神器團購 11/12～11/22：Nadle S900", // 團購日期
-    "整理五樣怎麼挑，台灣本島滿 $1,500 免運", // 免運門檻
+    "這一檔 2026/12/31 開團，結束日依團購頁為準", // 團購日期（開團日）
   ],
 };
 
@@ -428,8 +243,10 @@ test('抽文字：JSON-LD、meta description 會掃到，一般 <script> 不掃'
 });
 
 test('白名單以「檔案＋片段」為單位：舊頁新加的寫死句子不會被放行', () => {
-  const [file, list] = Object.entries(LEGACY_ALLOWLIST)[0];
-  assert.ok(allowed({file, snippet: list[0]}));
+  // 白名單清空後仍要能跑：沒有條目就只確認什麼都不放行。
+  const [file, list] = Object.entries(LEGACY_ALLOWLIST)[0] || ['blog/example/index.html', ['團購到 12/31']];
+  if (LEGACY_ALLOWLIST[file]) assert.ok(allowed({file, snippet: list[0]}));
+  else assert.ok(!allowed({file, snippet: list[0]}));
   assert.ok(!allowed({file, snippet: '最後一天了，團購到 12/31，運費 NT$80'}));
   assert.ok(!allowed({file: 'blog/not-in-allowlist/index.html', snippet: list[0]}), '別的檔案不能借用同一句');
 });
