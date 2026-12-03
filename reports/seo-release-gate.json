@@ -25,7 +25,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16867
+      "index": 16842
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 15741
+      "index": 15727
     },
     {
       "level": "warn",
@@ -74,21 +74,21 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9509
+      "index": 9523
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13164
+      "index": 13139
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13686
+      "index": 13661
     },
     {
       "level": "warn",
@@ -102,7 +102,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 13811
+      "index": 13806
     },
     {
       "level": "warn",
@@ -116,7 +116,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13646
+      "index": 13641
     },
     {
       "level": "warn",
@@ -172,7 +172,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/christmas-gifts-kids/index.html",
-      "index": 7492
+      "index": 7487
     },
     {
       "level": "warn",

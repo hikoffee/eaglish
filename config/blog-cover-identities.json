@@ -2168,13 +2168,13 @@
     "/blog/elpheco/": {
       "identity": "ELPHECO",
       "image": "/assets/elpheco/cover.webp",
-      "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+      "imageSha256": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
       "source": "/assets/elpheco/cover-source.html",
-      "sourceSha256": "05e9187ecbb61d73bbf73448fee14f8ac35c869c3082286bc51bba9365cca43d",
+      "sourceSha256": "272235eb6444d9e15a8425b396eb86250a12e0b59a521e2772dc0dd3a044ccaf",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+        "imageSha256": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
         "viewportWidths": [
           320,
           390,
@@ -2183,7 +2183,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀；右側為本團推播圖，未修改。"
+        "reviewScope": "Grace 2026-12-03 清理二：封面左欄拿掉「本島免運」徽章，右側推播圖的檔期列「12/1 – 12/31 任選兩件再 95 折」以同色底遮掉（cover-source.html 加 .mask），商品卡改由 product-card-source.html 依同一張推播圖重排並遮掉檔期列；看過 cover.webp 1600×1000、product-card.webp 1000×750，以及文章、選物誌列表、首頁商品卡在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀，圖上不再有檔期與運費。"
       }
     },
     "/blog/yilan-kids-3d2n/": {
