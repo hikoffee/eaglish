@@ -639,7 +639,7 @@
       "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
       "productNames": [],
       "productId": null,
-      "description": "聖誕禮物給小孩怎麼挑：0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。附預算怎麼分、出貨時間和團購價。",
+      "description": "聖誕禮物給小孩怎麼挑：先看孩子現在怎麼玩。0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。",
       "image": "/assets/guides/christmas-gifts-kids/cover.webp",
       "alt": "聖誕禮物怎麼挑：依年齡挑，玩具、相機到體驗",
       "cluster": "family",
@@ -665,7 +665,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a334a86cf9ef24acfcdb32b3e72165ea2ed9f2eaf03dd76eaf572d078bac3c99"
+      "sourceHash": "635ae7a0c494bb7640c8851573f511bb0b3c70c7357a65db250abd06faf93b94"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -2019,7 +2019,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "3c309e3ce0e8749a816ad886c91464612be8b0ecc8e1bdb37ed82797c153f113"
+      "sourceHash": "5a14c211c18fbdf4efbeea85437d8046604b0b5ad26a951adf06a4b51dc96869"
     },
     {
       "slug": "kids-learning-apps",
@@ -2050,7 +2050,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "71599944130574c6ecfaba5ab7f4fb0fc8c7fe62dd2562e422a7e4e0957b8f17"
+      "sourceHash": "aefd48b17fe99e64cc2256531404f77e3a428d585b9deea15624f075feb33762"
     },
     {
       "slug": "kids-travel-packing-list",
@@ -2060,7 +2060,7 @@
       "intent": "Migrated guide (出國清單): 帶小孩出國 行李清單, 帶小孩出國, 親子出國行李清單",
       "productNames": [],
       "productId": null,
-      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶，和這幾樣團購的價格與運費。",
+      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶。",
       "image": "/assets/guides/kids-travel-packing-list/cover.webp",
       "alt": "帶孩子出國行李清單：推車、收納、睡覺、防曬",
       "cluster": "family",
@@ -2086,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "cecbeca2adaaf5838cd959e7b1450a2a68195789d8f0964fc6f8ef4069f8a6df"
+      "sourceHash": "a6343b7b15c06c6c939f615089a613f909218a36db97b27025d58fcb8e19ae35"
     },
     {
       "slug": "kids-typing",
@@ -2116,7 +2116,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "077b28d065e0eb551dc6a9ec5913ac2347d3425c1954eb66bd5aff6c4a55b394"
+      "sourceHash": "e33d0235400cb9c6c266519a6a58d1ac445b5144d91897bd5a86462ee370f775"
     },
     {
       "slug": "kidsread",
@@ -2349,7 +2349,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "7fac33ae7e7a76e84275c3076a7b4dff67f6b0a40278644b354108ab43453ad8"
+      "sourceHash": "0ac62c9a38503bc1b518f7abeb94cf105e6b037edb694bbf261e724b4443be02"
     },
     {
       "slug": "kinyo",
@@ -2938,7 +2938,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "11c41e116df4f7f0e178d32b064e13a25e36bcfa76323c65fcbf1cc3f151e4f5"
+      "sourceHash": "080eca78f9eacbce1fd4850821f6ce6dec6e8062a3acf7e621116c43562cb0fc"
     },
     {
       "slug": "osmo",
@@ -3003,7 +3003,7 @@
       "intent": "Migrated guide (選購比較): 遊戲地墊推薦, 遊戲地墊, 兒童地墊怎麼選",
       "productNames": [],
       "productId": null,
-      "description": "遊戲地墊推薦怎麼挑：先量客廳空間，再從折疊式、捲式、巧拼和圍欄組四種裡選。比較 Alzipmat 折疊地墊、捲式地墊、圍欄遊戲場的尺寸與團購價，Playzu 巧拼的拼接與清潔，加上我們家用帳篷小山屋、Sobble 折疊地墊和 Playzu 巧拼的心得。",
+      "description": "遊戲地墊推薦怎麼挑：先量客廳空間，再看要不要常收起來，從折疊式、捲式、巧拼和圍欄組四種裡選。加上我們家用帳篷小山屋、Sobble 折疊地墊和 Playzu 巧拼的心得，學走路前後怎麼換、清潔收納要注意什麼。",
       "image": "/assets/guides/play-mat-guide/cover.webp",
       "alt": "遊戲地墊怎麼選：折疊、捲式、巧拼、圍欄",
       "cluster": "family",
@@ -3027,7 +3027,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "b9922980c75be0698babd7cba64b4a3e741a6cc9767b9dffc70b8050d4e77fee"
+      "sourceHash": "78f45c264582cecd9ce8938e8d9c3f7c6c91b2cfcd4a97cf5e731f3b76f71a70"
     },
     {
       "slug": "playmobil",
@@ -4037,7 +4037,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "74cdcb7dc77f66b9fea13587333be804eb5423bea64f663ed35380df1f843d5c"
+      "sourceHash": "7c1cf7f4f37a269ff06786eadb060986a492d4c685eff3c07941ef0c4f5b856a"
     },
     {
       "slug": "zhuyin-game-vs-flashcards",
@@ -4067,7 +4067,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "48fd256050d149224acbf8ee7eabe1dd4184498deca700edae609e5ddd5bbdac"
+      "sourceHash": "fc2ddb6e4984904339ef413960215a60b640d5c5382c5ce1e6a6d8660ac398be"
     },
     {
       "slug": "zoofamily-kids-camera",
