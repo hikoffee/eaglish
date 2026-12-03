@@ -1,6 +1,6 @@
 {
   "schema": "eaglish.article-package/v1",
-  "editorialStatus": "Grace 新寫 /blog/playmobil/（Kingdom GB-081）；與 /blog/luk/ 分開、互相內連；沒有家用紀錄，不寫第一手經驗。",
+  "editorialStatus": "Grace 新寫 /blog/playmobil/（Kingdom GB-081）；與 /blog/luk/ 分開、互相內連；沒有家用紀錄，不寫第一手經驗。；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格卡片與價格表，改寫成使用體驗、適合誰、值不值得買。",
   "identity": {
     "slug": "playmobil",
     "title": "Playmobil 聖誕特賣怎麼挑？降臨曆、1.2.3 幼幼款和場景盒整理"
@@ -53,7 +53,7 @@
     "brand": "Playmobil聖誕特賣",
     "category": "扮演玩具",
     "journalCategory": "母嬰",
-    "excerpt": "德國 Playmobil 聖誕特賣：降臨曆 12 款 NT$888 起，1.2.3 幼幼款、車子救援、城堡和提盒 44 款 NT$444 起，滿 NT$1,000 起有滿額贈。",
+    "excerpt": "德國 Playmobil 聖誕特賣：降臨曆適合誰、1.2.3 幼幼款和場景盒怎麼挑、值不值得買。",
     "readLabel": "看降臨曆和場景盒怎麼挑 →",
     "cover": "/assets/playmobil/cover.webp",
     "card": "/assets/playmobil/cover.webp",
@@ -70,7 +70,7 @@
         1440
       ],
       "reviewer": "Grace",
-      "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765 諾亞方舟、5160 開盒），左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
+      "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「人偶加場景」與「自己組、自己編故事」，不放價格；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765、5160）；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
     },
     "catalogKey": "playmobil",
     "displayName": "德國 Playmobil 聖誕特賣"

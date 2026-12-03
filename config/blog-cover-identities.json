@@ -789,13 +789,13 @@
     "/blog/luk/": {
       "identity": "LUK",
       "image": "/assets/guides/luk/cover.webp",
-      "imageSha256": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
+      "imageSha256": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
       "source": "/assets/guides/luk/cover-source.html",
-      "sourceSha256": "feddead97cd8266baa2c8cf7aeebfe32952cbfdc1dd58d6a8d45dfa59261b99a",
+      "sourceSha256": "dd8b44309605d0a216ef0d9ae6a757652425e3b30ea03ad438b671ebe234ea01",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
+        "imageSha256": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
         "viewportWidths": [
           320,
           390,
@@ -804,7 +804,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照，左右內容不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度，品牌字樣與標題可讀。"
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「2 歲到小學、照程度一階一階挑」與「VA 到 VDB 八個系列」，不放價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     },
     "/blog/sobble-mat/": {
@@ -2791,13 +2791,13 @@
     "/blog/playmobil/": {
       "identity": "Playmobil",
       "image": "/assets/playmobil/cover.webp",
-      "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+      "imageSha256": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
       "source": "/assets/playmobil/cover-source.html",
-      "sourceSha256": "c710aa3e518c898f3e6aa93fc07cbc6f6a317bdb411051d923dd6607d6ff7134",
+      "sourceSha256": "d6ec6ce76e5e35f69e26ea5cf50136eb9bd16b575073628503a1d495548a1289",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+        "imageSha256": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
         "viewportWidths": [
           320,
           390,
@@ -2806,7 +2806,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765 諾亞方舟、5160 開盒），左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
+        "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「人偶加場景」與「自己組、自己編故事」，不放價格；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765、5160）；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     }
   }
