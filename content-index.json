@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "7b18bf8169dbd447a2f79d86e6e8d4fb130b11464c1c946434e8f094b0f387dd"
+      "sourceHash": "c702207cfdf2872929bb707ebbd99ec59dd7a2cedc0f7316cb49dc235cc164ed"
     },
     {
       "slug": "aisenuo-scissors",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e092155a662bf46982ae787ec9ae7dea23521ba640f18e1f07bc47c2c075dc09"
+      "sourceHash": "27e58888c5f3a5f78263aa33bfd91147b5948d96294e88eea4f062340f1538a6"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1438,7 +1438,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "cba28a8af73320eaffaa1e9e9316eade55b194454f649a45559838f71cba0e1f"
+      "sourceHash": "f6a9c0ac777acaa620a1a03de804bafdb9d62d005a5c133e44294ffde593879c"
     },
     {
       "slug": "happymoon",
@@ -1774,7 +1774,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "2e4876200248d390f1caf1efc1ee30ce4ceb27ab3d7ba80bac96bb15b1be8022"
+      "sourceHash": "10d999f5749bfa7cb37cf3bb08a180e2ee3c68ebcbebcf9053bb04fef1b16c1a"
     },
     {
       "slug": "kamee",
@@ -2086,42 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "33b97be5337c45460e9296021f1ecaaa0c4bc5b2a6096b377cb6d5f847512c03"
-    },
-    {
-      "slug": "kids-trip-charging",
-      "url": "https://www.eaglish.store/blog/kids-trip-charging/",
-      "title": "帶小孩出遊充電怎麼準備：行動電源、充電線、萬國轉接頭怎麼帶",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",
-      "productNames": [],
-      "productId": null,
-      "description": "帶小孩出遊行動電源要帶多大？先算這趟要充幾台、離開插座多久，再決定行動電源、充電線和萬國轉接頭。整理出門一天、過夜、出國各要準備什麼，行動電源怎麼看容量和能不能登機，轉接頭為什麼不會變壓。",
-      "image": "/assets/guides/kids-trip-charging/cover.webp",
-      "alt": "帶小孩出遊充電：行動電源、充電線、萬國轉接頭",
-      "cluster": "family",
-      "relatedArticles": [
-        "guxon",
-        "kinyo-adapter",
-        "kinyo-travel-pot",
-        "flying-with-baby"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "帶小孩出遊 行動電源",
-        "親子出遊充電",
-        "萬國轉接頭 怎麼選",
-        "行動電源 容量",
-        "GUXON 極方塊",
-        "KINYO 萬國轉接頭"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "cdd8ae7016e04fd1646403a8e3bf5d2fc393c4a16f5c67ee2c988cd40516fb39"
+      "sourceHash": "fd291d4487366ab47917cef13e307e5bfb0986a55adca97ee3aaa457ad2ebe2b"
     },
     {
       "slug": "kids-typing",
@@ -2430,7 +2395,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "42cae4e99d2b868d98e694f0dd9e440d398e3df2b59c3ad8b782ea9caaf5c0c8"
+      "sourceHash": "aeff7292605e82a00d9527176b466e906e41c0d80d41c7ac8aedc5867ab65aac"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2453,7 +2418,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "d8585fd5c3740a204a868b5f5a2fd0fafe0ced2bedbe760bbf4d90b042f960fe"
+      "sourceHash": "b736ff3f0209f9886027b123af7419c1fa963f203279794e3bd8d780cd7e8c14"
     },
     {
       "slug": "knsh",
@@ -2537,7 +2502,7 @@
       "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 飛機",
       "productNames": [],
       "productId": null,
-      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，和 2026 年搭飛機帶行動電源的規定：只能隨身、不能託運、容量用 Wh 算，台灣從 2026 年 4 月 8 日起每人最多帶 2 個、機上不能使用也不能充電；再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
+      "description": "全家出國，手機、相機、平板都要充電。這篇整理行動電源怎麼挑和 2026 年搭飛機規定：只能隨身不能託運、每人最多 2 個、容量用 Wh 算，超過 100Wh 要先查執飛航空收不收（華航不收）；再講 Lapo 10,000mAh 的功能和我們的使用心得。",
       "image": "/assets/guides/lapo/cover.webp",
       "alt": "行動電源怎麼選：搭飛機規定與 Lapo 心得",
       "cluster": "family",
@@ -2562,7 +2527,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "19af8e04a71b91b02ef0d24fa435f4c4e723efbc3f74d341c577f391f2e86cc1"
+      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
     },
     {
       "slug": "leofoo",
@@ -3437,7 +3402,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "4b3ab8a9be5bbe08562210aee6a2ecc43f3d0ef8e47f7ada36dbda4f5c4d5a6e"
+      "sourceHash": "32d1c70c29d25000907cd4a153190640ce2e7364d045371aa183e523d15fa402"
     },
     {
       "slug": "storytime-toys",
