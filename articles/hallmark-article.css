@@ -1,13 +1,16 @@
 /* Hallmark · editorial article layer (every /blog/ and /trip/ article; scripts/normalize-site-seo.mjs adds body[data-hallmark-article] and this link; layout changes only at >=1280px, phones untouched) */
 :root{--ha-ink:#343b32;--ha-green:#365949;--ha-line:#dddcd0;--ha-press:#2a4a3c;--ha-ground:#f3efe4;--ha-hero-top:200px;--ha-head:52px;--ha-gap:128px;--ha-gap-l:176px}
 
+/* Only overflow clipping applies at every width (it never changes how a page looks); everything visible waits for >=1280px. */
 html,body{overflow-x:clip}
-[data-hallmark-article] .byline{color:var(--ha-ink)}
-[data-hallmark-article] a:focus-visible,[data-hallmark-article] button:focus-visible,[data-hallmark-article] summary:focus-visible{outline:3px solid var(--ha-green);outline-offset:3px}
-[data-hallmark-article] a:active,[data-hallmark-article] button:active{color:var(--ha-press)}
-[data-hallmark-article] button:disabled{opacity:.5;cursor:not-allowed}
 
 @media(min-width:1280px){
+  /* States and the journal byline. Bylines are scoped to journal hero/opening blocks so travel pages keep their own colour. */
+  [data-hallmark-article] .hero-head .byline,[data-hallmark-article] header.hero .byline,[data-hallmark-article] .opening .byline{color:var(--ha-ink)}
+  [data-hallmark-article] a:focus-visible,[data-hallmark-article] button:focus-visible,[data-hallmark-article] summary:focus-visible{outline:3px solid var(--ha-green);outline-offset:3px}
+  [data-hallmark-article] a:active,[data-hallmark-article] button:active{color:var(--ha-press)}
+  [data-hallmark-article] button:disabled{opacity:.5;cursor:not-allowed}
+
   /* Hero: headline, byline and the cover fill exactly one screen; the cover takes whatever height is left. */
   [data-hallmark-article] .hero-head,[data-hallmark-article] header.hero:has(>.cover){display:flex;flex-direction:column;min-height:calc(100svh - var(--ha-hero-top));box-sizing:border-box}
   [data-hallmark-article] .hero-head>h1,[data-hallmark-article] .hero-head>.byline,[data-hallmark-article] header.hero>h1,[data-hallmark-article] header.hero>.byline{flex:none}
