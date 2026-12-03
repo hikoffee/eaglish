@@ -47,7 +47,7 @@ export const travelHomeCatalog = {
     {
       id:'philippines',name:'菲律賓',englishName:'Philippines',href:'/trip/guides/cebu-bohol-with-kids/',entryKind:'single-guide',
       region:'asia',subregion:'southeast-asia',regionLabel:'亞洲',geography:{point:[123.8854,10.3157],isoNumeric:'608'},
-      summary:'從宿霧與薄荷島的實訪景點、Panglao 餐廳與住宿，接好跨島、用餐和休息。',
+      summary:'從宿霧與薄荷島去過的景點、Panglao 餐廳與住宿，接好跨島、用餐和休息。',
       image:images.philippines,guideIds:['cebu-bohol'],
     },
   ],

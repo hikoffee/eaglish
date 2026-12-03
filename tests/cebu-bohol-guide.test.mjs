@@ -76,7 +76,7 @@ test('expanded page keeps grouped media, ordinary flights and precise scope',()=
  // MIST and Ubeco keep four photos each, two to a row.
  for(const id of ['food-mist','food-ubeco']){const part=html.slice(html.indexOf(`<section id="${id}"`),html.indexOf('</section>',html.indexOf(`<section id="${id}"`)));
   assert.deepEqual([...part.matchAll(/<div class="city-module-gallery"[\s\S]*?<\/div>/g)].map(m=>(m[0].match(/<img /g)||[]).length),[2,2]);}
- assert.match(html,/name="description" content="從鷹式一家實訪/);assert.ok(html.includes(article.metadata.description));
+ assert.match(html,/name="description" content="從鷹式一家去過的/);assert.doesNotMatch(html,/<title>[^<]*實訪|content="[^"]*實訪/);assert.ok(html.includes(article.metadata.description));
  assert.match(html,/href="https:\/\/www.skyscanner.com.tw\/" target="_blank" rel="noopener noreferrer"/);
  assert.doesNotMatch(html,/不是幼兒淺池|Molly 的泳池不是|media-slot:|待核|sponsored[^>]*>Skyscanner/);
  assert.match(html,/成人與孩子在水下，周圍是藍色海水/);
