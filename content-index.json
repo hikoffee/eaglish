@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "1e72030f28512f73f892a47b0c4295ae56c3f072626ae0debc6e1ab2b59fc695"
+      "sourceHash": "a040454ee216083d06a40059348cfa9b3e00c01b4d71f11e0f25cd1561a77222"
     },
     {
       "slug": "aisenuo-scissors",
@@ -417,7 +417,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "ad49470d95b522b4309c081699730090e1e48c2d14eec36b5c7056284b1d65ae"
+      "sourceHash": "2acfe041907c689509f6c17d88907f493d645068311c372437b493df9f5e3337"
     },
     {
       "slug": "breast-pump",
@@ -595,7 +595,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "77681952a15968306f958930796107fb1980bd8cbcfde9ed3a3cbe0f890dfb10"
+      "sourceHash": "cd279c90608ff314fdff0adbe7436e0872b32b8a24395991aade4a5f199b349a"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1272,7 +1272,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f32240b5139d08f94951471cebf1910acb76519bbdfef21d1aab7c64fd4053fb"
+      "sourceHash": "db61503b270d4ad0f20f3cfe94ea9fc73633b9b555b89407d0026f388aef1117"
     },
     {
       "slug": "fushan-gifts",
@@ -1436,7 +1436,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "6e9efa8c309fb7a2019fa02b1bd9d5b49eeb6fe3d9d8d809f818c4e9ca8b7271"
+      "sourceHash": "26591e3ed66f23e4391e6182dedf8817f51d609dc107cdacf1d5bcd9fad1a5c4"
     },
     {
       "slug": "happymoon",
@@ -1482,7 +1482,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "de187042d4ea51ac752d1bbeb054431a95f5821350bacbd5d43e1b0adf9c8c1e"
+      "sourceHash": "6f7087c9773bffa8ea31c4bcfefd92627d5191d557b4f18d262e49e6252b98aa"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1686,7 +1686,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "e4808dfb44b2177182c77bdb3ecdab2e906a8c01a388977ea89dfbb2bbd79498"
+      "sourceHash": "8ffac20ba4be14f9d24d96e7b71ce3f90460f55f4b60a9fd780ef43ee3679b28"
     },
     {
       "slug": "janod-magnetibook",
@@ -1772,7 +1772,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "003af71094cef3e1daa21328368dbbb8e6ef4073d474f3a69909febfdf586c83"
+      "sourceHash": "2211ca6f946aff479f7c800f73ac66762c7cb988ed6934556926b87258639d10"
     },
     {
       "slug": "kamee",
@@ -2084,7 +2084,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7c746a1200d388523fdb95bfa0cffc767aa0771eca67392c2f5790a19c88d568"
+      "sourceHash": "f2db38a89f7ad73346ee11f0ab1b060cd38a73e4a1555a458016bc90de996830"
     },
     {
       "slug": "kids-typing",
@@ -2370,7 +2370,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "4f2346182abc91f7a6936bbfa67a71312045a0e27ed1833d90df95fd6889782a"
+      "sourceHash": "1f1ef35d145fb725e2d0a61b0de1f1273650751d4ed75dcc7970e68de2ec0f90"
     },
     {
       "slug": "kinyo-adapter",
@@ -2393,7 +2393,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "226f1aef05b3cc5d25323c547f299ab2b62242230cc3a1ff81b2c6b7dc000195"
+      "sourceHash": "2e80691a66042dad3654af6173cd3a2f5647589d252d0f92cde6495521b99c0f"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2416,7 +2416,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "0699d66711c792826dfd8388eb04b6bcfae271dfdd03489332a9f8103bdd7265"
+      "sourceHash": "2f6f8729c17f424d3d9adcb18756e33ecbf624634c3f951a91ff67ce5a826d0c"
     },
     {
       "slug": "knsh",
@@ -2495,16 +2495,17 @@
     {
       "slug": "lapo",
       "url": "https://www.eaglish.store/blog/lapo/",
-      "title": "行動電源怎麼選？搭飛機帶行動電源的規定和 Lapo 旅行使用心得",
+      "title": "行動電源怎麼選？2026 搭飛機帶行動電源規定和 Lapo 旅行使用心得",
       "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 Wh",
+      "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 飛機",
       "productNames": [],
       "productId": null,
-      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，搭飛機帶行動電源的通用規定（只能隨身、不能托運、容量用 Wh 計算），再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
+      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，和 2026 年搭飛機帶行動電源的規定：只能隨身、不能託運、容量用 Wh 算，台灣從 2026 年 4 月 8 日起每人最多帶 2 個、機上不能使用也不能充電；再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
       "image": "/assets/guides/lapo/cover.webp",
       "alt": "行動電源怎麼選：搭飛機規定與 Lapo 心得",
       "cluster": "family",
       "relatedArticles": [
+        "flying-with-baby",
         "cubo-ai-baby-monitor",
         "lange",
         "giaretti"
@@ -2512,18 +2513,19 @@
       "publicationState": "published",
       "datePrepared": "2026-11-29",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-03",
       "topics": [
         "行動電源怎麼選",
         "行動電源搭飛機",
+        "行動電源 飛機",
+        "行動電源 可以托運嗎",
         "行動電源 Wh",
-        "Lapo 行動電源",
-        "旅行行動電源"
+        "Lapo 行動電源"
       ],
       "prepared": "2026-11-29",
       "published": "2026-11-29",
-      "modified": "2026-12-02",
-      "sourceHash": "78f0f5b32e6449da8135d7e9635ac593de716a26547b7774ee4870af18c65798"
+      "modified": "2026-12-03",
+      "sourceHash": "a5bea21a5397674b0cea3ae24c29361932d69aa6a04917a211005bd9e24beeb5"
     },
     {
       "slug": "leofoo",
@@ -2600,7 +2602,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "a39bc44145fd8c530b50ed7a9040bc1bcea7aa76cae5824ebc625ba5fc169983"
+      "sourceHash": "5900288f942c75df13d09008da930dd2cdc949956fa2bd72cfdb4756b646ad7b"
     },
     {
       "slug": "luk",
@@ -2875,7 +2877,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "1ed96a42d9f9305d3437c8d44782211d811e021aacb22b6b452743efd3383ec9"
+      "sourceHash": "0a2f5f0b54476ff8413825063097ffd8082cc3cd2c5339869bb702d2600aae62"
     },
     {
       "slug": "mr-living",
@@ -3000,7 +3002,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "26080cc303d1c67d7ee35f8417109764c1ed506a0df55304b8b5d72a6ef5a3d4"
+      "sourceHash": "6a6ebd6718c2143b5088c732154db497960fc363bac5c03dedaa8fc59c447314"
     },
     {
       "slug": "play-mat-guide",
@@ -3387,7 +3389,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "470a25b72b6267167d21e3d6bb3b1b2897f671dad7c03583c8ddc4918d541332"
+      "sourceHash": "2c0a36b464cb806bc52a6f7c8dffc8c2297a4d1e2a502f43a52990ea321346fc"
     },
     {
       "slug": "storytime-toys",
