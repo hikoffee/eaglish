@@ -75,7 +75,8 @@ export function bindApprovedCityPlanner(doc=document,location=window.location){
   }
  });
  host.hidden=false;doc.querySelector('[data-plan-fallback]')?.setAttribute('hidden','');
- exporter=mountPlanExport(host,host.querySelector('[data-plan-summary]'),{getModel:()=>lastModel,fileName:`${city.id}-trip`});
+  // Hiram 12/3：輸入完先看到時間軸，「帶走這份行程」放在時間軸與改排建議之後。
+ exporter=mountPlanExport(host,host.querySelector('[data-plan-alternatives]'),{getModel:()=>lastModel,fileName:`${city.id}-trip`});
  render();
 }
 if(typeof document!=='undefined')bindApprovedCityPlanner();
