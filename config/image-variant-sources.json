@@ -196,20 +196,20 @@
     "variant": "167e173cbe3ed8bffe4225f9a67cb2f53356b4737c7ca443b1af748c4034d0e6"
   },
   "/assets/elpheco/cover-480.webp": {
-    "source": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
-    "variant": "ff09a7eb9f5a86ee9e020b6047850c117c8b71d6a158e812639647ab94ff0249"
+    "source": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
+    "variant": "1af182d2e051598675cfd9237359b486c3f0d9ee5eaf394f4f580f0c833236e9"
   },
   "/assets/elpheco/cover-960.webp": {
-    "source": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
-    "variant": "90bd07c06af95bdfa452e07e6b49a85242723bf4975fec7f676b45a3bb199c62"
+    "source": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
+    "variant": "0435f6fde6790758f26b3ccca5145a2ae29f605c3b06d483e3d6dbcb9e5e47e1"
   },
   "/assets/elpheco/product-card-480.webp": {
-    "source": "5b9eb493a3a1e1fe7e0f40ace1fb42ae515100faf9c16a7cb500278347a26125",
-    "variant": "0c24da6108c306b8303b32a9cf772c34dc8e59aeb3aef5eca247b039469c9890"
+    "source": "971c042671304840f427f39ea6180c5f6906e7129ef093c452f154b0fd262b68",
+    "variant": "23e67a471196dac2c1ba93be7db471701cac64af15f138794d69f52a9295ed7e"
   },
   "/assets/elpheco/product-card-960.webp": {
-    "source": "5b9eb493a3a1e1fe7e0f40ace1fb42ae515100faf9c16a7cb500278347a26125",
-    "variant": "3a09f59b8f12fc0018fddb1775f930e168aa1fa8405953e3a5aa838afb0f16b9"
+    "source": "971c042671304840f427f39ea6180c5f6906e7129ef093c452f154b0fd262b68",
+    "variant": "19676de86d4142bf4ca9cde66287e2fa2fa8d0b2d186e267eb41425fccb65ccc"
   },
   "/assets/fushan-frozen/product-card-480.webp": {
     "source": "043be688e155f4220f288428e652e3f9900d4d2ae273b321418da2a1329cdf64",
@@ -1188,12 +1188,12 @@
     "variant": "68776988ed064a4896e95722d34221ffcce22ae677aac9973a51f1475d4f6d57"
   },
   "/assets/maylily-copper-pearl/cover-480.webp": {
-    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
-    "variant": "e8a09e59ed6004946e1f31d33863dac01ae6ea8ae1bdbab6d23f16df9de8ba18"
+    "source": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
+    "variant": "18f4ded3c287f7027c1dd6549ffefdacfc0b646cb4c875a26b9cd5f8a0ec91e1"
   },
   "/assets/maylily-copper-pearl/cover-960.webp": {
-    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
-    "variant": "209e7eb2b81b4492a2a7e3a68b5a8b13612bda45a780a6343accebe4b39c756c"
+    "source": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
+    "variant": "55ddd7d871e58f83239ea9dca90f1e2d0582256d84925283de8d02cb3ccfedb5"
   },
   "/assets/meroware/blog-cover-v1-480.webp": {
     "source": "7d07f7365a74ed458f1859eb837e6575e370ec46837938940ece86de0e324683",
@@ -1356,12 +1356,12 @@
     "variant": "3de1719cd90412097c44a79e286f054df8b040f4685eb90730bcb0547c976f3f"
   },
   "/assets/yookidoo-trixie/cover-480.webp": {
-    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
-    "variant": "afca13d7e3f5dd34edbf80a048e36d2d97c2e5bdda1e586bd2f45c1e8dc674ba"
+    "source": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
+    "variant": "fd47404334266f40531f7e6856b036dfc559e9f256feeec28e448d5ba4b10705"
   },
   "/assets/yookidoo-trixie/cover-960.webp": {
-    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
-    "variant": "539cbb7146dc56ab6c9aeeec651d4b569e6dfa59d010828f0cee4402524878de"
+    "source": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
+    "variant": "586f05952b2a1a5d469d574d405ffe3d95179967e5e25ff2a39c636628436958"
   },
   "/assets/zhuyin-apps/cover-480.webp": {
     "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
