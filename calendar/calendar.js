@@ -44,7 +44,8 @@
     if (p.status.long) return "evergreen";
     return p.end && CatalogCore.isClosingSoon(p.end) ? "closing" : "open";
   }
-  function itemMarkup({ product: p, leofooPlans }, group, badge = "") {
+  // Card position is 1-based within the list the card is shown in (its group, or the picked day).
+  function itemMarkup({ product: p, leofooPlans }, group, badge = "", position = 1) {
     const index = entries.push(p) - 1;
     const leofoo = leofooPlans.length === CatalogCore.LEOFOO_PLANS.length;
     const title = leofoo ? "六福莊住宿｜三種方案" : p.brand;
@@ -55,16 +56,16 @@
       ? `<span class="cal-countdown${CatalogCore.isClosingSoon(p.end) ? " is-urgent" : ""}" data-closing-date="${esc(p.end)}">${CatalogCore.countdownText(p.end)}</span>`
       : "";
     const buy = leofoo
-      ? (p.status.key === "open" ? `<a class="button primary" href="/blog/leofoo/#plans">比較三種方案</a>` : "")
+      ? (p.status.key === "open" ? `<a class="button primary" href="/blog/leofoo/#plans" data-card-cta="leofoo_compare">比較三種方案</a>` : "")
       : p.status.key === "open" && p.url
         ? `<a class="button primary" href="${esc(ProductContent.withUTM(p.url, p.brand))}" data-buy-key="${esc(p.key)}" target="_blank" rel="sponsored nofollow noopener noreferrer">去團購 <span aria-hidden="true">↗</span></a>`
         : "";
-    const remind = (p.start || p.end) ? `<button class="cal-link" type="button" data-remind="${index}">加入行事曆</button>` : "";
-    return `<article class="cal-item" data-product-key="${esc(p.key)}">
+    const remind = (p.start || p.end) ? `<button class="cal-link" type="button" data-remind="${index}" data-card-cta="remind">加入行事曆</button>` : "";
+    return `<article class="cal-item" data-product-key="${esc(p.key)}" data-entry="${index}" data-card-group="${group}" data-card-position="${position}">
       <div class="cal-thumb">${thumb ? `<img src="${esc(thumb)}" alt="" width="240" height="180" loading="lazy" decoding="async">` : ""}</div>
       <div class="cal-body">${badge}<h3>${esc(title)}</h3>
       <p class="cal-dates">${datesLine(p, group)} ${countdown}</p>
-      <div class="cal-actions">${buy}${reading ? `<a class="cal-link" href="${esc(reading)}">看選物誌</a>` : ""}${remind}</div></div>
+      <div class="cal-actions">${buy}${reading ? `<a class="cal-link" href="${esc(reading)}" data-card-cta="read">看選物誌</a>` : ""}${remind}</div></div>
     </article>`;
   }
   function render() {
@@ -73,7 +74,7 @@
     for (const [group, list] of Object.entries(groups)) {
       const shown = CatalogCore.groupLeofooForDisplay(list, products);
       const container = document.querySelector(`[data-group="${group}"]`);
-      container.innerHTML = shown.length ? shown.map((item) => itemMarkup(item, group)).join("") : "";
+      container.innerHTML = shown.length ? shown.map((item, i) => itemMarkup(item, group, "", i + 1)).join("") : "";
       const section = container.closest(".calendar-group");
       let empty = section.querySelector(".calendar-empty");
       if (!shown.length) {
@@ -119,7 +120,7 @@
       ? `${short(selectedDate)} 的開結團（${shown.length} 檔）`
       : inMonth.length ? "點月曆上有圓點的日期" : "這個月沒有尚未過期的開結團";
     $("#agenda-items").innerHTML = shown
-      .map((e) => itemMarkup({ product: e.p, leofooPlans: [] }, groupFor(e.p), `<span class="event-badge ${e.kind}">${short(e.date)} ${e.label}</span>`))
+      .map((e, i) => itemMarkup({ product: e.p, leofooPlans: [] }, groupFor(e.p), `<span class="event-badge ${e.kind}">${short(e.date)} ${e.label}</span>`, i + 1))
       .join("");
   }
   function shiftMonth(n) {
@@ -197,8 +198,38 @@
       el.classList.toggle("is-urgent", CatalogCore.isClosingSoon(el.dataset.closingDate));
     });
   }
+  // An on-site article's slug (/blog/leofoo/#plans -> "leofoo"); empty for external links such as Instagram.
+  function blogSlug(href) {
+    try {
+      const url = new URL(href, location.href);
+      return url.origin === location.origin && url.pathname.startsWith("/blog/") ? url.pathname.split("/").filter(Boolean).at(-1) || "" : "";
+    } catch { return ""; }
+  }
+  // Whole days left, the same count the card's 「剩 N 天」 shows; undefined without an end date.
+  function daysToEnd(end) {
+    const remaining = end ? Date.parse(end + "T00:00:00+08:00") + 86400000 - Date.now() : NaN;
+    return Number.isFinite(remaining) ? Math.max(0, Math.floor(remaining / 86400000)) : undefined;
+  }
+  // 看選物誌／加入行事曆／比較三種方案 on a card. Their own events (open_blog_modal, add_to_calendar) still fire.
+  function cardClick(cta) {
+    const card = cta.closest(".cal-item");
+    const p = card && entries[Number(card.dataset.entry)];
+    if (!p) return;
+    window.SiteAnalytics?.calendarCardClick?.({
+      cardGroup: card.dataset.cardGroup,
+      cardPosition: Number(card.dataset.cardPosition),
+      ctaType: cta.dataset.cardCta,
+      productId: p.article?.id || p.key,
+      productName: p.brand,
+      articleSlug: blogSlug(p.article?.article) || blogSlug(card.querySelector("a[data-card-cta]")?.getAttribute("href")),
+      campaignKey: p.end || "evergreen",
+      daysToEnd: daysToEnd(p.end),
+    });
+  }
   // Confirm the campaign is still open against fresh Sheet data before leaving, as the homepage does.
   document.addEventListener("click", async (e) => {
+    const cta = e.target.closest(".cal-item [data-card-cta]");
+    if (cta) cardClick(cta);
     const day = e.target.closest("[data-day]");
     if (day) {
       selectedDate = day.dataset.day;

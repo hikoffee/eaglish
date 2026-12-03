@@ -2,6 +2,66 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "Playmobil聖誕特賣": [
+   {
+    "src": "/assets/playmobil/advent-71088.webp",
+    "alt": "Playmobil 71088 聖誕烘焙屋降臨曆盒，盒面有廚房、聖誕老人、雪人和餅乾模具，標 4–10 歲、92 PC"
+   },
+   {
+    "src": "/assets/playmobil/advent-6624.webp",
+    "alt": "Playmobil 6624 聖誕農場降臨曆盒，盒面有聖誕老人、天使、牛、羊和拖拉機，標 4–10 歲、72 pc"
+   },
+   {
+    "src": "/assets/playmobil/advent-6625.webp",
+    "alt": "Playmobil 6625 聖誕海盜寶藏島降臨曆盒，盒面有幽靈海盜、大砲、小船和寶箱，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/advent-9262.webp",
+    "alt": "Playmobil 9262 聖誕馬場降臨曆盒，盒面有馬廄、騎馬的人偶和小馬，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-box-real.webp",
+    "alt": "小女孩坐在聖誕樹前的木地板上，身前是黃色的 Playmobil 1.2.3 6765 諾亞方舟盒，盒面左下標 1½+"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-carry.webp",
+    "alt": "小女孩坐在地上，手握 6765 諾亞方舟船上的黃色提把，船身是紅色和橘色，小屋有兩個圓窗"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-animals.webp",
+    "alt": "6765 諾亞方舟放在地上，前面擺著綠色斜坡、長頸鹿、大象、斑馬、獅子和鴿子，小女孩坐在船後面"
+   }
+  ],
+  "德國LUK腦力開發": [
+   {
+    "src": "/assets/guides/luk/thinking-640.webp",
+    "alt": "在恩手拿 LUK 小方塊，托著下巴認真思考"
+   },
+   {
+    "src": "/assets/guides/luk/vb-answer-640.webp",
+    "alt": "把編號方塊放到 LUK 題目格上作答"
+   },
+   {
+    "src": "/assets/guides/luk/vb-check-640.webp",
+    "alt": "LUK 操作板蓋起來後，方塊背面拼出圖案對答案"
+   },
+   {
+    "src": "/assets/guides/luk/va-set-640.webp",
+    "alt": "LUK VA 翻翻書一整套攤開"
+   },
+   {
+    "src": "/assets/guides/luk/va-play-640.webp",
+    "alt": "在熙坐在地上用手指翻 VA 翻翻書找答案"
+   },
+   {
+    "src": "/assets/guides/luk/vb-set-640.webp",
+    "alt": "LUK VB 班比諾一整套和 6 塊操作板"
+   },
+   {
+    "src": "/assets/guides/luk/vc-set-640.webp",
+    "alt": "LUK VC 系列書本和 12 塊操作板"
+   }
+  ],
   "Maylily旅行小睡床&Copper Pearl": [
    {
     "src": "/assets/maylily-copper-pearl/maylily-nest.webp",
@@ -34,12 +94,12 @@
     "alt": "Yookidoo 小漁夫釣魚桶：橘色桶子、釣竿和三隻小魚"
    },
    {
-    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
-    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
-   },
-   {
     "src": "/assets/yookidoo-trixie/yookidoo-pirate.webp",
     "alt": "Yookidoo 冒險海盜鴨與可替換的帽子、眼罩、船錨配件"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
+    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
    },
    {
     "src": "/assets/yookidoo-trixie/yookidoo-fountain.webp",
@@ -169,18 +229,18 @@
   ],
   "愛森諾剪刀": [
    {
-    "src": "/assets/aisenuo-scissors/lineup.webp",
-    "alt": "愛森諾萬用剪刀紅、綠、黑三色放在桌上，右下角示範刀身拆開沖洗"
+    "src": "/assets/aisenuo-scissors/multi-scissors-pink.webp",
+    "alt": "一把粉紅色握把的愛森諾可拆式萬用剪刀，刀刃中段有鋸齒夾"
    }
   ],
   "Elodie圍兜＋inchblue童鞋": [
    {
-    "src": "/assets/elodie-inchblue/shoe-train.webp",
-    "alt": "inch blue 藍色火車圖案皮革學步鞋"
+    "src": "/assets/elodie-inchblue/inch-floral-sitting.webp",
+    "alt": "寶寶坐在拼接地墊上笑，腳上穿著 inch blue 碎花款學步鞋，搭粉紅色襪子，側邊有 inch blue 布標"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-lion.webp",
-    "alt": "inch blue 黃色獅子圖案皮革學步鞋"
+    "src": "/assets/elodie-inchblue/inch-white-standing.webp",
+    "alt": "寶寶扶著橘色遊戲牆站著，腳上穿著白色 inch blue 學步鞋"
    },
    {
     "src": "/assets/elodie-inchblue/shoe-bear.webp",
@@ -191,12 +251,12 @@
     "alt": "inch blue 綠色農場印花皮革學步鞋"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-rubber-sole.webp",
-    "alt": "inch blue 粉色款，鞋底是一層薄橡膠"
+    "src": "/assets/elodie-inchblue/inch-soles-sitting.webp",
+    "alt": "寶寶坐著把鞋底朝向鏡頭：畫面左邊白色配淺藍和黃色的鞋，鞋底是淺灰色；右邊黑色流蘇款的鞋底是深灰色，壓著一個愛心"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-suede.webp",
-    "alt": "inch blue 焦糖色麂皮愛心圖案學步鞋"
+    "src": "/assets/elodie-inchblue/shoes-boxed-gripz-handmade.webp",
+    "alt": "兩盒 inch blue 學步鞋：左盒窗口露出米白色小雛菊款，盒上印著 HANDMADE Soft leather shoes、貼著 Gripz 標；右盒打開，裝著黑色皮革流蘇款"
    },
    {
     "src": "/assets/elodie-inchblue/bib-outdoor.webp",
