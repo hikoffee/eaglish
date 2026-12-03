@@ -1,51 +1,61 @@
-[data-article-key="shinwaLiving"]{--green:#274c3f;--rust:#8a5f3d;--paper:#fbf8f0;--line:#ddd6c6}
+/* Hallmark · shinwa-living page layer (tokens below; colours only via var) */
+:root{--sw-green-veil:#274c3fe8;--sw-green:#274c3f;--sw-rust:#8a5f3d;--sw-paper:#fbf8f0;--sw-line:#ddd6c6;--sw-cover-bg:#eee5d4;--sw-sand-line:#cfc1a9;--sw-sand:#f1eadc;--sw-poster-bg:#ddd4c4;--sw-ink-deep:#24251f;--sw-shadow:#0005;--sw-frame:#222;--sw-muted:#5e604f;--sw-pill-a:rgba(24,61,45,.82);--sw-pill-b:rgba(11,44,31,.80);--sw-glint:#fffcf545;--sw-shadow-soft:#20382d2e;--sw-shadow-faint:#20382d1f;--sw-note-line:#d8d0c0;--sw-note-bg:#faf8f3;--sw-note-ink:#244d3f;--sw-on-green:#fffcf5}
+[data-article-key="shinwaLiving"]{--green:var(--sw-green);--rust:var(--sw-rust);--paper:var(--sw-paper);--line:var(--sw-line)}
 [data-article-key="shinwaLiving"] .cover{max-width:1120px}
 [data-article-key="shinwaLiving"] .hero .seo-title{display:block}
 [data-article-key="shinwaLiving"] .hero .title-divider{display:none}
 [data-article-key="shinwaLiving"] .hero .product-phrase{display:inline-block;white-space:nowrap}
-[data-article-key="shinwaLiving"] .cover img{max-height:none;object-fit:contain;background:#eee5d4}
+[data-article-key="shinwaLiving"] .cover img{max-height:none;object-fit:contain;background:var(--sw-cover-bg)}
 [data-article-key="shinwaLiving"] .story-photo{padding:0;border:0;background:transparent;box-shadow:none}
 [data-article-key="shinwaLiving"] .story-photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
 [data-article-key="shinwaLiving"] .same-row{align-items:center}
 [data-article-key="shinwaLiving"] .same-row figure:nth-child(2){margin-top:0}
 [data-article-key="shinwaLiving"] .portrait{max-width:480px}
-[data-article-key="shinwaLiving"] .cat-gallery{display:grid;grid-template-columns:1.347fr 1.705fr 1.544fr;align-items:start;gap:12px;margin:32px -70px}
+[data-article-key="shinwaLiving"] .cat-gallery{display:grid;grid-template-columns:minmax(0,1.347fr) minmax(0,1.705fr) minmax(0,1.544fr);align-items:start;gap:12px;margin:32px -72px}
 [data-article-key="shinwaLiving"] .cat-gallery figure{min-width:0;background:transparent}
 [data-article-key="shinwaLiving"] .cat-gallery img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
-[data-article-key="shinwaLiving"] .mid-offer{margin:52px 0 6px;padding:26px 30px;border:1px solid #cfc1a9;background:#f1eadc;display:flex;align-items:center;justify-content:space-between;gap:24px}
+[data-article-key="shinwaLiving"] .mid-offer{margin:52px 0 8px;padding:24px 32px;border:1px solid var(--sw-sand-line);background:var(--sw-sand);display:flex;align-items:center;justify-content:space-between;gap:24px}
 [data-article-key="shinwaLiving"] .mid-offer p{margin:0;font-size:16px}
-[data-article-key="shinwaLiving"] .mid-offer a,[data-article-key="shinwaLiving"] .button-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;background:var(--green);color:#fff;text-decoration:none;border-radius:3px;white-space:nowrap}
+[data-article-key="shinwaLiving"] .mid-offer a,[data-article-key="shinwaLiving"] .button-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;background:var(--green);color:var(--sw-on-green);text-decoration:none;border-radius:3px;white-space:nowrap}
 [data-article-key="shinwaLiving"] .video-jumps{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}
 [data-article-key="shinwaLiving"] .video-jumps a{display:inline-flex;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);text-decoration:none;font-size:13px}
-[data-article-key="shinwaLiving"] .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px;margin:34px -70px}
+[data-article-key="shinwaLiving"] .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px;margin:36px -72px}
 [data-article-key="shinwaLiving"] .video-card{scroll-margin-top:100px;margin:32px auto;max-width:720px}
 [data-article-key="shinwaLiving"] .video-grid .video-card{margin:0;min-width:0}
 [data-article-key="shinwaLiving"] .video-card.is-vertical{max-width:360px;justify-self:center}
-[data-article-key="shinwaLiving"] .video-poster{position:relative;display:block;width:100%;padding:0;border:0;background:#ddd4c4;overflow:hidden;min-height:44px}
+[data-article-key="shinwaLiving"] .video-poster{position:relative;display:block;width:100%;padding:0;border:0;background:var(--sw-poster-bg);overflow:hidden;min-height:44px}
 [data-article-key="shinwaLiving"] .video-poster img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
-[data-article-key="shinwaLiving"] .video-card.is-vertical .video-poster{aspect-ratio:9/16;max-height:680px;background:#24251f}
-[data-article-key="shinwaLiving"] .video-card.is-vertical .video-poster img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;background:#24251f}
-[data-article-key="shinwaLiving"] .video-play{position:absolute;inset:50% auto auto 50%;translate:-50% -50%;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#274c3fe8;color:#fff;font-size:24px;box-shadow:0 8px 28px #0005}
-[data-article-key="shinwaLiving"] .video-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#222}
+[data-article-key="shinwaLiving"] .video-card.is-vertical .video-poster{aspect-ratio:9/16;max-height:680px;background:var(--sw-ink-deep)}
+[data-article-key="shinwaLiving"] .video-card.is-vertical .video-poster img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;background:var(--sw-ink-deep)}
+[data-article-key="shinwaLiving"] .video-play{position:absolute;inset:50% auto auto 50%;translate:-50% -50%;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--sw-green-veil);color:var(--sw-on-green);font-size:24px;box-shadow:0 8px 28px var(--sw-shadow)}
+[data-article-key="shinwaLiving"] .video-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:var(--sw-frame)}
 [data-article-key="shinwaLiving"] .video-card.is-vertical iframe{aspect-ratio:9/16;max-height:680px}
-[data-article-key="shinwaLiving"] .video-card figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding-top:12px}
+[data-article-key="shinwaLiving"] .video-card figcaption{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding-top:12px}
 [data-article-key="shinwaLiving"] .video-card figcaption strong{font-size:14px;color:var(--green)}
 [data-article-key="shinwaLiving"] .video-card figcaption a{display:inline-flex;align-items:center;min-height:44px;font-size:12px}
-[data-article-key="shinwaLiving"] .offer-box{max-width:480px;margin:30px auto;padding:28px;background:#f1eadc;border:1px solid #cfc1a9;text-align:center}
+[data-article-key="shinwaLiving"] .offer-box{max-width:480px;margin:32px auto;padding:28px;background:var(--sw-sand);border:1px solid var(--sw-sand-line);text-align:center}
 [data-article-key="shinwaLiving"] .offer-box p{margin-bottom:8px;font-size:14px}
 [data-article-key="shinwaLiving"] .offer-code{display:block;margin:4px 0 12px;font:600 34px/1.2 var(--serif);letter-spacing:.07em;color:var(--green)}
-[data-article-key="shinwaLiving"] .offer-box button{min-height:44px;margin:10px 0 12px;padding:9px 20px;border:1px solid var(--green);background:transparent;color:var(--green)}
-[data-article-key="shinwaLiving"] .offer-box .copy-status{min-height:24px;margin-bottom:12px;color:#5e604f}
+[data-article-key="shinwaLiving"] .offer-box button{min-height:44px;margin:12px 0;padding:8px 20px;border:1px solid var(--green);background:transparent;color:var(--green)}
+[data-article-key="shinwaLiving"] .offer-box .copy-status{min-height:24px;margin-bottom:12px;color:var(--sw-muted)}
 [data-article-key="shinwaLiving"] .offer-box .offer-slot{margin-bottom:0}
-[data-article-key="shinwaLiving"] .offer-box .offer-bar .button-link{margin:0;width:100%;max-width:none;min-height:54px}
+[data-article-key="shinwaLiving"] .offer-box .offer-bar .button-link{margin:0;width:100%;max-width:none;min-height:52px}
 [data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating{width:max-content;max-width:calc(100% - 32px)}
-[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating .button-link{width:auto;min-height:52px;padding:12px 20px;white-space:nowrap;border-radius:12px;background:linear-gradient(145deg,rgba(24,61,45,.82),rgba(11,44,31,.80));box-shadow:inset 0 1px 0 #ffffff45,0 6px 14px #20382d2e,0 2px 4px #20382d1f}
+[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating .button-link{width:auto;min-height:52px;padding:12px 20px;white-space:nowrap;border-radius:12px;background:linear-gradient(145deg,var(--sw-pill-a),var(--sw-pill-b));box-shadow:inset 0 1px 0 var(--sw-glint),0 6px 14px var(--sw-shadow-soft),0 2px 4px var(--sw-shadow-faint)}
 [data-article-key="shinwaLiving"] .offer-box .button-link{width:100%}
 @media(max-width:900px){[data-article-key="shinwaLiving"] .cat-gallery,[data-article-key="shinwaLiving"] .video-grid{margin-left:0;margin-right:0}}
-@media(min-width:701px){[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating{right:clamp(28px,4vw,68px);width:max-content;max-width:none}[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating .button-link{width:auto;min-height:54px;white-space:nowrap}}
-@media(max-width:700px){[data-article-key="shinwaLiving"] .cat-gallery{grid-template-columns:1.705fr 1.544fr;margin:26px -8px}[data-article-key="shinwaLiving"] .cat-gallery figure:first-child{grid-column:1/-1}[data-article-key="shinwaLiving"] .mid-offer{margin-top:40px;padding:22px;display:block}[data-article-key="shinwaLiving"] .mid-offer a{margin-top:14px;width:100%}[data-article-key="shinwaLiving"] .video-grid{grid-template-columns:1fr;margin:28px 0;gap:32px}[data-article-key="shinwaLiving"] .video-card figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:6px}[data-article-key="shinwaLiving"] .video-card figcaption a{min-height:44px}[data-article-key="shinwaLiving"] .video-card.is-vertical{max-width:300px}[data-article-key="shinwaLiving"] .same-row{grid-template-columns:1fr;margin-left:-8px;margin-right:-8px}[data-article-key="shinwaLiving"] .same-row figure:nth-child(2){margin-top:0}}
-@media(max-width:359px){[data-article-key="shinwaLiving"] .cat-gallery{grid-template-columns:1fr;max-width:260px;margin-inline:auto}[data-article-key="shinwaLiving"] .cat-gallery figure:first-child{grid-column:auto}[data-article-key="shinwaLiving"] .video-jumps{display:block}[data-article-key="shinwaLiving"] .video-jumps a{margin-bottom:8px}}
+@media(min-width:701px){[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating{right:clamp(28px,4vw,68px);width:max-content;max-width:none}[data-article-key="shinwaLiving"] .offer-box .offer-bar.is-floating .button-link{width:auto;min-height:52px;white-space:nowrap}}
+@media(max-width:700px){[data-article-key="shinwaLiving"] .cat-gallery{grid-template-columns:minmax(0,1.705fr) minmax(0,1.544fr);margin:24px -8px}[data-article-key="shinwaLiving"] .cat-gallery figure:first-child{grid-column:1/-1}[data-article-key="shinwaLiving"] .mid-offer{margin-top:40px;padding:24px;display:block}[data-article-key="shinwaLiving"] .mid-offer a{margin-top:16px;width:100%}[data-article-key="shinwaLiving"] .video-grid{grid-template-columns:minmax(0,1fr);margin:28px 0;gap:32px}[data-article-key="shinwaLiving"] .video-card figcaption{display:flex;flex-direction:column;align-items:flex-start;gap:8px}[data-article-key="shinwaLiving"] .video-card figcaption a{min-height:44px}[data-article-key="shinwaLiving"] .video-card.is-vertical{max-width:300px}[data-article-key="shinwaLiving"] .same-row{grid-template-columns:minmax(0,1fr);margin-left:-8px;margin-right:-8px}[data-article-key="shinwaLiving"] .same-row figure:nth-child(2){margin-top:0}}
+@media(max-width:359px){[data-article-key="shinwaLiving"] .cat-gallery{grid-template-columns:minmax(0,1fr);max-width:260px;margin-inline:auto}[data-article-key="shinwaLiving"] .cat-gallery figure:first-child{grid-column:auto}[data-article-key="shinwaLiving"] .video-jumps{display:block}[data-article-key="shinwaLiving"] .video-jumps a{margin-bottom:8px}}
 @media(prefers-reduced-motion:reduce){[data-article-key="shinwaLiving"] *{scroll-behavior:auto}}
 
 [data-article-key="shinwaLiving"] .offer-feedback:empty,[data-article-key="shinwaLiving"] .offer-bar:not(.is-floating) .offer-feedback{display:none}
-[data-article-key="shinwaLiving"] .offer-feedback{position:absolute;bottom:calc(100% + 8px);left:0;right:0;margin:0;padding:10px 12px;border:1px solid #d8d0c0;border-radius:8px;background:#faf8f3;color:#244d3f;font-size:14px;line-height:1.5;text-align:center;box-shadow:0 3px 12px #20382d1f}
+[data-article-key="shinwaLiving"] .offer-feedback{position:absolute;bottom:calc(100% + 8px);left:0;right:0;margin:0;padding:12px;border:1px solid var(--sw-note-line);border-radius:8px;background:var(--sw-note-bg);color:var(--sw-note-ink);font-size:14px;line-height:1.5;text-align:center;box-shadow:0 3px 12px var(--sw-shadow-faint)}
+html,body{overflow-x:clip}
+[data-article-key="shinwaLiving"] .title-tail{display:block;font-style:normal;color:var(--green)}
+[data-article-key="shinwaLiving"] .video-play svg{width:22px;height:22px;margin-left:4px;fill:currentColor}
+[data-article-key="shinwaLiving"] a:focus-visible,[data-article-key="shinwaLiving"] button:focus-visible,[data-article-key="shinwaLiving"] summary:focus-visible{outline:3px solid var(--sw-green);outline-offset:3px}
+[data-article-key="shinwaLiving"] .mid-offer a:active,[data-article-key="shinwaLiving"] .button-link:active,[data-article-key="shinwaLiving"] .offer-box button:active{transform:translateY(1px)}
+[data-article-key="shinwaLiving"] button:disabled{opacity:.5;cursor:not-allowed}
+@media(max-width:700px){[data-article-key="shinwaLiving"] .hero h1 .title-tail{font-size:31px;margin-top:8px}}
+@media(max-width:359px){[data-article-key="shinwaLiving"] .hero h1 .title-tail{font-size:27px}}
