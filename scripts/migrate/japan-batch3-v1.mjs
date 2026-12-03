@@ -556,7 +556,7 @@ const asoPlaces=[
    ['熊的區域有屋頂，下雨也能看。冬天的阿蘇很冷，要穿厚外套。',[o.cudBear,c.cold]]]),
   story:story(['這趟是在恩的生日之旅。早上我們打電話問直升機能不能預約，對方說不能，直接來現場排。10 點開園後先去看熊，熊多到孩子看到就一直叫。10 點 35 分去買票，結果人比想像少，我們包了一台，5 萬日圓飛 15 分鐘，一次最多坐 3 個人，登記時體重要誠實填，不然直升機會不平衡。',
    '弟弟在熙怕高，說什麼都不坐，哭著留在地上。爸爸、媽媽和在恩上了直升機，在空中一直聞到硫磺味；媽媽的心得是：好恐怖，但是很值得。下來之後奶奶自己去餵熊，熊站起來比孩子還高。'],[c.heliNoBook,c.heliTime,c.bears,c.fewPeople,c.heliPrice,c.weight,c.scared,c.sulfur,c.worth,c.feed,c.tall,c.heliCost]),
-  links:[{label:'阿蘇 Cuddly Dominion 營業時間與入園費',url:'https://www.cuddly.co.jp/schedule.html'},{label:'交通',url:'https://www.cuddly.co.jp/access.html'}]}),
+  links:[{label:'阿蘇 Cuddly Dominion 營業時間與入園費',url:'https://www.cuddly.co.jp/schedule.html'},{label:'Cuddly Dominion 交通',url:'https://www.cuddly.co.jp/access.html'}]}),
  place({id:'kusasenri',stableId:'jp-aso-kusasenri',title:'草千里：4 度的太陽和馬肉串',locality:'熊本縣阿蘇市',
   paragraphs:['草千里是阿蘇山上的一片大草原，環境省的介紹寫，這裡是直徑約 1 公里的火口裡又生出新火口的雙重火口地形，有兩座池，可以看到冒煙的中岳。',
    '我們從動物園開上來，草原上有牛在吃草。太陽很大，氣溫卻只有 4 度。'],
@@ -654,7 +654,7 @@ const toyaPlaces=[
    ['調香、圖書室在室內，溜滑梯和迷你馬在戶外。',[c.nachuSlide,c.nachuPony]]]),
   story:story(['媽媽和爸爸一起調香，從香精裡選 3 到 5 種組合。孩子一聽說可以做，說每一種都要；結果調香真的是大人在做，孩子很快就跑去外面玩溜滑梯。',
    '校舍蓋好十年就因為少子化沒有學生了，現在改成工廠。我們喝了園裡的泉水，冰到孩子大叫，再去看迷你馬，最大的也只有六七十公斤。'+discHost],[c.nachuMix,c.nachuAll,c.nachuSlide,c.nachuSchool,c.nachuWater,c.nachuPony]),
-  links:[{label:'Nachu no Mori',url:'https://nachunomori.jp/'},{label:'交通',url:'https://nachunomori.jp/access/'}]}),
+  links:[{label:'Nachu no Mori',url:'https://nachunomori.jp/'},{label:'Nachu no Mori 交通',url:'https://nachunomori.jp/access/'}]}),
  place({id:'usuzan-ropeway',stableId:'jp-toya-usuzan-ropeway',title:'有珠山纜車：6 分鐘上活火山',locality:'北海道洞爺湖旁',
   paragraphs:['有珠山是洞爺湖旁的活火山，纜車官網寫 20 世紀噴發了 4 次，2000 年在洞爺湖溫泉後方噴發，事前避難沒有傷亡。坐纜車約 6 分鐘到山頂，往右後方看得到昭和新山和洞爺湖的中島。',
    '纜車站沒有電梯，但有無障礙通道，我們推著嬰兒車也上得去。'],
@@ -706,7 +706,7 @@ const toyaPlaces=[
    ['表演、博物館和體驗館在室內，園區之間要走戶外。',[c.museumKids]]]),
   story:story(['這天有講中文的導覽員帶我們。愛努的歌舞表演不能拍攝；博物館不能錄影，可以拍照，裡面有很多小互動，孩子玩得很專心。',
    '孩子換上藍色的愛努服飾、戴上頭帶，再去射箭。出來買了愛努的傳統樂器 Mukkuri，也買了熊肉乾試吃，很硬、味道很重。'+discHost],[c.dance,c.museumPhoto,c.museumKids,c.archery,c.jerky]),
-  links:[{label:'Upopoy 開園時間',url:'https://ainu-upopoy.go.jp/guide/hours/'},{label:'門票',url:'https://ainu-upopoy.go.jp/guide/admission/'}]})
+  links:[{label:'Upopoy 開園時間',url:'https://ainu-upopoy.go.jp/guide/hours/'},{label:'Upopoy 門票',url:'https://ainu-upopoy.go.jp/guide/admission/'}]})
 ];
 
 // ---------- Sapporo additions (winter 2026) ----------
@@ -723,7 +723,7 @@ const sapporoNew=[
    ['冬天很冷，室內外溫差大，相機鏡頭會起霧。熱帶鳥館很潮濕，味道也重。',[c.zooIndoor,c.zooFog,c.zooSmell]]]),
   story:story(['那天早上零下 11 度，孩子只有一套雪衣，不玩雪也照穿，因為他們走一走就會趴到雪地上。入口的票價寫大人 800 日圓，國中以下不用錢。',
    '兒童動物區普通，真正值回票價的是北極熊：我們隔著兩扇門，看牠在雪裡玩、再跳進水裡，孩子興奮得一直叫。大象館一進去就有暖氣，兒童的觀賞窗更低、玻璃更乾淨，看得很近；鏡頭一進去就起霧。'],[c.spMinus11,c.spSuit,c.zooPrice,c.zooFree,c.zooKids,c.zooBear,c.zooWarm,c.zooWindow,c.zooFog,c.zooRecommend]),
-  links:[{label:'圓山動物園 開園時間',url:'https://www.city.sapporo.jp/zoo/s077/166519.html'},{label:'入園料',url:'https://www.city.sapporo.jp/zoo/s077/76124.html'},{label:'交通',url:'https://www.city.sapporo.jp/zoo/s077/25827.html'}]}),
+  links:[{label:'圓山動物園 開園時間',url:'https://www.city.sapporo.jp/zoo/s077/166519.html'},{label:'圓山動物園 入園費',url:'https://www.city.sapporo.jp/zoo/s077/76124.html'},{label:'圓山動物園 交通',url:'https://www.city.sapporo.jp/zoo/s077/25827.html'}]}),
  place({id:'the-north-snow-land',stableId:'jp-chitose-the-north-snow-land',sectionTitle:'不滑雪也能玩雪',title:'千歲 THE NORTH SNOW LAND：不滑雪也能玩雪',locality:'北海道千歲市',
   paragraphs:['THE NORTH SNOW LAND in chitose 在新千歲機場附近的高爾夫球場裡，冬天變成玩雪的地方。這裡不是滑雪場，入場就能玩甜甜圈雪橇的滑道和雪地。',
    '這趟我們住在千歲市區的飯店，下午搭計程車過來，孩子滑到不想走。'],
