@@ -33,6 +33,7 @@ export const guidePins={
  asahikawa:[142.37,43.77],sapporo:[141.35,43.06],otaru:[141.00,43.19],yoichi:[140.78,43.19],
  fukuoka:[130.40,33.59],'okinawa-north':[127.98,26.59],
  osaka:[135.50,34.69],'kyoto-nara':[135.77,35.01],'awaji-naruto':[134.61,34.17],
+ 'narita-sawara':[140.32,35.78],'echigo-yuzawa':[138.81,36.94],'kumamoto-aso':[131.12,32.95],hakodate:[140.73,41.77],toya:[140.86,42.57],
  oslo:[10.75,59.91],svalbard:[15.63,78.22],tromso:[18.96,69.65],amsterdam:[4.90,52.37],
  'north-island':[174.76,-36.85],wellington:[174.78,-41.29],'christchurch-akaroa':[172.64,-43.53],
  'mid-canterbury':[171.75,-43.90],kaikoura:[173.68,-42.40],otago:[170.97,-45.10],

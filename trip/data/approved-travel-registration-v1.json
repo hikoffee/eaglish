@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "8f111c02a3caaca9e4f6e786885c3c5125234557de3bf730a46d814253bdf6c0",
+      "expectedSha256": "06cd46a46a673d948f7a684fd5dcfecc0a79fc6ae044823d0efc17807b913754",
       "countryIds": [
         "japan"
       ],
@@ -34,7 +34,12 @@
         "okinawa-north",
         "osaka",
         "kyoto-nara",
-        "awaji-naruto"
+        "awaji-naruto",
+        "narita-sawara",
+        "echigo-yuzawa",
+        "kumamoto-aso",
+        "hakodate",
+        "toya"
       ],
       "routeIds": [
         "hokkaido-seven-days"
