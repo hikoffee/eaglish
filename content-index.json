@@ -1070,7 +1070,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "a79d9efd7d3f926b5cdb03f933ec69016253b27ab225bf9e2ae44eb5765e4aa2"
+      "sourceHash": "d94b3429dcee3341504c6d570a3dd83633f9d81cf770c659de41d0086d5ffb84"
     },
     {
       "slug": "english-picture-books",
@@ -2746,7 +2746,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e456249f92b6cd22deb92748a4c19e5f74af54e98e3abb4090a2c585ad45b935"
+      "sourceHash": "4fd4609a726b7567d774a1276391cebd12788742da9d634396c5ec863e472c6d"
     },
     {
       "slug": "melissa-doug",
@@ -4007,7 +4007,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "36340d8b955c8425ce57a38daf1a47b20a667f9c50134b6bdd6efd05dbf60202"
+      "sourceHash": "828baa3267ceb459a344511257fefe102a65a14859825799f485af329ec57d7a"
     },
     {
       "slug": "zhuyin-apps",
@@ -4087,7 +4087,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "6af9dd0809856910a31fa1c41300a88f47e269d2b3058f5ec0f0b24d0e127f8d"
+      "sourceHash": "87b5e40e61fc87b96a9ae03494803000086704e3ac7bc823b44f58aecd557d95"
     }
   ]
 }
