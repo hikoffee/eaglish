@@ -40,7 +40,8 @@ test('public blog candidate has clear sections, static article links, and no int
   for(const label of ['開團中','即將開團','選物文章'])assert.ok(home.includes(label));
   for(const slug of slugs)assert.ok(home.includes(`href="/blog/${slug}/"`));
   for(const internal of ['閱讀風格預覽','尚未發布','廠商情境照片','廠商套組照片','依生活分類','正在確認最新團購狀態','團購狀態已依']){assert.ok(!home.includes(internal));for(const article of articles)assert.ok(!article.includes(internal));}
-  assert.ok(read('atojet').includes('這支影片發布於 2026 年 2 月'));
+  // 全站審查 2026-12-02 C-1：影片日期查不到出處，拿掉這句。
+  assert.ok(!read('atojet').includes('這支影片發布於 2026 年 2 月'));
   assert.ok(!read('artisan-cb301').includes('bFNLF_Vgn7k'),'CB301 article must not inherit the same-row LM3000 video');
   assert.ok(home.includes('/assets/artisan-cb301/blog-cover-v2.webp'),'ARTISAN blog card uses the dedicated editorial cover');
   assert.ok(read('artisan-cb301').includes('/assets/artisan-cb301/blog-cover-v2.webp'),'ARTISAN article hero uses the dedicated editorial cover');

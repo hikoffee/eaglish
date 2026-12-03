@@ -86,6 +86,6 @@ Hamilton Zoo 是這條路線中適合放慢的一站。它不是在兩段長途�
 
 ## 看影片與延伸閱讀
 
-- [北島實訪：Rotorua 滑車 03:08](https://www.youtube.com/watch?v=ne6-znP10dE&t=188s)、[Hobbiton 11:19](https://www.youtube.com/watch?v=ne6-znP10dE&t=679s)、[Hamilton Zoo 17:39](https://www.youtube.com/watch?v=ne6-znP10dE&t=1059s)
+- [北島影片：Rotorua 滑車 03:08](https://www.youtube.com/watch?v=ne6-znP10dE&t=188s)、[Hobbiton 11:19](https://www.youtube.com/watch?v=ne6-znP10dE&t=679s)、[Hamilton Zoo 17:39](https://www.youtube.com/watch?v=ne6-znP10dE&t=1059s)
 - [Sky Tower 短片](https://www.youtube.com/watch?v=6ymodbN2VDA)與[伊甸山短片](https://www.youtube.com/watch?v=g5-8du_47W0)
 - [紐西蘭旅行總覽](https://www.eaglish.store/trip/new-zealand/)｜[威靈頓親子兩到三天](./wellington-with-kids.md)

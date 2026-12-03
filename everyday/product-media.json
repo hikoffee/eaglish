@@ -259,10 +259,6 @@
   ],
   "Jowua": [
    {
-    "src": "/assets/jowua/cart-discount.webp",
-    "alt": "Jowua 購物車頁顯示折扣碼 eagle，掛鉤生態系 NT$1,890 折抵 NT$95，總計 NT$1,796"
-   },
-   {
     "src": "/assets/jowua/sunshade.webp",
     "alt": "Jowua 玻璃車頂遮陽簾 Model Y"
    },
@@ -285,6 +281,10 @@
    {
     "src": "/assets/jowua/hook.webp",
     "alt": "Jowua 掛鉤生態系"
+   },
+   {
+    "src": "/assets/jowua/gan-65w.webp",
+    "alt": "Jowua 65W GaN 伸縮線充電器"
    }
   ],
   "Brush Baby 兒童電動牙刷": [
@@ -1086,10 +1086,6 @@
     "alt": "在恩與在熙坐在一起，拿著 MiToy 米積木拼出不同作品"
    },
    {
-    "src": "/assets/mitoy-rice-blocks/play-detail.webp",
-    "alt": "紅、綠與米白色 MiToy 米積木相互拼接的近照"
-   },
-   {
     "src": "/assets/mitoy-rice-blocks/set-25.webp",
     "alt": "MiToy 米積木 25 顆享樂包與積木"
    },
@@ -1098,8 +1094,12 @@
     "alt": "MiToy 米積木 50 顆玩家包商品照片"
    },
    {
+    "src": "/assets/mitoy-rice-blocks/play-detail.webp",
+    "alt": "紅、綠與米白色 MiToy 米積木相互拼接的近照"
+   },
+   {
     "src": "/assets/mitoy-rice-blocks/material.webp",
-    "alt": "廠商照片中的米白色 MiToy 積木與米粒情境"
+    "alt": "米白色 MiToy 積木與米粒"
    },
    {
     "src": "/assets/mitoy-rice-blocks/home.webp",
@@ -1142,30 +1142,30 @@
     "alt": "Atojet 蓮蓬頭的浴室出水情境"
    },
    {
+    "src": "/assets/atojet/home-set.webp",
+    "alt": "Atojet 家用蓮蓬頭與三包補充濾芯並列"
+   },
+   {
     "src": "/assets/atojet/video-06.webp",
     "alt": "手持拆下的黃褐色長條濾芯"
    },
    {
     "src": "/assets/atojet/video-12.webp",
     "alt": "拆下圓片濾芯，展示蓮蓬頭內部"
-   },
-   {
-    "src": "/assets/atojet/home-set.webp",
-    "alt": "Atojet 家用蓮蓬頭與三包補充濾芯並列"
    }
   ],
   "Wave 鷹嘴豆泥": [
    {
-    "src": "/assets/wave/pita.webp",
-    "alt": "以皮塔餅沾取鷹嘴豆泥"
+    "src": "/assets/wave/mushroom.webp",
+    "alt": "白色圓盤裡鋪一層淡色鷹嘴豆泥，上面放炒過的菇類和芝麻葉"
+   },
+   {
+    "src": "/assets/wave/classic-box.webp",
+    "alt": "Wave 鷹嘴豆泥經典款，橘色盒蓋上印著 HUMMUS 與 CLASSIC FLAVORS"
    },
    {
     "src": "/assets/wave/toast.webp",
-    "alt": "把鷹嘴豆泥抹在麵包上"
-   },
-   {
-    "src": "/assets/wave/mushroom.webp",
-    "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤"
+    "alt": "把鷹嘴豆泥抹在麵包上，旁邊是印著 ROASTED VEGETABLES 的藍色香料烤蔬菜盒蓋"
    }
   ],
   "EBEN康普茶": [
@@ -1200,46 +1200,46 @@
   ],
   "ARTISAN浴室清潔＆小腿按摩器": [
    {
-    "src": "/assets/artisan-cb301/long-reach.webp",
-    "alt": "ARTISAN CB301 以伸縮長桿清潔浴室地板和牆面"
-   },
-   {
     "src": "/assets/artisan-cb301/contents.webp",
     "alt": "ARTISAN CB301 主機、六種刷頭、伸縮桿與充電線"
    },
    {
+    "src": "/assets/artisan-cb301/long-reach.webp",
+    "alt": "ARTISAN CB301 以伸縮長桿清潔浴室地板和牆面"
+   },
+   {
     "src": "/assets/artisan-cb301/surfaces.webp",
-    "alt": "ARTISAN CB301 海綿刷與菜瓜布刷的使用表面示意"
+    "alt": "ARTISAN CB301 海綿刷與菜瓜布刷對應的清潔表面"
    }
   ],
   "Meroware 美學育兒用品": [
    {
-    "src": "/assets/meroware/family-two-children.webp",
-    "alt": "在恩與在熙坐在一起，身旁有 Meroware 水壺、餐具、燜燒罐與零食球"
-   },
-   {
-    "src": "/assets/meroware/family-table-20260909.webp",
-    "alt": "舟夏站在餐桌前，握著 Meroware 叉子自己吃飯，桌上放著餐碗"
-   },
-   {
-    "src": "/assets/meroware/zhousia-drinking-water-20260909.webp",
-    "alt": "舟夏坐在兒童餐椅上，雙手捧著透明水杯喝水"
-   },
-   {
-    "src": "/assets/meroware/child-water.webp",
-    "alt": "在熙戶外拿著 Meroware MATT 不鏽鋼保溫吸管杯喝水"
+    "src": "/assets/meroware/alice-family.webp",
+    "alt": "坐在推車上的孩子拿著 ALICE 嬰幼兒吸管杯喝水"
    },
    {
     "src": "/assets/meroware/matt-color.webp",
     "alt": "左側為 MATT 不鏽鋼保溫杯，另外兩款為透明感溫變色兒童水壺"
    },
    {
-    "src": "/assets/meroware/alice-family.webp",
-    "alt": "坐在推車上的孩子拿著 ALICE 嬰幼兒吸管杯喝水"
+    "src": "/assets/meroware/child-water.webp",
+    "alt": "在熙戶外拿著 Meroware MATT 不鏽鋼保溫吸管杯喝水"
    },
    {
     "src": "/assets/meroware/aya.webp",
     "alt": "孩子拿著 AYA 小貓尾兒童水杯直接喝水"
+   },
+   {
+    "src": "/assets/meroware/zhousia-drinking-water-20260909.webp",
+    "alt": "舟夏坐在兒童餐椅上，雙手捧著透明水杯喝水"
+   },
+   {
+    "src": "/assets/meroware/tami.webp",
+    "alt": "TAMI 不鏽鋼兒童隔熱碗，內層不鏽鋼與外層碗身清楚可見"
+   },
+   {
+    "src": "/assets/meroware/nana.webp",
+    "alt": "NANA 好好拿不鏽鋼學習餐具組的叉子與湯匙"
    }
   ]
  }
