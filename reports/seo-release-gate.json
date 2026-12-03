@@ -11,112 +11,112 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 10824
+      "index": 10818
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 14074
+      "index": 14068
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 13019
+      "index": 13013
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13301
+      "index": 13295
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 12825
+      "index": 12819
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14441
+      "index": 14435
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 13000
+      "index": 12994
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 14611
+      "index": 14605
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11643
+      "index": 11497
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9523
+      "index": 9517
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 11368
+      "index": 11362
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 12082
+      "index": 12076
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-luk",
       "file": "blog/luk/index.html",
-      "index": 19434
+      "index": 19428
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 12050
+      "index": 12044
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-playmobil",
       "file": "blog/playmobil/index.html",
-      "index": 14540
+      "index": 14534
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 12136
+      "index": 12130
     },
     {
       "level": "warn",
@@ -270,21 +270,21 @@
       "category": "images",
       "message": "Image exceeds 350KB (554KB): /assets/shinwa-living/fold-table-mahjong.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 9249
+      "index": 9440
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (495KB): /assets/shinwa-living/cat-shoehorn-whole.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 10671
+      "index": 10800
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (474KB): /assets/shinwa-living/cat-shoehorn-use.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/shinwa-living/index.html",
-      "index": 10958
+      "index": 11087
     },
     {
       "level": "warn",
