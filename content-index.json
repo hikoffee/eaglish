@@ -2586,6 +2586,42 @@
       "sourceHash": "c1a72d1e488a670929d773a559d61e0b8854c40f534af408984695163c379043"
     },
     {
+      "slug": "living-room-play-space",
+      "url": "https://www.eaglish.store/blog/living-room-play-space/",
+      "title": "客廳放電角落怎麼布置？動的、靜的、收得掉的玩具怎麼擺",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 客廳放電 玩具, 居家放電角落, 居家放電玩具",
+      "productNames": [],
+      "productId": null,
+      "description": "客廳放電玩具怎麼擺：先量空間、留走道，再把攀爬架這類動的玩具、積木這類靜的玩具分開放，最後讓每樣東西都有收的地方。整理地墊怎麼鋪、攀爬架要留多少空間、積木角落怎麼安排，和收納箱、拉拉車怎麼挑。",
+      "image": "/assets/guides/living-room-play-space/cover.webp",
+      "alt": "客廳放電角落怎麼布置：動的、靜的、收得掉的",
+      "cluster": "family",
+      "relatedArticles": [
+        "play-mat-guide",
+        "happymoon",
+        "mitoy-rice-blocks",
+        "playzu",
+        "alzipmat"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "客廳放電 玩具",
+        "居家放電角落",
+        "居家放電玩具",
+        "攀爬架 客廳",
+        "玩具收納",
+        "Happymoon"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "9e4ddb5c2be337207030cb6cb7a9428dbc42071925ce5f96df90ff9a1f0b4dc6"
+    },
+    {
       "slug": "locknlock",
       "url": "https://www.eaglish.store/blog/locknlock/",
       "title": "樂扣兒童水壺怎麼選？450／500ml、吸管杯與不鏽鋼容量比較｜鷹家選物誌",
@@ -3070,7 +3106,7 @@
       "cluster": "family",
       "published": "2026-09-11",
       "modified": "2026-12-02",
-      "sourceHash": "1dbe4d0a1d1c99a009009200f8e230765dec1bc2c29cd3de5c792fa83e4b5025"
+      "sourceHash": "dc67aa637d200a18f4dff215c63aea95587ea0fb6334d45cac054cc7672caa78"
     },
     {
       "slug": "pusin-ranch",
