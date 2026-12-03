@@ -2791,13 +2791,13 @@
     "/blog/playmobil/": {
       "identity": "Playmobil",
       "image": "/assets/playmobil/cover.webp",
-      "imageSha256": "b8d4b86204ec4c2f5cb810dcbdfae3e28b4e15cd6946601248d630ffb26f4b0f",
+      "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
       "source": "/assets/playmobil/cover-source.html",
-      "sourceSha256": "0638a852b5ac32229bf8322b52cb645b334a4863c3a56e7ebd03409956ca53d1",
+      "sourceSha256": "c710aa3e518c898f3e6aa93fc07cbc6f6a317bdb411051d923dd6607d6ff7134",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "b8d4b86204ec4c2f5cb810dcbdfae3e28b4e15cd6946601248d630ffb26f4b0f",
+        "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
         "viewportWidths": [
           320,
           390,
@@ -2806,7 +2806,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒與「場景盒」6765、5160 賣場盒照，左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
+        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765 諾亞方舟、5160 開盒），左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     }
   }
