@@ -10,6 +10,11 @@ const root=resolve(import.meta.dirname,'..');
 const write=process.argv.includes('--write');
 const runtimeVersion=createHash('sha256').update(readFileSync(resolve(root,'site-runtime.js'))).digest('hex').slice(0,12);
 const navigationVersion=createHash('sha256').update(readFileSync(resolve(root,'site-navigation.css'))).digest('hex').slice(0,12);
+const hallmarkVersion=createHash('sha256').update(readFileSync(resolve(root,'articles/hallmark-article.css'))).digest('hex').slice(0,12);
+// Hiram 2026-12-03 23:16 選 A（Elio 經 Hugo 轉）：選物誌與遠行所的每篇文章都掛 Hallmark 桌機版型；列表頁與首頁不掛。
+// 遠行所文章＝/trip/ 下兩層以上（guides、stays、城市與行程頁）；/trip/ 與 /trip/<國家>/ 是列表頁。
+const isHallmarkArticle=path=>/^\/blog\/[a-z0-9-]+\/$/.test(path)||/^\/trip\/[^/]+\/[^/].*\/$/.test(path);
+const hallmarkMarker=/<!-- hallmark-article-assets:start -->[\s\S]*?<!-- hallmark-article-assets:end -->\n?/g;
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function upsert(html,key,value,name='property'){
  const tags=html.match(/<meta\b[^>]*>/gi)||[];
@@ -42,6 +47,12 @@ for(const page of collectIndexablePages(root)){
  for(const [key,value] of Object.entries({'og:url':page.canonical,'og:title':title,'og:description':description,'og:image:alt':alt,'og:image:width':dimensions.width,'og:image:height':dimensions.height}))html=upsert(html,key,value);
  if(!metaContent(html,'og:site_name'))html=upsert(html,'og:site_name',page.path.startsWith('/trip/')?'鷹家遠行所':page.path.startsWith('/blog/')?'鷹家選物誌':'鷹家買物社');
  for(const [key,value] of Object.entries({'twitter:card':'summary_large_image','twitter:title':title,'twitter:description':description,'twitter:image':image,'twitter:image:alt':alt}))html=upsert(html,key,value,'name');
+ html=html.replace(hallmarkMarker,'');
+ if(isHallmarkArticle(page.path)){
+  const up='../'.repeat(page.path.split('/').filter(Boolean).length);
+  html=html.replace('</head>',`<!-- hallmark-article-assets:start --><link rel="stylesheet" href="${up}articles/hallmark-article.css?v=${hallmarkVersion}"><!-- hallmark-article-assets:end -->\n</head>`);
+  if(!/<body\b[^>]*\bdata-hallmark-article\b/.test(html))html=html.replace(/<body\b([^>]*)>/,'<body$1 data-hallmark-article>');
+ }
  if(html!==page.html){changed++;if(write)writeFileSync(resolve(root,page.file),html);}
 }
 // An optional human-readable directory, not a requirement or promise of AI inclusion.
