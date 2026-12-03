@@ -118,32 +118,32 @@
   ],
   "Happymoon": [
    {
+    "src": "/assets/happymoon/climb-rungs.webp",
+    "alt": "哥哥抓著三角攀爬架的木橫桿往上爬"
+   },
+   {
+    "src": "/assets/happymoon/toddler-rungs.webp",
+    "alt": "弟弟扶著攀爬架的橫桿，從架子另一側探頭"
+   },
+   {
     "src": "/assets/happymoon/folded-size.webp",
     "alt": "Happymoon 攀爬架折疊收合與攤開的樣子，收納大小約 78×55.5×40 公分"
+   },
+   {
+    "src": "/assets/happymoon/oval-knob.webp",
+    "alt": "攀爬架側板上的橢圓形木板，中間是藍色卡榫"
    },
    {
     "src": "/assets/happymoon/five-sets.webp",
     "alt": "Happymoon 攀爬架＋攀岩溜滑梯五款組合：雲朵棉花糖色、森林色、漸層藍、木色配木色溜滑板、木色配彩色溜滑梯"
    },
    {
-    "src": "/assets/happymoon/climb-slide.webp",
-    "alt": "兩個孩子在 Happymoon 攀爬架和攀岩溜滑梯旁邊跑跳"
+    "src": "/assets/happymoon/slide-climb.webp",
+    "alt": "弟弟趴在溜滑梯上往上爬，哥哥從攀爬架另一側爬下來"
    },
    {
     "src": "/assets/happymoon/two-sided-board.webp",
     "alt": "Happymoon 雙面攀岩溜滑板：一面溜滑梯、另一面攀岩"
-   },
-   {
-    "src": "/assets/happymoon/arch-poses.webp",
-    "alt": "孩子站在 Happymoon 拱形架上和趴著爬過拱形架"
-   },
-   {
-    "src": "/assets/happymoon/arch-rocking.webp",
-    "alt": "Happymoon 拱形架翻過來當搖籃，三個孩子一起搖"
-   },
-   {
-    "src": "/assets/happymoon/peltes-disc.webp",
-    "alt": "Peltes 感覺統合平衡圓盤"
    }
   ],
   "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭": [
@@ -235,9 +235,8 @@
   ],
   "Giaretti 珈樂堤": [
    {
-    "src": "/assets/giaretti/product-card.webp",
-    "alt": "Giaretti 奶瓶清洗機、調理機、原汁機怎麼挑？依每天想省的時間選",
-    "designed": true
+    "src": "/assets/giaretti/bottle-washer-running.webp",
+    "alt": "Giaretti 奶瓶清洗機放在廚房檯面上運轉，透明上蓋裡水花沖著奶瓶，面板選在日常洗"
    }
   ],
   "加拿大 Jan & Jul 秋冬保暖系列": [
