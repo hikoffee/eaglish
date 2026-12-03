@@ -1,9 +1,10 @@
 /* Hallmark · component: plan-export toolbar + day route + all-days tab · genre: editorial · theme: brand (鷹家遠行所 cream-sandstone, rust #784b39) · states: 8 · contrast: pass · redesign: full (component) · v2.0.0 */
+:root{--tc-494139:#494139;--tc-faf7f0:#faf7f0;--tc-dcd5c9:#dcd5c9;--tc-fcfaf5:#fcfaf5;--tc-c4bba9:#c4bba9;--tc-784b39:#784b39;--tc-fff:#fff;--tc-f2eee5:#f2eee5;--tc-bb7658:#bb7658;--tc-6c6257:#6c6257;--tc-5f3a2c:#5f3a2c;--tc-f4efe5:#f4efe5;--tc-fdf8f1:#fdf8f1;--tc-2f5d46:#2f5d46}
 /* Hallmark critique · was: a tinted box of six equal bordered buttons; now: one primary (copy) + three text actions under a preview of the pasted text; route sits with its day; all-days joins the day tabs; placed under the plan summary (Hiram 2026-11-30 E) */
 /* New pages opt in. Existing SG/Thai styles and reader output are unchanged. */
 .approved-city-guide .city-attraction-gallery figure,.approved-city-guide .city-module-gallery figure{margin:0;min-width:0;background:none}
 .approved-city-guide .city-attraction-gallery img,.approved-city-guide .city-module-gallery img{display:block;width:100%;height:auto;aspect-ratio:var(--photo-ratio);background:none}
-.approved-city-guide .city-attraction-gallery figcaption,.approved-city-guide .city-module-gallery figcaption{position:static;margin:7px 0 0;padding:0;background:none;font-size:12px;line-height:1.7;color:#494139}
+.approved-city-guide .city-attraction-gallery figcaption,.approved-city-guide .city-module-gallery figcaption{position:static;margin:7px 0 0;padding:0;background:none;font-size:12px;line-height:1.7;color:var(--tc-494139)}
 .approved-city-guide .city-gallery-pair,.approved-city-guide .city-module-gallery{display:grid;grid-template-columns:var(--city-pair-columns);align-items:start;gap:12px;margin-top:16px}
 .approved-city-guide .city-approved-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .approved-city-guide .city-approved-cards img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:none}
@@ -11,20 +12,20 @@
 .approved-city-guide .prose section{scroll-margin-top:145px}
 @media(max-width:700px){.approved-city-guide .city-approved-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.approved-city-guide .city-gallery-pair{gap:8px}}
 .approved-planner [hidden]{display:none!important}
-.approved-planner form{padding:20px;background:#faf7f0;border:1px solid #dcd5c9}
+.approved-planner form{padding:20px;background:var(--tc-faf7f0);border:1px solid var(--tc-dcd5c9)}
 .approved-plan-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .approved-plan-fields label{display:flex;flex-direction:column;gap:7px;font-size:14px}
-.approved-planner select,.approved-planner input{max-width:100%;min-width:0;min-height:44px;border:1px solid #c4bba9;padding:9px;background:#fcfaf5;color:#494139;font:inherit;font-size:16px}
-.approved-planner button{min-height:44px;border:1px solid #c4bba9;padding:9px 13px;background:#fcfaf5;color:#494139;font:inherit;cursor:pointer}
-.approved-planner button[aria-pressed=true]{background:#784b39;color:#fff}
+.approved-planner select,.approved-planner input{max-width:100%;min-width:0;min-height:44px;border:1px solid var(--field-line);padding:9px;background:var(--tc-fcfaf5);color:var(--tc-494139);font:inherit;font-size:16px}
+.approved-planner button{min-height:44px;border:1px solid var(--tc-c4bba9);padding:9px 13px;background:var(--tc-fcfaf5);color:var(--tc-494139);font:inherit;cursor:pointer}
+.approved-planner button[aria-pressed=true]{background:var(--tc-784b39);color:var(--tc-fff)}
 .approved-planner [data-plan-days]{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
 .approved-plan-note,.approved-planner [data-plan-summary]{font-size:14px;line-height:1.8}
-.approved-plan-warnings{padding:16px 16px 16px 32px;background:#f2eee5;border-left:3px solid #bb7658;font-size:14px;line-height:1.8}
+.approved-plan-warnings{padding:16px 16px 16px 32px;background:var(--tc-f2eee5);border-left:3px solid var(--tc-bb7658);font-size:14px;line-height:1.8}
 .approved-plan-timeline{list-style:none;margin:16px 0;padding:0}
 .approved-plan-timeline li>strong{font-variant-numeric:tabular-nums}
-.approved-plan-timeline li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;border-top:1px solid #dcd5c9;padding:16px 0}
+.approved-plan-timeline li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;border-top:1px solid var(--tc-dcd5c9);padding:16px 0}
 .approved-plan-timeline p{margin:0 0 8px}
-.approved-planner :focus-visible{outline:3px solid #784b39;outline-offset:3px}
+.approved-planner :focus-visible{outline:3px solid var(--tc-784b39);outline-offset:3px}
 @media(max-width:700px){.approved-plan-fields{grid-template-columns:minmax(0,1fr)}.approved-plan-timeline li{grid-template-columns:minmax(0,1fr);gap:5px}}
 /* The sticky table of contents starts below the sticky masthead (110px; measured by
    approved-editorial-navigation.mjs where loaded), so its first entry stays clickable. */
@@ -49,7 +50,7 @@
 .th-planner[data-country-planner] .approved-plan-tabs>button{padding:8px 12px}
 /* 行程匯出（approved-plan-export.mjs）。Hallmark 元件改版 2026-11-30：不用底色框、不用六顆一樣的按鈕；
    一個主動作（複製整份行程）＋三個文字動作，上方先給「貼到 LINE 會長怎樣」的預覽。路線跟著每一天，「全部天數」併入選天。 */
-:root{--plan-ink:#494139;--plan-muted:#6c6257;--plan-rust:#784b39;--plan-rust-deep:#5f3a2c;--plan-line:#dcd5c9;--plan-line-strong:#c4bba9;--plan-paper:#fcfaf5;--plan-sand:#f4efe5;--plan-on-rust:#fdf8f1;--plan-ok:#2f5d46}
+:root{--plan-ink:var(--tc-494139);--plan-muted:var(--tc-6c6257);--plan-rust:var(--tc-784b39);--plan-rust-deep:var(--tc-5f3a2c);--plan-line:var(--tc-dcd5c9);--plan-line-strong:var(--tc-c4bba9);--plan-paper:var(--tc-fcfaf5);--plan-sand:var(--tc-f4efe5);--plan-on-rust:var(--tc-fdf8f1);--plan-ok:var(--tc-2f5d46)}
 .approved-plan-export{margin:20px 0 28px;color:var(--plan-ink)}
 .approved-plan-export-title{margin:0;font-size:20px;line-height:1.4;font-weight:600;color:var(--plan-ink)}
 .approved-plan-export-lead{margin:8px 0 16px;font-size:14px;line-height:1.8;color:var(--plan-muted)}
@@ -103,25 +104,25 @@ figure.approved-day-line{margin:18px 0 8px;padding:0;border:0;background:none}
 .approved-day-line .approved-day-line-tall{max-width:420px}
 @media(min-width:700px){.approved-day-line .approved-day-line-wide{display:block}.approved-day-line .approved-day-line-tall{display:none}}
 .approved-day-line text{font-family:inherit}
-.approved-day-line .dl-label{font-size:13px;font-weight:700;fill:#494139}
-.approved-day-line .dl-label-rest,.approved-day-line .dl-dur-rest{fill:#784b39}
-.approved-day-line .dl-range,.approved-day-line .dl-time{font-size:11px;fill:#6c6257;font-variant-numeric:tabular-nums}
-.approved-day-line .dl-dur{font-size:13px;font-weight:700;fill:#494139;font-variant-numeric:tabular-nums}
-.approved-day-line .dl-dur-rest{fill:#784b39}
-.approved-day-line .dl-stay{stroke:#494139;stroke-width:6}
-.approved-day-line .dl-move{stroke:#494139;stroke-width:2}
-.approved-day-line .dl-rest-line{stroke:#784b39;stroke-width:6}
-.approved-day-line .dl-gap{stroke:#c4bba9;stroke-width:2;stroke-dasharray:3 5}
-.approved-day-line .dl-rest{fill:#784b39}
-.approved-day-line .dl-badge{fill:#fcfaf5;stroke:#494139;stroke-width:1.25}
-.approved-day-line .dl-icon{fill:none;stroke:#494139;stroke-linecap:round;stroke-linejoin:round}
-.approved-day-line .dl-icon-rest{stroke:#fdf8f1}
-.approved-day-line .dl-dot{fill:#fcfaf5;stroke:#494139;stroke-width:1.5}
-.approved-day-line .dl-leader{stroke:#6c6257;stroke-opacity:.5;stroke-width:1}
-.approved-day-line figcaption{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 0;padding:0;font-size:12px;line-height:1.5;color:#6c6257}
-.approved-day-line .dl-key::before{content:"";display:inline-block;width:22px;height:0;margin-right:6px;vertical-align:middle;border-top:6px solid #494139}
+.approved-day-line .dl-label{font-size:13px;font-weight:700;fill:var(--tc-494139)}
+.approved-day-line .dl-label-rest,.approved-day-line .dl-dur-rest{fill:var(--tc-784b39)}
+.approved-day-line .dl-range,.approved-day-line .dl-time{font-size:11px;fill:var(--tc-6c6257);font-variant-numeric:tabular-nums}
+.approved-day-line .dl-dur{font-size:13px;font-weight:700;fill:var(--tc-494139);font-variant-numeric:tabular-nums}
+.approved-day-line .dl-dur-rest{fill:var(--tc-784b39)}
+.approved-day-line .dl-stay{stroke:var(--tc-494139);stroke-width:6}
+.approved-day-line .dl-move{stroke:var(--tc-494139);stroke-width:2}
+.approved-day-line .dl-rest-line{stroke:var(--tc-784b39);stroke-width:6}
+.approved-day-line .dl-gap{stroke:var(--tc-c4bba9);stroke-width:2;stroke-dasharray:3 5}
+.approved-day-line .dl-rest{fill:var(--tc-784b39)}
+.approved-day-line .dl-badge{fill:var(--tc-fcfaf5);stroke:var(--tc-494139);stroke-width:1.25}
+.approved-day-line .dl-icon{fill:none;stroke:var(--tc-494139);stroke-linecap:round;stroke-linejoin:round}
+.approved-day-line .dl-icon-rest{stroke:var(--tc-fdf8f1)}
+.approved-day-line .dl-dot{fill:var(--tc-fcfaf5);stroke:var(--tc-494139);stroke-width:1.5}
+.approved-day-line .dl-leader{stroke:var(--tc-6c6257);stroke-opacity:.5;stroke-width:1}
+.approved-day-line figcaption{display:flex;flex-wrap:wrap;gap:6px 16px;margin:6px 0 0;padding:0;font-size:12px;line-height:1.5;color:var(--tc-6c6257)}
+.approved-day-line .dl-key::before{content:"";display:inline-block;width:22px;height:0;margin-right:6px;vertical-align:middle;border-top:6px solid var(--tc-494139)}
 .approved-day-line .dl-key-move::before{border-top-width:2px}
-.approved-day-line .dl-key-rest::before{height:14px;border:0;border-radius:7px;background:#784b39}
-.approved-day-line .dl-key-gap::before{border-top:2px dashed #c4bba9}
+.approved-day-line .dl-key-rest::before{height:14px;border:0;border-radius:7px;background:var(--tc-784b39)}
+.approved-day-line .dl-key-gap::before{border-top:2px dashed var(--tc-c4bba9)}
 
 .approved-plan-route--segments{display:flex;flex-wrap:wrap;gap:4px 16px}

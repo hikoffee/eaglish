@@ -65,6 +65,17 @@ test('city and country planners mount the shared export toolbar', () => {
   }
 });
 
+test('export toolbar comes after the timeline, not between the inputs and the days (Hiram 12/3)', () => {
+  const city = readFileSync(new URL('../trip/approved-city-planner.mjs', import.meta.url), 'utf8');
+  assert.ok(city.includes("mountPlanExport(host,host.querySelector('[data-plan-alternatives]'),"), 'city export sits after the alternatives');
+  assert.ok(!city.includes("mountPlanExport(host,host.querySelector('[data-plan-summary]'),"));
+  const country = readFileSync(new URL('../trip/approved-country-planner.mjs', import.meta.url), 'utf8');
+  assert.ok(country.includes('mountPlanExport(host,result,'), 'country export sits after the plan result');
+  const template = readFileSync(new URL('../scripts/trip-approved-city-planner.mjs', import.meta.url), 'utf8');
+  const order = ['data-plan-summary', 'data-plan-days', 'data-plan-day>', 'data-plan-alternatives'].map(k => template.indexOf(k));
+  assert.ok(order.every(i => i > 0) && order.every((v, i) => !i || v > order[i - 1]), 'summary → day tabs → timeline → alternatives');
+});
+
 test('preview shows the first lines people will paste, without links', () => {
   const preview = planPreview(model);
   assert.ok(preview.startsWith('清邁親子行程\n2 天・2026-12-19 出發'));

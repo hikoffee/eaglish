@@ -1,5 +1,6 @@
 /* Complete self-hosted headlines are registered by the deferred shared loader.
    No CSS font-face/preload: entry content renders without any font download. */
+:root{--tc-544b42:#544b42;--tc-rgba-250-247-240-74:rgba(250,247,240,.74);--tc-rgba-255-255-255-6:rgba(255,255,255,.6);--tc-rgba-52-46-40-16:rgba(52,46,40,.16);--tc-rgba-52-46-40-08:rgba(52,46,40,.08);--tc-rgba-255-255-255-75:rgba(255,255,255,.75);--tc-fffdf8:#fffdf8;--tc-784b39:#784b39;--tc-rgba-52-46-40-12:rgba(52,46,40,.12);--tc-rgba-120-75-57-12:rgba(120,75,57,.12);--tc-rgba-255-255-255-55:rgba(255,255,255,.55);--tc-rgba-248-244-236-97:rgba(248,244,236,.97);--tc-f8f4ec:#f8f4ec;--tc-fcfaf5:#fcfaf5;--tc-f2eee5:#f2eee5;--tc-dcd5c9:#dcd5c9;--tc-a9785e:#a9785e;--tc-494139:#494139;--tc-rgba-52-46-40-18:rgba(52,46,40,.18);--tc-663e2f:#663e2f;--tc-e8eee3:#E8EEE3;--tc-c9d6c0:#C9D6C0;--tc-2f4a36:#2F4A36;--tc-rgba-52-46-40-14:rgba(52,46,40,.14);--tc-06c755:#06C755;--tc-rgba-250-247-240-0:rgba(250,247,240,0);--tc-rgba-250-247-240-72:rgba(250,247,240,.72);--tc-rgba-250-247-240-92:rgba(250,247,240,.92)}
 :root{--serif:"Eaglish Heading Serif","Songti TC","PMingLiU",serif}
 h1,h2,h3{font-family:var(--serif)}
 /* One persistent three-site switcher; all floating controls share its clearance. */
@@ -10,25 +11,25 @@ html:has(.site-switcher) .offer-slot{scroll-margin-bottom:calc(var(--site-switch
 html:has(.site-switcher):has(.offer-bar.is-floating){scroll-padding-bottom:calc(var(--site-switcher-height) + 100px + env(safe-area-inset-bottom,0px))}
 /* 懸浮玻璃導覽（Hiram 2026-11-25：像 Instagram 那種懸浮、半透明，走出自己的方式）：
    外層仍是固定在底部、全寬但不擋點擊的容器；看得到的是中間那顆膠囊，選中的站是一顆實心的紙色小膠囊。 */
-.site-switcher{color:#544b42;background:transparent;font-family:-apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei",sans-serif;position:fixed;left:0;right:0;bottom:0;z-index:70;pointer-events:none;padding:0 14px calc(10px + env(safe-area-inset-bottom,0px))}
-.site-switcher-inner{pointer-events:auto;position:relative;max-width:420px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:5px;border-radius:999px;background:rgba(250,247,240,.74);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid rgba(255,255,255,.6);box-shadow:0 12px 32px rgba(52,46,40,.16),0 2px 6px rgba(52,46,40,.08),inset 0 1px 0 rgba(255,255,255,.75)}
+.site-switcher{color:var(--tc-544b42);background:transparent;font-family:-apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei",sans-serif;position:fixed;left:0;right:0;bottom:0;z-index:70;pointer-events:none;padding:0 14px calc(10px + env(safe-area-inset-bottom,0px))}
+.site-switcher-inner{pointer-events:auto;position:relative;max-width:420px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:5px;border-radius:999px;background:var(--tc-rgba-250-247-240-74);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid var(--tc-rgba-255-255-255-6);box-shadow:0 12px 32px var(--tc-rgba-52-46-40-16),0 2px 6px var(--tc-rgba-52-46-40-08),inset 0 1px 0 var(--tc-rgba-255-255-255-75)}
 .site-switcher a{display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;min-height:44px;padding:6px 10px;border-radius:999px;text-decoration:none;color:inherit;font-size:14px;line-height:1.3;white-space:nowrap;transition:background-color .2s ease,color .2s ease,box-shadow .2s ease,transform .12s ease}
 .site-switcher a::before{content:"";width:19px;height:19px;flex:0 0 auto;background:currentColor;-webkit-mask:var(--switcher-icon) center/contain no-repeat;mask:var(--switcher-icon) center/contain no-repeat;opacity:.9}
 .site-switcher a[data-site-section="store"]{--switcher-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 8h14l-1 12H6L5 8z'/%3E%3Cpath d='M9 8V6a3 3 0 0 1 6 0v2'/%3E%3C/svg%3E")}
 .site-switcher a[data-site-section="journal"]{--switcher-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6.5C10 5 7 4.5 4 5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V5c-3-.5-6 0-8 1.5z'/%3E%3Cpath d='M12 6.5V19'/%3E%3C/svg%3E")}
 .site-switcher a[data-site-section="travel"]{--switcher-icon:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 3 3 10.5l7 2.5 2.5 7L21 3z'/%3E%3Cpath d='m10 13 4.5-4.5'/%3E%3C/svg%3E")}
-.site-switcher a[aria-current]{background:#fffdf8;color:#784b39;font-weight:700;box-shadow:0 2px 10px rgba(52,46,40,.12),inset 0 0 0 1px rgba(120,75,57,.12)}
-.site-switcher a:not([aria-current]):hover{background:rgba(255,255,255,.55)}
+.site-switcher a[aria-current]{background:var(--tc-fffdf8);color:var(--tc-784b39);font-weight:700;box-shadow:0 2px 10px var(--tc-rgba-52-46-40-12),inset 0 0 0 1px var(--tc-rgba-120-75-57-12)}
+.site-switcher a:not([aria-current]):hover{background:var(--tc-rgba-255-255-255-55)}
 .site-switcher a:active{transform:scale(.97)}
-.site-switcher a:focus-visible{outline:3px solid #784b39;outline-offset:2px}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-switcher-inner{background:rgba(248,244,236,.97)}}
-@media (prefers-reduced-transparency:reduce){.site-switcher-inner{background:#f8f4ec;-webkit-backdrop-filter:none;backdrop-filter:none}}
+.site-switcher a:focus-visible{outline:3px solid var(--tc-784b39);outline-offset:2px}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.site-switcher-inner{background:var(--tc-rgba-248-244-236-97)}}
+@media (prefers-reduced-transparency:reduce){.site-switcher-inner{background:var(--tc-f8f4ec);-webkit-backdrop-filter:none;backdrop-filter:none}}
 @media (prefers-reduced-motion:reduce){.site-switcher a{transition:none}.site-switcher a:active{transform:none}}
 a.skip:focus,a.skip-link:focus{z-index:1000}
 @media(min-width:701px){
   html:has(.site-switcher) .offer-bar{--offer-bottom:calc(var(--site-switcher-height) + 40px + env(safe-area-inset-bottom,0px))}
   html:has(>body>header.home-masthead),html:has(>body>header.masthead.wrap){scroll-padding-top:120px}
-  body>header.home-masthead,body>header.masthead.wrap{position:sticky;top:0;z-index:60;background:var(--paper,#fcfaf5);max-width:none;width:100%;padding-inline:max(48px,calc((100vw - 1280px)/2 + 48px))}
+  body>header.home-masthead,body>header.masthead.wrap{position:sticky;top:0;z-index:60;background:var(--paper,var(--tc-fcfaf5));max-width:none;width:100%;padding-inline:max(48px,calc((100vw - 1280px)/2 + 48px))}
   .trip-plan-entry{bottom:66px!important}
 }
 @media(min-width:701px) and (max-width:1100px){body>header.home-masthead,body>header.masthead.wrap{padding-inline:30px}}
@@ -36,14 +37,14 @@ a.skip:focus,a.skip-link:focus{z-index:1000}
 @media(max-width:700px){:root{--site-switcher-height:57px}body{padding-bottom:calc(var(--site-switcher-height) + 12px + env(safe-area-inset-bottom,0px))}.site-switcher{padding:0 12px calc(8px + env(safe-area-inset-bottom,0px))}.site-switcher a{min-height:46px;padding:6px 4px;font-size:14px;gap:6px}.journal-chrome .masthead>a:not(.brand){display:none}.trip-plan-entry{bottom:calc(72px + env(safe-area-inset-bottom))!important}.reading-nav__panel{bottom:max(72px,env(safe-area-inset-bottom))!important}}
 @media print{.site-switcher{display:none!important}body{padding-bottom:0!important}}
 /* Optional contextual reading suggestion, never a floating purchase control. */
-aside.site-reading-note{padding:22px 24px;margin:28px 0;background:#f2eee5;border:1px solid #dcd5c9;border-left:3px solid #a9785e;border-radius:5px;color:#494139}
+aside.site-reading-note{padding:22px 24px;margin:28px 0;background:var(--tc-f2eee5);border:1px solid var(--tc-dcd5c9);border-left:3px solid var(--tc-a9785e);border-radius:5px;color:var(--tc-494139)}
 aside.site-reading-note>p{font-size:14px;line-height:1.9;margin:0 0 12px}
-aside.site-reading-note>p:first-child{font-size:11px;letter-spacing:.08em;color:#784b39;margin-bottom:8px}
-aside.site-reading-note>h3{font-family:var(--serif);font-size:22px;line-height:1.55;color:#784b39;border:0;padding:0;margin:0 0 12px}
+aside.site-reading-note>p:first-child{font-size:11px;letter-spacing:.08em;color:var(--tc-784b39);margin-bottom:8px}
+aside.site-reading-note>h3{font-family:var(--serif);font-size:22px;line-height:1.55;color:var(--tc-784b39);border:0;padding:0;margin:0 0 12px}
 aside.site-reading-note>ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
 aside.site-reading-note>ul>li{margin:0;padding:0;min-width:0}
-aside.site-reading-note a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:#784b39;line-height:1.8;text-underline-offset:4px}
-aside.site-reading-note a:focus-visible{outline:3px solid #784b39;outline-offset:3px}
+aside.site-reading-note a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;color:var(--tc-784b39);line-height:1.8;text-underline-offset:4px}
+aside.site-reading-note a:focus-visible{outline:3px solid var(--tc-784b39);outline-offset:3px}
 @media(max-width:700px){aside.site-reading-note{padding:18px;margin:23px 0}aside.site-reading-note>h3{font-size:20px}aside.site-reading-note>p{font-size:13px}aside.site-reading-note>ul{display:block}aside.site-reading-note a{width:100%;font-size:13px}}
 /* 手機（2026-11-25，Hiram：轉換率優先）：文章的浮動購買鈕、遠行所的「行程規劃」不再疊在導覽上面，
    而是和導覽同一排：導覽縮成三個圖示（文字留給讀屏），右邊長出那顆按鈕。畫面只剩一層浮動元件。 */
@@ -52,12 +53,12 @@ aside.site-reading-note a:focus-visible{outline:3px solid #784b39;outline-offset
   html:has(.offer-bar.is-floating) .site-switcher a,html:has(.trip-plan-entry:not([hidden])) .site-switcher a{font-size:0;gap:0;padding:6px 0}
   html:has(.site-switcher) .offer-bar.is-floating{left:182px!important;right:12px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;transform:none!important;width:auto!important;max-width:none!important;z-index:71}
   html:has(.site-switcher) .offer-bar.is-floating>:is(button,a){display:block!important;width:100%!important;max-width:none!important;min-height:58px!important;height:58px;line-height:56px!important;text-align:center;margin:0!important;padding:0 16px!important;border-radius:999px!important;font-size:15px!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
-  html:has(.site-switcher) .trip-plan-entry:not([hidden]){left:182px;right:12px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;width:auto;height:58px;flex-direction:row;gap:0;border-radius:999px;z-index:71;font-size:15px;background:#784b39;border-color:#784b39;color:#fffdf8;box-shadow:0 12px 32px rgba(52,46,40,.18)}
-  html:has(.site-switcher) .trip-plan-entry:not([hidden]):hover{background:#663e2f}
+  html:has(.site-switcher) .trip-plan-entry:not([hidden]){left:182px;right:12px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;width:auto;height:58px;flex-direction:row;gap:0;border-radius:999px;z-index:71;font-size:15px;background:var(--tc-784b39);border-color:var(--tc-784b39);color:var(--tc-fffdf8);box-shadow:0 12px 32px var(--tc-rgba-52-46-40-18)}
+  html:has(.site-switcher) .trip-plan-entry:not([hidden]):hover{background:var(--tc-663e2f)}
 }
 /* 結團／未開團時，購買鈕變成「開團通知我・加入 LINE」：淡鼠尾草底＋深綠字（Ophelia 配色檢查 8.25:1），LINE 綠只在小圖示。 */
-.offer-bar .is-line-notify,.offer-bar.is-floating .is-line-notify,.purchase .offer-bar.is-floating button.is-line-notify{text-decoration:none!important;background:#E8EEE3!important;border:1px solid #C9D6C0!important;color:#2F4A36!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 10px 26px rgba(52,46,40,.14)!important}
-.offer-bar .is-line-notify::before{content:"";display:inline-block;vertical-align:-3px;width:17px;height:17px;margin-right:6px;background:#06C755;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat}
+.offer-bar .is-line-notify,.offer-bar.is-floating .is-line-notify,.purchase .offer-bar.is-floating button.is-line-notify{text-decoration:none!important;background:var(--tc-e8eee3)!important;border:1px solid var(--tc-c9d6c0)!important;color:var(--tc-2f4a36)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 10px 26px var(--tc-rgba-52-46-40-14)!important}
+.offer-bar .is-line-notify::before{content:"";display:inline-block;vertical-align:-3px;width:17px;height:17px;margin-right:6px;background:var(--tc-06c755);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.9C21.4 14.3 22 12.7 22 11c0-4.4-4.5-8-10-8z'/%3E%3C/svg%3E") center/contain no-repeat}
 /* 底部導覽：往下捲收起、往上捲出現（共用執行檔依捲動方向加 switcher-tucked）。文章購買鈕或行程規劃在同一排時不收。 */
 html.switcher-tucked .site-switcher-inner{transform:translateY(calc(100% + 24px));opacity:0;pointer-events:none}
 html.switcher-tucked:has(.offer-bar.is-floating) .site-switcher-inner,html.switcher-tucked:has(.trip-plan-entry:not([hidden])) .site-switcher-inner{transform:none;opacity:1;pointer-events:auto}
@@ -70,7 +71,7 @@ html.switcher-tucked:has(.offer-bar.is-floating) .site-switcher-inner,html.switc
 @media(prefers-reduced-motion:reduce){@view-transition{navigation:none}.site-switcher-inner{transition:none!important}}
 /* 手機瀏覽器：底部不再是一條硬邊，內容往下漸漸淡進紙色（和上方 header 一樣半透明；Hiram 2026-11-25）。PWA 沒有瀏覽器工具列，不加。 */
 @media(max-width:700px) and (display-mode:browser){
-  .site-switcher::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(34px + env(safe-area-inset-bottom,0px));background:linear-gradient(to bottom,rgba(250,247,240,0),rgba(250,247,240,.72) 55%,rgba(250,247,240,.92));pointer-events:none;z-index:-1}
+  .site-switcher::before{content:"";position:absolute;left:0;right:0;bottom:0;height:calc(34px + env(safe-area-inset-bottom,0px));background:linear-gradient(to bottom,var(--tc-rgba-250-247-240-0),var(--tc-rgba-250-247-240-72) 55%,var(--tc-rgba-250-247-240-92));pointer-events:none;z-index:-1}
 }
 /* PWA（加到主畫面）：底部導覽離 iPhone 的主畫面指示條遠一點，避免誤觸、叫出系統手勢（Hiram 2026-11-25：往上約 5px；2026-12-01 再往上 4px）。 */
 @media(display-mode:standalone){

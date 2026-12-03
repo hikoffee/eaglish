@@ -21,7 +21,9 @@ test('key-facts card: open campaigns get facts written from the article itself; 
   assert.equal(typeof ProductContent.mountKeyFacts, 'function');
   for (const key of ['janJulWinter', 'ilovekidsBookcase', 'momaxLocator']) {
     const f = ProductContent.catalog[key].facts;
-    assert.ok(f && f.price && f.shipping && f.delivery, key);
+    assert.ok(f && f.shipping && f.delivery, key);
+    // Hiram 2026-12-03 17:16（rejected.md #40b）：選物誌不在上方列品項價格，重點卡不放 price。
+    assert.equal(f.price, undefined, key);
   }
   assert.match(fs.readFileSync(new URL('../articles/sheet-offer.js', import.meta.url), 'utf8'), /mountKeyFacts\?\.\(key, campaign/);
   assert.match(fs.readFileSync(new URL('../articles/article.js', import.meta.url), 'utf8'), /mountKeyFacts\?\.\(articleKey,c,/);

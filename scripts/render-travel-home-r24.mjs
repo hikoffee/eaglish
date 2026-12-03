@@ -31,12 +31,18 @@ export const guidePins={
  'cebu-bohol':[123.89,10.32],singapore:[103.82,1.35],
  penang:[100.33,5.41],'kuala-lumpur':[101.69,3.14],
  asahikawa:[142.37,43.77],sapporo:[141.35,43.06],otaru:[141.00,43.19],yoichi:[140.78,43.19],
+ fukuoka:[130.40,33.59],'okinawa-north':[127.98,26.59],
+ osaka:[135.50,34.69],'kyoto-nara':[135.77,35.01],'awaji-naruto':[134.61,34.17],
+ 'narita-sawara':[140.32,35.78],'echigo-yuzawa':[138.81,36.94],'kumamoto-aso':[131.12,32.95],hakodate:[140.73,41.77],toya:[140.86,42.57],
  oslo:[10.75,59.91],svalbard:[15.63,78.22],tromso:[18.96,69.65],amsterdam:[4.90,52.37],
  'north-island':[174.76,-36.85],wellington:[174.78,-41.29],'christchurch-akaroa':[172.64,-43.53],
  'mid-canterbury':[171.75,-43.90],kaikoura:[173.68,-42.40],otago:[170.97,-45.10],
  'queenstown-arrowtown':[168.66,-45.03],'wanaka-tekapo':[169.13,-44.70],
  dubai:[55.27,25.20],
 };
+// Guides on islands the coarse 110m country outline leaves out (Okinawa lies south of
+// Japan's outline), so the near-country check would reject a correct point.
+const outlyingIslandGuides=new Set(['okinawa-north']);
 // A single-destination package without discovery data (Singapore, the UAE) still needs a
 // continent and an ISO code for the map; both are geography, not new content.
 const singleDestinationGeography={singapore:{region:'asia',isoNumeric:'702'},uae:{region:'asia',isoNumeric:'784'}};
@@ -109,7 +115,7 @@ export function travelHomeModel(){
   if(!regionLabel.has(c.region))throw Error('Unknown continent for '+c.id);
   if(!/^\d{3}$/.test(c.isoNumeric))throw Error('Invalid map code for '+c.id);
   for(const href of [c.href,...c.guides.map(g=>g.href)])if(!existsSync(resolve(root,href.slice(1),'index.html')))throw Error('Unpublished destination link '+href);
-  for(const g of c.guides){if(!guidePins[g.id])throw Error('Add a map point for guide '+g.id);assertPinNearCountry(c.isoNumeric,guidePins[g.id],g.id);}
+  for(const g of c.guides){if(!guidePins[g.id])throw Error('Add a map point for guide '+g.id);if(!outlyingIslandGuides.has(g.id))assertPinNearCountry(c.isoNumeric,guidePins[g.id],g.id);}
   c.regionLabel=regionLabel.get(c.region);
   c.position=coverPosition[c.id];
  }
@@ -209,7 +215,7 @@ function renderPlanning(model){
 <article class="plan-card plan-list" id="atlas-planning" aria-labelledby="plan-title" data-trip-list hidden><h3 id="plan-title">我的旅程清單</h3><p class="plan-text" data-trip-list-count></p><p class="plan-shared" data-trip-list-shared hidden></p><ol class="plan-saved" data-trip-list-items></ol><div class="plan-list-actions" data-trip-list-actions hidden><button type="button" class="is-primary" data-list-action="save" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>存成我的清單</span></button><a data-list-action="route" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg><span>開 Google 地圖路線</span></a><span class="plan-list-more"><button type="button" data-list-action="copy"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M8 8h11v11H8z"/><path d="M5 15H4V4h11v1"/></svg><span>複製清單文字</span></button><button type="button" data-list-action="share"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v7h14v-7"/></svg><span>分享清單連結</span></button></span></div><p class="plan-list-status" data-trip-list-status role="status" aria-live="polite"></p><p class="sr-only" id="trip-list-feedback" role="status" aria-live="polite"></p><a class="plan-link" href="/trip/taiwan/">看台灣全部地點</a></article>
 <article class="plan-card"><h3>住在哪一區</h3><p class="plan-text">先看每天想去哪裡，再選落腳的區域，少搬一次行李。各地指南都有我們住過的地方。</p><a class="plan-link" href="#guides">從當地指南找住宿區域</a></article>
 <article class="plan-card plan-paused"><h3>便宜機票雷達</h3><p class="plan-status">暫停更新</p><p class="plan-text">機票雷達目前暫停更新。出發日期確定後，再向航空公司或訂票平台核對票價、行李與退改條件。</p><a class="plan-link" href="#destinations">先看看想去的地方</a></article>
-<article class="plan-card"><h3>活動與票券</h3><p class="plan-text">先看實訪指南，再比較適合自己日期的票券。</p><p class="plan-note home-affiliate-note">${escape(travelHomeCommerce.disclosure)}</p><ul class="offers">${offers}</ul></article>
+<article class="plan-card"><h3>活動與票券</h3><p class="plan-text">先看城市指南，再比較適合自己日期的票券。</p><p class="plan-note home-affiliate-note">${escape(travelHomeCommerce.disclosure)}</p><ul class="offers">${offers}</ul></article>
 </div>
 <script type="application/json" id="trip-list-places" data-storage-key="${planStorageKey}" data-maps-search="https://www.google.com/maps/search/?api=1&amp;query=" data-maps-dir="https://www.google.com/maps/dir/?api=1">${json(listData)}</script>
 </div></section>`;

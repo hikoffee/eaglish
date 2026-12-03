@@ -1,0 +1,12 @@
+/* Hallmark · 遠行所桌機版型層（只在 >=1280px；Hiram 2026-12-03 23:16 選 A，Elio 範圍 2026-12-04 01:02）。手機不動，文字、實務資料與連結不動。 */
+:root{--thd-col-gap:56px}
+
+@media(min-width:1280px){
+  /* 文章開頭：文字在左、照片組在右，整個開頭收進一個螢幕。 */
+  [data-hallmark-article] .article-header.bkk-header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--thd-col-gap);align-items:start}
+  [data-hallmark-article] .article-header.bkk-header>*{grid-column:1}
+  [data-hallmark-article] .article-header.bkk-header>.city-guide-hero,
+  [data-hallmark-article] .article-header.bkk-header>.city-attraction-gallery{grid-column:2;grid-row:1/span 8;align-self:center}
+  [data-hallmark-article] .article-header.bkk-header>.city-gallery-lead{grid-column:2}
+  [data-hallmark-article] .article-header.bkk-header .article-lead{max-width:none}
+}
