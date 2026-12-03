@@ -35,7 +35,7 @@ test('article uses the frozen seven-section structure and one public H1', () => 
   // The shared related-reading shelf (build-content-hubs) is not part of the frozen editorial text.
   const main = (html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '').replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g, '');
   const visible = main.replace(/<script\b[\s\S]*?<\/script>/gi, '').replace(/<style\b[\s\S]*?<\/style>/gi, '').replace(/<[^>]*>/g, ' ');
-  assert.equal(editorialCount(visible), 1834); // 1873 → 1834 after GB-082 (Hiram 2026-12-03, Bingo 決定) removed the five official prices. 1960 before 2026-12-02 included the old 85-character related-reading list; 1875 → 1873 after 全站審查 C-9 replaced the opening AI paragraph with an item guide and retitled the H1.
+  assert.equal(editorialCount(visible), 1817); // 1873 → 1834 after GB-082 (Hiram 2026-12-03, Bingo 決定) removed the five official prices; → 1817 after the Hallmark layer dropped the eyebrow and the 01–07 section labels. 1960 before 2026-12-02 included the old 85-character related-reading list; 1875 → 1873 after 全站審查 C-9 replaced the opening AI paragraph with an item guide and retitled the H1.
   const css = readFileSync(resolve(root, 'blog/shinwa-living/shinwa.css'), 'utf8');
   assert.match(css, /\[data-article-key="shinwaLiving"\] \.story-photo\{padding:0;border:0;background:transparent;box-shadow:none\}/);
   assert.match(css, /\.cat-gallery\{display:grid;grid-template-columns:minmax\(0,1\.347fr\) minmax\(0,1\.705fr\) minmax\(0,1\.544fr\);align-items:start/);

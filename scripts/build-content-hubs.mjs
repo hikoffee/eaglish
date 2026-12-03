@@ -98,7 +98,7 @@ const articles=pages.map(page=>{
  const shelf=shelfById.get(page.shelfId);
  const groups=[[shelf,rank(page,members(shelf.id)).slice(0,SAME),true],...shelf.neighbors.map(id=>[shelfById.get(id),rank(page,members(id)).slice(0,NEIGHBOR),false])].filter(([,list])=>list.length);
  const catalogueLink=entry?.planBrands?'/?p='+encodeURIComponent(entry.brands[0].replace(/飯店$/,'')):'/#product-'+(entry?.id||'');
- const more=shelfConfig?(id,label)=>`<a class="rr-all" href="/guides/#${id}">${label} →</a>`:()=>'';
+ const more=shelfConfig?(id,label)=>`<a class="rr-all" href="/guides/#${id}">${label}</a>`:()=>'';
  const related=`<!-- related-reading:start --><nav class="related-reading" aria-label="延伸閱讀"><h2>延伸閱讀</h2><p class="rr-sub">同類先看，再看順路會用到的。</p>${groups.map(([s,list,same])=>`<section class="rr-shelf${same?' is-same':''}"><div class="rr-head"><h3>${e(s.title)}${same&&shelfConfig?'<span class="rr-tag">同類</span>':''}</h3>${more(s.id,same?`看全部${s.title}`:'看全部')}</div><ul>${list.map(rowHtml).join('')}</ul></section>`).join('')}<p class="rr-foot"><a href="/how-we-select/">我們怎麼選物</a>${entry?` · <a href="${e(catalogueLink)}">回到${e(entry.displayName||entry.brands[0])}商品介紹</a>`:''}</p></nav><!-- related-reading:end -->`;
  let html=page.html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'');
  if(!html.includes('</main>'))throw Error('Missing article main: '+slug);
