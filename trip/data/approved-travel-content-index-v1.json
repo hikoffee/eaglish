@@ -8,7 +8,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "publication": true
     },
     {
@@ -397,7 +397,7 @@
     },
     {
       "path": "/trip/japan/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "日本親子旅行：北海道、成田、越後湯澤、關西、九州、北沖繩攻略",
       "description": "日本親子旅行整理：北海道旭川動物園、札幌滑雪與圓山動物園、小樽運河、余市海邊度假屋、函館五稜郭、洞爺湖中島與 Upopoy；成田航空科學博物館、成田山與佐原老街；越後湯澤石打丸山滑雪課；大阪環球影城、LEGOLAND 與黑門市場；奈良餵鹿、清水寺與嵯峨野小火車；淡路島採草莓與德島鳴門漩渦；福岡 KidZania、太宰府天滿宮與能古島；阿蘇搭直升機與九州自然動物公園；北沖繩美麗海水族館、Junglia 與古宇利島，附照片、交通和官網資訊。",
       "updatedOn": "2026-12-03",
@@ -431,7 +431,7 @@
     },
     {
       "path": "/trip/guides/asahikawa-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "旭川親子攻略：旭山動物園、科學館與博物館",
       "description": "帶嬰兒玩旭川：旭山動物園、旭川市科學館、旭川市博物館、拉麵村與成吉思汗烤羊肉，記下各站玩法，附住宿、轉城行李與室內備案。",
       "updatedOn": "2026-10-22",
@@ -449,7 +449,7 @@
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "札幌親子攻略：手稻滑雪、白色戀人與 AOAO 水族館",
       "description": "札幌親子玩法：手稻 iSKI 滑雪分組課、白色戀人做巧克力、AOAO SAPPORO 水族館與 Ario 補給，附 Airbnb 住宿、滑雪接送與市區移動。",
       "updatedOn": "2026-10-22",
@@ -470,7 +470,7 @@
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "小樽親子散步：音樂盒、運河遊船與三角市場",
       "description": "滑雪摔傷的隔天，我們帶著嬰兒從南小樽一路逛到小樽站：音樂盒、六花亭、炸雞午餐、運河館與運河遊船，晚上在三角市場吃螃蟹；另附 2023–24 年冬天的水族館一日。",
       "updatedOn": "2026-10-21",
@@ -484,7 +484,7 @@
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "余市親子攻略：海邊度假屋、Kiroro 玩雪與 Nikka 酒廠",
       "description": "冬天住在余市海邊的度假屋五天四夜：Kiroro 雪場、雪上活動、えびす岩・大黒岩、在地迴轉壽司和 Nikka 余市蒸餾所的商店。住宿與 Family Tour 為受邀體驗。",
       "updatedOn": "2026-10-24",
@@ -499,7 +499,7 @@
     },
     {
       "path": "/trip/guides/fukuoka-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "福岡親子攻略：KidZania、太宰府天滿宮、九州國立博物館與能古島",
       "description": "鷹式一家的福岡紀錄：2025 年帶兩兄弟玩 KidZania 福岡、LaLaport，搭西鐵到太宰府吃一蘭、逛天滿宮和九州國立博物館；2026 年爸媽兩人搭渡輪去能古島看花。附 2026 年官網票價、營業時間和交通。",
       "updatedOn": "2026-12-03",
@@ -509,11 +509,11 @@
         "fo-v-two",
         "fo-c-hub"
       ],
-      "sha256": "819d1136ed72ef688cd4c188ffa10119a5d8ed1b5d628f5db0d38ea22f3ae2fc"
+      "sha256": "f4f00eff6155867ef3ae5b4e0cb7497ca79ed20e4651ed24abde6ca0946f3372"
     },
     {
       "path": "/trip/guides/okinawa-north-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "北沖繩親子攻略：美麗海水族館、Junglia 與古宇利島",
       "description": "鷹式一家帶三個孩子和阿婆玩北沖繩三天兩夜：住名護的 Airbnb，古宇利島看心形岩、上海洋塔，美麗海水族館看大水槽，下雨天玩 Junglia。附 2026 年官網票價、營業時間、身高年齡限制與租車兒童座椅經驗。",
       "updatedOn": "2026-12-03",
@@ -522,11 +522,11 @@
         "fo-c-flight",
         "fo-o-geo-nago"
       ],
-      "sha256": "e740e08cc36d6c65956497b303a1972961e07066e8ed22c0200bbc9be0c40116"
+      "sha256": "92e25b939584e78e2c8dd46f1f1ae8cdc9d092579b9ba4c75294bf0e008d2d1b"
     },
     {
       "path": "/trip/guides/osaka-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "大阪親子攻略：日本環球影城、LEGOLAND、通天閣、黑門市場與空庭溫泉",
       "description": "鷹式一家的大阪紀錄：2025 年冬天住 USJ 旁的飯店，用 Child Switch 輪流陪孩子玩，再去 LEGOLAND、通天閣、黑門市場和空庭溫泉；2024 年帶長輩包車，看心齋橋的貓頭鷹咖啡廳。附 2026 年官網票價、營業時間和身高限制。本文的豌豆包車為合作體驗；大阪環球影城的小孩視角影片是 Insta360 合作影片。",
       "updatedOn": "2026-12-03",
@@ -537,11 +537,11 @@
         "ks-c-hotel",
         "ks-c-charter"
       ],
-      "sha256": "5f64e32ef772f35c607da86ff402fd1bcc44c020c23519787b2fdccf82bab0ec"
+      "sha256": "65e92b0eba9c8fed97a8d0b5fbced7981125c3d6bd46bdd2ddcdc24842d88d26"
     },
     {
       "path": "/trip/guides/kyoto-nara-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "京都・奈良親子攻略：穿和服餵鹿、清水寺與嵯峨野小火車",
       "description": "鷹式一家 2024 年 11 月底帶長輩從大阪包車：在奈良換和服餵鹿，最後一天到清水寺、搭嵯峨野小火車看楓葉，再直接去關西機場。附 2026 年官網拜觀時間、小火車票價與訂票方式。本文的豌豆包車為合作體驗。",
       "updatedOn": "2026-12-03",
@@ -550,11 +550,11 @@
         "ks-c-drive",
         "ks-c-charter-far"
       ],
-      "sha256": "6ed0867e8c5bcb90090346ced3735fa336d206e2e4448bed93d025f1d12650a9"
+      "sha256": "a9ca3f08096889bed50eed78bfec0bf3cf9d1f024041d623f892548305684d95"
     },
     {
       "path": "/trip/guides/awaji-naruto-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "淡路島・鳴門親子攻略：採草莓、渦の道與觀潮船",
       "description": "鷹式一家 2024 年 11 月底從大阪包車一日：上午在淡路島採草莓替在熙慶生，下午過大鳴門橋到德島縣鳴門，走渦の道、搭 Aqua Eddy 從船底看漩渦。附 2026 年官網票價、營業時間與預約方式。本文的豌豆包車為合作體驗。",
       "updatedOn": "2026-12-03",
@@ -563,11 +563,11 @@
         "ks-c-awaji-drive",
         "ks-o-uz-access"
       ],
-      "sha256": "0921a1756ac4328a7049089cea234d56c67e3405cbff2d199e907203b1f1c634"
+      "sha256": "82a9c108670971b28e132fac574479427e7cb0771318fa7c116939404e9b2711"
     },
     {
       "path": "/trip/guides/narita-sawara-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "成田・佐原親子攻略：航空科學博物館、成田山、佐原老街與回國前購物",
       "description": "鷹式一家的成田紀錄：機長爸爸飛成田，我們在機場周邊玩了兩趟，看航空科學博物館的模擬機和跑道、成田山公園餵魚看紅葉、表參道吃鰻魚飯，搭 JR 到佐原老街，回國前在 AEON MALL 成田補貨。附 2026 年官網時間、票價與交通。",
       "updatedOn": "2026-12-03",
@@ -581,7 +581,7 @@
     },
     {
       "path": "/trip/guides/echigo-yuzawa-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "越後湯澤親子攻略：石打丸山學滑雪與雪上圓頂帳篷",
       "description": "鷹式一家 2025 年 1 月從東京搭新幹線到越後湯澤，在石打丸山上兩天 iSKI 中文滑雪課，孩子學雙板、爸爸學單板，午餐在有暖氣的圓頂帳篷野餐。附 2026 年官網交通、課程時段與注意事項。本文的 iSKI 滑雪課與雪物嚴選雪具租借為合作體驗。",
       "updatedOn": "2026-12-03",
@@ -595,7 +595,7 @@
     },
     {
       "path": "/trip/guides/kumamoto-aso-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "熊本・阿蘇親子攻略：搭直升機看火山、草千里、中岳火口與九州自然動物公園",
       "description": "鷹式一家 2024 年冬天的九州自駕：在阿蘇 Cuddly Dominion 看熊、搭直升機看火山，到草千里吃馬肉串、走到中岳火口邊，再開到大分的九州自然動物公園自駕看獅子、坐叢林巴士餵動物。附 2026 年官網時間、票價與規定。",
       "updatedOn": "2026-12-03",
@@ -609,7 +609,7 @@
     },
     {
       "path": "/trip/guides/hakodate-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "函館親子攻略：Lucky Pierrot、舊函館區公會堂、元町與五稜郭",
       "description": "鷹式一家 2026 年夏天帶阿婆和快一歲的小妹妹玩函館：吃 Lucky Pierrot、在舊函館區公會堂陽台看港口、逛元町，跟著導遊走五稜郭、上五稜郭塔，晚上在函太郎的和室包廂吃壽司。附 2026 年官網開放時間、票價與交通。本篇的行程、交通與導覽為觀光單位邀請的體驗。",
       "updatedOn": "2026-12-03",
@@ -624,7 +624,7 @@
     },
     {
       "path": "/trip/guides/toya-with-kids/",
-      "packageSha256": "cf71d5b980216843ad59fd32ffced7029676eef34647253372735be0e957ca23",
+      "packageSha256": "fbc1732326aaeba6aa387f27033000269a8a886769bb8af35cb66363f10d8625",
       "title": "洞爺湖・白老親子攻略：有珠山纜車、熊牧場、中島健行與 Upopoy",
       "description": "鷹式一家 2026 年夏天從函館到洞爺湖：在白老的 Nachu no Mori 調香、看迷你馬，坐有珠山纜車上活火山、到昭和新山熊牧場餵熊，晚上看湖上煙火；隔天坐船上洞爺湖中島走森林步道，最後到 Upopoy 認識愛努文化。附 2026 年官網時間、票價與交通。本篇的行程、交通與導覽為觀光單位邀請的體驗。",
       "updatedOn": "2026-12-03",
