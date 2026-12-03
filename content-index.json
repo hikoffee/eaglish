@@ -665,7 +665,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "635ae7a0c494bb7640c8851573f511bb0b3c70c7357a65db250abd06faf93b94"
+      "sourceHash": "8ddd2284a8fe9c17a42442e1e018fd7ad7aa3ee03b20778e2e6937a94c060648"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -2031,7 +2031,7 @@
       "productId": null,
       "description": "兒童學習 App 推薦不做排行榜，先對科目再挑：注音和國字看問路，英文讀寫看 Nessy、Duolingo ABC、Khan Academy Kids，數學看 Beast Academy、均一，英文打字看 Typing Land。比較年齡、平台、免費範圍和語言，也寫我們家有在用哪幾樣。",
       "image": "/assets/kids-learning-apps/cover.webp",
-      "alt": "兒童學習 App 總表：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
+      "alt": "兒童學習 App 怎麼挑：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
       "cluster": "family",
       "relatedArticles": [
         "kidsread-zhuyin",
@@ -2050,7 +2050,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "aefd48b17fe99e64cc2256531404f77e3a428d585b9deea15624f075feb33762"
+      "sourceHash": "3a9962aa2ff5345a3d1852f2b0e41fbf9f8b359a489e78a4adb13a4dc7f9910c"
     },
     {
       "slug": "kids-travel-packing-list",
@@ -2086,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a6343b7b15c06c6c939f615089a613f909218a36db97b27025d58fcb8e19ae35"
+      "sourceHash": "01730f742250c3565f8871f0893a76a5d52b14512984cec410c589beaac46b1f"
     },
     {
       "slug": "kids-typing",
