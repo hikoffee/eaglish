@@ -5,7 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
-const SLUGS = ['luk', 'playmobil', 'kinyo-adapter', 'kinyo-travel-pot', 'momax-locator', 'guxon'];
+const SLUGS = ['luk', 'playmobil', 'yookidoo-trixie', 'maylily-copper-pearl', 'elpheco', 'zoofamily-kids-camera', 'kinyo-adapter', 'kinyo-travel-pot', 'momax-locator', 'guxon'];
 const MAX_PROSE_PRICES = 2; // 整篇最多兩句敘述價，再多就是把清單拆成段落
 
 const body = slug => {
