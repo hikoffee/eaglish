@@ -220,10 +220,17 @@ Hiram 原話：「你順便把這個選物誌的規範寫清楚一下，之後�
 
 ## 四、交件前
 
+**Hallmark ＋ UI UX Pro Max 是每篇的 SOP**（Hiram 2026-12-03 19:57：「以後 hallmark 跟 UI/UX Pro Max 的檢查是每篇都要有的 SOP」「在寫之前也要參照」）：
+
+- **動筆前**：先參照 Hallmark（gates、review）與 UI UX Pro Max（quick-reference §1–§6）的規範，再規劃版面與段落。
+- **交件時**：PR 內文一定附手機版兩項檢查結果與改前改後截圖（Kingdom `skills/eaglish-mobile-gate/gate.sh`，報告放 Kingdom `results/GATE/<PR>/`）。沒附，審稿一律退回。
+
+0. 動筆前已參照 Hallmark 與 UI UX Pro Max。
 1. 動筆前已對上十二種形式之一（第三節），章節順序照該形式；有文章包的在 `identity.form` 標上。對不上的走後備規則，不要自己發明結構。
 2. 寫作規範自查（`journal-editorial-guidelines.md` 第四節）。
 3. 文章包＋`npm run integrate -- <slug>`＋`npm run verify` 全綠。
 4. 手機 390 實看：目錄分開、側邊目錄點得到、購買鈕和浮動鈕正常、小工具能用、沒有橫向捲動。
+4a. 跑 Hallmark ＋ UI UX Pro Max 手機檢查（`skills/eaglish-mobile-gate/gate.sh`），這次新增的 FAIL／⚠️ 修掉或說明，報告與截圖附在 PR 內文。
 5. PR、合併、正式站實點購買鈕，寫回條。
 
 ## 什麼時候改這份
