@@ -639,7 +639,7 @@
       "intent": "Migrated guide (禮物清單): 聖誕禮物 小孩 推薦, 聖誕禮物 小孩, 兒童聖誕禮物",
       "productNames": [],
       "productId": null,
-      "description": "聖誕禮物給小孩怎麼挑：0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。附預算怎麼分、出貨時間和團購價。",
+      "description": "聖誕禮物給小孩怎麼挑：先看孩子現在怎麼玩。0–3 歲看 MiToy 米積木和 Happymoon 拱形架，3–6 歲看 ZooFamily 幼童相機、心窪森呼吸檜木積木和 Ki ET LA 兒童太陽眼鏡，6 歲以上看觸控、拍立印相機和全家玩的桌遊桌面。不想買玩具就送繪本或樂園門票。",
       "image": "/assets/guides/christmas-gifts-kids/cover.webp",
       "alt": "聖誕禮物怎麼挑：依年齡挑，玩具、相機到體驗",
       "cluster": "family",
@@ -665,7 +665,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "79e2a662ed93e04562d9dc079a75c27c18bcb38d8dbc7515634ce02a2add2ce5"
+      "sourceHash": "778c0b7ce4aaccaf85a1eb979ad698c135c93d4c189c96e5403a5ddee14cf363"
     },
     {
       "slug": "chulu-aomori-drinks",
@@ -2019,7 +2019,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "59f6bd0603c88f7c752e0f77fa03756204f8e9802eeabf8584063fc2546bf104"
+      "sourceHash": "50fd48544649985de588e3c44170e58eca3635aa06b782f6b7ec085e6cc39024"
     },
     {
       "slug": "kids-learning-apps",
@@ -2031,7 +2031,7 @@
       "productId": null,
       "description": "兒童學習 App 推薦不做排行榜，先對科目再挑：注音和國字看問路，英文讀寫看 Nessy、Duolingo ABC、Khan Academy Kids，數學看 Beast Academy、均一，英文打字看 Typing Land。比較年齡、平台、免費範圍和語言，也寫我們家有在用哪幾樣。",
       "image": "/assets/kids-learning-apps/cover.webp",
-      "alt": "兒童學習 App 總表：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
+      "alt": "兒童學習 App 怎麼挑：注音、數學、英文、打字四個科目，注音一格放問路遊戲畫面",
       "cluster": "family",
       "relatedArticles": [
         "kidsread-zhuyin",
@@ -2050,7 +2050,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "24a3705cbd576a22bbc31ae96afec1e6822d8db42751ebb21f4f5097db0022ef"
+      "sourceHash": "95f5f016fa27e5208f9a62e51010003e532d7c5411d4e9ec7c6b32babdf0870b"
     },
     {
       "slug": "kids-travel-packing-list",
@@ -2060,7 +2060,7 @@
       "intent": "Migrated guide (出國清單): 帶小孩出國 行李清單, 帶小孩出國, 親子出國行李清單",
       "productNames": [],
       "productId": null,
-      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶，和這幾樣團購的價格與運費。",
+      "description": "帶小孩出國行李清單：出發前 7 天先備證件、轉接頭和網卡，再決定推車還是可以坐的 MiaMily 行李箱、衣服用收麻吉手捲壓縮袋按人分袋、睡覺先借飯店嬰兒床、戶外帶 Ki ET LA 兒童太陽眼鏡。附登機轉機怎麼帶、哪些可以不帶。",
       "image": "/assets/guides/kids-travel-packing-list/cover.webp",
       "alt": "帶孩子出國行李清單：推車、收納、睡覺、防曬",
       "cluster": "family",
@@ -2086,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "04399d42594dd3493e6693362ac3e5d501e455d1e8c39a19e98d6e78607c79b0"
+      "sourceHash": "6e5ecc7151569c3a64060bd0a6639605477988c7870f7581e317928a465b9b3d"
     },
     {
       "slug": "kids-typing",
@@ -2116,7 +2116,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "ecd9deab35295c74cf8d84b19e533e6e2c33b21efba2caa152e79e9e739ee153"
+      "sourceHash": "0e2f1ff9bc8c6e0fa0ad071e9473aed1d8a6dfbdd011753b79f319e89fc2590d"
     },
     {
       "slug": "kidsread",
@@ -2349,7 +2349,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "1b388098fa9fe96e3a05be1f38ac8e7f06dfe801ababb660cb5d62a73404a55f"
+      "sourceHash": "a5792edaf8cc1a96f1eb482154ff4990e9f2e76756cdf18840fff1caf23d4f3d"
     },
     {
       "slug": "kinyo",
@@ -2938,7 +2938,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "6e3f63f8cf1c4816341d21ec164ccec7d26f2c454ae15bf2b7023258e3293f0c"
+      "sourceHash": "da481896c885d005f0a13a5e2318260ff00548d0b5a0bf9ed4d142054001db82"
     },
     {
       "slug": "osmo",
@@ -3003,7 +3003,7 @@
       "intent": "Migrated guide (選購比較): 遊戲地墊推薦, 遊戲地墊, 兒童地墊怎麼選",
       "productNames": [],
       "productId": null,
-      "description": "遊戲地墊推薦怎麼挑：先量客廳空間，再從折疊式、捲式、巧拼和圍欄組四種裡選。比較 Alzipmat 折疊地墊、捲式地墊、圍欄遊戲場的尺寸與團購價，Playzu 巧拼的拼接與清潔，加上我們家用帳篷小山屋、Sobble 折疊地墊和 Playzu 巧拼的心得。",
+      "description": "遊戲地墊推薦怎麼挑：先量客廳空間，再看要不要常收起來，從折疊式、捲式、巧拼和圍欄組四種裡選。加上我們家用帳篷小山屋、Sobble 折疊地墊和 Playzu 巧拼的心得，學走路前後怎麼換、清潔收納要注意什麼。",
       "image": "/assets/guides/play-mat-guide/cover.webp",
       "alt": "遊戲地墊怎麼選：折疊、捲式、巧拼、圍欄",
       "cluster": "family",
@@ -3027,7 +3027,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "e56a5067e3b4588189ebec40e2782cc07a71c6c5c6ef30faafdd31aeeb81ed1d"
+      "sourceHash": "c1d0d78690417b4c5752c314d242b30b8993f9672ca5777212d20322f1736332"
     },
     {
       "slug": "playmobil",
@@ -4037,7 +4037,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "29871fabb09ddfc45edcbaa369b547b0bee6bea7feff09ec6286312b561ec89d"
+      "sourceHash": "7ef6c6da9419b76293dc8e201ee0097de2c230e9577aa6553ab4631c58db9e6e"
     },
     {
       "slug": "zhuyin-game-vs-flashcards",
@@ -4067,7 +4067,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "85777ac3457cce25b57150d4ee3ef8a6184994bd9adf66e92c4c2f49025aab2e"
+      "sourceHash": "41d2b943ccd4b0da565b6d27c463e7ce64e37ef83a1c68e5ccfbf199028be755"
     },
     {
       "slug": "zoofamily-kids-camera",
