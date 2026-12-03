@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 178,
+    "pages": 179,
     "blocking": 0,
-    "warnings": 51,
-    "total": 51
+    "warnings": 53,
+    "total": 53
   },
   "findings": [
     {
@@ -32,7 +32,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13315
+      "index": 13301
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 15736
+      "index": 15741
     },
     {
       "level": "warn",
@@ -93,9 +93,23 @@
     {
       "level": "warn",
       "category": "links",
+      "message": "Link fragment not found on destination page: /#product-luk",
+      "file": "blog/luk/index.html",
+      "index": 22259
+    },
+    {
+      "level": "warn",
+      "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
       "index": 13811
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-playmobil",
+      "file": "blog/playmobil/index.html",
+      "index": 24919
     },
     {
       "level": "warn",
@@ -298,49 +312,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9347
+      "index": 9319
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9461
+      "index": 9433
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9575
+      "index": 9547
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9688
+      "index": 9660
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9802
+      "index": 9774
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66932
+      "index": 66904
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66932
+      "index": 66904
     },
     {
       "level": "warn",

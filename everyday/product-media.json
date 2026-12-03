@@ -2,6 +2,66 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "Playmobil聖誕特賣": [
+   {
+    "src": "/assets/playmobil/advent-71088.webp",
+    "alt": "Playmobil 71088 聖誕烘焙屋降臨曆盒，盒面有廚房、聖誕老人、雪人和餅乾模具，標 4–10 歲、92 PC"
+   },
+   {
+    "src": "/assets/playmobil/advent-6624.webp",
+    "alt": "Playmobil 6624 聖誕農場降臨曆盒，盒面有聖誕老人、天使、牛、羊和拖拉機，標 4–10 歲、72 pc"
+   },
+   {
+    "src": "/assets/playmobil/advent-6625.webp",
+    "alt": "Playmobil 6625 聖誕海盜寶藏島降臨曆盒，盒面有幽靈海盜、大砲、小船和寶箱，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/advent-9262.webp",
+    "alt": "Playmobil 9262 聖誕馬場降臨曆盒，盒面有馬廄、騎馬的人偶和小馬，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/box-6773.webp",
+    "alt": "Playmobil 1.2.3 系列 6773 公車盒，盒面是白色公車、司機和乘客人偶，標 1½+"
+   },
+   {
+    "src": "/assets/playmobil/box-6765.webp",
+    "alt": "Playmobil 1.2.3 系列 6765 諾亞方舟盒，盒面有方舟、大象、長頸鹿、斑馬、獅子和兩個人偶，標 1½+"
+   },
+   {
+    "src": "/assets/playmobil/box-70910.webp",
+    "alt": "Playmobil 70910 救火特攻隊盒，盒面有高塔總部、直升機和消防、警察人偶，標 3–5 歲、119 PC"
+   }
+  ],
+  "德國LUK腦力開發": [
+   {
+    "src": "/assets/guides/luk/thinking-640.webp",
+    "alt": "在恩手拿 LUK 小方塊，托著下巴認真思考"
+   },
+   {
+    "src": "/assets/guides/luk/vb-answer-640.webp",
+    "alt": "把編號方塊放到 LUK 題目格上作答"
+   },
+   {
+    "src": "/assets/guides/luk/vb-check-640.webp",
+    "alt": "LUK 操作板蓋起來後，方塊背面拼出圖案對答案"
+   },
+   {
+    "src": "/assets/guides/luk/va-set-640.webp",
+    "alt": "LUK VA 翻翻書一整套攤開"
+   },
+   {
+    "src": "/assets/guides/luk/va-play-640.webp",
+    "alt": "在熙坐在地上用手指翻 VA 翻翻書找答案"
+   },
+   {
+    "src": "/assets/guides/luk/vb-set-640.webp",
+    "alt": "LUK VB 班比諾一整套和 6 塊操作板"
+   },
+   {
+    "src": "/assets/guides/luk/vc-set-640.webp",
+    "alt": "LUK VC 系列書本和 12 塊操作板"
+   }
+  ],
   "Maylily旅行小睡床&Copper Pearl": [
    {
     "src": "/assets/maylily-copper-pearl/maylily-nest.webp",
