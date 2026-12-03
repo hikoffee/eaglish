@@ -407,13 +407,13 @@
     "/blog/kids-active-toys/": {
       "identity": "放電神器",
       "image": "/assets/kids-active-toys/cover.webp",
-      "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+      "imageSha256": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
       "source": "/assets/kids-active-toys/cover-source.html",
-      "sourceSha256": "c592df231872aa74dde37787d2a67047de10bb39502da5de43b34f413e2e7a85",
+      "sourceSha256": "1c817bbf7a424b35927f7ad831ff71532597a935553c4a3389560d80636d0e14",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
+        "imageSha256": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
         "viewportWidths": [
           320,
           390,
@@ -422,19 +422,19 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：鷹家實拍 Vespa 電動車滿版＋大字標題「電力滿格的孩子這樣放電」＋開團徽章；照片未修改只加漸層；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與放電神器字樣可讀。"
+        "reviewScope": "Grace 2026-11-10 重做點擊導向首圖（Hiram 11/10「要以吸引消費者點擊進來為目標」）：鷹家實拍 Vespa 電動車滿版＋大字標題「電力滿格的孩子這樣放電」＋開團徽章；照片未修改只加漸層；cover.webp、product-card.webp 在 288/390/768/1440 寬度看過，標題與放電神器字樣可讀。；2026-12-03 GB-082（Elio #97 必修）：拿掉「11/12 開團」徽章，封面不放團購日期，只留「5 款依年齡挑」；cover、product-card、share 重出，390／768／1440 實看標題與放電神器字樣可讀。"
       }
     },
     "/blog/ilovekids-rotating-bookcase/": {
       "identity": "旋轉書櫃",
       "image": "/assets/ilovekids-rotating-bookcase/cover.webp",
-      "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+      "imageSha256": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
       "source": "/assets/ilovekids-rotating-bookcase/cover-source.html",
-      "sourceSha256": "7c56b5e9486f1cb2218de66db7a2ac594bbd26ec8a109019ab7f1e1b6dbac280",
+      "sourceSha256": "c5222ac76fa8350618df0ecf5b76c5cb7c29aa71733d3a0ab0b94f2fb619077b",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
+        "imageSha256": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
         "viewportWidths": [
           320,
           390,
@@ -443,7 +443,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 288/390/768/1440 的渲染：左欄大字「房間不炸書 孩子自己放回去」與旋轉書櫃字樣可讀；右側為鷹家實拍，未修改。；2026-11-20 GB-061 徽章檔期依賣場改 11/19–11/28，cover、product-card、share 重出後實看可讀。"
+        "reviewScope": "Grace 2026-11-10 看過 cover.webp、product-card.webp 與文章、選物誌卡片在 288/390/768/1440 的渲染：左欄大字「房間不炸書 孩子自己放回去」與旋轉書櫃字樣可讀；右側為鷹家實拍，未修改。；2026-11-20 GB-061 徽章檔期依賣場改 11/19–11/28，cover、product-card、share 重出後實看可讀。；2026-12-03 GB-082：拿掉舊檔期徽章「11/19–11/28 團購」與「鷹家實拍」，改成「四面都能放書」「每格不深好拿」；cover、product-card、share 重出，390／768／1440 實看可讀。"
       }
     },
     "/blog/acer-luggage/": {

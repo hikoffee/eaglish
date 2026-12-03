@@ -11,7 +11,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 11879
+      "index": 10824
     },
     {
       "level": "warn",
@@ -46,14 +46,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 15727
+      "index": 14438
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 14957
+      "index": 13000
     },
     {
       "level": "warn",

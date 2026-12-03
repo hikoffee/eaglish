@@ -4,7 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
-const SLUGS = ['luk', 'playmobil', 'mitoy-rice-blocks', 'chulu-aomori-drinks', 'kids-active-toys'];
+const SLUGS = ['luk', 'playmobil', 'mitoy-rice-blocks', 'chulu-aomori-drinks', 'kids-active-toys', 'happymoon', 'jan-jul-winter', 'ilovekids-rotating-bookcase', 'aisenuo-scissors'];
 const body = slug => {
   const html = readFileSync(new URL(`../blog/${slug}/index.html`, import.meta.url), 'utf8');
   return html.match(/<article>([\s\S]*?)<\/article>/)?.[1] || '';
