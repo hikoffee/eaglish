@@ -237,7 +237,7 @@
         "photo-oslo-fram-2",
         "photo-oslo-fram-3"
       ],
-      "sha256": "4397c431b818d186bf60dc84be2bf92f68a853526249d01b672c1d03a0465dce"
+      "sha256": "9daf0e5bff4a4ebf4a82783ce226de4526f02bb6809918a958b47dad1986afb1"
     },
     {
       "path": "/trip/guides/svalbard-with-kids/",
@@ -289,7 +289,7 @@
         "photo-svalbard-glacier-cruise-2",
         "photo-svalbard-glacier-cruise-3"
       ],
-      "sha256": "c7300c7028c816f59a0628fe098f95f999aba2b81d9152b8d0de0cff8b0722c6"
+      "sha256": "51575f70729d57f7b20ba928a348219a188982036121cfbd9f338ebda9ca2f27"
     },
     {
       "path": "/trip/guides/tromso-with-kids/",
@@ -328,7 +328,7 @@
         "photo-tromso-polarmuseet-2",
         "photo-tromso-polarmuseet-3"
       ],
-      "sha256": "9d0c84157b0cd8a94468030beaf1441ecded94455635376852d54d9905f401d2"
+      "sha256": "61ba513d77c395c4e340442bdf43bffc13b2b20d8370048e7813c55b0ad257dc"
     },
     {
       "path": "/trip/guides/amsterdam-with-kids/",
@@ -366,7 +366,7 @@
         "photo-hans-grietje-2",
         "photo-hans-grietje-3"
       ],
-      "sha256": "ac4267b66b7fe6778df7cbabc6f292644b9e083be84668a8073042ca0a812d68"
+      "sha256": "adbd7c2f11a521bb37b2f334e54c1a17e9cb86a27efbb6f25f061525d0cb9aa4"
     },
     {
       "path": "/trip/guides/penang-with-kids/",
@@ -381,7 +381,7 @@
         "my-youtube-ayuc0px5ctc",
         "my-youtube-uro4dhm3dpk"
       ],
-      "sha256": "ff14fb535e205ca235e148d8fdc905d3cacc595b9dbce0be1a39991d7d509602"
+      "sha256": "0a166361d045c541d6f71397fa93a7592c6d07cf1c6b90cc2a3be561551735a4"
     },
     {
       "path": "/trip/guides/kuala-lumpur-with-kids/",
@@ -393,7 +393,7 @@
         "my-youtube-v7id6nvbpuo",
         "my-youtube-my-7kubdvc8"
       ],
-      "sha256": "582ee544b0bff103740a8c06714225ace57e5fe2d55e0d6bf4f3d546ee9d9a08"
+      "sha256": "b271bad271ed99a06f3b8e5078f9c013e3d600c071327a011c5bd1e1b32bc581"
     },
     {
       "path": "/trip/japan/",
@@ -428,7 +428,7 @@
         "alma-zoo-behavior",
         "alma-museum-context"
       ],
-      "sha256": "bc788cb62367dad654637ca175bd7d22548fd70ff642671eb6d5fc378ddc1e7d"
+      "sha256": "fa58f9867384d6aea61eb494c0b1711aae01c7c52e3568a191501058649264d3"
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
@@ -448,7 +448,7 @@
         "terra-aoao",
         "terra-aoao-access"
       ],
-      "sha256": "88acac0bdd588971ed5d738fc9388401f96e92fec26018e80ea072fd5c0d8a5b"
+      "sha256": "828037e2653b44cd7ab28d98557fc6a9055cbaf4b9e51f705773c43d4add7f17"
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
@@ -462,7 +462,7 @@
         "o09",
         "o10"
       ],
-      "sha256": "9c63a3ad8c59e2b4ef63c333fd3a4047f7911d49a899150fb36043104cface77"
+      "sha256": "066d1d9a0f4cfce2f41da65ba5fed7a599ba6773d8ae3c5ecf7a97318c1c136c"
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
@@ -477,7 +477,7 @@
         "y10",
         "yoichi-town-profile"
       ],
-      "sha256": "1400aaeb83da2d115177ff28f9444fc1051171ed9933f8455430a8978a38c024"
+      "sha256": "637441998029b28726949f7fe7632cd544ff63330fc0c68ea32445faccdfecb3"
     },
     {
       "path": "/trip/thailand/",
@@ -511,7 +511,7 @@
         "o-tattpe-org-tw-uploads-content-files-e-brochure-20bangkok-28e",
         "v-youtube-com-watch-v-f5h0ggdax2c-t-742s"
       ],
-      "sha256": "f43b567fa240e268123749fa887e7f760353624bfaf3712773f781444fd6f4dc"
+      "sha256": "8e4d7846a5e1134ea211e04703cbabaee48c656d2effb41783c960cc1603723f"
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
@@ -528,7 +528,7 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "499761f55d94e719e164bed496d749cae1698764c5121ea56c557eb9fc1eb15d"
+      "sha256": "1fc5d446da369671612eaebaf7edcaab48a72302db302e3a2e7d19d067824e28"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
@@ -546,7 +546,7 @@
         "o-singhapark-com",
         "o-lalittacafe-com-about-us"
       ],
-      "sha256": "cd874ae4a5b81dd7dab64db82c784ddd0ef0d643b6d0c3612f9b60749d17d6cb"
+      "sha256": "af6557013e45a72a6f35339a4987747cb966f5055bcf27df6554699ebf7c80bb"
     },
     {
       "path": "/trip/singapore/",
@@ -567,7 +567,7 @@
         "v-youtube-com-watch-v-wny-jlq8tjm-t-0s",
         "o-mandai-com-en-river-wonders-html"
       ],
-      "sha256": "84f6ea2942a57c528c04778e875b93b723e870c1648fb551192725ed28ac83ce"
+      "sha256": "62ccb7ed37eff3a735e7f9ad9a4ad948f3e0b20ebbc0db3bd2163ab97d7ad711"
     },
     {
       "path": "/trip/guides/cebu-bohol-with-kids/",
@@ -583,7 +583,7 @@
         "v-youtube-com-watch-v-qmngtzfpvdk-t-502s",
         "v-youtube-com-watch-v-qmngtzfpvdk-t-589s"
       ],
-      "sha256": "ef9069669cabe8e58cd67b6842f1b5bf302001229850d356371d33e22c36c1c7"
+      "sha256": "6d607d1957becb6f21a778389275986d68ffa1b9b6ddc07eb519f0e921defd4c"
     },
     {
       "path": "/trip/new-zealand/",
@@ -616,7 +616,7 @@
         "o-aucklandcouncil-govt-nz-en-parks-recreation-get-outdoors-aklpaths-path",
         "o-rotorua-skyline-co-nz-things-to-do-luge-rotorua"
       ],
-      "sha256": "a04ed440ed9da9f91192fc3d9d60b2a06a4f7931e5bfe6c60cdd8fe28d1414ae"
+      "sha256": "89454cf0070020f92f95db351c46600a0c67b393f6a2fc4aeb5937652eb3b761"
     },
     {
       "path": "/trip/new-zealand/wellington/",
@@ -634,7 +634,7 @@
         "o-tepapa-govt-nz-visit-plan-your-visit",
         "o-tepapa-govt-nz-visit-tickets-international-visitor-museum-entry"
       ],
-      "sha256": "fad644a9f62691496eefa9f4583a03276cdfe901461d1e37508d12e782c3e7b7"
+      "sha256": "78ced43e6eaded644ad3ad0986fa8ff27b359978d0ae04dd3e15da88e51727e0"
     },
     {
       "path": "/trip/new-zealand/christchurch/3-days/",
@@ -652,7 +652,7 @@
         "o-ninjavalley-co-nz-christchurch-hours",
         "o-ninjavalley-co-nz-christchurch-pricing"
       ],
-      "sha256": "7896977f041f6f6742d4e89f611d3a4b64ead423aec4597907def9336f10d6b9"
+      "sha256": "0fe3fda9ea93133d10c620773cc101ed9efd84a2e261a83aca19cdbc46aa895e"
     },
     {
       "path": "/trip/new-zealand/mid-canterbury/",
@@ -670,7 +670,7 @@
         "o-ashburtonmuseum-co-nz-visit",
         "o-aviationmuseum-co-nz"
       ],
-      "sha256": "5927c0a7046f6a1d6901cc7c4ad9db2fb6f34d3ca8356e526531925ed4b84820"
+      "sha256": "891d8bc73a5ab523cf4d02ec6582c53bdad9d6acd820315fe0bac2048bad6d31"
     },
     {
       "path": "/trip/new-zealand/kaikoura/",
@@ -684,7 +684,7 @@
         "o-doc-govt-nz-kaikoura-marine",
         "o-doc-govt-nz-give-wildlife-space"
       ],
-      "sha256": "21c8c52d63568563ca923241dfbbc740bc25798b63858d2202f144f4b0a6eee2"
+      "sha256": "d39beb96cefac1b6834caa817d8c2a5f8c7859f7648650f292d39b5cb330998f"
     },
     {
       "path": "/trip/new-zealand/otago/",
@@ -702,7 +702,7 @@
         "o-dunedin-govt-nz-community-facilities-freedom-camping",
         "o-doc-govt-nz-parks-and-recreation-places-to-go-otago-places-otago-penin"
       ],
-      "sha256": "5365fd4db1fb0732f05cc51bcbfa02106cd5d6d30b91c0a4fcba732c9374b3c4"
+      "sha256": "24f7579ba9d0282b4e0d56888ca224d6b14075d1481e6123287bbeefa83bc630"
     },
     {
       "path": "/trip/new-zealand/queenstown-arrowtown/",
@@ -720,7 +720,7 @@
         "o-queenstown-skyline-co-nz-activities-luge",
         "o-realnz-com-en-experiences-tss-earnslaw-walter-peak-experiences"
       ],
-      "sha256": "01702e4aa22b9a3c415ef253ffb807c250b8c45b580024251b6792fba34016bd"
+      "sha256": "a4ed90a6109d9a9289b499fcc9d344c851ebd10d6ff446cd645039ab66659476"
     },
     {
       "path": "/trip/new-zealand/wanaka-tekapo/",
@@ -735,7 +735,7 @@
         "o-wanaka-co-nz-wanaka-stories-your-guide-to-the-wanaka-tree",
         "o-churchofthegoodshepherd-org-nz-visit"
       ],
-      "sha256": "33adf0f1c8874a8c1ad2ad7211f11b6095ca228721e810d8b6f1918b042dd4e7"
+      "sha256": "f8adabac34271ee30af651670eb071497a32d7d0483ca20573e9ee6126184b7e"
     },
     {
       "path": "/trip/guides/dubai-with-kids/",
@@ -748,7 +748,7 @@
         "ae-c-drive",
         "ae-o-uae-fact-sheet"
       ],
-      "sha256": "ff8d04c6b91a102b1b4211bf809026cdb40c78c7dd09e7867c71f05c6de45bc5"
+      "sha256": "ca19ebf54822c8b918a87701d89e3e4d9ef4c1e78148b49adeedc4eb1d4d6f8b"
     }
   ]
 }

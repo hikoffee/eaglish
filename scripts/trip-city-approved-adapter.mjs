@@ -10,6 +10,7 @@ import {renderApprovedCityPlanner} from './trip-approved-city-planner.mjs';
 import {approvedParagraphs,approvedInlineText} from './trip-approved-text.mjs';
 import {approvedPublicationFont} from './trip-approved-publication-font.mjs';
 import {renderApprovedPhotoPair} from '../trip/approved-photo-pair.mjs';
+import {factRows} from './trip-fact-icons.mjs';
 const origin='https://www.eaglish.store';
 export const escapeTravel=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const travelScriptJson=value=>JSON.stringify(value).replaceAll('<','\\u003c');
@@ -51,8 +52,8 @@ export function affiliateDisclosure(html,notes=[]){
 const links=value=>`<div class="actions">${(value||[]).map(travelLink).join('')}</div>`;
 export function renderApprovedFactsStory(place,{level=3,storyTitle='我們那次的小記錄'}={}){
  if(![3,4].includes(level))throw Error('Invalid practical heading level');
- const facts=['what','play','arrival','duration','availability','conditions'].map(key=>place.facts[key]);
- return `${place.story?`<aside class="bkk-experience"><h${level}>${esc(storyTitle)}</h${level}>${paragraphs(place.story.paragraphs||[place.story.text])}</aside>`:''}<h${level}>實用資料</h${level}><dl class="bkk-facts">${[...facts,...(place.extraFacts||[])].map(f=>`<div><dt>${esc(f.label)}</dt><dd>${approvedInlineText(f.value)}</dd></div>`).join('')}</dl>`;
+ const facts=['what','play','arrival','duration','availability','conditions'].map(key=>({key,...place.facts[key]}));
+ return `${place.story?`<aside class="bkk-experience"><h${level}>${esc(storyTitle)}</h${level}>${paragraphs(place.story.paragraphs||[place.story.text])}</aside>`:''}<h${level}>實用資料</h${level}><dl class="bkk-facts">${factRows([...facts,...(place.extraFacts||[])],{esc,inline:approvedInlineText})}</dl>`;
 }
 export function approvedNavigationCards(city,assets){
  return `<section id="places"><h2>${cityGuideTemplate.labels.places}</h2><div class="bkk-overview city-approved-cards">${city.cards.map(card=>`<a href="#${esc(card.target)}" data-place-ref="${esc(city.places.find(p=>p.id===card.target).stableId)}" data-asset-id="${esc(card.assetId)}">${card.imagePair?renderApprovedPhotoPair(card.imagePair.map(id=>assets.get(id)),{sizes:'(max-width:700px) calc(25vw - 12px), 125px'}):approvedPicture(assets.get(card.assetId),{sizes:'(max-width:700px) calc(50vw - 24px), 250px',focal:card.focalPoint,card:true})}<span class="bkk-overview-copy"><strong>${esc(card.title)}</strong><span>${esc(card.play)}</span><small>${esc(card.time)}</small></span></a>`).join('')}</div></section>`;
