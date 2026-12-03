@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "c702207cfdf2872929bb707ebbd99ec59dd7a2cedc0f7316cb49dc235cc164ed"
+      "sourceHash": "2cf4e1544b9fd1eba43818ea23505a938982e6d22ded3147cb23e50fe405c8ad"
     },
     {
       "slug": "aisenuo-scissors",
@@ -419,7 +419,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "9a760e5de19597905f7659a4e8d9da984bb585d3a89550dfa614fdbfcd181ed4"
+      "sourceHash": "4734cc73ed794ba4afa608ddfdb874e7963b3ab9fb95b42b4181edddff208928"
     },
     {
       "slug": "breast-pump",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "27e58888c5f3a5f78263aa33bfd91147b5948d96294e88eea4f062340f1538a6"
+      "sourceHash": "351d17bcec81357018906292898c1ba00d660f8b3a74bb31579643eb0d6c3ac5"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -2086,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "fd291d4487366ab47917cef13e307e5bfb0986a55adca97ee3aaa457ad2ebe2b"
+      "sourceHash": "1ca451c951ba448a34a191f9981d59e96a562385bc49bd749f7188c49209f6a0"
     },
     {
       "slug": "kids-typing",
@@ -2527,7 +2527,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
+      "sourceHash": "f73d3a415dc78e512e5301f2ece7c2ecefd3ebe893f6e46a35f810e031c2742a"
     },
     {
       "slug": "leofoo",
@@ -3207,6 +3207,38 @@
       "sourceHash": "d8d89305a795a732a49e7a04bafecde56fd5f844b7e993ad2ce7247294f72d72"
     },
     {
+      "slug": "roll-up-vs-compression-bags",
+      "url": "https://www.eaglish.store/blog/roll-up-vs-compression-bags/",
+      "title": "手捲收納袋和壓縮袋差在哪？手捲、拉鍊、真空三種旅行壓縮袋怎麼選",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 手捲收納袋 壓縮袋, 手捲收納袋和真空壓縮袋差別, 手捲 拉鍊 壓縮袋",
+      "productNames": [],
+      "productId": null,
+      "description": "手捲收納袋和壓縮袋差在排氣方式：手捲式封口後捲出空氣，不用工具；拉鍊式靠第二條拉鍊收攏；抽氣式真空壓縮袋要吸塵器或抽氣筒。整理三種適合收什麼、旅途中好不好重開、短途和一週行程怎麼配，以及壓縮後重量不會變。",
+      "image": "/assets/guides/roll-up-vs-compression-bags/cover.webp",
+      "alt": "手捲收納袋和壓縮袋：手捲、拉鍊、真空三種怎麼選",
+      "cluster": "family",
+      "relatedArticles": [
+        "shoumaji",
+        "branden"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "手捲收納袋 壓縮袋",
+        "手捲收納袋和真空壓縮袋差別",
+        "手捲 拉鍊 壓縮袋",
+        "真空壓縮袋",
+        "壓縮袋 登機"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "618ad4a1b3d5671687937f3683a7bc07e1f367fbdbaf4394d439cfae2ef192fd"
+    },
+    {
       "slug": "rollybike",
       "url": "https://www.eaglish.store/blog/rollybike/",
       "title": "Rollybike 滑步車二合一使用心得：滑步車怎麼挑、騎車要戴安全帽",
@@ -3304,7 +3336,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "5a5196454ef9962043dfc4efc0259d1889a05c2cbcd20996866bc2670d446f36"
+      "sourceHash": "b971053ab553c272dd63d630430cb9eaeb3358c8e8bbb12afbc37cba212b8289"
     },
     {
       "slug": "smart-games",
@@ -3402,7 +3434,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "32d1c70c29d25000907cd4a153190640ce2e7364d045371aa183e523d15fa402"
+      "sourceHash": "d14047ea569647d931c309c54f833bc11eaa7453ab516e5170518f452ba8626c"
     },
     {
       "slug": "storytime-toys",
