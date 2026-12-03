@@ -44,8 +44,10 @@ test('Playzu garden leaves shipping to the vendor page',()=>{
   assert.ok(!/免運/.test(html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'')),'no hard-coded free-shipping threshold');
 });
 test('Playzu version builder is deterministic and preserves the complete original',()=>{
-  // The related-reading shelf and its stylesheet version belong to build-content-hubs, which rewrites them after this builder.
-  const withoutSharedReading=x=>x.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'').replace(/content-hubs\.css\?v=[^"]+/g,'content-hubs.css');
+  // The related-reading shelf and its stylesheet version belong to build-content-hubs, which rewrites them after this builder;
+  // the Hallmark desktop layer (link + body attribute) belongs to normalize-site-seo, which also runs after it.
+  const withoutSharedReading=x=>x.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'').replace(/content-hubs\.css\?v=[^"]+/g,'content-hubs.css')
+    .replace(/<!-- hallmark-article-assets:start -->[\s\S]*?<!-- hallmark-article-assets:end -->\n?/g,'').replace(/ data-hallmark-article(?=[\s>])/g,'');
   assert.equal(withoutSharedReading(renderVintage(legacy,config.versions.garden,read(config.versions.garden.source))),withoutSharedReading(html));
   // Older campaigns stay as versions.
   for(const v of ['morocco','vintage','all-series'])assert.ok(config.versions[v],v);

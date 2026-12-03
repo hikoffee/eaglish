@@ -1,3 +1,4 @@
+:root{--tc-bb7658:#bb7658;--tc-faf7f0:#faf7f0;--tc-784b39:#784b39;--tc-49413920:#49413920;--tc-f2eee5:#f2eee5}
 .trip-plan-entry {
   position: fixed;
   right: max(12px, env(safe-area-inset-right));
@@ -11,16 +12,16 @@
   align-items: center;
   justify-content: center;
   gap: 1px;
-  border: 1px solid #bb7658;
+  border: 1px solid var(--tc-bb7658);
   border-radius: 18px;
-  background: #faf7f0;
-  color: #784b39;
-  box-shadow: 0 3px 12px #49413920;
+  background: var(--tc-faf7f0);
+  color: var(--tc-784b39);
+  box-shadow: 0 3px 12px var(--tc-49413920);
   font: 700 14px/1.3 -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
   text-decoration: none;
 }
-.trip-plan-entry:hover { background: #f2eee5; }
-.trip-plan-entry:focus-visible { outline: 3px solid #784b39; outline-offset: 3px; }
+.trip-plan-entry:hover { background: var(--tc-f2eee5); }
+.trip-plan-entry:focus-visible { outline: 3px solid var(--tc-784b39); outline-offset: 3px; }
 .trip-plan-entry[hidden], body:has(.reading-nav.is-open) .trip-plan-entry { display: none; }
 #plan { scroll-margin-top: 24px; }
-#plan > h2:focus { outline: 2px solid #bb7658; outline-offset: 6px; }
+#plan > h2:focus { outline: 2px solid var(--tc-bb7658); outline-offset: 6px; }

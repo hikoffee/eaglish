@@ -58,7 +58,65 @@
     if (legacyEvent) emit(legacyEvent, { ...legacyData, group_name: payload.product_name, event_category: "conversion" });
     return true;
   };
-  window.SiteAnalytics = { track, outboundGroupbuy, vendorKey, initialized: true };
+  // The page's own slug under /blog/ or /trip/ (/blog/leofoo/ -> "leofoo"); empty on section homes and elsewhere.
+  const pageSlug = (path = location.pathname) => {
+    const parts = String(path).split("/").filter(Boolean);
+    return parts.length > 1 && ["blog", "trip"].includes(parts[0]) ? parts[parts.length - 1] : "";
+  };
+  // Fallback placement for a LINE link that does not name its own surface.
+  const pageSurface = (path = location.pathname) => path === "/" || path === "/index.html" ? "home"
+    : path.startsWith("/calendar/") ? "calendar_page"
+    : path.startsWith("/blog/") ? (pageSlug(path) ? "blog_article" : "journal_home")
+    : path.startsWith("/trip/") ? "travel_content"
+    : path.startsWith("/guides/") ? "shopping_guides" : "site";
+  // 「加入 LINE／訂閱電子報」 clicks, one event per click whatever the placement (spec 2026-12-03 §3.2).
+  const leadCtaClick = ({ channel, sourceSurface, articleSlug } = {}) => {
+    const payload = {
+      channel: text(channel),
+      source_surface: text(sourceSurface),
+      article_slug: text(articleSlug ?? pageSlug()),
+      transport_type: "beacon",
+    };
+    if (!["line", "email"].includes(payload.channel) || !payload.source_surface) return false;
+    (window.SiteAnalytics?.track || track)("lead_cta_click", payload);
+    return true;
+  };
+  // A LINE join keeps its historical join_line_click and is also counted as a lead CTA.
+  const joinLine = ({ sourceSurface = "", groupName = "" } = {}) => {
+    const surface = text(sourceSurface) || pageSurface();
+    (window.SiteAnalytics?.track || track)("join_line_click", { source_surface: surface, group_name: groupName, transport_type: "beacon" });
+    leadCtaClick({ channel: "line", sourceSurface: surface });
+  };
+  // /calendar/ card CTAs other than 去團購 (that one stays outbound_groupbuy_click).
+  const calendarCtas = ["read", "remind", "related", "notify", "leofoo_compare"];
+  const calendarCardClick = ({
+    cardGroup,
+    cardPosition,
+    ctaType,
+    productId,
+    productName,
+    articleSlug = "",
+    campaignKey = "",
+    daysToEnd,
+  } = {}) => {
+    const payload = {
+      card_group: text(cardGroup),
+      card_position: Number(cardPosition),
+      cta_type: text(ctaType),
+      product_id: text(productId),
+      product_name: text(productName),
+      article_slug: text(articleSlug),
+      campaign_key: text(campaignKey),
+    };
+    // Days to the end date is left out, not sent as zero, when the card has no end date.
+    if (Number.isInteger(daysToEnd)) payload.days_to_end = daysToEnd;
+    payload.transport_type = "beacon";
+    if (!payload.card_group || !Number.isInteger(payload.card_position) || payload.card_position < 1
+      || !calendarCtas.includes(payload.cta_type) || !payload.product_id) return false;
+    (window.SiteAnalytics?.track || track)("calendar_card_click", payload);
+    return true;
+  };
+  window.SiteAnalytics = { track, outboundGroupbuy, calendarCardClick, leadCtaClick, joinLine, vendorKey, initialized: true };
   if (production && !window.gtag) {
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
@@ -163,10 +221,15 @@
       : /(^|\.)kkday\.com$/.test(u.hostname) ? 'kkday'
       : /(^|\.)agoda\.com$/.test(u.hostname) ? 'agoda'
       : u.protocol==='https:' && ['www.skyscanner.com.tw','skyscanner.com.tw'].includes(u.hostname) ? 'skyscanner' : '';
-    if (provider && location.pathname.startsWith('/trip/')) {
+    // Affiliate travel links are recognised by their host, so article HTML needs no extra attributes.
+    const blogPage = location.pathname.startsWith('/blog/');
+    // /blog/ 只收規格列的三家分潤（Agoda／Klook／KKday）；/trip/ 照舊也收 Skyscanner。
+    const blogProviders = ['agoda', 'klook', 'kkday'];
+    if (provider && ((blogPage && blogProviders.includes(provider)) || location.pathname.startsWith('/trip/'))) {
       track('outbound_travel_click', {
         country_id: countryFor(a) || 'unknown', provider, destination_host: u.hostname,
-        source_surface: a.closest('[data-offer-country]') ? 'travel_home_offer' : 'travel_article',
+        source_surface: blogPage ? 'blog_article_inline' : a.closest('[data-offer-country]') ? 'travel_home_offer' : 'travel_article',
+        article_slug: pageSlug(),
         transport_type: 'beacon',
       });
       return;
@@ -175,9 +238,11 @@
     // 結團／未開團時的「開團通知我（LINE）」：獨立事件，不算進團購外連的轉換。
     const line = a.closest("[data-line-notify]");
     if (line) {
-      track("join_line_click", { source_surface: line.dataset.lineNotify, group_name: line.dataset.lineProduct || brand, transport_type: "beacon" });
+      joinLine({ sourceSurface: line.dataset.lineNotify, groupName: line.dataset.lineProduct || brand });
       return;
     }
+    // A page's own 「加入 LINE」 button (not the footer social list) is a LINE join too; it keeps click_social below.
+    if (u.hostname === "line.me" && !a.closest(".social-links") && !a.closest("footer")) joinLine({ groupName: brand });
     const outbound = a.closest("[data-outbound-product-id]");
     if (outbound) {
       outboundGroupbuy({

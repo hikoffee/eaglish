@@ -6,12 +6,12 @@ import {fileURLToPath} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {collectIndexablePages} from './site-seo-inventory.mjs';
 import {writeApprovedTravelContentIndex} from './trip-approved-content-index.mjs';
+import {validDate,taipeiToday} from './content-dates.mjs';
 const root=resolve(import.meta.dirname,'..');
 const origin='https://www.eaglish.store';
-const validDate=value=>/^\d{4}-\d{2}-\d{2}$/.test(value||'')&&Number.isFinite(Date.parse(value+'T00:00:00Z'))&&new Date(value+'T00:00:00Z').toISOString().slice(0,10)===value;
 
-// Taipei calendar date; a sitemap lastmod must never be later than this (Leo SEO P2 #10, 2026-12-02).
-export const taipeiToday=(now=new Date())=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
+// validDate／taipeiToday 抽到 content-dates.mjs 與 build-guides.mjs 共用；taipeiToday 照舊從這裡匯出。
+export {taipeiToday};
 // Never substitute the build clock for a missing content modification date.
 export function supportedLastmod({file,html='',dirty=false,committed='',today=taipeiToday()}){
  const notFuture=date=>date>today?today:date;

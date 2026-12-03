@@ -24,12 +24,12 @@
     "variant": "93d65d9698f849553ddc2e7f8d7766eab9cb730c2313c7e6d587462ce4acf5ae"
   },
   "/assets/aisenuo-scissors/product-card-480.webp": {
-    "source": "e41644b07ac06387159be4416f5be4afd01533438e62901d356ddcada5169248",
-    "variant": "a9e80ab4bc96ea8b28cba79efd5989d3377923c6f097d2c29d811ebdc1cbe6b6"
+    "source": "21fc21d5741a5b29008b2580db7ba8adcde6ea2ae2f2d530bef491cf44d9e529",
+    "variant": "db47d580b1e561042957122f213c794e0712d9df297c21f7d602c8b5a925d29a"
   },
   "/assets/aisenuo-scissors/product-card-960.webp": {
-    "source": "e41644b07ac06387159be4416f5be4afd01533438e62901d356ddcada5169248",
-    "variant": "f833c61b0fcdea3aaab251523b808459c2ec78bedb57a1ed3029adc421226e7e"
+    "source": "21fc21d5741a5b29008b2580db7ba8adcde6ea2ae2f2d530bef491cf44d9e529",
+    "variant": "6675fefcbad8b197605b9cbefe528ed1f68424d04a75344c8472bad74efc7713"
   },
   "/assets/artisan-cb301/blog-cover-v2-480.webp": {
     "source": "a9aae1fbe3f47360a002a1c4cb6da576cf7a4d6972589948dbf4a9656b3b6fb1",
@@ -96,12 +96,12 @@
     "variant": "25fe3004777e93c53ffad1e0df15879239c0647dd43407cd09f288104c439ea2"
   },
   "/assets/branden/cover-480.webp": {
-    "source": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
-    "variant": "79554e97e7f24e4cecc04e103f10760ceebd4de8491b5d406f4833af8682a6fc"
+    "source": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
+    "variant": "fab2434c16a5bbf42120500c829368a6b63d1df09f829f90f1e054e92acfd8d4"
   },
   "/assets/branden/cover-960.webp": {
-    "source": "968c4c27daa73ea7f5c0a7b67704f8de601124853cbce2f1d1b1e0ca005058ee",
-    "variant": "f27992a2bd234c84fcc3761c0fb07fec4f7e40233404ac9e21b44166fd7eb11f"
+    "source": "25ab8db62b5d5989bf3e1d341d8befcecbae264a93af8bce7e2bcf9ef29b6aaa",
+    "variant": "5435bc0119f5a71ca679438461e34d85418ab470a68f381b2b36d853604bc7bb"
   },
   "/assets/branden/product-card-480.webp": {
     "source": "4cfe308db103c88d85079fea8f55325654e7549b4bc963ed4887cb2104454451",
@@ -188,28 +188,28 @@
     "variant": "5374b34ae8265070d4d24d94154dfbcde18b4f3ab40c2dbef085acd1b8ce3b32"
   },
   "/assets/elodie-inchblue/product-card-480.webp": {
-    "source": "acdbbf5043ab09e1d202aab4033233731285dbbaf31990772acbd121b7f6a2c5",
-    "variant": "6b98703fad2a733c302beb3f5b470735e51432690a6b1af3fba51620c486b91f"
+    "source": "1cafafbb3a6acbadba60a82f41e989c74b3bb94a6d02ff97af3fc8976f7b8803",
+    "variant": "13cbd8e65fc1560234ab077a6f3f34634cd05a3be2760a654e8b1bfdc20db80c"
   },
   "/assets/elodie-inchblue/product-card-960.webp": {
-    "source": "acdbbf5043ab09e1d202aab4033233731285dbbaf31990772acbd121b7f6a2c5",
-    "variant": "99bd337f68faab091a5f25029e4867dab9a380c35f160616001a7c875765cca4"
+    "source": "1cafafbb3a6acbadba60a82f41e989c74b3bb94a6d02ff97af3fc8976f7b8803",
+    "variant": "167e173cbe3ed8bffe4225f9a67cb2f53356b4737c7ca443b1af748c4034d0e6"
   },
   "/assets/elpheco/cover-480.webp": {
-    "source": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
-    "variant": "9081fa1fe92515062bf6dc9d93c87e9454f1f98655bfe978be4966e18ae790ed"
+    "source": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
+    "variant": "1af182d2e051598675cfd9237359b486c3f0d9ee5eaf394f4f580f0c833236e9"
   },
   "/assets/elpheco/cover-960.webp": {
-    "source": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
-    "variant": "a404932fe6e6f74f3a73851520ef9034b207af29385401d17aaef5cb465ed98c"
+    "source": "297cc7b656d3a6701af34a29aa5a8a5c7e47308e8d68778532600de80ea435c1",
+    "variant": "0435f6fde6790758f26b3ccca5145a2ae29f605c3b06d483e3d6dbcb9e5e47e1"
   },
   "/assets/elpheco/product-card-480.webp": {
-    "source": "f2de7d4a2bd4025e6403cf9857dc50e0fec10b6f4f22d0f32708133e4cacc3ae",
-    "variant": "c750aa177c5465dedfd5ac3da5f24b8523cf9681bbbe3a818f2d4a73696ae6b5"
+    "source": "971c042671304840f427f39ea6180c5f6906e7129ef093c452f154b0fd262b68",
+    "variant": "23e67a471196dac2c1ba93be7db471701cac64af15f138794d69f52a9295ed7e"
   },
   "/assets/elpheco/product-card-960.webp": {
-    "source": "f2de7d4a2bd4025e6403cf9857dc50e0fec10b6f4f22d0f32708133e4cacc3ae",
-    "variant": "7e74c8c699232525c3048614e0ef8115c8b898aafe862febbaca42aaea56f1ec"
+    "source": "971c042671304840f427f39ea6180c5f6906e7129ef093c452f154b0fd262b68",
+    "variant": "19676de86d4142bf4ca9cde66287e2fa2fa8d0b2d186e267eb41425fccb65ccc"
   },
   "/assets/fushan-frozen/product-card-480.webp": {
     "source": "043be688e155f4220f288428e652e3f9900d4d2ae273b321418da2a1329cdf64",
@@ -612,12 +612,12 @@
     "variant": "629a0682a4ff14c4a4101a1aaefb8e4e668ada4fb653f4cdca99ce78e82cc320"
   },
   "/assets/guides/luk/cover-480.webp": {
-    "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
-    "variant": "91284696f9e2cb791ab2ba991f6be0545d3fd62b18ed3ec5cde43dba93cf4286"
+    "source": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
+    "variant": "f1730abbf07ffe8bbd4a15eee287cf7663fc915873ef39c03afa2e75c11f24c7"
   },
   "/assets/guides/luk/cover-960.webp": {
-    "source": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
-    "variant": "1d6581cc6f847b8196df778b5ca62cda59e0ef7550d1d6f83399e5cdf6cac6e3"
+    "source": "e2599e1afc16f79d2311fe6d24c5410d09ba5c9cfee7467257ac002c435c4b5d",
+    "variant": "205f327d0c8cf8fca95b8790695f4c7570b8b028a1867f25e3a4d530f4e53d10"
   },
   "/assets/guides/lunar-new-year-trip-kids/cover-480.webp": {
     "source": "54b0cf5a2e294959cc3d08c433973a6d33736bcff8fde2fe49cc923549ab96d1",
@@ -884,12 +884,12 @@
     "variant": "497951e8839d1cc9d9977b520aee4eed922ac85550b0cadba647dc0be4881acd"
   },
   "/assets/happymoon/cover-480.webp": {
-    "source": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
-    "variant": "b42183986dd848b5959dfb5164adabae391191ee2a5f03f6b98d22c69f1189f8"
+    "source": "be7cbda27998a4425c0aeb997e2e2a975cd0ed5038d65e37ee82058dc8c743d4",
+    "variant": "5ab5a0c03a0da60b3a8f5b14ca0c21b8987ebd620fbda2de72754dac057391ed"
   },
   "/assets/happymoon/cover-960.webp": {
-    "source": "140cfe606a43edce4ebbb6f684852e57d4b16d36d3c186c46027de1956edccab",
-    "variant": "65cd2a4c9d351024e33c992e6714f7e1de0d55d695bfa319984e665df423a289"
+    "source": "be7cbda27998a4425c0aeb997e2e2a975cd0ed5038d65e37ee82058dc8c743d4",
+    "variant": "1ebdd18ca01b769c7f4dac9719c87ac3b51a8e74a7d701871f5e916ab4d7bf36"
   },
   "/assets/happymoon/product-card-480.webp": {
     "source": "3abadb14395a636c2f3235c4db7d01db63f62bea3a4d88072d2840a0943fd750",
@@ -916,20 +916,20 @@
     "variant": "7f8e4a17d59e638b770e0a9a4f4eba18ee57f7a9a1a5aa37834303d17bfb4c86"
   },
   "/assets/ilovekids-rotating-bookcase/cover-480.webp": {
-    "source": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
-    "variant": "b0ca249a92d9a20874df6c02e1dbb11f15f4d77740c7e2c420e17a5bd17edcc6"
+    "source": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
+    "variant": "94280ce67d3dda7bd2efc94a80f04fc2e0c13c66f1de6f31d191291714216ada"
   },
   "/assets/ilovekids-rotating-bookcase/cover-960.webp": {
-    "source": "e49ff7679055b350f569d7228e7618e6b20a83e60dd5dbeea3f677f24c25adac",
-    "variant": "f04037fb18dd5ef8abde1e0226238f7c9cce8c7f8321c9a046261675ae2a4ac7"
+    "source": "a971631b9af5728b34472b87f38c40893031b67c51bcec1c5752ec6f4d61a990",
+    "variant": "114826586ff929987b42cc5d1ffed3e0d5b74431a4e2dc5d3950adabaa4e3883"
   },
   "/assets/ilovekids-rotating-bookcase/product-card-480.webp": {
-    "source": "61dfb90790072d2fd9b6b50479dfac178c504b95cd570b8cf4bbc79c428a69c1",
-    "variant": "526e91fc76d72209331bd5478da68db55fd5a838795bd0ef311e0f0100503f68"
+    "source": "70a78d8f7c2cc12009447f386efe9cdf0ab97566583a8da52b671914e46b5bb9",
+    "variant": "fb436de13e0da59d03642f4fc0d1f46f5f0c3270fc6f03b4a612737740a0823f"
   },
   "/assets/ilovekids-rotating-bookcase/product-card-960.webp": {
-    "source": "61dfb90790072d2fd9b6b50479dfac178c504b95cd570b8cf4bbc79c428a69c1",
-    "variant": "15dfb0f0de898b083b8576175b2a9c0346616639c34a1179a629c96ce5c0b64a"
+    "source": "70a78d8f7c2cc12009447f386efe9cdf0ab97566583a8da52b671914e46b5bb9",
+    "variant": "dee47ef85a590f5a839c1c05a084ffcfa8dc20f0bb241fd39e655fcb4c262c04"
   },
   "/assets/insta360-ezway/cover-480.webp": {
     "source": "cb76deb214d44482da06a29db37d7ac67b24b7ad253e41cb9b024910e73bbde8",
@@ -940,12 +940,12 @@
     "variant": "349b6faf094c65dcf43e4cf6a9b4b4b1536238ccaf37d89ec64d8fc58ab8137f"
   },
   "/assets/jan-jul-winter/cover-480.webp": {
-    "source": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
-    "variant": "9deab05654808b495e88706400145d6d25ee9789bdd9293ca3caaa188de46de6"
+    "source": "9e0555fad917fb7f10f2ebc750c2e544f1eafd2edf823bb51e487c59b1e34c65",
+    "variant": "453e81b0bfc38a95862eea27aece79eb53bd4a84128c965deeaa7eda92c6b6cc"
   },
   "/assets/jan-jul-winter/cover-960.webp": {
-    "source": "29f91fb19d61a3c68e9c55a98eaa9460f27bd13bf35d51c0685c4d6ab0dfd573",
-    "variant": "63e75aef79cc80a9cd3b1bd09e6834c30172f111bd0f02431e36a31d9db04ce1"
+    "source": "9e0555fad917fb7f10f2ebc750c2e544f1eafd2edf823bb51e487c59b1e34c65",
+    "variant": "40daf49288f8d531a866ad211441200a2abd621f9799233f05858748e117cb78"
   },
   "/assets/jan-jul/product-card-480.webp": {
     "source": "a94278c7a43ae0eb10a52b61a4291250e33c1b8258f889e4770666945a48853d",
@@ -996,20 +996,20 @@
     "variant": "9f59b18802c80c9034119b512e5fa4e42a2e617ae1cc5e3afdf64d5d1aa4385d"
   },
   "/assets/kids-active-toys/cover-480.webp": {
-    "source": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
-    "variant": "3e7a0f2abad1323e166a117043ad4e85585a5588b3b6573cb36f953dc12108da"
+    "source": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
+    "variant": "be1001ec8bb7c3800468f055e2652803952850c721fa6c15ef576cbaffe9f56a"
   },
   "/assets/kids-active-toys/cover-960.webp": {
-    "source": "d92224bb500ded1ed2987fd0e2eb87d7af47924c76c1e381831baadf8ac2e885",
-    "variant": "e2f41fa1c4c0d5ef977afb936ac33749ecc81d4b136c8e09d67f9e20604f906f"
+    "source": "570ef60e6616a3c1c4cc1191d56a7ccde63da4617ddf94b1aafab5e61f2faffb",
+    "variant": "1f37b0cf8a17cf37b05afac72c2caef654b78f2529c6324561de0497d9417a38"
   },
   "/assets/kids-active-toys/product-card-480.webp": {
-    "source": "f20fa489e975dc273df8b771fb9282a0c12f74f0aa77a4f6c425147dc4a1a95a",
-    "variant": "2e6f540ccefa9d8779d05d1db2fe433300e5cdefd59b2e0f69a88c186bbadc32"
+    "source": "9a0dd74477fb2dd0917b1da336de46a646394908e7adae7ed5ce74795be269fd",
+    "variant": "9c67ed3cea0f3109d4d7cc63c54c9fbd87d36a2b2185ff0859dfd1b18dea5d26"
   },
   "/assets/kids-active-toys/product-card-960.webp": {
-    "source": "f20fa489e975dc273df8b771fb9282a0c12f74f0aa77a4f6c425147dc4a1a95a",
-    "variant": "3f71260620e7a74f9ae4283aa2f53f092a61522eeb8933de83fd66a2288703ba"
+    "source": "9a0dd74477fb2dd0917b1da336de46a646394908e7adae7ed5ce74795be269fd",
+    "variant": "18c2426456dcc32914a30c89e1713d40403a2094767278bd5efba7b18997ea71"
   },
   "/assets/kids-english-apps/cover-480.webp": {
     "source": "4d755d8003756c8e668c073e3ba87cb3571d0c67c7c4d84ad0365a4df241c851",
@@ -1020,12 +1020,12 @@
     "variant": "62254037b6e95686044e96d8800f8d62e2390c4595955444656508bf831619e3"
   },
   "/assets/kids-learning-apps/cover-480.webp": {
-    "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
-    "variant": "968e04e0ed2642c6e19cdb707b19a7677e9fae2c89636ae328a195d51bc7f537"
+    "source": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
+    "variant": "f6891d842228097d9f6bbe799eb443faa305411aca535ec1e28c6e90570ec994"
   },
   "/assets/kids-learning-apps/cover-960.webp": {
-    "source": "b21ad5beb3e108eb0fd99a6315feca8a84bca2156054935e2808320b327b84f5",
-    "variant": "264389266d25d7fc59e9b04a70a8607d1fbfe0f8739d4e770215c71f19cef332"
+    "source": "0c3a2648b3781f3ee56c2f8ccfff6c8f7432097f1bfa5e7f8c5db77c2caf3e6e",
+    "variant": "ded5dea384cbd8eaed87b2ab95cbf8e7603823227f30211b5c7ae020f203917b"
   },
   "/assets/kids-typing/cover-480.webp": {
     "source": "d56dda4b34601abf0b3e80dab51101d9c68871266f9da5f9296070a40a1f2a54",
@@ -1100,12 +1100,12 @@
     "variant": "b8795850e2cd5571478405f7b3d1bc4933f1e4c70b33625af9020f0e939569f1"
   },
   "/assets/kinyo-adapter/product-card-480.webp": {
-    "source": "c6205a7c465dcb0cabde4818332cc3a0e51128f3e6115dec7f5fe506e452772e",
-    "variant": "cde9b17a1a7f156cadbc9451e194150c0303ada6a65b2cfbd96dab261a0d4132"
+    "source": "26e484faa9203da9680c3b8fd8711cc24c5cd4b2ecfede5bb5b7c4ffe32a538a",
+    "variant": "b8aadaf5cdcaabd1166318e4e6aed91e9e29ac91ce7d58db27ae137e3f438b09"
   },
   "/assets/kinyo-adapter/product-card-960.webp": {
-    "source": "c6205a7c465dcb0cabde4818332cc3a0e51128f3e6115dec7f5fe506e452772e",
-    "variant": "f802d7155ab8b4efc88f9111f15e6ea8c1fd5bace9fb222284a75fe39dae307c"
+    "source": "26e484faa9203da9680c3b8fd8711cc24c5cd4b2ecfede5bb5b7c4ffe32a538a",
+    "variant": "5ece5a15a09abca37780a5fa983a002087bde01118b196b5e039fdbe97fe4368"
   },
   "/assets/kinyo-travel-pot/cover-480.webp": {
     "source": "65db9eb824b3bb0d556b6d77934f3b6958a10bf6d0c09c86cab0a090c953f806",
@@ -1116,12 +1116,12 @@
     "variant": "c09f69f48fc0b82ff9fc4aeefb78e79642f1ba6dde0c4900bc53063ef6e315db"
   },
   "/assets/kinyo-travel-pot/product-card-480.webp": {
-    "source": "026541864027aabe8b351051ec3ea6ba56b455d01ebb61e5e621d8ecde781fbb",
-    "variant": "7ba3500f4e9de758974a657e743566fe4cca81cc3f0a428a8265bf0805f4e7e7"
+    "source": "233ab6cb51a8a9386219ec8d4b4082c68ee17182ad2de60f3f4865734ab2cda5",
+    "variant": "fcc7371526b30c4f605d32c2fbc632ef31c7ecf7c2802d839aa5025cedf01e91"
   },
   "/assets/kinyo-travel-pot/product-card-960.webp": {
-    "source": "026541864027aabe8b351051ec3ea6ba56b455d01ebb61e5e621d8ecde781fbb",
-    "variant": "d49353bb97c14c7fd002e6b1c92915169760804efdc9646e1a7230e79557102d"
+    "source": "233ab6cb51a8a9386219ec8d4b4082c68ee17182ad2de60f3f4865734ab2cda5",
+    "variant": "66146b4c1a889da914e86d647b6a579c7e8f4968ab17af7dedeeff0ce108b8bc"
   },
   "/assets/kinyo/cover-480.webp": {
     "source": "d6fbc140ea35c772df0729e86b1a67755e6170a800d5b60e64a8fd86de903b30",
@@ -1196,12 +1196,12 @@
     "variant": "68776988ed064a4896e95722d34221ffcce22ae677aac9973a51f1475d4f6d57"
   },
   "/assets/maylily-copper-pearl/cover-480.webp": {
-    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
-    "variant": "e8a09e59ed6004946e1f31d33863dac01ae6ea8ae1bdbab6d23f16df9de8ba18"
+    "source": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
+    "variant": "18f4ded3c287f7027c1dd6549ffefdacfc0b646cb4c875a26b9cd5f8a0ec91e1"
   },
   "/assets/maylily-copper-pearl/cover-960.webp": {
-    "source": "3463f5f41e209ebe8383980ad0b1b4fb24d8190a36c6b465d5e03d4937ac5bc1",
-    "variant": "209e7eb2b81b4492a2a7e3a68b5a8b13612bda45a780a6343accebe4b39c756c"
+    "source": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
+    "variant": "55ddd7d871e58f83239ea9dca90f1e2d0582256d84925283de8d02cb3ccfedb5"
   },
   "/assets/meroware/blog-cover-v1-480.webp": {
     "source": "7d07f7365a74ed458f1859eb837e6575e370ec46837938940ece86de0e324683",
@@ -1228,20 +1228,20 @@
     "variant": "b57cb6784370e71a0d7d7837f9f34b0a1cf6dce9a963d23aa03b87b9e9a9771a"
   },
   "/assets/momax-locator/cover-480.webp": {
-    "source": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
-    "variant": "3fd703834d41f01d13adce1e184f65cd122e2075ce3076b7d8cf80b3bca8728e"
+    "source": "28e6de02befc2c2d9eb11887b1f6e105a5265af33eae907f3464221c1419be7a",
+    "variant": "4937269d96b0a12fa7e7034a95539510caae31fb67c4557f57bb62caf437a86f"
   },
   "/assets/momax-locator/cover-960.webp": {
-    "source": "8b169cc005100d80b913502660034efe104824314a616f07d92f7b9900ca0393",
-    "variant": "c4e3c9ecc7735f715770e6a712df030fcd0c1f9d68cc7ee451c4b5405a1b88c7"
+    "source": "28e6de02befc2c2d9eb11887b1f6e105a5265af33eae907f3464221c1419be7a",
+    "variant": "84bc623ef0e961b07518875fbebc337a82e4fc5bf705ec11073c8698ba8787ec"
   },
   "/assets/momax-locator/product-card-480.webp": {
-    "source": "469f0ef1a84d5d72b2d3733a8b673abd4ddb0498affd0dcc7cd6d8b8731d0b72",
-    "variant": "73caf616cebd3e24953515063bd063601c2e6ca777e38b7076285691ae337613"
+    "source": "d87cb73bbcac095969784400282ecb7c3d9dd1f30e48294918918ed63e2cffb3",
+    "variant": "f76b1c6407029fb0ad28ae26f7f3c0eb42fc0c2f6bfbc1ce44f1d19c7d4417d3"
   },
   "/assets/momax-locator/product-card-960.webp": {
-    "source": "469f0ef1a84d5d72b2d3733a8b673abd4ddb0498affd0dcc7cd6d8b8731d0b72",
-    "variant": "e56060964112b386b5ce345a396764226c05b18e87632157fe1d09f59fd7943c"
+    "source": "d87cb73bbcac095969784400282ecb7c3d9dd1f30e48294918918ed63e2cffb3",
+    "variant": "994908116d09722107c85fa68c6e4d6860a85bfcb1e37daa8fc3411505f05ea7"
   },
   "/assets/parakito/cover-480.webp": {
     "source": "bc16169fac7de0e85b28112909a803c4ad36bf1a68bb3487ff2ac7e75dcd6a3e",
@@ -1250,6 +1250,14 @@
   "/assets/parakito/cover-960.webp": {
     "source": "bc16169fac7de0e85b28112909a803c4ad36bf1a68bb3487ff2ac7e75dcd6a3e",
     "variant": "06287ff2224d3eede1e84b422c4dd81ad2faf323c243865c2382b0cb8f2ba5b7"
+  },
+  "/assets/playmobil/cover-480.webp": {
+    "source": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
+    "variant": "4324e0a013fa964b769628a4e37e6aa19143d171078cc8ca9eac9ac784a7c1c2"
+  },
+  "/assets/playmobil/cover-960.webp": {
+    "source": "8687c5a27a9c918e61e8d33c3d63e2fc8efe1fc34fab2f6d88070dcbca2b0687",
+    "variant": "e47c3ccfce6976a5377af767acf7db9fe49d2be228b5c26d8a421ff186ec1882"
   },
   "/assets/playzu/cover-480.webp": {
     "source": "478a66147a7f329e61d8fd26d9534fb4652e3381bdea6ac2e7cbe396e993f872",
@@ -1356,12 +1364,12 @@
     "variant": "3de1719cd90412097c44a79e286f054df8b040f4685eb90730bcb0547c976f3f"
   },
   "/assets/yookidoo-trixie/cover-480.webp": {
-    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
-    "variant": "afca13d7e3f5dd34edbf80a048e36d2d97c2e5bdda1e586bd2f45c1e8dc674ba"
+    "source": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
+    "variant": "fd47404334266f40531f7e6856b036dfc559e9f256feeec28e448d5ba4b10705"
   },
   "/assets/yookidoo-trixie/cover-960.webp": {
-    "source": "dc3b59d04755a4f1f6353d06a23b2e2184fbcf0bb528305b56f671017474d020",
-    "variant": "539cbb7146dc56ab6c9aeeec651d4b569e6dfa59d010828f0cee4402524878de"
+    "source": "d50511d79cadbd6992460cd6dd291520ac7b5e33256df52b33e5a01e27e58d4b",
+    "variant": "586f05952b2a1a5d469d574d405ffe3d95179967e5e25ff2a39c636628436958"
   },
   "/assets/zhuyin-apps/cover-480.webp": {
     "source": "592d6abf3e30a6c9dc748efc1feccdbafa32671c7a3262b42daa04fb212a147b",
