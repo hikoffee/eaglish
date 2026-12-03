@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 189,
+    "pages": 190,
     "blocking": 0,
     "warnings": 53,
     "total": 53
@@ -53,7 +53,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 13172
+      "index": 13197
     },
     {
       "level": "warn",
@@ -81,14 +81,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 11540
+      "index": 11565
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 12254
+      "index": 12279
     },
     {
       "level": "warn",
