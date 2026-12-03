@@ -38,6 +38,9 @@ export const guidePins={
  'queenstown-arrowtown':[168.66,-45.03],'wanaka-tekapo':[169.13,-44.70],
  dubai:[55.27,25.20],
 };
+// Guides on islands the coarse 110m country outline leaves out (Okinawa lies south of
+// Japan's outline), so the near-country check would reject a correct point.
+const outlyingIslandGuides=new Set(['okinawa-north']);
 // A single-destination package without discovery data (Singapore, the UAE) still needs a
 // continent and an ISO code for the map; both are geography, not new content.
 const singleDestinationGeography={singapore:{region:'asia',isoNumeric:'702'},uae:{region:'asia',isoNumeric:'784'}};
@@ -110,7 +113,7 @@ export function travelHomeModel(){
   if(!regionLabel.has(c.region))throw Error('Unknown continent for '+c.id);
   if(!/^\d{3}$/.test(c.isoNumeric))throw Error('Invalid map code for '+c.id);
   for(const href of [c.href,...c.guides.map(g=>g.href)])if(!existsSync(resolve(root,href.slice(1),'index.html')))throw Error('Unpublished destination link '+href);
-  for(const g of c.guides){if(!guidePins[g.id])throw Error('Add a map point for guide '+g.id);assertPinNearCountry(c.isoNumeric,guidePins[g.id],g.id);}
+  for(const g of c.guides){if(!guidePins[g.id])throw Error('Add a map point for guide '+g.id);if(!outlyingIslandGuides.has(g.id))assertPinNearCountry(c.isoNumeric,guidePins[g.id],g.id);}
   c.regionLabel=regionLabel.get(c.region);
   c.position=coverPosition[c.id];
  }

@@ -362,7 +362,7 @@ const cities=[];
    leadFormat:'longform-context/v1',
    intro:['以前我們都只在福岡轉車，去九州其他地方；2025 年 7 月終於專程來福岡，帶在恩、在熙玩了 KidZania、太宰府，最後一天在天神逛街。',
     '福岡航班多，很多人從這裡進出九州，也有人早上飛來吃喝買東西、晚上搭最晚的班機回台灣。我們第一天遇到下雨，我們整天待在 LaLaport 福岡；第二天搭西鐵到太宰府，吃一蘭、逛天滿宮和九州國立博物館。',
-    '2026 年秋天，爸媽兩人沒帶孩子又來了一次，其中一天搭渡輪去能古島，那段照實寫成我們兩人的經驗。每站附現在官網的營業時間、票價和交通，吃飯與交通放在後面。'],
+    '2026 年秋天，爸媽兩人沒帶孩子又來了一次，其中一天搭渡輪去能古島看花。每站附現在官網的營業時間、票價和交通，吃飯與交通放在後面。'],
    author:'鷹式一家',updatedOn,sourceIds:[v.kz,v.dz,v.two,c.hub],
    hero,chapters:chapterDefs,places,
    cards:places.map(p=>({target:p.id,assetId:p.images[0],title:short[p.id],play:cardPlay[p.id],time:cardTime[p.id],focalPoint:[50,50]})),
