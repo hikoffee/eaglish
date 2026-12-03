@@ -1,0 +1,2 @@
+# git archive（Cloudflare Pages 部署）不要帶出這個目錄。Jekyll 本來就略過點開頭的目錄。
+* export-ignore

@@ -4,6 +4,7 @@
 // one <a data-sheet-early href="/#catalog"> near the top. Both keep their crawlable /#catalog
 // fallback until the single matching Sheet row is open; then they point at that row's link.
 // data-open-label on a link sets its text while open; the page's own text is restored otherwise.
+// An open campaign link is a group-buy (commercial) link, so it carries rel="sponsored nofollow" (site-audit 2026-12-02).
 (() => {
   const script = document.currentScript;
   const key = script?.dataset.catalogKey;
@@ -22,7 +23,7 @@
     function set(open, destination, retry) {
       for (const {link, href, text} of links) {
         link.setAttribute('href', open ? destination : href);
-        if (open) { link.target = '_blank'; link.rel = 'noopener noreferrer'; } else { link.removeAttribute('target'); link.removeAttribute('rel'); }
+        if (open) { link.target = '_blank'; link.rel = 'sponsored nofollow noopener noreferrer'; } else { link.removeAttribute('target'); link.removeAttribute('rel'); }
         link.textContent = open ? (link.dataset.openLabel || text) : retry ? '重新確認團購狀態' : text;
         if (retry) link.setAttribute('aria-disabled', 'true'); else link.removeAttribute('aria-disabled');
         delete link.dataset.lineNotify; delete link.dataset.lineProduct; link.classList.remove('is-line-notify');

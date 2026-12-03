@@ -197,7 +197,7 @@ const chiangRai=cityFrom({id:'chiang-rai',name:'清萊',englishName:'Chiang Rai'
   paragraphs:[p.intro,...(p.tips||[]).map(([t,x])=>`${t}：${x}`),...(p.budget?[`費用：${p.budget}`]:[])],
   facts:{what:firstSentence(p.intro),play:p.activity,arrival:p.transport,duration:p.duration,availability:p.hours,conditions:p.weather},
   story:p.experience,images:[p.image,...(p.gallery||[])],sources:p.sources||[],mapsQuery:p.mapsQuery,mapsUrl:p.mapsUrl,
-  moment:p.reel?{url:`https://www.instagram.com/reel/${p.reel}/`,label:'看這站的 IG 實訪影片'}:null})),
+  moment:p.reel?{url:`https://www.instagram.com/reel/${p.reel}/`,label:'看這站的 IG 影片'}:null})),
  videoLinks:links(section(page('trip/guides/chiang-rai-with-kids'),'films')).map(l=>({url:l.url,label:l.label})),
  modules:[['arrival','transport',{}],['rain','rain',{}]],
  extensionHtml:(html,anchorMap,videoIds,guidePath)=>innerPlacesModule(html,'more',{guidePath,sourceIds:videoIds.slice(-1)}),
@@ -230,7 +230,7 @@ for(const first of Object.keys(order))for(const size of [1,2,3]){
 }
 const thailand={id:'thailand',path:'/trip/thailand/',name:'泰國',englishName:'Thailand',flag:'🇹🇭',
  title:'泰國親子旅行：曼谷、清邁、清萊',metadataTitle:'泰國自由行：曼谷、清邁、清萊景點與行程｜鷹家遠行所',
- description:'看實訪照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。',
+ description:'看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。',
  intro:[`${plain(overview[2]).split('。')[0]}。`,`${plain(overview[2]).split('。').slice(1).join('。').trim()}`].filter(Boolean),
  author:'鷹式一家',updatedOn:'2026-09-27',sourceIds:hubVideoIds,cityIds:['bangkok','chiang-mai','chiang-rai'],image:'cm-thai-dress-family',
  presentation:{overviewTitle:'旅行總覽',overviewText:plain(overview[2]),

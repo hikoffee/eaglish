@@ -209,6 +209,13 @@ dialog.welcome-guide {
   outline: 3px solid var(--orange);
   outline-offset: 3px;
 }
+/* 電腦版：綠色入口框的左右邊落在三站同一條 1180 線上（Hiram 2026-12-02 選 A）。 */
+@media (min-width: 701px) {
+  .everyday-banner {
+    max-width: none;
+    width: min(1180px, calc(100% - 80px));
+  }
+}
 .content-nav .nav-everyday {
   color: var(--olive);
   font-weight: 700;

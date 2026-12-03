@@ -2,6 +2,66 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "Playmobil聖誕特賣": [
+   {
+    "src": "/assets/playmobil/advent-71088.webp",
+    "alt": "Playmobil 71088 聖誕烘焙屋降臨曆盒，盒面有廚房、聖誕老人、雪人和餅乾模具，標 4–10 歲、92 PC"
+   },
+   {
+    "src": "/assets/playmobil/advent-6624.webp",
+    "alt": "Playmobil 6624 聖誕農場降臨曆盒，盒面有聖誕老人、天使、牛、羊和拖拉機，標 4–10 歲、72 pc"
+   },
+   {
+    "src": "/assets/playmobil/advent-6625.webp",
+    "alt": "Playmobil 6625 聖誕海盜寶藏島降臨曆盒，盒面有幽靈海盜、大砲、小船和寶箱，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/advent-9262.webp",
+    "alt": "Playmobil 9262 聖誕馬場降臨曆盒，盒面有馬廄、騎馬的人偶和小馬，標 4–10 歲"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-box-real.webp",
+    "alt": "小女孩坐在聖誕樹前的木地板上，身前是黃色的 Playmobil 1.2.3 6765 諾亞方舟盒，盒面左下標 1½+"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-carry.webp",
+    "alt": "小女孩坐在地上，手握 6765 諾亞方舟船上的黃色提把，船身是紅色和橘色，小屋有兩個圓窗"
+   },
+   {
+    "src": "/assets/playmobil/noah-ark-animals.webp",
+    "alt": "6765 諾亞方舟放在地上，前面擺著綠色斜坡、長頸鹿、大象、斑馬、獅子和鴿子，小女孩坐在船後面"
+   }
+  ],
+  "德國LUK腦力開發": [
+   {
+    "src": "/assets/guides/luk/thinking-640.webp",
+    "alt": "在恩手拿 LUK 小方塊，托著下巴認真思考"
+   },
+   {
+    "src": "/assets/guides/luk/vb-answer-640.webp",
+    "alt": "把編號方塊放到 LUK 題目格上作答"
+   },
+   {
+    "src": "/assets/guides/luk/vb-check-640.webp",
+    "alt": "LUK 操作板蓋起來後，方塊背面拼出圖案對答案"
+   },
+   {
+    "src": "/assets/guides/luk/va-set-640.webp",
+    "alt": "LUK VA 翻翻書一整套攤開"
+   },
+   {
+    "src": "/assets/guides/luk/va-play-640.webp",
+    "alt": "在熙坐在地上用手指翻 VA 翻翻書找答案"
+   },
+   {
+    "src": "/assets/guides/luk/vb-set-640.webp",
+    "alt": "LUK VB 班比諾一整套和 6 塊操作板"
+   },
+   {
+    "src": "/assets/guides/luk/vc-set-640.webp",
+    "alt": "LUK VC 系列書本和 12 塊操作板"
+   }
+  ],
   "Maylily旅行小睡床&Copper Pearl": [
    {
     "src": "/assets/maylily-copper-pearl/maylily-nest.webp",
@@ -34,12 +94,12 @@
     "alt": "Yookidoo 小漁夫釣魚桶：橘色桶子、釣竿和三隻小魚"
    },
    {
-    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
-    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
-   },
-   {
     "src": "/assets/yookidoo-trixie/yookidoo-pirate.webp",
     "alt": "Yookidoo 冒險海盜鴨與可替換的帽子、眼罩、船錨配件"
+   },
+   {
+    "src": "/assets/yookidoo-trixie/yookidoo-shower.webp",
+    "alt": "Yookidoo 小象蓮蓬頭，藍色小象接著綠色水管和蓮蓬頭"
    },
    {
     "src": "/assets/yookidoo-trixie/yookidoo-fountain.webp",
@@ -118,32 +178,32 @@
   ],
   "Happymoon": [
    {
+    "src": "/assets/happymoon/climb-rungs.webp",
+    "alt": "哥哥抓著三角攀爬架的木橫桿往上爬"
+   },
+   {
+    "src": "/assets/happymoon/toddler-rungs.webp",
+    "alt": "弟弟扶著攀爬架的橫桿，從架子另一側探頭"
+   },
+   {
     "src": "/assets/happymoon/folded-size.webp",
     "alt": "Happymoon 攀爬架折疊收合與攤開的樣子，收納大小約 78×55.5×40 公分"
+   },
+   {
+    "src": "/assets/happymoon/oval-knob.webp",
+    "alt": "攀爬架側板上的橢圓形木板，中間是藍色卡榫"
    },
    {
     "src": "/assets/happymoon/five-sets.webp",
     "alt": "Happymoon 攀爬架＋攀岩溜滑梯五款組合：雲朵棉花糖色、森林色、漸層藍、木色配木色溜滑板、木色配彩色溜滑梯"
    },
    {
-    "src": "/assets/happymoon/climb-slide.webp",
-    "alt": "兩個孩子在 Happymoon 攀爬架和攀岩溜滑梯旁邊跑跳"
+    "src": "/assets/happymoon/slide-climb.webp",
+    "alt": "弟弟趴在溜滑梯上往上爬，哥哥從攀爬架另一側爬下來"
    },
    {
     "src": "/assets/happymoon/two-sided-board.webp",
     "alt": "Happymoon 雙面攀岩溜滑板：一面溜滑梯、另一面攀岩"
-   },
-   {
-    "src": "/assets/happymoon/arch-poses.webp",
-    "alt": "孩子站在 Happymoon 拱形架上和趴著爬過拱形架"
-   },
-   {
-    "src": "/assets/happymoon/arch-rocking.webp",
-    "alt": "Happymoon 拱形架翻過來當搖籃，三個孩子一起搖"
-   },
-   {
-    "src": "/assets/happymoon/peltes-disc.webp",
-    "alt": "Peltes 感覺統合平衡圓盤"
    }
   ],
   "KINYO 雙電壓旅行小圓鍋＋萬國轉接頭": [
@@ -169,18 +229,18 @@
   ],
   "愛森諾剪刀": [
    {
-    "src": "/assets/aisenuo-scissors/lineup.webp",
-    "alt": "愛森諾萬用剪刀紅、綠、黑三色放在桌上，右下角示範刀身拆開沖洗"
+    "src": "/assets/aisenuo-scissors/multi-scissors-pink.webp",
+    "alt": "一把粉紅色握把的愛森諾可拆式萬用剪刀，刀刃中段有鋸齒夾"
    }
   ],
   "Elodie圍兜＋inchblue童鞋": [
    {
-    "src": "/assets/elodie-inchblue/shoe-train.webp",
-    "alt": "inch blue 藍色火車圖案皮革學步鞋"
+    "src": "/assets/elodie-inchblue/inch-floral-sitting.webp",
+    "alt": "寶寶坐在拼接地墊上笑，腳上穿著 inch blue 碎花款學步鞋，搭粉紅色襪子，側邊有 inch blue 布標"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-lion.webp",
-    "alt": "inch blue 黃色獅子圖案皮革學步鞋"
+    "src": "/assets/elodie-inchblue/inch-white-standing.webp",
+    "alt": "寶寶扶著橘色遊戲牆站著，腳上穿著白色 inch blue 學步鞋"
    },
    {
     "src": "/assets/elodie-inchblue/shoe-bear.webp",
@@ -191,12 +251,12 @@
     "alt": "inch blue 綠色農場印花皮革學步鞋"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-rubber-sole.webp",
-    "alt": "inch blue 粉色款，鞋底是一層薄橡膠"
+    "src": "/assets/elodie-inchblue/inch-soles-sitting.webp",
+    "alt": "寶寶坐著把鞋底朝向鏡頭：畫面左邊白色配淺藍和黃色的鞋，鞋底是淺灰色；右邊黑色流蘇款的鞋底是深灰色，壓著一個愛心"
    },
    {
-    "src": "/assets/elodie-inchblue/shoe-suede.webp",
-    "alt": "inch blue 焦糖色麂皮愛心圖案學步鞋"
+    "src": "/assets/elodie-inchblue/shoes-boxed-gripz-handmade.webp",
+    "alt": "兩盒 inch blue 學步鞋：左盒窗口露出米白色小雛菊款，盒上印著 HANDMADE Soft leather shoes、貼著 Gripz 標；右盒打開，裝著黑色皮革流蘇款"
    },
    {
     "src": "/assets/elodie-inchblue/bib-outdoor.webp",
@@ -235,9 +295,8 @@
   ],
   "Giaretti 珈樂堤": [
    {
-    "src": "/assets/giaretti/product-card.webp",
-    "alt": "Giaretti 奶瓶清洗機、調理機、原汁機怎麼挑？依每天想省的時間選",
-    "designed": true
+    "src": "/assets/giaretti/bottle-washer-running.webp",
+    "alt": "Giaretti 奶瓶清洗機放在廚房檯面上運轉，透明上蓋裡水花沖著奶瓶，面板選在日常洗"
    }
   ],
   "加拿大 Jan & Jul 秋冬保暖系列": [
@@ -259,10 +318,6 @@
    }
   ],
   "Jowua": [
-   {
-    "src": "/assets/jowua/cart-discount.webp",
-    "alt": "Jowua 購物車頁顯示折扣碼 eagle，掛鉤生態系 NT$1,890 折抵 NT$95，總計 NT$1,796"
-   },
    {
     "src": "/assets/jowua/sunshade.webp",
     "alt": "Jowua 玻璃車頂遮陽簾 Model Y"
@@ -286,6 +341,10 @@
    {
     "src": "/assets/jowua/hook.webp",
     "alt": "Jowua 掛鉤生態系"
+   },
+   {
+    "src": "/assets/jowua/gan-65w.webp",
+    "alt": "Jowua 65W GaN 伸縮線充電器"
    }
   ],
   "Brush Baby 兒童電動牙刷": [
@@ -1087,10 +1146,6 @@
     "alt": "在恩與在熙坐在一起，拿著 MiToy 米積木拼出不同作品"
    },
    {
-    "src": "/assets/mitoy-rice-blocks/play-detail.webp",
-    "alt": "紅、綠與米白色 MiToy 米積木相互拼接的近照"
-   },
-   {
     "src": "/assets/mitoy-rice-blocks/set-25.webp",
     "alt": "MiToy 米積木 25 顆享樂包與積木"
    },
@@ -1099,8 +1154,12 @@
     "alt": "MiToy 米積木 50 顆玩家包商品照片"
    },
    {
+    "src": "/assets/mitoy-rice-blocks/play-detail.webp",
+    "alt": "紅、綠與米白色 MiToy 米積木相互拼接的近照"
+   },
+   {
     "src": "/assets/mitoy-rice-blocks/material.webp",
-    "alt": "廠商照片中的米白色 MiToy 積木與米粒情境"
+    "alt": "米白色 MiToy 積木與米粒"
    },
    {
     "src": "/assets/mitoy-rice-blocks/home.webp",
@@ -1143,30 +1202,30 @@
     "alt": "Atojet 蓮蓬頭的浴室出水情境"
    },
    {
+    "src": "/assets/atojet/home-set.webp",
+    "alt": "Atojet 家用蓮蓬頭與三包補充濾芯並列"
+   },
+   {
     "src": "/assets/atojet/video-06.webp",
     "alt": "手持拆下的黃褐色長條濾芯"
    },
    {
     "src": "/assets/atojet/video-12.webp",
     "alt": "拆下圓片濾芯，展示蓮蓬頭內部"
-   },
-   {
-    "src": "/assets/atojet/home-set.webp",
-    "alt": "Atojet 家用蓮蓬頭與三包補充濾芯並列"
    }
   ],
   "Wave 鷹嘴豆泥": [
    {
-    "src": "/assets/wave/pita.webp",
-    "alt": "以皮塔餅沾取鷹嘴豆泥"
+    "src": "/assets/wave/mushroom.webp",
+    "alt": "白色圓盤裡鋪一層淡色鷹嘴豆泥，上面放炒過的菇類和芝麻葉"
+   },
+   {
+    "src": "/assets/wave/classic-box.webp",
+    "alt": "Wave 鷹嘴豆泥經典款，橘色盒蓋上印著 HUMMUS 與 CLASSIC FLAVORS"
    },
    {
     "src": "/assets/wave/toast.webp",
-    "alt": "把鷹嘴豆泥抹在麵包上"
-   },
-   {
-    "src": "/assets/wave/mushroom.webp",
-    "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤"
+    "alt": "把鷹嘴豆泥抹在麵包上，旁邊是印著 ROASTED VEGETABLES 的藍色香料烤蔬菜盒蓋"
    }
   ],
   "EBEN康普茶": [
@@ -1201,46 +1260,46 @@
   ],
   "ARTISAN浴室清潔＆小腿按摩器": [
    {
-    "src": "/assets/artisan-cb301/long-reach.webp",
-    "alt": "ARTISAN CB301 以伸縮長桿清潔浴室地板和牆面"
-   },
-   {
     "src": "/assets/artisan-cb301/contents.webp",
     "alt": "ARTISAN CB301 主機、六種刷頭、伸縮桿與充電線"
    },
    {
+    "src": "/assets/artisan-cb301/long-reach.webp",
+    "alt": "ARTISAN CB301 以伸縮長桿清潔浴室地板和牆面"
+   },
+   {
     "src": "/assets/artisan-cb301/surfaces.webp",
-    "alt": "ARTISAN CB301 海綿刷與菜瓜布刷的使用表面示意"
+    "alt": "ARTISAN CB301 海綿刷與菜瓜布刷對應的清潔表面"
    }
   ],
   "Meroware 美學育兒用品": [
    {
-    "src": "/assets/meroware/family-two-children.webp",
-    "alt": "在恩與在熙坐在一起，身旁有 Meroware 水壺、餐具、燜燒罐與零食球"
-   },
-   {
-    "src": "/assets/meroware/family-table-20260909.webp",
-    "alt": "舟夏站在餐桌前，握著 Meroware 叉子自己吃飯，桌上放著餐碗"
-   },
-   {
-    "src": "/assets/meroware/zhousia-drinking-water-20260909.webp",
-    "alt": "舟夏坐在兒童餐椅上，雙手捧著透明水杯喝水"
-   },
-   {
-    "src": "/assets/meroware/child-water.webp",
-    "alt": "在熙戶外拿著 Meroware MATT 不鏽鋼保溫吸管杯喝水"
+    "src": "/assets/meroware/alice-family.webp",
+    "alt": "坐在推車上的孩子拿著 ALICE 嬰幼兒吸管杯喝水"
    },
    {
     "src": "/assets/meroware/matt-color.webp",
     "alt": "左側為 MATT 不鏽鋼保溫杯，另外兩款為透明感溫變色兒童水壺"
    },
    {
-    "src": "/assets/meroware/alice-family.webp",
-    "alt": "坐在推車上的孩子拿著 ALICE 嬰幼兒吸管杯喝水"
+    "src": "/assets/meroware/child-water.webp",
+    "alt": "在熙戶外拿著 Meroware MATT 不鏽鋼保溫吸管杯喝水"
    },
    {
     "src": "/assets/meroware/aya.webp",
     "alt": "孩子拿著 AYA 小貓尾兒童水杯直接喝水"
+   },
+   {
+    "src": "/assets/meroware/zhousia-drinking-water-20260909.webp",
+    "alt": "舟夏坐在兒童餐椅上，雙手捧著透明水杯喝水"
+   },
+   {
+    "src": "/assets/meroware/tami.webp",
+    "alt": "TAMI 不鏽鋼兒童隔熱碗，內層不鏽鋼與外層碗身清楚可見"
+   },
+   {
+    "src": "/assets/meroware/nana.webp",
+    "alt": "NANA 好好拿不鏽鋼學習餐具組的叉子與湯匙"
    }
   ]
  }
