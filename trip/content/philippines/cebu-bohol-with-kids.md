@@ -56,7 +56,7 @@ hero_source_id: photo-06
 
 ## 宿霧與薄荷島，分成兩段安排
 
-**宿霧市區、薄荷島內陸、Panglao 住宿與餐廳，是不同的旅行路段。**我們這次的鯨鯊實訪在薄荷島 Lila，不在宿霧的 Oslob。
+**宿霧市區、薄荷島內陸、Panglao 住宿與餐廳，是不同的旅行路段。**我們這次看鯨鯊是在薄荷島 Lila，不在宿霧的 Oslob。
 
 | 旅行路段 | 可以放什麼 | 先決定什麼 |
 | --- | --- | --- |
@@ -217,7 +217,7 @@ buggy 行程途中，導遊幫我們拍照；拿著安全帽的拍法，是孩�
 
 這段活動要連同住宿接送、說明、候船和回程一起估算。請業者提供完整時間，不直接套用我們當年片中的清晨出發或短暫下水時間。遇到不開航或沒有看到鯨鯊，先問清改期與替代安排；也可以把這個時段留在飯店休息。
 
-[Lila 鄉鎮地圖](https://www.google.com/maps/search/?api=1&query=Lila+Bohol+Philippines)｜[看我們的 Lila 實訪影片 09:49](https://www.youtube.com/watch?v=QmngtzfPVDk&t=589s)
+[Lila 鄉鎮地圖](https://www.google.com/maps/search/?api=1&query=Lila+Bohol+Philippines)｜[看我們的 Lila 影片 09:49](https://www.youtube.com/watch?v=QmngtzfPVDk&t=589s)
 
 地圖是 Lila 的位置，不是指定業者的登船點；實際接送用預約單上的地點。
 

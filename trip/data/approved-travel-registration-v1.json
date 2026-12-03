@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "723d80738874baf625e206fb02981e88cc7eb171f67a18697b8784e7988e5bc3",
+      "expectedSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
       "countryIds": [
         "norway",
         "netherlands",
@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "6f8aa3cd9626bdfac80f53d9af7c8f4f10e323b6e3cd1deefeaa8bc50206906a",
+      "expectedSha256": "06cd46a46a673d948f7a684fd5dcfecc0a79fc6ae044823d0efc17807b913754",
       "countryIds": [
         "japan"
       ],
@@ -29,7 +29,17 @@
         "asahikawa",
         "sapporo",
         "otaru",
-        "yoichi"
+        "yoichi",
+        "fukuoka",
+        "okinawa-north",
+        "osaka",
+        "kyoto-nara",
+        "awaji-naruto",
+        "narita-sawara",
+        "echigo-yuzawa",
+        "kumamoto-aso",
+        "hakodate",
+        "toya"
       ],
       "routeIds": [
         "hokkaido-seven-days"
@@ -38,7 +48,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "eb5c676d5f01b51ef8c6c7e63719226671873728b824ef50bde90d0a580752b5",
+      "expectedSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
       "countryIds": [
         "thailand"
       ],
@@ -51,7 +61,7 @@
     },
     {
       "dataPath": "trip/data/singapore-approved-travel-v1.json",
-      "expectedSha256": "e6542d7be3f2faf6fecbf5828522a55c6d09aad4a3c04785349d50b9537a818e",
+      "expectedSha256": "1c9b15bd244a60977221da3181f467f0430fb4e41c9010d5191b03fa2eb399de",
       "countryIds": [
         "singapore"
       ],
@@ -62,7 +72,7 @@
     },
     {
       "dataPath": "trip/data/cebu-bohol-approved-travel-v1.json",
-      "expectedSha256": "869e2fe5abc76f0ca6ebe35ea8712cae2ebed36f9c305ddc514314713b501470",
+      "expectedSha256": "fb3c2252c991e97d25980e883da3bf561c35d67a989ca1626dde1c3fb674a2da",
       "countryIds": [
         "philippines"
       ],
@@ -73,7 +83,7 @@
     },
     {
       "dataPath": "trip/data/new-zealand-approved-travel-v1.json",
-      "expectedSha256": "ac2da17a274fa6c9318c4693b689578b8b8e1118c5d933f5549be5f6df995d18",
+      "expectedSha256": "d0a8047460bed2decb2f855e4290920894c6acc4702e3ef4ebc476d55183c394",
       "countryIds": [
         "new-zealand"
       ],

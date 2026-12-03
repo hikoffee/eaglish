@@ -66,7 +66,8 @@ const pages=readdirSync(new URL('blog/',root),{withFileTypes:true}).filter(x=>x.
  const shelfId=shelfConfig?shelfConfig.articles[slug]:'all';
  if(!shelfById.has(shelfId))throw Error(`Article ${slug} needs a shelf in config/reading-shelves.json`);
  const guide=guideData(slug);
- const title=cleanTitle(isKnowledgeArticle(identity)?identity.title:(html.match(/<title>(.*?)<\/title>/s)?.[1]||entry?.title));
+ // 延伸閱讀與選物指南卡片優先用商品條目的 readingTitle（短標題，例如 Kamee 不帶折扣碼；全站審查 2026-12-02 B-14）。
+ const title=cleanTitle(isKnowledgeArticle(identity)?identity.title:(entry?.readingTitle||html.match(/<title>(.*?)<\/title>/s)?.[1]||entry?.title));
  const description=plain(isKnowledgeArticle(identity)?identity.description:(entry?.excerpt||html.match(/<meta name="description" content="([^"]*)"/)?.[1]||''));
  return [{slug,html,entry,identity,schema,cluster,publication,shelfId,
   href:`/blog/${slug}/`,title,description,brand:entry?brandLabel(entry.brands[0],title):'',
@@ -97,7 +98,7 @@ const articles=pages.map(page=>{
  const shelf=shelfById.get(page.shelfId);
  const groups=[[shelf,rank(page,members(shelf.id)).slice(0,SAME),true],...shelf.neighbors.map(id=>[shelfById.get(id),rank(page,members(id)).slice(0,NEIGHBOR),false])].filter(([,list])=>list.length);
  const catalogueLink=entry?.planBrands?'/?p='+encodeURIComponent(entry.brands[0].replace(/飯店$/,'')):'/#product-'+(entry?.id||'');
- const more=shelfConfig?(id,label)=>`<a class="rr-all" href="/guides/#${id}">${label} →</a>`:()=>'';
+ const more=shelfConfig?(id,label)=>`<a class="rr-all" href="/guides/#${id}">${label}</a>`:()=>'';
  const related=`<!-- related-reading:start --><nav class="related-reading" aria-label="延伸閱讀"><h2>延伸閱讀</h2><p class="rr-sub">同類先看，再看順路會用到的。</p>${groups.map(([s,list,same])=>`<section class="rr-shelf${same?' is-same':''}"><div class="rr-head"><h3>${e(s.title)}${same&&shelfConfig?'<span class="rr-tag">同類</span>':''}</h3>${more(s.id,same?`看全部${s.title}`:'看全部')}</div><ul>${list.map(rowHtml).join('')}</ul></section>`).join('')}<p class="rr-foot"><a href="/how-we-select/">我們怎麼選物</a>${entry?` · <a href="${e(catalogueLink)}">回到${e(entry.displayName||entry.brands[0])}商品介紹</a>`:''}</p></nav><!-- related-reading:end -->`;
  let html=page.html.replace(/<!-- related-reading:start -->[\s\S]*?<!-- related-reading:end -->/g,'');
  if(!html.includes('</main>'))throw Error('Missing article main: '+slug);

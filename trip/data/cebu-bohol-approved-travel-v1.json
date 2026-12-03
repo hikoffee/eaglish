@@ -93,7 +93,7 @@
       "id": "v-youtube-com-watch-v-qmngtzfpvdk-t-589s",
       "kind": "youtube",
       "url": "https://www.youtube.com/watch?v=QmngtzfPVDk&t=589s",
-      "label": "看我們的 Lila 實訪影片 09:49",
+      "label": "看我們的 Lila 影片 09:49",
       "rights": "鷹式一家自有公開照片與影片，原刊於本站宿霧、薄荷島攻略。"
     },
     {
@@ -2298,7 +2298,7 @@
               "url": "https://www.google.com/maps/search/?api=1&query=Lila+Bohol+Philippines"
             },
             {
-              "label": "看我們的 Lila 實訪影片 09:49",
+              "label": "看我們的 Lila 影片 09:49",
               "url": "https://www.youtube.com/watch?v=QmngtzfPVDk&t=589s"
             }
           ]
@@ -2528,7 +2528,7 @@
             "id": "islands",
             "title": "宿霧與薄荷島，分成兩段安排",
             "paragraphs": [
-              "宿霧市區、薄荷島內陸、Panglao 住宿與餐廳，是不同的旅行路段。我們這次的鯨鯊實訪在薄荷島 Lila，不在宿霧的 Oslob。",
+              "宿霧市區、薄荷島內陸、Panglao 住宿與餐廳，是不同的旅行路段。我們這次看鯨鯊是在薄荷島 Lila，不在宿霧的 Oslob。",
               "宿霧市區——可以放什麼：麥哲倫十字架、市區停留與抵離接送；先決定什麼：當天是城市遊玩，還是要趕碼頭／機場。",
               "薄荷島內陸——可以放什麼：Carmen 山景與 buggy、Bilar 眼鏡猴、Loboc 午餐船；先決定什麼：從哪間住宿出發、午餐場次、接送與完整遊玩日。",
               "Panglao——可以放什麼：MIST、Ubeco、我們住過的飯店與泳池休息；先決定什麼：到達時間、入住安排、晚餐和休息時間。",
@@ -2799,6 +2799,18 @@
           {
             "label": "紐西蘭旅行",
             "url": "/trip/new-zealand/"
+          },
+          {
+            "url": "/blog/flying-with-baby/",
+            "label": "帶嬰兒搭飛機的準備清單"
+          },
+          {
+            "url": "/blog/lapo/",
+            "label": "搭機帶行動電源的規定"
+          },
+          {
+            "url": "/blog/branden/",
+            "label": "行李壓縮袋怎麼選"
           }
         ]
       },

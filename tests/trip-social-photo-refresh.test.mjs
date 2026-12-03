@@ -45,5 +45,5 @@ test('Jewel rejects duplicate sources, cross-venue heroes, missing pairs and swa
  const d=structuredClone(sg);d.article.sections.find(s=>s.id==='jewel').images[0].lineage.sourceSha256=d.article.heroImages[0].lineage.sourceSha256;assert.throws(()=>resolveSingaporeNavigation(d.article,d.navigationView));
 });
 test('the full released Malaysia country, both cities and all 99 media records remain byte-equivalent in data',()=>{
- const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'2ceaeaebadc72e735bd7474c2e19598ac62fdb4e7d26c71baed82c90bcf5e49d'); // Hiram 2026-12-02 16:43：meta 拿掉「實訪」後重新凍結
+ const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'2ceaeaebadc72e735bd7474c2e19598ac62fdb4e7d26c71baed82c90bcf5e49d'); // Hiram 2026-12-02 16:43 拿掉實訪後重新凍結
 });
