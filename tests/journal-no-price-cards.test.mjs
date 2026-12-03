@@ -61,3 +61,18 @@ for (const slug of SLUGS) test(`${slug}: no per-item price cards or price lists 
   assert.ok(article.length > 1000, 'article body found');
   assert.deepEqual(priceCardProblems(article), []);
 });
+
+// 合併時曾把 #98 改好的 ZooFamily 列表標題蓋回「…與價格比較」（Elio 12/3 #99 合併後複核）：
+// 已改好的文章，product-content 的標題、封面 alt 和 /blog/ 列表卡片也不能再寫「價格」。
+test('no-price journal articles keep price-free titles in the catalog and the /blog/ list', async () => {
+  const {createRequire} = await import('node:module');
+  const ProductContent = createRequire(import.meta.url)('../product-content.js');
+  const list = readFileSync(new URL('../blog/index.html', import.meta.url), 'utf8');
+  for (const slug of SLUGS) {
+    for (const item of Object.values(ProductContent.catalog).filter(v => v.article === `/blog/${slug}/`)) {
+      for (const field of ['title', 'readingTitle', 'coverAlt']) assert.doesNotMatch(item[field] || '', /價格/, `${slug} catalog ${field}`);
+    }
+    const card = list.match(new RegExp(`<article class="article-card"[^>]*>(?:(?!</article>)[\\s\\S])*?href="/blog/${slug}/"[\\s\\S]*?</article>`))?.[0] || '';
+    assert.doesNotMatch(card.replace(/<img[^>]*>/g, m => m.match(/alt="([^"]*)"/)?.[1] || ''), /價格/, `${slug} /blog/ card`);
+  }
+});
