@@ -3,6 +3,7 @@
   "editorialStatus": "Grace 改寫既有 /blog/luk/（Kingdom GB-081，Bingo 素材包；Elio 2026-12-03 口徑）。由 build-guides 知識文改成現正開團商品文，沿用原網址、舊文家庭經驗與 assets/guides/luk/ 家庭照片；與 /blog/playmobil/ 互相內連。；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格卡片與價格表，改寫成使用體驗、適合誰、值不值得買。",
   "identity": {
     "slug": "luk",
+    "form": "staged-by-age",
     "title": "LUK 洛可教具怎麼選？德國腦力開發各系列、我們家的玩法與這一檔團購"
   },
   "sources": [
