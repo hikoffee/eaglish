@@ -126,7 +126,7 @@ function renderCard(record,index,booking){
  const {place,link}=record,category=categories.find(([id])=>id===place.category)[1];
  const media=place.photo
   ?`<div class="hub-card-media"><img src="${escape(place.photo.src)}" width="${place.photo.width}" height="${place.photo.height}" alt="${escape(place.photo.alt)}" ${index<3?'fetchpriority="high"':'loading="lazy"'} decoding="async"></div>`
-  :'<div class="hub-card-media is-empty"><span>照片待補</span></div>';
+  :'<div class="hub-card-media is-empty" aria-hidden="true"></div>';
  const label=link.kind==='article'?'看完整文章':'看地點資訊';
  const hint=link.kind==='article'?'':'（Google 地圖，另開新分頁）';
  const attrs=link.external?' target="_blank" rel="noopener noreferrer"':'';
@@ -162,6 +162,15 @@ export function renderTaiwanHub(root){
   if(!places.some(p=>p.id===id))throw Error('Booking links for unknown Taiwan place: '+id);
   for(const [,url] of links)if(!/^https:\/\/www\.(klook|kkday|agoda)\.com\//.test(url))throw Error('Unexpected booking link: '+url);
  }
+  // 全站審查 2026-12-02 B-10：FAQ 答案只用這頁自己的資料（有文章的地點、附訂票連結的地點、站上宜蘭行程），不新增事實。
+ const articlePlaces=groups.flatMap(g=>g.items).filter(r=>r.link.kind==='article').map(r=>r.place.name);
+ const bookablePlaces=groups.flatMap(g=>g.items).filter(r=>booking[r.place.id]).map(r=>r.place.name);
+ const faq=[
+  ['台灣親子景點怎麼排一日行程？','先用地圖或地區按鈕只看一個區域，把同一縣市的景點、餐廳和住宿排在一起，再挑一個主景點。宜蘭可以直接看我們排好的<a href="/blog/yilan-kids-2d1n/">兩天一夜</a>和<a href="/blog/yilan-kids-3d2n/">三天兩夜</a>。','先用地圖或地區按鈕只看一個區域，把同一縣市的景點、餐廳和住宿排在一起，再挑一個主景點。宜蘭可以直接看我們排好的兩天一夜和三天兩夜行程。'],
+  ['哪些地點有完整文章？',`卡片寫「看完整文章」的 ${articlePlaces.length} 個地點有完整文章：${escape(articlePlaces.join('、'))}。其他卡片連到 Google 地圖。`,`卡片寫「看完整文章」的 ${articlePlaces.length} 個地點有完整文章：${articlePlaces.join('、')}。其他卡片連到 Google 地圖。`],
+  ['哪些地點可以先買票或訂房？',`這 ${bookablePlaces.length} 個地點的卡片附 Klook、KKday 或 Agoda 連結，可以先買票或訂房：${escape(bookablePlaces.join('、'))}。`,`這 ${bookablePlaces.length} 個地點的卡片附 Klook、KKday 或 Agoda 連結，可以先買票或訂房：${bookablePlaces.join('、')}。`],
+ ];
+ const faqHtml=`<section class="hub-faq" aria-labelledby="hub-faq-title"><h2 id="hub-faq-title">常見問題</h2>${faq.map(([q,a])=>`<details><summary>${escape(q)}</summary><p>${a}</p></details>`).join('')}</section>`;
  let cardIndex=0;
  const sections=groups.map(g=>`<section class="hub-county" data-region="${regionSlugs[g.county.regionId]}" aria-labelledby="county-${g.county.id}"><div class="hub-county-head"><h2 id="county-${g.county.id}">${escape(g.county.name)}</h2><span class="hub-county-count" data-total="${g.items.length}">${g.items.length} 個</span></div><ul class="hub-grid">${g.items.map(r=>renderCard(r,cardIndex++,booking)).join('')}</ul></section>`).join('');
  const regionButtons=[`<li><button type="button" data-region-filter="all" aria-pressed="true"><span class="hub-region-name">全台</span><span class="hub-region-counties"></span><span class="hub-region-count">${total}</span></button></li>`,
@@ -172,7 +181,8 @@ export function renderTaiwanHub(root){
  const jsonld={'@context':'https://schema.org','@graph':[
   {'@type':'CollectionPage','@id':canonical+'#page',name:title,description,url:canonical,inLanguage:'zh-Hant-TW',isPartOf:{'@type':'WebSite',name:'鷹家遠行所',url:origin+'/trip/'},
    breadcrumb:{'@id':canonical+'#breadcrumb'},mainEntity:{'@type':'ItemList',numberOfItems:total,itemListElement:listItems}},
-  {'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:'鷹家遠行所',item:origin+'/trip/'},{'@type':'ListItem',position:2,name:'台灣',item:canonical}]}
+  {'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:'鷹家遠行所',item:origin+'/trip/'},{'@type':'ListItem',position:2,name:'台灣',item:canonical}]},
+  {'@type':'FAQPage','@id':canonical+'#faq',mainEntity:faq.map(([q,,text])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text}}))}
  ]};
  return `<!doctype html>
 <html lang="zh-Hant-TW">
@@ -191,6 +201,7 @@ export function renderTaiwanHub(root){
 <p class="sr-only" id="hub-save-status" role="status" aria-live="polite"></p>
 <p class="hub-empty" id="hub-empty" hidden></p>
 ${sections}
+${faqHtml}
 <p class="hub-aff-note">部分地點附 Klook、KKday、Agoda 的聯盟連結，透過連結購買我們可能獲得分潤，價格不變。部分商品結帳可用折扣碼 <b>ZZKLOOK</b>，以結帳頁為準；部分商品結帳可用折扣碼 <b>KKDAYZZ</b>，以結帳頁為準。</p>
 </div>
 </div>

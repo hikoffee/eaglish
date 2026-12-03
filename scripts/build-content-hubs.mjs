@@ -66,7 +66,8 @@ const pages=readdirSync(new URL('blog/',root),{withFileTypes:true}).filter(x=>x.
  const shelfId=shelfConfig?shelfConfig.articles[slug]:'all';
  if(!shelfById.has(shelfId))throw Error(`Article ${slug} needs a shelf in config/reading-shelves.json`);
  const guide=guideData(slug);
- const title=cleanTitle(isKnowledgeArticle(identity)?identity.title:(html.match(/<title>(.*?)<\/title>/s)?.[1]||entry?.title));
+ // 延伸閱讀與選物指南卡片優先用商品條目的 readingTitle（短標題，例如 Kamee 不帶折扣碼；全站審查 2026-12-02 B-14）。
+ const title=cleanTitle(isKnowledgeArticle(identity)?identity.title:(entry?.readingTitle||html.match(/<title>(.*?)<\/title>/s)?.[1]||entry?.title));
  const description=plain(isKnowledgeArticle(identity)?identity.description:(entry?.excerpt||html.match(/<meta name="description" content="([^"]*)"/)?.[1]||''));
  return [{slug,html,entry,identity,schema,cluster,publication,shelfId,
   href:`/blog/${slug}/`,title,description,brand:entry?brandLabel(entry.brands[0],title):'',

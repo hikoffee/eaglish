@@ -6,13 +6,16 @@ import {renderHomepageTravelEntry} from './homepage-travel-entry.mjs';
 const require=createRequire(import.meta.url),{catalog,escape}=require('../product-content.js');
 const root = new URL('../', import.meta.url);
 const release = '20261021-calendar-g1';
-const productMediaRelease = '20261112-filter-design';
+// 20261202-content-line：內容線改到三站同一條 1180 線（Hiram 2026-12-02 選 A）。
+const productMediaRelease = '20261202-content-line';
 const designScriptRelease = '20261125-upcoming';
 // catalog-core.js decides open/upcoming for the home page and /calendar/; bumped so LINE and phones drop the cached copy (GB-015-6).
 const catalogCoreRelease = '20261129-guozi';
 const campaignBannersRelease = '20261108-luna-link';
 // First-visit「你想找什麼？」guide (Hiram 2026-11-10).
 const welcomeGuideRelease = '20261112-design-align';
+// welcome-guide.css 另有版號：鷹家日常入口框對齊 1180 線（2026-12-02）。
+const welcomeGuideStyleRelease = '20261202-content-line';
 // permanent-offers.js learned percentage discounts (Jowua 95折); an old cached copy would reject the registry.
 const permanentOffersRelease = '20261116-jowua-percent';
 let html = readFileSync(new URL('design/index.html', root), 'utf8');
@@ -86,7 +89,7 @@ html = html.replace(`src="/design/catalog-core.js?v=${release}"`, `src="/design/
 html = html.replace(`src="/design/campaign-banners.js?v=${release}"`, `src="/design/campaign-banners.js?v=${campaignBannersRelease}"`);
 html = html.replace(`src="/design/permanent-offers.js?v=${release}"`, `src="/design/permanent-offers.js?v=${permanentOffersRelease}"`);
 html = html.replace(`src="/design/welcome-guide.js?v=${release}"`, `src="/design/welcome-guide.js?v=${welcomeGuideRelease}"`)
-  .replace(`href="/design/welcome-guide.css?v=${release}"`, `href="/design/welcome-guide.css?v=${welcomeGuideRelease}"`);
+  .replace(`href="/design/welcome-guide.css?v=${release}"`, `href="/design/welcome-guide.css?v=${welcomeGuideStyleRelease}"`);
 // Hiram 2026-12-02 ADH travel rail: its own version so phones drop the old two-card styles.
 html = html.replace(`href="/design/travel-entry.css?v=${release}"`, 'href="/design/travel-entry.css?v=20261202-rail"')
   .replace(`src="/design/travel-entry.js?v=${release}"`, 'src="/design/travel-entry.js?v=20261202-rail"');

@@ -54,5 +54,5 @@ export function compileMalaysiaTransport(research){
  });
  routes[4].edgeLabels=[research.transportDiagram.railCityToCityBudget,'島上 07:00 首班渡輪接不上 Butterworth 05:15 ETS；早班需先在大陸端過夜。'];
  routes[5].edgeLabels=['1 小時為 2026-10-13 航班樣本；城市到城市預留 4–5 小時，地面交通、報到、行李另計。'];
- return {id:'my-transport-engineering-g3',kind:'route-svg',url:'/trip/assets/malaysia-engineering-transport-g3.svg',title:'馬來西亞交通接線',alt:'臺灣直飛兩城、KUL T1／T2 到 Sentral、ETS 加渡輪、國內線及市內末段的八條規劃路線。',caption:'核對於 '+research.checkedOn+'。圖是讀者規劃工具，不是兩次家庭實訪間的歷史移動線；所有班次、航站與票券出發前另核。',checkedOn:research.checkedOn,routes,sourceIds:[...new Set(routes.flatMap(r=>r.sourceIds))],transportLegs:research.transport.map(({id,from,to,mode,time,timeKind,note,sourceIds,terminals,sampleDate})=>({id,from,to,mode,time,timeKind,note,sourceIds,terminals,sampleDate}))};
+ return {id:'my-transport-engineering-g3',kind:'route-svg',url:'/trip/assets/malaysia-engineering-transport-g3.svg',title:'馬來西亞交通接線',alt:'臺灣直飛兩城、KUL T1／T2 到 Sentral、ETS 加渡輪、國內線及市內末段的八條規劃路線。',caption:'核對於 '+research.checkedOn+'。圖是讀者規劃工具，不是兩次家庭旅行之間的實際移動線；所有班次、航站與票券出發前另核。',checkedOn:research.checkedOn,routes,sourceIds:[...new Set(routes.flatMap(r=>r.sourceIds))],transportLegs:research.transport.map(({id,from,to,mode,time,timeKind,note,sourceIds,terminals,sampleDate})=>({id,from,to,mode,time,timeKind,note,sourceIds,terminals,sampleDate}))};
 }
