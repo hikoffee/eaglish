@@ -21,7 +21,7 @@ html,body{overflow-x:clip}
   [data-hallmark-article] .lede-card>p:last-child{margin-bottom:0}
 
   /* Section heads read as statements; sections breathe on a varied rhythm. */
-  [data-hallmark-article] .article-body h2{font-size:var(--ha-head);line-height:1.3;padding-bottom:56px;margin-bottom:32px;border-bottom:1px solid var(--ha-line)}
+  [data-hallmark-article] .article-body h2{font-size:var(--ha-head);line-height:1.3;padding-bottom:56px;margin-bottom:12px;border-bottom:1px solid var(--ha-line)}
   [data-hallmark-article] .article-body>section:not(.opening){padding-top:var(--ha-gap)}
   [data-hallmark-article] .article-body>section:not(.opening):nth-of-type(3n){padding-top:var(--ha-gap-l)}
 
