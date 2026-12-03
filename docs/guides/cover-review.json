@@ -1094,6 +1094,36 @@
       1440
     ]
   },
+  "kids-travel-packing-list": {
+    "identityVisible": true,
+    "imageSha256": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
+    "mobileCardLegible": true,
+    "note": "站內 Ki ET LA 一家出遊照完整保留在左側，右側卡片「帶孩子出國行李清單」兩行、副標一行可見；左右內容不重複。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "english-picture-books": {
+    "identityVisible": true,
+    "imageSha256": "2c7f4a4bc392c93527f3136cbd3e4dd375af0a17367166e79833432e8820adb3",
+    "mobileCardLegible": true,
+    "note": "兩兄弟在沙發上一起看書的站內家庭照完整保留在左側，右側卡片「英文繪本怎麼挑」兩行可見、不和左側重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "kids-sunglasses-guide": {
     "identityVisible": true,
     "imageSha256": "e397d27647a42ce4fb4fb57edff30d21f8f2ddcbbb362adb504a0db5cf99403e",
