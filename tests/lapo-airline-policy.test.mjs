@@ -26,14 +26,22 @@ test('lapo：不把華航「備用電池」表當成行動電源規定，不再�
   assert.match(text(sec('fly')[3]), /行動電源那張寫 101–160Wh 禁止攜帶上機/);
 });
 
-test('lapo：保留每人 2 個、只隨身不託運；登機口改託運先取出；機上使用不寫成一體適用的禁令', () => {
+test('lapo：保留每人 2 個、只隨身不託運；登機口改託運先取出；機上照民航局基準與華航搭機安全須知', () => {
   const fly = text(sec('fly')[3]);
   assert.match(fly, /每人最多 2 個/);
   assert.match(fly, /只能隨身帶，不能託運/);
   assert.match(fly, /登機口若要把隨身包（含推車袋）改成託運，先把行動電源取出。/);
   assert.match(g.faq[0][1], /登機口若要把隨身包（含推車袋）改成託運，先把行動電源取出。/);
   const all = text(JSON.stringify(g)) + text(html);
-  assert.doesNotMatch(all, /飛行途中不能使用|機上不能用、不能充|機上不能使用也不能充電/);
+  // 民航局 2026-04-02 新聞稿：飛行途中禁止替行動電源充電、呼籲機上不要使用；華航「搭機安全須知」全程禁止使用和充電。
+  const BASE = '飛行途中不可替行動電源充電，民航局也呼籲機上不要使用行動電源；華航全程禁止使用和充電';
+  assert.ok(text(g.answer).includes(BASE), '開頭');
+  assert.ok(g.faq.some(([q, a]) => q.includes('飛機上') && a.includes(BASE)), '讀者 FAQ');
+  assert.ok(faqLd.includes(BASE), '生成 FAQPage');
+  assert.match(fly, /飛行途中禁止替行動電源充電，也呼籲旅客機上不要使用行動電源。華航搭機安全須知寫全程禁止使用和充電/);
+  assert.match(sec('fly')[3], /href="https:\/\/www\.caa\.gov\.tw\/NewsPublish-Content\.aspx\?a=381&amp;nid=2547&amp;lang=1"/);
+  assert.match(sec('fly')[3], /href="https:\/\/www\.china-airlines\.com\/tw\/zh\/prepare-for-the-fly\/information\/inflight-safety-and-health-care\/inflight-safety-care"/);
+  assert.doesNotMatch(all, /各家航空規定不同/);
   assert.doesNotMatch(all, /以實際搭乘航空公司的規定為準/);
 });
 
