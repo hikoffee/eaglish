@@ -2536,7 +2536,7 @@
       "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 飛機",
       "productNames": [],
       "productId": null,
-      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，和 2026 年搭飛機帶行動電源的規定：只能隨身、不能託運、容量用 Wh 算，台灣從 2026 年 4 月 8 日起每人最多帶 2 個、機上不能使用也不能充電；再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
+      "description": "全家出國，手機、相機、平板都要充電。這篇整理行動電源怎麼挑和 2026 年搭飛機規定：只能隨身不能託運、每人最多 2 個、容量用 Wh 算，超過 100Wh 要先查執飛航空收不收（華航不收）；再講 Lapo 10,000mAh 的功能和我們的使用心得。",
       "image": "/assets/guides/lapo/cover.webp",
       "alt": "行動電源怎麼選：搭飛機規定與 Lapo 心得",
       "cluster": "family",
@@ -2561,7 +2561,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "04de3502a491cd1d32470e183ae1eb62d752cbebc9c120023dea159f3d69f18f"
+      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
     },
     {
       "slug": "leofoo",
