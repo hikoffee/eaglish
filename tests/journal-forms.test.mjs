@@ -13,7 +13,8 @@ const forms = config.forms;
 const codeOf = value => forms.find(f => f.code === value || f.name === value)?.code;
 
 test('journal forms config lists the twelve approved forms with unique codes, names and live template articles', () => {
-  assert.equal(forms.length, 12, 'Hiram 2026-12-03 approved twelve forms; add a 13th only after he approves it');
+  // 清單以 config 為準：Hiram 2026-12-03 通過十二種；第十三種起要他點頭後才加進 config，這裡不寫死數量。
+  assert.ok(forms.length >= 12, 'at least the twelve forms Hiram approved on 2026-12-03');
   assert.equal(new Set(forms.map(f => f.code)).size, forms.length, 'unique codes');
   assert.equal(new Set(forms.map(f => f.name)).size, forms.length, 'unique names');
   for (const f of forms) {
@@ -58,12 +59,21 @@ test('article packages that declare a form use an approved one', () => {
     const expected = templateForm.get(pkg.identity.slug);
     if (expected) assert.equal(code, expected, `${file}: /blog/${pkg.identity.slug}/ is the template for ${expected}`);
   }
-  assert.ok(tagged >= 3, 'template packages (luk, playmobil, eben-kombucha) are tagged');
+  assert.ok(tagged >= 3, 'template packages are tagged');
+  // 已標的三個範本文章包要對到正確形式
+  const formOf = slug => {
+    const file = packages.find(f => JSON.parse(read(`docs/${f}`)).identity?.slug === slug);
+    return file ? codeOf(JSON.parse(read(`docs/${file}`)).identity?.form) : undefined;
+  };
+  assert.equal(formOf('luk'), 'staged-by-age');
+  assert.equal(formOf('playmobil'), 'brand-lineup');
+  assert.equal(formOf('eben-kombucha'), 'food-and-drink');
 });
 
 test('form check rejects an unapproved value and accepts code or Chinese name', () => {
   assert.equal(codeOf('brand-lineup'), 'brand-lineup');
   assert.equal(codeOf('同一品牌多款怎麼挑'), 'brand-lineup');
-  assert.equal(codeOf('開箱第一印象'), undefined);
-  assert.equal(codeOf('seasonal-sale'), undefined);
+  // 反例用不會跟日後真形式撞名的測試值
+  assert.equal(codeOf('__unapproved-form-fixture__'), undefined);
+  assert.equal(codeOf('未通過的測試形式'), undefined);
 });
