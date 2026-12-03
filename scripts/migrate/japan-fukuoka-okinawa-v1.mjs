@@ -263,19 +263,19 @@ const fukuokaPlaces=[
   story:story(['我們 2025 年去時，挖寶石一次 200 日圓，兩兄弟蹲在那裡挖了很久，挖到就舉起來給我們看。另一項設施一次 300 日圓，在恩和在熙可以自己坐，我們在外面看。',
    '園裡幾乎都是日本家庭。一項一項付下來不算便宜，想多玩幾項，買手環比較划算。'],[c.gem,c.ride,c.parkCost]),
   links:[{label:'だざいふ遊園地 營業時間與票價',url:'https://www.dazaifuyuuenchi.com/ticket/'}]}),
- place({id:'kyushu-national-museum',stableId:'jp-fukuoka-kyushu-national-museum',title:'九州國立博物館：文化交流展與體驗展區あじっぱ',locality:'太宰府市',
+ place({id:'kyushu-national-museum',stableId:'jp-fukuoka-kyushu-national-museum',title:'九州國立博物館：踩地板就會動的投影展區',locality:'太宰府市',
   paragraphs:['九州國立博物館在太宰府天滿宮旁，常設的文化交流展講日本和亞洲、歐洲往來的歷史，從舊石器時代到江戶時代分成五個主題，其中一段是遣唐使的時代。',
-   '一進館最先看到的是體驗展區「あじっぱ」，名字是「亞洲的原野」的意思，可以看、摸、敲、做，要脫鞋進去。兩兄弟在館裡玩最久的，就是適合孩子的體驗展區。'],
+   '文化交流展裡有一間投影展區，正面和左右的牆上投影各時代的動畫，踩到地板上的圖示，圖示會跑到牆上開始解說。兩兄弟在這裡玩最久。官網另外介紹一進館就看得到的體驗展區「あじっぱ」，可以看、摸、敲、做，要脫鞋進去。'],
   facts:facts([
    ['國立博物館，常設的文化交流展講日本與亞洲、歐洲的交流史。',[o.exhibit,c.museum]],
-   ['看文化交流展，帶孩子去體驗展區あじっぱ。',[o.ajippa,c.kidsRoom]],
+   ['看文化交流展，帶孩子玩踩地板的投影展區；體驗展區あじっぱ也是給孩子動手的地方。',[o.exhibit,o.ajippa,c.kidsRoom]],
    ['從天滿宮境內有通往博物館的電扶梯。',[o.tmFaq]],
-   ['我們看了一部分展廳，其他時間都給孩子的體驗展區。',[c.kidsRoom]],
+   ['我們看了一部分展廳，其他時間都給孩子玩投影展區。',[c.kidsRoom]],
    ['9:30–17:00（16:30 停止入館），特展期間的週六延長到 19:00；週一休館（遇假日改隔天），年末休館。文化交流展一般 700 日圓、大學生 350 日圓，高中以下或未滿 18 歲免費；特展另外收費。',[o.kyuhaku]],
    ['全在室內，下雨天也適合。文化交流展可以拍照，有標記的展品不能拍。',[o.exhibit,c.photo]]]),
   story:story(['館內大部分展品可以拍，有標記的不行，我們進展廳前先看清楚。爸爸最想看秦始皇派去找長生不老藥的徐福，這次沒有看到相關的展品。',
-   '兩兄弟一走進適合孩子的展區就不想出來，在裡面玩了很久，展廳我們只看了一部分。'],[c.photo,c.museum,c.kidsRoom]),
-  links:[{label:'九州國立博物館 參觀資訊',url:'https://www.kyuhaku.jp/visit/visit_top.html'},{label:'體驗展區あじっぱ',url:'https://www.kyuhaku.jp/exhibition/exhibition_info04.html'}]}),
+   '兩兄弟一走進投影展區就不想出來，在地板上跑來跑去踩圖示，玩了很久，展廳我們只看了一部分。'],[c.photo,c.museum,c.kidsRoom]),
+  links:[{label:'九州國立博物館 參觀資訊',url:'https://www.kyuhaku.jp/visit/visit_top.html'},{label:'文化交流展',url:'https://www.kyuhaku.jp/exhibition/exhibition_info01.html'}]}),
  place({id:'nokonoshima-island-park',stableId:'jp-fukuoka-nokonoshima-island-park',title:'能古島アイランドパーク：搭渡輪去看海邊花田',locality:'福岡市西區能古島',
   paragraphs:['能古島在博多灣裡，從姪濱渡船場搭渡輪約 10 分鐘，下船再搭巴士約 13 分鐘，就到のこのしまアイランドパーク。園區在山坡上，花田的下面就是海。',
    '這一天是爸媽兩個人的旅行，孩子沒有一起來。園裡很多日本家庭帶著孩子，有體能遊具、繪本區和滑草，我們邊走邊說下次一定要帶他們來。'],
@@ -351,7 +351,7 @@ const cities=[];
    {id:'nokonoshima',title:'能古島：爸媽兩人的一天',paragraphs:['2026 年秋天，爸媽兩人沒帶孩子再來福岡，其中一天搭渡輪到能古島。'],sourceIds:[c.two,c.noko],placeIds:['nokonoshima-island-park']}
   ].map(ch=>({...ch,placeIds:ch.placeIds.filter(has)})).filter(ch=>ch.placeIds.length);
   const short={'kidzania-fukuoka':'KidZania 福岡','lalaport-fukuoka':'LaLaport 福岡','ichiran-dazaifu':'一蘭太宰府參道店','dazaifu-tenmangu':'太宰府天滿宮','dazaifu-amusement-park':'だざいふ遊園地','kyushu-national-museum':'九州國立博物館','nokonoshima-island-park':'能古島アイランドパーク'};
-  const cardPlay={'kidzania-fukuoka':'孩子的職業體驗','lalaport-fukuoka':'雨天逛街、吃甜點','ichiran-dazaifu':'五角合格碗','dazaifu-tenmangu':'摸神牛、吃梅枝餅','dazaifu-amusement-park':'挖寶石、小設施','kyushu-national-museum':'體驗展區あじっぱ','nokonoshima-island-park':'渡輪、花田與滑草'};
+  const cardPlay={'kidzania-fukuoka':'孩子的職業體驗','lalaport-fukuoka':'雨天逛街、吃甜點','ichiran-dazaifu':'五角合格碗','dazaifu-tenmangu':'摸神牛、吃梅枝餅','dazaifu-amusement-park':'挖寶石、小設施','kyushu-national-museum':'踩地板的投影展區','nokonoshima-island-park':'渡輪、花田與滑草'};
   const cardTime={'kidzania-fukuoka':'3–4 小時','lalaport-fukuoka':'一整天','ichiran-dazaifu':'一餐','dazaifu-tenmangu':'半天','dazaifu-amusement-park':'1 小時','kyushu-national-museum':'1–2 小時','nokonoshima-island-park':'半天到一天'};
   const day=(title,description,stops)=>({title,description,stops:stops.filter(has)});
   const route=(r)=>{const days=r.days.filter(d=>d.stops.length);return {...r,days,sightseeingDays:days.length};};
@@ -376,7 +376,7 @@ const cities=[];
      '2026 年秋天那趟原本要直飛福岡，員工票候補不到位子，改飛熊本住一晚，隔天搭列車到博多。我們買了指定席反而被分開坐，旁邊的日本乘客主動跟我們換位子。博多站的置物櫃全滿，最後用車站的行李寄放。',
      '去能古島要先到姪濱渡船場：能古島アイランドパーク官網寫，從博多站或天神有西鐵巴士直達，也可以搭地鐵到姪濱站再轉巴士約 15 分鐘。'],
     sourceIds:[c.suica,c.nishitetsu,c.taxi,c.reroute,c.train,c.locker,o.nokoAccess],links:[{label:'太宰府天滿宮 交通',url:'https://www.dazaifutenmangu.or.jp/access'},{label:'能古島交通',url:'https://nokonoshima.com/access'}]},
-   rain:{title:'下雨天：KidZania、博物館與天神地下街',paragraphs:['福岡第一天就下雨，我們整天待在 LaLaport 和 KidZania。太宰府那天，九州國立博物館也在室內，孩子可以在體驗展區待很久。'],sourceIds:[c.rain,c.kidsRoom],links:[],
+   rain:{title:'下雨天：KidZania、博物館與天神地下街',paragraphs:['福岡第一天就下雨，我們整天待在 LaLaport 和 KidZania。太宰府那天，九州國立博物館也在室內，孩子在投影展區玩了很久。'],sourceIds:[c.rain,c.kidsRoom],links:[],
     subsections:[sub('rain-tenjin','天神：UNIQLO、唐吉訶德與地下街',['2025 年最後一天整天在天神逛街。UNIQLO 一次買了 31,000 日圓，約台幣 6,000 元；兩兄弟原本說不要逛，看到 Minecraft、皮卡丘、瑪利歐的衣服就一件一件挑。','唐吉訶德退稅後再用優惠券打 93 折，44,000 日圓變成約 41,000。逛累了走進天神地下街找咖啡店，讓孩子吃甜點休息。'],[c.uniqlo,c.donki,c.underground])]},
    faq:[
     {question:'KidZania 福岡要先準備什麼？',answer:'先在官網預約，每月 1 日 10:00 開放三個月內的日期。工作人員說日文，我們去那天沒有英語場，孩子跟著動作也能完成。家長在外面看，我們覺得 3 歲以上、喜歡扮演的孩子最適合。',sourceIds:[o.kzFaq,c.kzEnglish,c.kzStay]},
@@ -481,7 +481,7 @@ japan.videos.links=japan.videos.links.filter(l=>!Object.values(V).some(id=>l.url
 linkSet(japan.videos,ids.flatMap(id=>videoLinks[id]),cities.flatMap(c=>c.videoSourceIds));
 japan.related.links=japan.related.links.filter(l=>!['/trip/guides/fukuoka-with-kids/','/trip/guides/okinawa-north-with-kids/'].includes(l.url));
 linkSet(japan.related,cities.map(c=>({label:c.name+'篇',url:c.path})),cities.flatMap(c=>c.videoSourceIds));
-const faqs={fukuoka:{question:'福岡適合帶孩子玩什麼？',answer:'我們 2025 年帶兩兄弟去：下雨天整天待在 LaLaport 福岡，孩子在 KidZania 上班；隔天搭西鐵到太宰府，吃一蘭、逛天滿宮和九州國立博物館，孩子在館內的體驗展區玩很久。',sourceIds:[c.rain,c.kzStay,c.nishitetsu,c.kidsRoom]},
+const faqs={fukuoka:{question:'福岡適合帶孩子玩什麼？',answer:'我們 2025 年帶兩兄弟去：下雨天整天待在 LaLaport 福岡，孩子在 KidZania 上班；隔天搭西鐵到太宰府，吃一蘭、逛天滿宮和九州國立博物館，孩子在館內的投影展區玩很久。',sourceIds:[c.rain,c.kzStay,c.nishitetsu,c.kidsRoom]},
  'okinawa-north':{question:'沖繩北部怎麼安排三天？',answer:'我們租車住名護：第二天上午古宇利島、下午美麗海水族館，第三天整天在 Junglia。那天下大雨，設施大多照常玩。',sourceIds:[c.airbnb,c.kouri,c.chura,c.jgRain]}};
 japan.faq=japan.faq.filter(f=>!Object.values(faqs).some(x=>x.question===f.question)).concat(ids.map(id=>faqs[id]));
 // Map: the two guides join the whole-Japan view (its bounds already cover Kyushu and Okinawa).

@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 178,
+    "pages": 180,
     "blocking": 0,
     "warnings": 51,
     "total": 51
@@ -116,28 +116,28 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#north",
       "file": "trip/index.html",
-      "index": 94694
+      "index": 95090
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#central",
       "file": "trip/index.html",
-      "index": 94869
+      "index": 95265
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#south",
       "file": "trip/index.html",
-      "index": 95025
+      "index": 95421
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/taiwan/#offshore",
       "file": "trip/index.html",
-      "index": 95337
+      "index": 95733
     },
     {
       "level": "warn",
@@ -347,7 +347,7 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/index.html",
-      "index": 87222
+      "index": 87497
     },
     {
       "level": "warn",
