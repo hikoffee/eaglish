@@ -1,8 +1,9 @@
 {
   "schema": "eaglish.article-package/v1",
-  "editorialStatus": "Grace 改寫既有 /blog/luk/（Kingdom GB-081，Bingo 素材包；Elio 2026-12-03 口徑）。由 build-guides 知識文改成現正開團商品文，沿用原網址、舊文家庭經驗與 assets/guides/luk/ 家庭照片；與 /blog/playmobil/ 互相內連。",
+  "editorialStatus": "Grace 改寫既有 /blog/luk/（Kingdom GB-081，Bingo 素材包；Elio 2026-12-03 口徑）。由 build-guides 知識文改成現正開團商品文，沿用原網址、舊文家庭經驗與 assets/guides/luk/ 家庭照片；與 /blog/playmobil/ 互相內連。；GB-082（Hiram 2026-12-03 17:16 via Hugo/Bingo）：拿掉品項價格卡片與價格表，改寫成使用體驗、適合誰、值不值得買。",
   "identity": {
     "slug": "luk",
+    "form": "staged-by-age",
     "title": "LUK 洛可教具怎麼選？德國腦力開發各系列、我們家的玩法與這一檔團購"
   },
   "sources": [
@@ -63,7 +64,7 @@
     "brand": "德國LUK腦力開發",
     "category": "益智教具",
     "journalCategory": "母嬰",
-    "excerpt": "操作板自己對答案的德國邏輯教具：各系列練什麼、幾歲適合、我們家怎麼玩；這一檔單系列 NT$3,680 起，結束日依團購頁為準。",
+    "excerpt": "操作板自己對答案的德國邏輯教具：各系列練什麼、幾歲適合、我們家兩兄弟怎麼玩，值不值得買。",
     "readLabel": "看各系列怎麼選 →",
     "cover": "/assets/guides/luk/cover.webp",
     "card": "/assets/guides/luk/cover.webp",
@@ -80,7 +81,7 @@
         1440
       ],
       "reviewer": "Grace",
-      "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照，左右內容不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度，品牌字樣與標題可讀。"
+      "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「2 歲到小學、照程度一階一階挑」與「VA 到 VDB 八個系列」，不放價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
     },
     "catalogKey": "luk",
     "displayName": "德國 LUK 洛可腦力開發"

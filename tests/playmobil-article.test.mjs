@@ -26,6 +26,9 @@ test('playmobil: one H1, resolvable chapters, crawlable fallback',()=>{
  for(const [,id] of nav.matchAll(/href="#([^"]+)"/g))assert.match(html,new RegExp(`id="${id}"`),id);
  assert.match(html,/<noscript>[\s\S]*?href="\/"/);
  assert.doesNotMatch(html,/https:\/\/example\.com\/offer/);
+ // 購買鈕起始狀態用站內保底，只有 Sheet 對上當期開團列時 sheet-offer.js 才換成賣場（Bingo 12/3 #7373220461）
+ assert.match(html,/<a class="offer-link" href="\/#catalog" data-sheet-offer/);
+ assert.doesNotMatch(html,/href="https:\/\/gbf\.tw\//);
 });
 test('playmobil: listed in the journal with a hidden buy link',()=>{
  const card=readFileSync(new URL('../blog/index.html',import.meta.url),'utf8').match(/<article class="article-card" data-article="playmobil"[\s\S]*?<\/article>/)?.[0];
