@@ -683,7 +683,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "e92f0ad689bb86d2a0724c514dd0f9617d3d07e56e8e1bea7f4efb58dc1a2ac7"
+      "sourceHash": "0c4e272ffbd5d9e401cbd71acef593b9697b05a5e642d95e871c0fda19b25256"
     },
     {
       "slug": "confinement-center",
@@ -1686,7 +1686,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "dd0d62cb110bddf162f19f4220db6290fb8ac0571dc8ffe47362a5e91414dd8f"
+      "sourceHash": "e4808dfb44b2177182c77bdb3ecdab2e906a8c01a388977ea89dfbb2bbd79498"
     },
     {
       "slug": "janod-magnetibook",
@@ -1915,7 +1915,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "4944e5b0986b4586a332f31acd84b5a1eba7490ffc42a453b4a7bedeff42d3d4"
+      "sourceHash": "6ad890062cb2c821a4f5b9fe21806617ff4885295a941edba5473b1554fca2c0"
     },
     {
       "slug": "kids-books",

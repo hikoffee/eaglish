@@ -53,7 +53,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 14974
+      "index": 14975
     },
     {
       "level": "warn",
@@ -165,7 +165,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (357KB): /assets/kids-active-toys/scoot-ride-sit.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kids-active-toys/index.html",
-      "index": 8284
+      "index": 8274
     },
     {
       "level": "warn",
