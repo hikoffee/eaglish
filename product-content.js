@@ -129,16 +129,18 @@
   }
   // 文章開頭的「這一檔重點」卡：檔期、團購價、運費、出貨，加一個購買鈕。只在開團中或即將開團時出現。
   // facts（團購價／運費／出貨）寫在 catalog 該篇條目，來源是文章自己的團購說明段落。
+  // Hallmark 版型的文章（body[data-hallmark-article]）：hero 只留標題、byline 與封面，重點卡放在 hero 後面。
+  function keyFactsAnchor(byline){return document.body?.hasAttribute('data-hallmark-article')&&byline.closest('.hero-head,header.hero')||byline;}
   function mountKeyFacts(key,c,{buy}={}){
     if(typeof document==='undefined')return;
     const item=catalog[key];let card=document.querySelector('.key-facts');
     if(!item||!c||!['open','upcoming','closed'].includes(c.state)){card?.remove();return;}
     const byline=document.querySelector('main .byline');if(!byline)return;
     if(!document.getElementById('key-facts-style')){const st=document.createElement('style');st.id='key-facts-style';st.textContent=KEY_FACTS_CSS;document.head.append(st);}
-    if(!card){card=document.createElement('aside');card.className='key-facts';card.setAttribute('aria-label','這一檔重點');card.setAttribute('data-editorial-exclude','');byline.after(card);}
+    if(!card){card=document.createElement('aside');card.className='key-facts';card.setAttribute('aria-label','這一檔重點');card.setAttribute('data-editorial-exclude','');keyFactsAnchor(byline).after(card);}
     if(c.state==='closed'){
       if(!document.getElementById('key-facts-style')){const st=document.createElement('style');st.id='key-facts-style';st.textContent=KEY_FACTS_CSS;document.head.append(st);}
-      if(!card){card=document.createElement('aside');card.className='key-facts';card.setAttribute('aria-label','這一檔重點');card.setAttribute('data-editorial-exclude','');byline.after(card);}
+      if(!card){card=document.createElement('aside');card.className='key-facts';card.setAttribute('aria-label','這一檔重點');card.setAttribute('data-editorial-exclude','');keyFactsAnchor(byline).after(card);}
       card.classList.remove('is-urgent');card.classList.add('is-closed');
       // 結團：有聯盟連結的（訂房、票券）先給「現在就想訂」，同時保留 LINE 等下次開團（Hiram 2026-11-29）。
       const aff=(item.affiliate||[]).map(a=>({...a,url:safeUrl(a.url)})).filter(a=>a.url);

@@ -5,7 +5,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
-const SLUGS = ['jowua', 'luk', 'playmobil', 'yookidoo-trixie', 'maylily-copper-pearl', 'elpheco', 'zoofamily-kids-camera', 'kinyo-adapter', 'kinyo-travel-pot', 'momax-locator', 'guxon', 'christmas-gifts-kids', 'play-mat-guide', 'kietla-kids-sunglasses', 'newborn-essentials', 'kids-travel-packing-list', 'kids-english-apps', 'kids-learning-apps', 'kids-typing', 'zhuyin-apps', 'zhuyin-game-vs-flashcards', 'mitoy-rice-blocks', 'chulu-aomori-drinks', 'kids-active-toys', 'happymoon', 'jan-jul-winter', 'ilovekids-rotating-bookcase', 'aisenuo-scissors', 'kinyo'];
+const SLUGS = ['jowua', 'luk', 'playmobil', 'yookidoo-trixie', 'maylily-copper-pearl', 'elpheco', 'zoofamily-kids-camera', 'kinyo-adapter', 'kinyo-travel-pot', 'momax-locator', 'guxon', 'christmas-gifts-kids', 'play-mat-guide', 'kietla-kids-sunglasses', 'newborn-essentials', 'kids-travel-packing-list', 'kids-english-apps', 'kids-learning-apps', 'kids-typing', 'zhuyin-apps', 'zhuyin-game-vs-flashcards', 'mitoy-rice-blocks', 'chulu-aomori-drinks', 'kids-active-toys', 'happymoon', 'jan-jul-winter', 'ilovekids-rotating-bookcase', 'aisenuo-scissors', 'kinyo', 'kamee', 'shinwa-living'];
 const MAX_PROSE_PRICES = 2; // 整篇最多兩句敘述價，再多就是把清單拆成段落
 
 const body = slug => {
