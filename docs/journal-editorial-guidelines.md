@@ -80,7 +80,7 @@
 - 購買區維持一顆 `data-sheet-offer` 按鈕和一行揭露；價格請讀者到團購頁看。
 - 封面也不放價格。
 - 只適用 `/blog/` 選物誌；遠行所（`/trip/`）的實用資料表不在此限。
-- `tests/journal-no-price-cards.test.mjs` 先擋 `/blog/luk/`、`/blog/playmobil/`：正文不能有表格或卡片表、「團購價」「原價」欄位或 NT$ 品項價格。其他舊文改稿時一併改，改完把該篇加進這個測試。
+- `tests/journal-no-price-cards.test.mjs` 先擋 `/blog/luk/`、`/blog/playmobil/`、`/blog/mitoy-rice-blocks/`、`/blog/chulu-aomori-drinks/`、`/blog/kids-active-toys/`：正文不能有表格或卡片表、「團購價」「原價」欄位或 NT$ 品項價格。其他舊文改稿時一併改，改完把該篇加進這個測試。
 
 ## 頁面框架
 
