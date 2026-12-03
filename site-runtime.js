@@ -223,7 +223,9 @@
       : u.protocol==='https:' && ['www.skyscanner.com.tw','skyscanner.com.tw'].includes(u.hostname) ? 'skyscanner' : '';
     // Affiliate travel links are recognised by their host, so article HTML needs no extra attributes.
     const blogPage = location.pathname.startsWith('/blog/');
-    if (provider && (blogPage || location.pathname.startsWith('/trip/'))) {
+    // /blog/ 只收規格列的三家分潤（Agoda／Klook／KKday）；/trip/ 照舊也收 Skyscanner。
+    const blogProviders = ['agoda', 'klook', 'kkday'];
+    if (provider && ((blogPage && blogProviders.includes(provider)) || location.pathname.startsWith('/trip/'))) {
       track('outbound_travel_click', {
         country_id: countryFor(a) || 'unknown', provider, destination_host: u.hostname,
         source_surface: blogPage ? 'blog_article_inline' : a.closest('[data-offer-country]') ? 'travel_home_offer' : 'travel_article',

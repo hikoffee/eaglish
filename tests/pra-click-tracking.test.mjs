@@ -65,6 +65,14 @@ test('blog affiliate detection is by host only: look-alike hosts and other pages
   const r = runtime({path: '/blog/leofoo/'});
   for (const href of ['https://not-klook.com/', 'https://klook.com.evil.test/', 'https://evil.test/www.agoda.com', 'https://example.com/?ref=kkday.com']) r.click(href);
   assert.equal(r.events().length, 0);
+  // /blog/ 只收規格三家（Mufasa 12/03 讀版）：Skyscanner 在 /blog/ 不送，/trip/ 照舊送且保留原 source_surface
+  r.click('https://www.skyscanner.com.tw/');
+  assert.equal(r.events().length, 0, 'skyscanner on /blog/ sends nothing');
+  const trip = runtime({path: '/trip/guides/cebu-bohol-with-kids/'});
+  trip.click('https://www.skyscanner.com.tw/');
+  assert.equal(trip.events().length, 1, 'skyscanner on /trip/ still sends');
+  assert.equal(trip.events()[0][1].provider, 'skyscanner');
+  assert.equal(trip.events()[0][1].source_surface, 'travel_article');
   r.click('https://affiliate.klook.com/redirect?aid=43858');
   assert.equal(r.events()[0][1].provider, 'klook');
   // The shop and shopping guides keep sending no travel event, as before.
