@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 178,
+    "pages": 179,
     "blocking": 0,
-    "warnings": 51,
-    "total": 51
+    "warnings": 53,
+    "total": 53
   },
   "findings": [
     {
@@ -11,28 +11,28 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 11868
+      "index": 11879
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 13887
+      "index": 14074
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 16867
+      "index": 16842
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13315
+      "index": 13301
     },
     {
       "level": "warn",
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 15736
+      "index": 15727
     },
     {
       "level": "warn",
@@ -74,35 +74,49 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9509
+      "index": 9523
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 13164
+      "index": 13139
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 13686
+      "index": 13661
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-luk",
+      "file": "blog/luk/index.html",
+      "index": 22259
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 13811
+      "index": 13806
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-playmobil",
+      "file": "blog/playmobil/index.html",
+      "index": 25743
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 13646
+      "index": 13641
     },
     {
       "level": "warn",
@@ -158,7 +172,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/christmas-gifts-kids/index.html",
-      "index": 7492
+      "index": 7487
     },
     {
       "level": "warn",
@@ -298,49 +312,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9347
+      "index": 9330
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9461
+      "index": 9444
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9575
+      "index": 9558
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9688
+      "index": 9671
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9802
+      "index": 9785
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66932
+      "index": 66915
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66932
+      "index": 66915
     },
     {
       "level": "warn",

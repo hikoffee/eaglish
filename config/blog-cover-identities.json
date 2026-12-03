@@ -789,13 +789,13 @@
     "/blog/luk/": {
       "identity": "LUK",
       "image": "/assets/guides/luk/cover.webp",
-      "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+      "imageSha256": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
       "source": "/assets/guides/luk/cover-source.html",
-      "sourceSha256": "213ed89d3fef6613bc774956ada5905bcfdf428747f19fdb8617217f713b3b8f",
+      "sourceSha256": "feddead97cd8266baa2c8cf7aeebfe32952cbfdc1dd58d6a8d45dfa59261b99a",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "f19a963c5af6860dd178c71bf6ec833f29099fe3b10364d54955de342576291a",
+        "imageSha256": "06fe13e1040d8cbcd39f7fa9ba5e1ec60df5be6a1111a9749a9753872635a30a",
         "viewportWidths": [
           320,
           390,
@@ -803,9 +803,8 @@
           1440
         ],
         "mobileCardLegible": true,
-        "reviewedBy": "Grace",
-        "reviewedOn": "2026-11-29",
-        "note": "舊站原圖（Hiram 11/29：用相對應舊站的圖）"
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、價格；右欄「小小孩先玩」VA/VB 與「大一點挑戰」VC～VDB 家庭照，左右內容不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度，品牌字樣與標題可讀。"
       }
     },
     "/blog/sobble-mat/": {
@@ -2169,13 +2168,13 @@
     "/blog/elpheco/": {
       "identity": "ELPHECO",
       "image": "/assets/elpheco/cover.webp",
-      "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+      "imageSha256": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
       "source": "/assets/elpheco/cover-source.html",
-      "sourceSha256": "05e9187ecbb61d73bbf73448fee14f8ac35c869c3082286bc51bba9365cca43d",
+      "sourceSha256": "272235eb6444d9e15a8425b396eb86250a12e0b59a521e2772dc0dd3a044ccaf",
       "review": {
         "identityVisible": true,
         "realPhotoPreserved": true,
-        "imageSha256": "08b96fc1ee40acb629a4e47f2794a1ab2323dfdec469ade9ab48b5642d0cc5fb",
+        "imageSha256": "15137034a387770653c9a6c126780bfeb600b17db66695d1791f3f8d54c523e9",
         "viewportWidths": [
           320,
           390,
@@ -2184,7 +2183,7 @@
         ],
         "mobileCardLegible": true,
         "reviewer": "Grace",
-        "reviewScope": "Grace 2026-12-01 看過 cover.webp 原圖、product-card.webp，以及文章在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀；右側為本團推播圖，未修改。"
+        "reviewScope": "Grace 2026-12-03 清理二：封面左欄拿掉「本島免運」徽章，右側推播圖的檔期列「12/1 – 12/31 任選兩件再 95 折」以同色底遮掉（cover-source.html 加 .mask），商品卡改由 product-card-source.html 依同一張推播圖重排並遮掉檔期列；看過 cover.webp 1600×1000、product-card.webp 1000×750，以及文章、選物誌列表、首頁商品卡在 320/390/768/1440 的渲染：ELPHECO 字樣與標題可讀，圖上不再有檔期與運費。"
       }
     },
     "/blog/yilan-kids-3d2n/": {
@@ -2787,6 +2786,27 @@
           768,
           1440
         ]
+      }
+    },
+    "/blog/playmobil/": {
+      "identity": "Playmobil",
+      "image": "/assets/playmobil/cover.webp",
+      "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+      "source": "/assets/playmobil/cover-source.html",
+      "sourceSha256": "c710aa3e518c898f3e6aa93fc07cbc6f6a317bdb411051d923dd6607d6ff7134",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "82b50e71c78b74bf22b613101c243b87e67dc8581b961065003c43b71ddf7731",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "Grace 2026-12-03 GB-081：左欄品牌、標題（不換行）、起價與滿額贈；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765 諾亞方舟、5160 開盒），左右不重複；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     }
   }
