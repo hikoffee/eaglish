@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "70bd40943c72f9da52317a93e14a4cb2320035b9787631c5535d19ba5b57d35c"
+      "sourceHash": "27e58888c5f3a5f78263aa33bfd91147b5948d96294e88eea4f062340f1538a6"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -2053,37 +2053,6 @@
       "sourceHash": "d481f23c2e7617a62fc9604c31adfb72a43026f68d69325e1f9260c77d8aa4e0"
     },
     {
-      "slug": "kids-sunglasses-guide",
-      "url": "https://www.eaglish.store/blog/kids-sunglasses-guide/",
-      "title": "兒童太陽眼鏡需要嗎？幾歲可以戴、UV400 和偏光差在哪",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡, 兒童太陽眼鏡 需要嗎, 寶寶 太陽眼鏡 幾歲",
-      "productNames": [],
-      "productId": null,
-      "description": "兒童太陽眼鏡需要嗎？孩子的眼睛也要擋紫外線，但未滿 6 個月先靠遮蔭。整理寶寶幾歲可以戴、UV400 和鏡片深淺分類、偏光各代表什麼、一體成型軟框和可折鏡腳差在哪、怎麼看戴不戴得住，以及散步、海邊、雪地的需求。",
-      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
-      "alt": "兒童太陽眼鏡：幾歲可以戴、UV400 和偏光差在哪",
-      "cluster": "family",
-      "relatedArticles": [
-        "kietla-kids-sunglasses"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "兒童太陽眼鏡",
-        "兒童太陽眼鏡 需要嗎",
-        "寶寶 太陽眼鏡 幾歲",
-        "兒童太陽眼鏡 UV400",
-        "兒童太陽眼鏡 偏光"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "aa1e6c53bfc83465fedf13191f3bf6530f9d6b4e309dd7c95eed2d673b1b0935"
-    },
-    {
       "slug": "kids-travel-packing-list",
       "url": "https://www.eaglish.store/blog/kids-travel-packing-list/",
       "title": "帶孩子出國行李清單：推車、收納袋、小睡床、太陽眼鏡怎麼帶",
@@ -2117,7 +2086,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "52ff84420318398edf46fc97550f56f7aad38184f17ca96775cdb245fc98f518"
+      "sourceHash": "fd291d4487366ab47917cef13e307e5bfb0986a55adca97ee3aaa457ad2ebe2b"
     },
     {
       "slug": "kids-typing",
@@ -2380,7 +2349,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "d0435c7f022737f41df50b156c652c72ac2bf5bffdc03900d4f410219ffc94a6"
+      "sourceHash": "3cd9328121fe45451d72113431b03d26c9d7324f2875d68039f5e3c3afa0af2e"
     },
     {
       "slug": "kinyo",
@@ -2533,7 +2502,7 @@
       "intent": "Migrated guide (選購指南): 行動電源怎麼選, 行動電源搭飛機, 行動電源 飛機",
       "productNames": [],
       "productId": null,
-      "description": "全家出國，手機、相機、筆電都要充電。這篇整理行動電源怎麼挑，和 2026 年搭飛機帶行動電源的規定：只能隨身、不能託運、容量用 Wh 算，台灣從 2026 年 4 月 8 日起每人最多帶 2 個、機上不能使用也不能充電；再講 Lapo 10,000mAh 行動電源的功能和我們的使用心得。",
+      "description": "全家出國，手機、相機、平板都要充電。這篇整理行動電源怎麼挑和 2026 年搭飛機規定：只能隨身不能託運、每人最多 2 個、容量用 Wh 算，超過 100Wh 要先查執飛航空收不收（華航不收）；再講 Lapo 10,000mAh 的功能和我們的使用心得。",
       "image": "/assets/guides/lapo/cover.webp",
       "alt": "行動電源怎麼選：搭飛機規定與 Lapo 心得",
       "cluster": "family",
@@ -2558,7 +2527,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "692d751bdfdd685769fec4bfedf50fd8b72e79267b06f4aa612b981ca0ba57c5"
+      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
     },
     {
       "slug": "leofoo",
@@ -3024,7 +2993,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "7686252fbc8e8fddfa2caeee8479a6da5312f6d298f5dd923760d1f1034f5ba4"
+      "sourceHash": "81b561a3457d273d1b6268b459f9c197565594c59f4e8fac5b61cca10af5a807"
     },
     {
       "slug": "play-mat-guide",
@@ -3433,7 +3402,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "933c0e6ca7a3e48970ca72e03d69817ff36f62207daef594d70047f4be17df6d"
+      "sourceHash": "32d1c70c29d25000907cd4a153190640ce2e7364d045371aa183e523d15fa402"
     },
     {
       "slug": "storytime-toys",
