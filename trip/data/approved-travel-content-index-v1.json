@@ -237,7 +237,7 @@
         "photo-oslo-fram-2",
         "photo-oslo-fram-3"
       ],
-      "sha256": "fc96804b073fb2b17e973bf01495e3f910c80af98472a463d75fe06d0db86a9d"
+      "sha256": "fb5d5533cfa753c5137767c3e420a2df34870694189516700072858c8658abbe"
     },
     {
       "path": "/trip/guides/svalbard-with-kids/",
@@ -289,7 +289,7 @@
         "photo-svalbard-glacier-cruise-2",
         "photo-svalbard-glacier-cruise-3"
       ],
-      "sha256": "bd1753f436df7d282426a15716fd7d950e39d8b73e3e5cdfaeca26667138627c"
+      "sha256": "322fe7f6822fe73c90cd831e0f7fb870b4bb6eaa61331f4c32a35ce51004b8e3"
     },
     {
       "path": "/trip/guides/tromso-with-kids/",
@@ -328,7 +328,7 @@
         "photo-tromso-polarmuseet-2",
         "photo-tromso-polarmuseet-3"
       ],
-      "sha256": "12a15389b37e682208c023a26ffd7fe7241ff49a08d98652272f4bb394adbf42"
+      "sha256": "60608e39cc133066c32e7306fae80d1468cf0b727d52ef4b52ac656c3a1934ab"
     },
     {
       "path": "/trip/guides/amsterdam-with-kids/",
@@ -366,7 +366,7 @@
         "photo-hans-grietje-2",
         "photo-hans-grietje-3"
       ],
-      "sha256": "2513109df250f1c3b5642eaec81eb9def39f0bb1c493556c5b93168b9a5e7e07"
+      "sha256": "41e984cae1f22cf96c8e5c5af15d2cd5dfbc8b480b7ff502820c927d4fd10329"
     },
     {
       "path": "/trip/guides/penang-with-kids/",
@@ -381,7 +381,7 @@
         "my-youtube-ayuc0px5ctc",
         "my-youtube-uro4dhm3dpk"
       ],
-      "sha256": "6d2f77d1af2769766641b729d08fa8471de60cd584c21733fd217035ec3f97ce"
+      "sha256": "1c48cb294a95fa3ee73f803b02d5bd5bfffeda54608f03975e56a501f2f7736a"
     },
     {
       "path": "/trip/guides/kuala-lumpur-with-kids/",
@@ -393,7 +393,7 @@
         "my-youtube-v7id6nvbpuo",
         "my-youtube-my-7kubdvc8"
       ],
-      "sha256": "bd92edb67422660b2b4f0fd3796d3945344617853e598cf4527cad8ad88c9978"
+      "sha256": "1a992c819bcf361737bca2a06bd430430effd387ec1b9e2f7f89beeb30852b3b"
     },
     {
       "path": "/trip/japan/",
@@ -445,7 +445,7 @@
         "alma-zoo-behavior",
         "alma-museum-context"
       ],
-      "sha256": "acd6a31f0d349c130b64120b95d002e8705a169fb54a702570639cce183be51a"
+      "sha256": "dc120be547c79b46fa089f41cf9d5cef72841525828662a82adcc8c56b04b826"
     },
     {
       "path": "/trip/guides/sapporo-with-kids/",
@@ -466,7 +466,7 @@
         "terra-aoao-access",
         "b3-v-sp"
       ],
-      "sha256": "2f38d0d37eb95bb5d5c5b975afcc4550a5c8b42a9b4b6a7f8e41c38a8449055f"
+      "sha256": "b6e37104a5b55607e7824def4116dfaca436fe67d88018116d1f2b635d3875b4"
     },
     {
       "path": "/trip/guides/otaru-with-kids/",
@@ -480,7 +480,7 @@
         "o09",
         "o10"
       ],
-      "sha256": "03bd76a1443dbf2756dc6bbcad68c0f95e02d1bedfd7fdf37dff3117b26d4f3a"
+      "sha256": "876030f38b092aace991bc1252e11b515a222148026e3aff377a3f7289ab7dc6"
     },
     {
       "path": "/trip/guides/yoichi-with-kids/",
@@ -495,7 +495,7 @@
         "y10",
         "yoichi-town-profile"
       ],
-      "sha256": "66a7399c88a46cf2d8df91b3a5f759617a07ea675a579a421856c0760b3de948"
+      "sha256": "c3b522010b8643c478e3e50a75b88d8b19d6a28edac02fe240e98d4a448aa62b"
     },
     {
       "path": "/trip/guides/fukuoka-with-kids/",
@@ -509,7 +509,7 @@
         "fo-v-two",
         "fo-c-hub"
       ],
-      "sha256": "7781d497e2197d5aa7ec49ea59713e902ec4187887dcd8add2a371d9ba61ddde"
+      "sha256": "6aeb49e3aa9fb19bde4332f8eac5de6a8128b8155d8e86ca020409f77585ee7f"
     },
     {
       "path": "/trip/guides/okinawa-north-with-kids/",
@@ -522,7 +522,7 @@
         "fo-c-flight",
         "fo-o-geo-nago"
       ],
-      "sha256": "82c5b150160a7cab4fea7beb7407e0457db597c9db3d946df52c68e1a2a69849"
+      "sha256": "4582110b87099e67f7c550f0fb9b731b065142312fda9c26b333859b2a6ba67e"
     },
     {
       "path": "/trip/guides/osaka-with-kids/",
@@ -537,7 +537,7 @@
         "ks-c-hotel",
         "ks-c-charter"
       ],
-      "sha256": "94bcfc99dc814d7d75b60a5ce709acb4aa98d2c5c4a8c6c84daac5909a700e72"
+      "sha256": "dd29fe1f24272f8a91e313888828beaf31c1e70f6046f718fea693e58461fde1"
     },
     {
       "path": "/trip/guides/kyoto-nara-with-kids/",
@@ -550,7 +550,7 @@
         "ks-c-drive",
         "ks-c-charter-far"
       ],
-      "sha256": "3f3084050152b51b3f1f85c3166aaa57b9b94d120c3df5a2c0911f57f70ba327"
+      "sha256": "10d736961a5988c0a428dec16d0df58d0adad14b5ebb778e388c0ad94877a2e4"
     },
     {
       "path": "/trip/guides/awaji-naruto-with-kids/",
@@ -563,7 +563,7 @@
         "ks-c-awaji-drive",
         "ks-o-uz-access"
       ],
-      "sha256": "98ba166d1722b4f71d38285d497d9678d5e94cf9e553d60a2a48d3d7c67adc70"
+      "sha256": "c7e09d4aee9b14b2cb1b538e97c830198f49644ea364f13d8c0311d2d1cbaf2a"
     },
     {
       "path": "/trip/guides/narita-sawara-with-kids/",
@@ -577,7 +577,7 @@
         "b3-c-na-stay",
         "b3-c-na-hotels"
       ],
-      "sha256": "07bcc7bfffe031151fbe78f15278a9cacd446ed9847e1a96754658ca053a065b"
+      "sha256": "2691078144d25c594cc358d2b43d36529163266080b92796bbbc70cd7a0b2448"
     },
     {
       "path": "/trip/guides/echigo-yuzawa-with-kids/",
@@ -591,7 +591,7 @@
         "b3-c-yz-snow",
         "b3-c-yz-january"
       ],
-      "sha256": "11287a5f9b21bb1d2f1d8ed327dec508b2e561c953692750b13b5aedb3cd7415"
+      "sha256": "0a1f798f35ff9b6756ae55ac662f5642bff9016066e57610f21337622125c052"
     },
     {
       "path": "/trip/guides/kumamoto-aso-with-kids/",
@@ -605,7 +605,7 @@
         "b3-c-aso-drive",
         "b3-c-aso-all-day"
       ],
-      "sha256": "2be7f01d6ad67a5752c26e39a1b45cf4721ce35f25e4db8cb0b8813630b0793d"
+      "sha256": "e94d9d19122da64cb0c4bc7314a7eef5431ca75402431c10099d47f01c6de9e5"
     },
     {
       "path": "/trip/guides/hakodate-with-kids/",
@@ -620,7 +620,7 @@
         "b3-c-hk-temp",
         "b3-c-hk-drive"
       ],
-      "sha256": "05888cf1234bd773fb9e0963669a9dc4140e05728f60b85990e86004d795cf14"
+      "sha256": "fc60bb7eae796eea970f8405ac65fda5e124ed06c7719cec052737e9fb96eaac"
     },
     {
       "path": "/trip/guides/toya-with-kids/",
@@ -633,7 +633,7 @@
         "b3-c-ty-host",
         "b3-c-ty-recommend"
       ],
-      "sha256": "dd2849065ebc6fa3dabaea1dc3af353f4eb226a071e47e72766655decd8bd0c6"
+      "sha256": "4622601ea6d82ddab78d388eb39563ee6beada39023144424d5129e8c4b9eb96"
     },
     {
       "path": "/trip/thailand/",
@@ -667,7 +667,7 @@
         "o-tattpe-org-tw-uploads-content-files-e-brochure-20bangkok-28e",
         "v-youtube-com-watch-v-f5h0ggdax2c-t-742s"
       ],
-      "sha256": "bb3568da672a23d8086fca7bc67e944e05fc90bab2d45bc8c0d26fdc74e9628a"
+      "sha256": "514c65785eab2600deb1c8b6f55ab1a9631ad44fc6ebcaf95cae520a8bd74cd6"
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
@@ -684,7 +684,7 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "34429b115fe286b284cc24f6b07c58a42d29cfbe67d1fc2fce642004beef7c87"
+      "sha256": "8bc2c0f02acf9dc9bc24adad17a61d3166b30ebadeb5833a98e9a69180d21faa"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
@@ -702,7 +702,7 @@
         "o-singhapark-com",
         "o-lalittacafe-com-about-us"
       ],
-      "sha256": "084f0c05d59d62f5b871564484771f0e0c13523d576bd7273b1ff9f29f36c31e"
+      "sha256": "5a3597dd0709c942685210db066e61f37b5f5ac16191d5582d924a5092d2a9b3"
     },
     {
       "path": "/trip/singapore/",
@@ -739,7 +739,7 @@
         "v-youtube-com-watch-v-qmngtzfpvdk-t-502s",
         "v-youtube-com-watch-v-qmngtzfpvdk-t-589s"
       ],
-      "sha256": "95e2bee0cb7c72380a57cae5ad33045a903ff35984bebb5c5778131089120e93"
+      "sha256": "a7380074e1e3d08532f0d41eab568686bace551b8191a81ca8619e7f92dbeb26"
     },
     {
       "path": "/trip/new-zealand/",
@@ -772,7 +772,7 @@
         "o-aucklandcouncil-govt-nz-en-parks-recreation-get-outdoors-aklpaths-path",
         "o-rotorua-skyline-co-nz-things-to-do-luge-rotorua"
       ],
-      "sha256": "855e0d50ac00986b48f4b941b795e4964c3fd5642e41d6c42fd73e9f78956c24"
+      "sha256": "a7c687c0e0cafc3b9e81e2f68703cb5fb1fd0fe4640b37f922baa1fd038ba610"
     },
     {
       "path": "/trip/new-zealand/wellington/",
@@ -790,7 +790,7 @@
         "o-tepapa-govt-nz-visit-plan-your-visit",
         "o-tepapa-govt-nz-visit-tickets-international-visitor-museum-entry"
       ],
-      "sha256": "b9729e14126aa46881d149ba0d8f393906c3bcff1a0c173e7f7b8e71027ecb3e"
+      "sha256": "85b3deae13aa68743868ba63fd568dbd48abd949ae5f2cfd6cbff79f452c4aa6"
     },
     {
       "path": "/trip/new-zealand/christchurch/3-days/",
@@ -808,7 +808,7 @@
         "o-ninjavalley-co-nz-christchurch-hours",
         "o-ninjavalley-co-nz-christchurch-pricing"
       ],
-      "sha256": "4b2f6d2572205da60a0c5ee7dd9e40504e155fd631a435534b53f91d57c8de0e"
+      "sha256": "8ed0a32cf1df2106d61d9ce8a89012c63a5d6a9a20822281957972aa775faaf1"
     },
     {
       "path": "/trip/new-zealand/mid-canterbury/",
@@ -826,7 +826,7 @@
         "o-ashburtonmuseum-co-nz-visit",
         "o-aviationmuseum-co-nz"
       ],
-      "sha256": "b816b84b5d91656a2bba18d2a034904f4a3f57b49fe57bc08dcb4be77e1c8fdb"
+      "sha256": "3c9aaed1686d015c544fd180f92ccba925b989e371fd604c76165ba65ddfa19a"
     },
     {
       "path": "/trip/new-zealand/kaikoura/",
@@ -840,7 +840,7 @@
         "o-doc-govt-nz-kaikoura-marine",
         "o-doc-govt-nz-give-wildlife-space"
       ],
-      "sha256": "585bac377b9beb7c761a5ba87e9abfa00d1d855a3954b8856bd741e506eb2382"
+      "sha256": "13e1d2b40c76a2b7f7487baeedf9f7075364595e10aab2c686225ffc307322e7"
     },
     {
       "path": "/trip/new-zealand/otago/",
@@ -858,7 +858,7 @@
         "o-dunedin-govt-nz-community-facilities-freedom-camping",
         "o-doc-govt-nz-parks-and-recreation-places-to-go-otago-places-otago-penin"
       ],
-      "sha256": "04e1cc5e10c3ca5cc2f1ad01b48a9753d26c8b274843250e03fa959bed0c88e6"
+      "sha256": "15514d566ba6006f0409ecc0bd0358672a95b24f3d57cc52160f788b264d8774"
     },
     {
       "path": "/trip/new-zealand/queenstown-arrowtown/",
@@ -876,7 +876,7 @@
         "o-queenstown-skyline-co-nz-activities-luge",
         "o-realnz-com-en-experiences-tss-earnslaw-walter-peak-experiences"
       ],
-      "sha256": "a9c8595a7f18b11bc744155b1b404ab6b36195547cf9fbc9ef62c8ea7df4c171"
+      "sha256": "5c71c03a0793a9b77e07c97ebc751ade6be8601a4febc6ae81d5f0a6f686251c"
     },
     {
       "path": "/trip/new-zealand/wanaka-tekapo/",
@@ -891,7 +891,7 @@
         "o-wanaka-co-nz-wanaka-stories-your-guide-to-the-wanaka-tree",
         "o-churchofthegoodshepherd-org-nz-visit"
       ],
-      "sha256": "fc572e190ad5cedbadc12563d28963b8dc6f3a99d8a64d10ebc31baf69ac5976"
+      "sha256": "67bd3009e53ef5fdfa19859d84ef0210f6768bf02072187c5a5857ea300e5e85"
     },
     {
       "path": "/trip/guides/dubai-with-kids/",
@@ -904,7 +904,7 @@
         "ae-c-drive",
         "ae-o-uae-fact-sheet"
       ],
-      "sha256": "c7a64b0db3611f36cb5409616fc9dbf2b681f0accde7bf283495eba0db683634"
+      "sha256": "70fc3d25f506889210fab3dc7d985a8f61b4649c17ea4d7f54a4121f8d66bd90"
     }
   ]
 }
