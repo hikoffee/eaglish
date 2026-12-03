@@ -21,7 +21,7 @@
     },
     {
       "dataPath": "trip/data/japan-approved-travel-v1.json",
-      "expectedSha256": "279da7b53000e35da2ef160a2c4573650e11c349f075072e60da65aebb57de56",
+      "expectedSha256": "ca5b06b7be81c973359669b53142488e9ee5346a7d2b89fa5cfec8dd8333027e",
       "countryIds": [
         "japan"
       ],
@@ -31,7 +31,10 @@
         "otaru",
         "yoichi",
         "fukuoka",
-        "okinawa-north"
+        "okinawa-north",
+        "osaka",
+        "kyoto-nara",
+        "awaji-naruto"
       ],
       "routeIds": [
         "hokkaido-seven-days"
