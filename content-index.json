@@ -685,7 +685,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "d7da17a2b2ed49f4cc848f0f16553dfa767e97fe12932940d6775519c3a33595"
+      "sourceHash": "f7344731ea8ac2517d4af4c03dba81ccc41c54066815880a07c7e56718a87354"
     },
     {
       "slug": "confinement-center",
@@ -2842,7 +2842,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "ad0ac79df869b97a7b64f1202a53e042ef83475317ff4d3ffd0457bde6d649f3"
+      "sourceHash": "ae3d6ef112c4b53e8e12ef3ea637342c83df09a6a267da6e16b4327349582a45"
     },
     {
       "slug": "momax-locator",
