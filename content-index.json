@@ -78,7 +78,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "7bd9136647e94b12ad2a324d5a20e8a51a7141e519db3a9a6ae5639b3d92e57d"
+      "sourceHash": "f4d12bc3eac8634faa1ea299457dc47f4d61f0a27da720c3e2b7a27050d5d193"
     },
     {
       "slug": "alzipmat",
@@ -506,7 +506,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "d2dd63527823b8be6ac30bcbcf458c8d26491cd457ee9af6d0a1f8dd30ea0184"
+      "sourceHash": "6611f4a46d6b139ffa5a5cb336f35492770ee820f78e0d2a65351e33015f4bfd"
     },
     {
       "slug": "buddyphones",
@@ -683,7 +683,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "e92f0ad689bb86d2a0724c514dd0f9617d3d07e56e8e1bea7f4efb58dc1a2ac7"
+      "sourceHash": "0c4e272ffbd5d9e401cbd71acef593b9697b05a5e642d95e871c0fda19b25256"
     },
     {
       "slug": "confinement-center",
@@ -1045,7 +1045,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "921c6002d5207b3c4f959fc5152fd1d2090d24e5814e6da995efc13f8aa017ec"
+      "sourceHash": "8fb4215d5ccfe4f4fc168b473ba9d0f821bb865b64bc1f0376fb1141bd70e65b"
     },
     {
       "slug": "elpheco",
@@ -1068,7 +1068,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "58af6f1b48f027bb2db30b0bb3583a23b813c60aa8cb2b0f02d2fb8596e1bca8"
+      "sourceHash": "96cfb2f8cb3649a42435390160eba3a416ac3125430a171181960cc31f2f72ce"
     },
     {
       "slug": "english-picture-books",
@@ -1382,7 +1382,7 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "783ef7d5ba5bbb574d304ba4b65f50d2851e576eb951047670bd2963306b3d84"
+      "sourceHash": "e65c2be434f4893fe0816d54ab351270aa953f799c41a6ff1047704e96481b74"
     },
     {
       "slug": "grade1-prep",
@@ -1460,7 +1460,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "b622ca31a12789aeb05c119dba8a7278532cb8dd8d9ba7f8b4d3c7d4899502d3"
+      "sourceHash": "56fa87948fb2866a1a93f15f49b61d2962a0e027b932d2307518826e8fda52f9"
     },
     {
       "slug": "hereu-tag",
@@ -1609,7 +1609,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-12-03",
-      "sourceHash": "c560ab9a553e1f68ead0550c49fb20e0ead8609060d2e7e04be3e33f10507ade"
+      "sourceHash": "febe32e9f8a0dea2f0497ea52f4a65ba5fd3061a818ba47d6471a3c0e181fabe"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1631,7 +1631,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "33d4289055dea6e4761e6cadfa00b450a6aa2ff4860b69907940368f0f8a823c"
+      "sourceHash": "c39d0e0ea6d4c854be3237302e8c4f720657d17ff0b4b85b07f7cfc97335e4fa"
     },
     {
       "slug": "insta360-ezway",
@@ -1686,7 +1686,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "dd0d62cb110bddf162f19f4220db6290fb8ac0571dc8ffe47362a5e91414dd8f"
+      "sourceHash": "e4808dfb44b2177182c77bdb3ecdab2e906a8c01a388977ea89dfbb2bbd79498"
     },
     {
       "slug": "janod-magnetibook",
@@ -1915,7 +1915,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-10",
-      "sourceHash": "332fb9c938793a3db56d34e638fc25b21db995b7ae7a7d595877a601f8780140"
+      "sourceHash": "6ad890062cb2c821a4f5b9fe21806617ff4885295a941edba5473b1554fca2c0"
     },
     {
       "slug": "kids-books",
@@ -2149,7 +2149,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "3e1a46256bf5224e3f629ea9815ed4db00d6b86809ca0327eaaa610746d778ab"
+      "sourceHash": "9d1599df1f9d7e9e897ef12906423e33e48f4eaf89b292048dc8064b79147a74"
     },
     {
       "slug": "kidsread-chinese",
@@ -2184,7 +2184,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "d2742abe9925f4ee65d7bc51114010d3e0d827c52601ef82775c6e6e607776dd"
+      "sourceHash": "19b2c7f34ace9569822c7c11da6663bc5a4ac40853a006ad0ab3364927d9fcdb"
     },
     {
       "slug": "kidsread-english",
@@ -2219,7 +2219,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "0473d0aa552a32c02ddc10c992fa561b18cc3b440fbf3020eb96f6822e40569a"
+      "sourceHash": "3f5ceb70d040116b743bedfcebe9904d715f31bbc383bfd00cedee2a063fd542"
     },
     {
       "slug": "kidsread-pen",
@@ -2254,7 +2254,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "0a8ec04cb6764fa526c9c8ff7d762f58d147880e5d4da4a947d453d302e17585"
+      "sourceHash": "f497b4c76671e77662b5a0e67b732976a55b5358db3bed28c2106f03af1f2ba9"
     },
     {
       "slug": "kidsread-phonics-roadmap",
@@ -2289,7 +2289,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "34bf6baec1630de622519a462bdce11dc42840bd8917a78c400348b19a4f0161"
+      "sourceHash": "ca33b0b1ac5ab5696d0cf7abdcefa743eea5090994b3d4d5e0f734b04ee7fe5e"
     },
     {
       "slug": "kidsread-zhuyin",
@@ -2324,7 +2324,7 @@
       "prepared": "2026-11-23",
       "published": "2026-11-23",
       "modified": "2026-11-25",
-      "sourceHash": "82bdee0dbd5e90fa24583d997abb1358f35061e5dd91bb6457c4a52fc0b729d7"
+      "sourceHash": "63d2eb26dba258fe62bebc47060bc5df8e362e4ac79ef519b7ccbd4a412e41ad"
     },
     {
       "slug": "kietla-kids-sunglasses",
@@ -2347,7 +2347,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "b4f4598f5b812a1c1ef065832750f9dde26f869b063350048de4a261549ef21f"
+      "sourceHash": "be2d91f781b2028bf07960e35ed8bf8e9f0908c2e91ff907d3882a42307f2b43"
     },
     {
       "slug": "kinyo",
@@ -2753,7 +2753,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "9dfa181282606257cc2ea7c597d6505a22485af08ab3dbb669f2308fd7f3596f"
+      "sourceHash": "f49bc425a72b26dc4c98b0d441a473e91a81edf6d2e0153ae2ab1a0fffcb9c4a"
     },
     {
       "slug": "melissa-doug",
@@ -2808,7 +2808,7 @@
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "19e5809cef17ee412ad1f258e2958402cccbdbd8cc2e06714e4836354bff10f7"
+      "sourceHash": "1218173f4bae85ffb23d02382cc8c7fcc8f41501d37bd4fb96fc5b03fceba963"
     },
     {
       "slug": "miamily",
@@ -2875,7 +2875,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "2a25b9c29d0d181818d061e8ebf76600c29b9c866fb8ce95efb038b897664136"
+      "sourceHash": "1ed96a42d9f9305d3437c8d44782211d811e021aacb22b6b452743efd3383ec9"
     },
     {
       "slug": "mr-living",
@@ -3034,7 +3034,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "4ea1a76bfdd2d5445c3ce6b7d59c6f716db0f720f4aaee6d3393dc77e1cbfe1f"
+      "sourceHash": "c79a2535a56fe44bf668342f98c7755864f411472d1651f09fe787471adef0b3"
     },
     {
       "slug": "playzu",
@@ -3055,7 +3055,7 @@
       "cluster": "family",
       "published": "2026-09-11",
       "modified": "2026-12-02",
-      "sourceHash": "81e5a04a3e2f6bbe4a8da0da7c64564ae7275384b467a990d5eb13a5310aecfa"
+      "sourceHash": "30872d6a4cc8e75ccbffe6ac25c34fa5a82e1f727414118af97dde61eb802f25"
     },
     {
       "slug": "pusin-ranch",
@@ -3300,7 +3300,7 @@
       "cluster": "home",
       "published": "2026-10-14",
       "modified": "2026-10-14",
-      "sourceHash": "7b79332664ad127af4e47d343c466b69c745a3ae2f024739a06c957a97083c48"
+      "sourceHash": "0a746c55b7b71c990d8862e71a3eebcad7bb0df412ab6aa1f2d2e9f910ca14e7"
     },
     {
       "slug": "shoumaji",
@@ -3321,7 +3321,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "325176591b055503e882bac629d2fc66878f0079fee70ff2f601a07f6ffa8f48"
+      "sourceHash": "40d3bbf17954429d3f847b7ccb81fd388cdcd54922d60b4e8ce37e861d56cc04"
     },
     {
       "slug": "smart-games",
@@ -4024,7 +4024,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "325b90ba8e44129b23d8ac6aebe1241b1b1fb2664b9becbeb1459908f4df44ec"
+      "sourceHash": "d0f704246209356aff2355f927904e03dab57f6e461a582c30711286abf047c7"
     },
     {
       "slug": "zhuyin-apps",
@@ -4104,7 +4104,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "40d29f4cc4dc49643c216bcec59e13792c10f032f98481a1bc8cc93c2594dca7"
+      "sourceHash": "d2248420f5b15f03385e8bc24f664a750c6b0983dbca443c283383d2f01db293"
     }
   ]
 }
