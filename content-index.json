@@ -114,7 +114,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "f6d1c17c29b8254f798affbb2462e06eb59168aea56faf357eed0bf7f90511e0"
+      "sourceHash": "932df702dc21fb34119ece882c299c40f07c5f545ccc66c983640f098472fdb2"
     },
     {
       "slug": "artisan-cb301",
@@ -1462,7 +1462,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "a5d238cbb115542a1515a50d15dede7fa001ed999af0d89591bb00a0ee310c37"
+      "sourceHash": "fac686738f5756c05efdbb115a9e7e8ec5ad96694c14af0d4d6a8c667a904eaf"
     },
     {
       "slug": "hereu-tag",
@@ -2618,6 +2618,42 @@
       "sourceHash": "dfb23a130b123452728a71dd654284afde0ecb2d2f7462ce416f15117359b33a"
     },
     {
+      "slug": "living-room-play-space",
+      "url": "https://www.eaglish.store/blog/living-room-play-space/",
+      "title": "客廳放電角落怎麼布置？動的、靜的、收得掉的玩具怎麼擺",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 客廳放電 玩具, 居家放電角落, 居家放電玩具",
+      "productNames": [],
+      "productId": null,
+      "description": "客廳放電玩具怎麼擺：先量空間、留走道，再把攀爬架這類動的玩具、積木這類靜的玩具分開放，最後讓每樣東西都有收的地方。整理地墊怎麼鋪、攀爬架要留多少空間、積木角落怎麼安排，和收納箱、拉拉車怎麼挑。",
+      "image": "/assets/guides/living-room-play-space/cover.webp",
+      "alt": "客廳放電角落怎麼布置：動的、靜的、收得掉的",
+      "cluster": "family",
+      "relatedArticles": [
+        "play-mat-guide",
+        "happymoon",
+        "mitoy-rice-blocks",
+        "playzu",
+        "alzipmat"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "客廳放電 玩具",
+        "居家放電角落",
+        "居家放電玩具",
+        "攀爬架 客廳",
+        "玩具收納",
+        "Happymoon"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "687ed2ae97825c2b22fa4fd6a934af2cf58ee57fb747ebff4cc7f21980570c65"
+    },
+    {
       "slug": "locknlock",
       "url": "https://www.eaglish.store/blog/locknlock/",
       "title": "樂扣兒童水壺怎麼選？450／500ml、吸管杯與不鏽鋼容量比較｜鷹家選物誌",
@@ -2874,7 +2910,7 @@
       "cluster": "family",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "60ce75ecfc1de2dd6c916b9ac1862c7627481f1035321d175d52babba82737f9"
+      "sourceHash": "ec026e7a7411202a5985c768076d8e641a24d51b02ff1279ee715404381313d1"
     },
     {
       "slug": "momax-locator",
@@ -3102,7 +3138,7 @@
       "cluster": "family",
       "published": "2026-09-11",
       "modified": "2026-12-02",
-      "sourceHash": "e84255baae6a47067929a438f6d96c835c6c77ade9f03eaedafe264e36817abf"
+      "sourceHash": "f8fd510ef68745cddcea8f7f7acf921535467ee56f55508ab79b035356f63147"
     },
     {
       "slug": "pusin-ranch",
