@@ -1843,7 +1843,9 @@
       "image": "/assets/guides/kaohsiung-sailing/cover.webp",
       "alt": "高雄港搭帆船出海：到小琉球外海玩水、揚帆回港",
       "cluster": "travel",
-      "relatedArticles": [],
+      "relatedArticles": [
+        "kaohsiung-jingyuan"
+      ],
       "publicationState": "published",
       "datePrepared": "2026-12-04",
       "datePublished": "2026-12-04",
@@ -1859,7 +1861,7 @@
       "prepared": "2026-12-04",
       "published": "2026-12-04",
       "modified": "2026-12-04",
-      "sourceHash": "bd0ccb1e9a4dee6c82a9e3d673a2018ecd14fcbb94e5940fa80b816438a9b5c9"
+      "sourceHash": "67c8f6d9d8b10b402c0708e03786e6a5dfcdf0ac2696e598fea7c2493ed4e0f7"
     },
     {
       "slug": "kenting-kids-2d1n",
