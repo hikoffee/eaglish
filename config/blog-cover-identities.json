@@ -2809,6 +2809,28 @@
         "reviewScope": "Grace 2026-12-03 GB-082：左欄品牌、標題（不換行）、「人偶加場景」與「自己組、自己編故事」，不放價格；右欄「降臨曆」四盒賣場盒照與「場景盒」Hiram 實拍（6765、5160）；看過 1600 原圖與 320/390/768/1440 卡片寬度。"
       }
     },
+    "/blog/kaohsiung-sailing/": {
+      "identity": "搭帆船",
+      "image": "/assets/guides/kaohsiung-sailing/cover.webp",
+      "imageSha256": "ed1f30cd2566039d888a2234db5a60d509089dc115089d84c6c6d9a629c3110a",
+      "source": "/assets/guides/kaohsiung-sailing/cover-source.html",
+      "sourceSha256": "8e9ee278684d39a1628ae4ac13c7c9fbb81871bd77afd136b6f26f279e3fc034",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "ed1f30cd2566039d888a2234db5a60d509089dc115089d84c6c6d9a629c3110a",
+        "mobileCardLegible": true,
+        "note": "影片 36:38 回航畫格（孩子握舵、另一個孩子坐在艙頂）完整保留在左側，右側卡片「高雄港搭帆船出海」與副標可讀、不和照片重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-04",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/taiwan-kids-hotels/": {
       "identity": "親子飯店",
       "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
