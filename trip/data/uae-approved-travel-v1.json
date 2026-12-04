@@ -338,6 +338,14 @@
       "rights": "第一方公開資訊摘要；照片不採用"
     },
     {
+      "id": "ae-o-ferrari-outdoor",
+      "kind": "official",
+      "url": "https://www.yasisland.com/en/blog/best-time-to-visit-abu-dhabi",
+      "label": "亞斯島官方：法拉利樂園戶外雲霄飛車",
+      "checkedOn": "2026-12-05",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
       "id": "ae-o-alainzoo-faq",
       "kind": "official",
       "url": "https://www.alainzoo.com/en/plan-your-visit/faq",
@@ -2666,19 +2674,20 @@
         {
           "id": "ferrari-world",
           "stableId": "ae-abu-dhabi-ferrari-world",
-          "title": "法拉利樂園：大屋頂下的賽車主題樂園",
-          "sectionTitle": "法拉利樂園：大屋頂下的賽車主題樂園",
+          "title": "法拉利樂園：以室內為主的賽車主題樂園",
+          "sectionTitle": "法拉利樂園：以室內為主的賽車主題樂園",
           "locality": "阿布達比 Yas Island",
           "paragraphs": [
-            "法拉利樂園在阿布達比的 Yas Island，整個樂園在一個大屋頂底下，裡面是以法拉利和賽車為主題的遊樂設施，白天再熱也不用曬太陽。",
+            "法拉利樂園位於阿布達比亞斯島（Yas Island），以法拉利和賽車為主題，以室內設施為主。Formula Rossa、Flying Aces 等雲霄飛車在戶外，出發前可查園方當日開放狀況。",
             "刺激的大型雲霄飛車和高塔要身高夠才能玩；年紀小的孩子可以玩兒童雲霄飛車、自己開的小船、兒童碰碰車，還有像童話故事場景的室內設施。"
           ],
           "facts": {
             "what": {
               "label": "是什麼",
-              "value": "Yas Island 上的法拉利主題樂園，設施都在室內。",
+              "value": "Yas Island 上的法拉利主題樂園，以室內設施為主；Formula Rossa、Flying Aces 等雲霄飛車在戶外。",
               "sourceIds": [
-                "ae-c-ferrari"
+                "ae-c-ferrari",
+                "ae-o-ferrari-outdoor"
               ],
               "kind": "experience",
               "checkedOn": "2026-11-29"
@@ -2723,9 +2732,10 @@
             },
             "conditions": {
               "label": "炎熱或特殊情況",
-              "value": "全室內，熱天也能玩。很多刺激設施有身高限制，我們覺得 120 公分以上的孩子會玩得最盡興。",
+              "value": "以室內設施為主，熱天也能玩；Formula Rossa、Flying Aces 等雲霄飛車在戶外，出發前可查園方當日開放狀況。很多刺激設施有身高限制，我們覺得 120 公分以上的孩子會玩得最盡興。",
               "sourceIds": [
-                "ae-c-ferrari-wrap"
+                "ae-c-ferrari-wrap",
+                "ae-o-ferrari-outdoor"
               ],
               "kind": "experience",
               "checkedOn": "2026-11-29"
@@ -2761,7 +2771,8 @@
             "ae-c-yas",
             "ae-c-pizza",
             "ae-c-ferrari-wrap",
-            "ae-o-ferrari-hours"
+            "ae-o-ferrari-hours",
+            "ae-o-ferrari-outdoor"
           ],
           "booking": {
             "title": "想去法拉利樂園？先看套票包含哪些園區",
@@ -3179,7 +3190,7 @@
           "target": "ferrari-world",
           "assetId": "ae24-l-808",
           "title": "法拉利樂園",
-          "play": "室內賽車主題樂園",
+          "play": "賽車主題與兒童設施",
           "time": "一整天",
           "focalPoint": [
             50,
@@ -3531,7 +3542,7 @@
               },
               {
                 "title": "Yas Island：法拉利樂園",
-                "description": "整天在室內的法拉利樂園。",
+                "description": "整天在法拉利樂園，熱天以室內設施為主。",
                 "stops": [
                   "ferrari-world"
                 ]
