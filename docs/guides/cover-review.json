@@ -1138,5 +1138,20 @@
       768,
       1440
     ]
+  },
+  "kkday-discount-code": {
+    "identityVisible": true,
+    "imageSha256": "e37d5d0e5cccc081852a55984a16465222a65bf9dce58091ff75d3077caf545c",
+    "mobileCardLegible": true,
+    "note": "宜農牧場用奶瓶餵小羊的站內舊照完整保留在左側；右側卡片「KKday／折扣碼」兩行各自不換行，左右內容不重複。選物誌列表卡在 320/390/768/1440 看過。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-03",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
