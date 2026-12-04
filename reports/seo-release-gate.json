@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 190,
+    "pages": 191,
     "blocking": 0,
     "warnings": 53,
     "total": 53
@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14712
+      "index": 14613
     },
     {
       "level": "warn",
