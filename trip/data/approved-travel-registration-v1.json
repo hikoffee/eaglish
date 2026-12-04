@@ -101,7 +101,7 @@
     },
     {
       "dataPath": "trip/data/uae-approved-travel-v1.json",
-      "expectedSha256": "033791170ee61832dcc099d8e5597e43464afca5a36018028174e75392a175fc",
+      "expectedSha256": "e46c78c94e12db457421eaee598d41843582fe5d2639b6eddcec6841fef81162",
       "countryIds": [
         "uae"
       ],
