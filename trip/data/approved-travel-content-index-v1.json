@@ -33,7 +33,7 @@
     },
     {
       "dataPath": "trip/data/uae-approved-travel-v1.json",
-      "packageSha256": "033791170ee61832dcc099d8e5597e43464afca5a36018028174e75392a175fc",
+      "packageSha256": "e46c78c94e12db457421eaee598d41843582fe5d2639b6eddcec6841fef81162",
       "publication": true
     }
   ],
@@ -895,7 +895,7 @@
     },
     {
       "path": "/trip/guides/dubai-with-kids/",
-      "packageSha256": "033791170ee61832dcc099d8e5597e43464afca5a36018028174e75392a175fc",
+      "packageSha256": "e46c78c94e12db457421eaee598d41843582fe5d2639b6eddcec6841fef81162",
       "title": "杜拜與阿布達比親子攻略：法拉利樂園、艾因動物園、沙漠度假村",
       "description": "鷹式一家帶兩個孩子自駕阿聯：阿布達比清真寺、羅浮宮兒童博物館、法拉利樂園、艾因動物園 Safari、Bab Al Shams 沙漠度假村與哈里發塔，附照片、2026 年官網票價、住宿和行程。",
       "updatedOn": "2026-11-29",
@@ -904,7 +904,7 @@
         "ae-c-drive",
         "ae-o-uae-fact-sheet"
       ],
-      "sha256": "43df442c357699956a6ebb940499df53be609b45dc6fff960791442697347bf0"
+      "sha256": "0a1cf882839b998e18cef555cd8fb49430ecbc4419869857433c8fb6144a13f9"
     }
   ]
 }
