@@ -2668,7 +2668,7 @@
       "intent": "Migrated guide (旅遊比較): 春節 親子 出國, 過年帶小孩出國, 春節出國 推薦",
       "productNames": [],
       "productId": null,
-      "description": "春節親子出國去哪：清邁看大象紙園、逛週末市集和穿泰服；檳城吃老街早餐、光大大樓室內館和蝴蝶園，台北直飛約四個半到五小時；札幌上 iSKI 滑雪課、白色戀人做巧克力，課程期間涵蓋春節；杜拜冬天去最舒服，法拉利樂園全室內、沙漠度假村騎駱駝。四個我們去過的地方，附比較表和票券怎麼訂。",
+      "description": "春節親子出國去哪：清邁看大象紙園、逛週末市集和穿泰服；檳城吃老街早餐、光大大樓室內館和蝴蝶園，台北直飛約四個半到五小時；札幌上 iSKI 滑雪課、白色戀人做巧克力，課程期間涵蓋春節；杜拜冬天去最舒服，阿布達比法拉利樂園以室內設施為主、沙漠度假村騎駱駝。四個我們去過的地方，附比較表和票券怎麼訂。",
       "image": "/assets/guides/lunar-new-year-trip-kids/cover.webp",
       "alt": "春節帶孩子出國去哪：清邁、檳城、札幌、杜拜",
       "cluster": "travel",
@@ -2690,7 +2690,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7c15e387f6ddcb4aa6a75ae833accf99e5fb3cef089bc4f796820c22df9ed843"
+      "sourceHash": "edbe0188c3a8a5502e7733c772bffbb430e3df1424c6958a927618427078be4e"
     },
     {
       "slug": "magnetic-tiles",
@@ -3984,7 +3984,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "3c8f94df26444163a40b2478b3622a5fc6d8608e1a1f4f2d3e5f5dcd777df3ab"
+      "sourceHash": "55890f27ba0c28c019990347a74f82fffa76863f167b04ff934b6d5470941ae7"
     },
     {
       "slug": "yilan-rainy-day-kids",
