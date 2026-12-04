@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "c702207cfdf2872929bb707ebbd99ec59dd7a2cedc0f7316cb49dc235cc164ed"
+      "sourceHash": "8893984b63dcb306fbca2329963ce9cd482e0fa83552935f211f86afc0bb3221"
     },
     {
       "slug": "aisenuo-scissors",
@@ -292,7 +292,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a843dd8179360ed7c0001a7bfb92dc6f6e95215cc685f3854506f9400fdebf66"
+      "sourceHash": "5ef036f220a37d082db59456ec8d7051dd8b94bfda1e54803f0b78ecbd419cc0"
     },
     {
       "slug": "bernie",
@@ -419,7 +419,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "9a760e5de19597905f7659a4e8d9da984bb585d3a89550dfa614fdbfcd181ed4"
+      "sourceHash": "4853e0c532bdfb8e43c24641a558419a2055b4f783847b0d3548063345e7073c"
     },
     {
       "slug": "breast-pump",
@@ -564,7 +564,7 @@
       "cluster": "travel",
       "published": "2026-09-13",
       "modified": "2026-12-02",
-      "sourceHash": "993024a5609268cee4c643e93abc20d21bfa6e322a98501c4ccdaa92f91fb432"
+      "sourceHash": "497c80f964aad6db5a247224a83963bdd381a73e775ae6c7a47911e3c3cacd69"
     },
     {
       "slug": "camelbak-eddy",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "27e58888c5f3a5f78263aa33bfd91147b5948d96294e88eea4f062340f1538a6"
+      "sourceHash": "ababae609dea8b60588a8f628d9a34775ddda3feb0037b059d2af527f3bf7380"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -629,7 +629,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7f6a602bbce1fec7b635542355badeab83a9900071fc318a23823f666b63f6e3"
+      "sourceHash": "0f96c7ab8eb0b62101dfb9a4fcd8298d9e6969c189d62cacfdf8b3dab77b0d9c"
     },
     {
       "slug": "christmas-gifts-kids",
@@ -750,7 +750,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ab26571e82b4d18503129be4f6f21b98690461339c1d59798878cd2d87bc1966"
+      "sourceHash": "e6f7fb9d6bc86be05e30766f1de166d8d133b4371f1abdc4512a639d456ef2e4"
     },
     {
       "slug": "cubo-ai-baby-monitor",
@@ -937,7 +937,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8e4ffd731eda845b56d635d8010baef6438f8645ad9389325669fc6f341f9589"
+      "sourceHash": "6d17d371a641ed38b306068d91e8e17c09aae956e261659c7cf96a1eefbce844"
     },
     {
       "slug": "early-education",
@@ -1206,7 +1206,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d1e17d604804e097d52debddac058baf42de005d2c6ae2205a922453be909c84"
+      "sourceHash": "f42ebdce57a9f1f9642ce3b20a6c263e89f5d4a52b19c60523f0e837fba11f7f"
     },
     {
       "slug": "first-birthday-party",
@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "4c700433a29ddb2d9f80cad4907ab39e621c122121dd5479b2f8fab646f739e2"
+      "sourceHash": "c37c57c813b6c905769d3e17660e301885c4db2f4171706cdc8a67fdb7d71ff8"
     },
     {
       "slug": "fushan-gifts",
@@ -1329,7 +1329,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c4905ad2f0bf4a1cf8c24b97e3b03cc4a8392e47e91cf21291752ced3d3985f1"
+      "sourceHash": "b3a79b5f8c5be9bc7101d28f6160d1cea97b1fd47e43c5d6d8e583b3e0fcf1a2"
     },
     {
       "slug": "fuxing-park",
@@ -1361,7 +1361,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "11ac64039d91d9c11d34b50f6af3c4f1864d69b26f0f782a7777e3ebbbfeb93c"
+      "sourceHash": "4bd5cafdb4e5ee5be4dc8c90dc36456ee4c9c6fc221db33a06033c127073b472"
     },
     {
       "slug": "giaretti",
@@ -1438,7 +1438,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "f6a9c0ac777acaa620a1a03de804bafdb9d62d005a5c133e44294ffde593879c"
+      "sourceHash": "0f42ba482bcb0a2a6ea7a4af8710b1867ddbc66010807e37122266449e042c0b"
     },
     {
       "slug": "happymoon",
@@ -1484,7 +1484,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "a860c169f7109a0b5e0d3a1d5c81d581c51127a487ba3368d9a06322c184399d"
+      "sourceHash": "3673c2c4362dbc3be287f3df52bee1e8c810451ac263baf1f006fea1f4dcdea5"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1548,7 +1548,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6bb87d690e3c22cd0b7c0db42e7760847b45d3b75789f29ed882665c945a49ac"
+      "sourceHash": "4961c23ae2a7a1761ece29587648130574efce9a285ab2cf0253253dd5044efe"
     },
     {
       "slug": "hummus-breakfast",
@@ -1665,7 +1665,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "47310e3764e1b3a4efe29b2cc0990737ff7da8958cd14d834bec67541919563d"
+      "sourceHash": "f215a49a56398675a1fd1270e72f8d54779029f7197589dc6a4c21f992b6263d"
     },
     {
       "slug": "jan-jul-winter",
@@ -1688,7 +1688,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "488810ce4655dc699736d54dc1a59901d023d1c606b48d9bcf6929f7a02088db"
+      "sourceHash": "3dd49ad9b05df059bb0d2144c22021a240510c05f440205734290dcaa1b160ab"
     },
     {
       "slug": "janod-magnetibook",
@@ -1774,7 +1774,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "10d999f5749bfa7cb37cf3bb08a180e2ee3c68ebcbebcf9053bb04fef1b16c1a"
+      "sourceHash": "cd065fdecd5fe937430173f3c0c52d949ef454c520bf67496ba94d3a724e6411"
     },
     {
       "slug": "kamee",
@@ -1829,7 +1829,37 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6d670b99c702e7db4a69dca9641a4feecb7f31351a65d27532fef965577e94b6"
+      "sourceHash": "fe2ac4ded612223586acebd50f77e75c0f4c40dbd618378ec77fc4ff3d67674b"
+    },
+    {
+      "slug": "kaohsiung-sailing",
+      "url": "https://www.eaglish.store/blog/kaohsiung-sailing/",
+      "title": "高雄港搭帆船到小琉球：帶孩子出海一整天，握舵、下水、揚帆回港",
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 高雄帆船, 高雄港帆船, 小琉球帆船",
+      "productNames": [],
+      "productId": null,
+      "description": "我們家跟亞趣從高雄港搭帆船到小琉球外海的一天：清晨集合、出港過海巡查驗，去程開引擎讓孩子輪流握舵，到小琉球外海綁浮球停船、下水划 SUP，下午升帆靠風開回高雄港。寫這趟適合誰、不適合誰，也說明亞趣 12 月的 3 小時高雄外海帆船怎麼訂。",
+      "image": "/assets/guides/kaohsiung-sailing/cover.webp",
+      "alt": "高雄港搭帆船出海：到小琉球外海玩水、揚帆回港",
+      "cluster": "travel",
+      "relatedArticles": [],
+      "publicationState": "published",
+      "datePrepared": "2026-12-04",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "topics": [
+        "高雄帆船",
+        "高雄港帆船",
+        "小琉球帆船",
+        "親子帆船",
+        "亞趣帆船",
+        "高雄親子旅行"
+      ],
+      "prepared": "2026-12-04",
+      "published": "2026-12-04",
+      "modified": "2026-12-04",
+      "sourceHash": "ce652e60987cbd1b48cbb9909f82ad7228a25e004ca31e31154e016d687a9713"
     },
     {
       "slug": "kenting-kids-2d1n",
@@ -1860,7 +1890,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "9a10c9a3e051b7ed85d0bf999a2f4c456b26a69c8c768d97780f6f6d97dceaf5"
+      "sourceHash": "41a0f349dc2781a157ea456a6dcc35d7bce36bbc93a7edbd30899aa5977c6bb8"
     },
     {
       "slug": "kid-cal",
@@ -2086,7 +2116,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "fd291d4487366ab47917cef13e307e5bfb0986a55adca97ee3aaa457ad2ebe2b"
+      "sourceHash": "6f29df869c4e5451191eb85092095da82a749a42d62cffcd93dfbfada4e49374"
     },
     {
       "slug": "kids-typing",
@@ -2349,7 +2379,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "3cd9328121fe45451d72113431b03d26c9d7324f2875d68039f5e3c3afa0af2e"
+      "sourceHash": "f04648ed83d2fe3134d5ab09a118b27e29a05f363af8b9f856599b50594084ae"
     },
     {
       "slug": "kinyo",
@@ -2372,7 +2402,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "7a91e3597269c0955d6243d006a11186ac937e88c101aee32f3998548b3d7da3"
+      "sourceHash": "0134b3330b1260dfc29fb61b433a1ff1d875a3a11ec6bfd5b98a3c0965fb5df8"
     },
     {
       "slug": "kinyo-adapter",
@@ -2395,7 +2425,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "aeff7292605e82a00d9527176b466e906e41c0d80d41c7ac8aedc5867ab65aac"
+      "sourceHash": "f6bb2327a6166c024462d89c8a80884f75884a34722ca6142eb05a6baa542dde"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2418,7 +2448,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "b736ff3f0209f9886027b123af7419c1fa963f203279794e3bd8d780cd7e8c14"
+      "sourceHash": "1e1e81fad1d9314140881d0cb7c7bdbde73c5c7cf0b5e50d2c6a6005fbf30706"
     },
     {
       "slug": "knsh",
@@ -2492,7 +2522,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a5571930a6a0d1cb02e0a2d268e36214c24facf99470d0abb4c752e3f47b924d"
+      "sourceHash": "d22a5ac3494452b3fda681256091ab08afebc2994bcf185facd5c5b8d0fe6656"
     },
     {
       "slug": "lapo",
@@ -2527,7 +2557,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "210b8dd4ef4937a1dde06b066544614398e93a73b94986ad7745869fb13c07ca"
+      "sourceHash": "9f108c2ea388eadf116ca2d9108be15e81336c376cf8879aba0a363a48b4a681"
     },
     {
       "slug": "leofoo",
@@ -2552,7 +2582,7 @@
       "cluster": "travel",
       "published": "2026-10-02",
       "modified": "2026-12-02",
-      "sourceHash": "8282dd3d9bf078033963a139b5a0021885a03c8f63851ab49cc31f2474207a88"
+      "sourceHash": "9a3624f8c2b8c60041a094a209c9e5ba004b78598950fb8368a9e42352efc741"
     },
     {
       "slug": "leofoo-2d1n",
@@ -2583,7 +2613,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "c1a72d1e488a670929d773a559d61e0b8854c40f534af408984695163c379043"
+      "sourceHash": "ebd0e3d329813c1d3dcad2b229cbdea437c277e91d0660ab4a38d7aa8aaf7aad"
     },
     {
       "slug": "locknlock",
@@ -2604,7 +2634,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "ec926d9f03e2fe0e1cb208fb28cbb318f48b6d3ef8ce61b34ddf3a58f9b91304"
+      "sourceHash": "a25c1a2c5e123b02f712605b3f7cab3fc621a4a3659ca45f01f2bc61b40fd7f6"
     },
     {
       "slug": "luk",
@@ -2658,7 +2688,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "b0b24a75a811f57bf89f30acc085d71a66e8c6399b0b281ecc29a166a89f168b"
+      "sourceHash": "fc68a0731f1cc7c007fd362e5a5b2888e48be36a1e46a6bdbfd475069fb67fd0"
     },
     {
       "slug": "magnetic-tiles",
@@ -2822,7 +2852,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-12-02",
-      "sourceHash": "b3b3bdb5b24ec5c82e206be603c0bf3fb9bd9252b5bc88963eb95136a5ac7a51"
+      "sourceHash": "62de3d2fd4a1b6fa4cbe511ac5085c8478ea5773a612870fdef39f18d8f0791f"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2868,7 +2898,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "85072dff5614e7c9d0011b67647e77be8594140ba946bee66d5a3d46619c9931"
+      "sourceHash": "20b7657bb17e441b01a4d8e5ad3316fe2f4506197371155c7ae72e1fab5ea590"
     },
     {
       "slug": "mr-living",
@@ -2993,7 +3023,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "81b561a3457d273d1b6268b459f9c197565594c59f4e8fac5b61cca10af5a807"
+      "sourceHash": "7a4d041f274da298d0ed3135adf2ad6a546b2cd1ac17b96b3d2cdb94b0f5cd15"
     },
     {
       "slug": "play-mat-guide",
@@ -3103,7 +3133,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "5c54d48308b19585c1bdacef5f9169476bf85a909844ef580ba5b680d2bb8f00"
+      "sourceHash": "f86870f6032ed11a60f11267708e50b28910bff97db6937e9cf910637d8f647a"
     },
     {
       "slug": "puzzle",
@@ -3171,7 +3201,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "7c010317c7bf6fab77b4b4c9333625d653d8121968aaa942c0c8711d55f936e3"
+      "sourceHash": "6d3a48909c9d7d972f4cdcc53ab75d41a96cdb30a3938a7322c1b21c43214453"
     },
     {
       "slug": "qbi",
@@ -3261,7 +3291,7 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "c16c51c29b78b4f35c3cff55b811fe81e11a57ba652f316d51b7573390d26998"
+      "sourceHash": "e0440cf2742247f2f5547661694380b60ce2747cc82b8ca825d474ed4bbe6301"
     },
     {
       "slug": "shinwa-living",
@@ -3304,7 +3334,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "5a5196454ef9962043dfc4efc0259d1889a05c2cbcd20996866bc2670d446f36"
+      "sourceHash": "8d2c6b6894eb0cb89e4839d24cc69ec6651fd8114005e6d5117bc98234478c38"
     },
     {
       "slug": "smart-games",
@@ -3402,7 +3432,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "32d1c70c29d25000907cd4a153190640ce2e7364d045371aa183e523d15fa402"
+      "sourceHash": "f9d29cd015391a130419f9f6725aecad1d75b0fde63fbdce5bedf4982b8ac2e3"
     },
     {
       "slug": "storytime-toys",
@@ -3781,7 +3811,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e006d16a60b218e23a6f805a81ef33997d4ece07a612ab0bd75dd791e851d5f1"
+      "sourceHash": "14407a3fa21d22d98ad2d34e0a238ec9b1eae1cb0e238221bf7d6fa3c6f91ff9"
     },
     {
       "slug": "winter-break-north-taiwan-kids",
@@ -3816,7 +3846,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "3ad8d81e1e333da2a0c38ed7d5734e3880a5f43f50216568cde21e4a81f902fb"
+      "sourceHash": "ec1afd991dc4927837add3708e7521e41ccde2eaa5ab12b1583503d19d394d1c"
     },
     {
       "slug": "yehliu-ocean-world",
@@ -3849,7 +3879,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b0d9cfdcaa59623f4769a6ee9635c315fe2e9b9b72f81cc7d57c1a06436bf296"
+      "sourceHash": "8757c3cf167ed05dd39a0d721c801a69af9fbf54a985089c94f559fb9d2231a6"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -3883,7 +3913,7 @@
       "prepared": "2026-12-01",
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "fe911f076a373c59535529dfca03ee6aa4f319baa16625f40fd7556b9220de62"
+      "sourceHash": "27acb2d4e3513419587285bc5dad2d3e6cfbaa87e9f2b4bfcbf45e303b1f4cdb"
     },
     {
       "slug": "yilan-kids-3d2n",
@@ -3920,7 +3950,7 @@
       "prepared": "2026-12-02",
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "088c4f422c74be49cba4157acdeb996ead393261af0d3fbf179678c6c8ef8f63"
+      "sourceHash": "b6ffab811d160112943bdc781ea0caf8ec275a2908b916118d08a8b975f69f2d"
     },
     {
       "slug": "yilan-rainy-day-kids",
@@ -3954,7 +3984,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "bfba811fe560811653e2b52d6bacb7254ff9cda3ecd751a63abc1cbf5298b409"
+      "sourceHash": "4ecb6f047473e991bf71de602d2ecce29a666da6d2483c765d2b95e47656fb89"
     },
     {
       "slug": "yilan-walden-hotel",
