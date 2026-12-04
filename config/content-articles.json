@@ -1744,7 +1744,9 @@
       "alt": "高雄港搭帆船出海：到小琉球外海玩水、揚帆回港",
       "productNames": [],
       "cluster": "travel",
-      "relatedArticles": [],
+      "relatedArticles": [
+        "kaohsiung-jingyuan"
+      ],
       "publicationState": "published",
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",

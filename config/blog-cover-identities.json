@@ -2810,7 +2810,7 @@
       }
     },
     "/blog/kaohsiung-sailing/": {
-      "identity": "帆船出海",
+      "identity": "搭帆船",
       "image": "/assets/guides/kaohsiung-sailing/cover.webp",
       "imageSha256": "ed1f30cd2566039d888a2234db5a60d509089dc115089d84c6c6d9a629c3110a",
       "source": "/assets/guides/kaohsiung-sailing/cover-source.html",
