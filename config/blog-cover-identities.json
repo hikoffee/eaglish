@@ -2830,6 +2830,28 @@
           1440
         ]
       }
+    },
+    "/blog/klook-discount-code/": {
+      "identity": "Klook",
+      "image": "/assets/guides/klook-discount-code/cover.webp",
+      "imageSha256": "08d455d32968610748bbf12fdce5a3c8c679af5a17d6e6ce1213aa7d42d2b0db",
+      "source": "/assets/guides/klook-discount-code/cover-source.html",
+      "sourceSha256": "876d8e751ed7053ffeb633ad9bdc45cf859e7bb487e96b5e89b0715c03cf32df",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "08d455d32968610748bbf12fdce5a3c8c679af5a17d6e6ce1213aa7d42d2b0db",
+        "mobileCardLegible": true,
+        "note": "野柳海洋世界海底隧道的站內舊照（媽媽推車帶兩兄弟）完整保留在左側；右側卡片「Klook／折扣碼」兩行各自不換行，左右內容不重複。選物誌列表卡在 320/390/768/1440 看過。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-03",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
