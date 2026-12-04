@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "6b7f18cf1d9ae85b9335129d8aa862f6ae2efbd44b291153d3e1807643eed3f0"
+      "sourceHash": "dc5caa32753dc99f8012f5e699cfa94815c4601fbc172481b7c1335018616c1f"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -2085,6 +2085,37 @@
       "sourceHash": "fadccb1cab0ee65508a1e91e36ea158890987fa70571bfe24e6a6097c5476523"
     },
     {
+      "slug": "kids-sunglasses-guide",
+      "url": "https://www.eaglish.store/blog/kids-sunglasses-guide/",
+      "title": "兒童太陽眼鏡需要嗎？幾歲可以戴、UV400 和偏光差在哪",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡, 兒童太陽眼鏡 需要嗎, 寶寶 太陽眼鏡 幾歲",
+      "productNames": [],
+      "productId": null,
+      "description": "兒童太陽眼鏡需要嗎？孩子的眼睛也要擋紫外線，但未滿 6 個月先靠遮蔭。整理寶寶幾歲可以戴、UV400 和鏡片深淺分類、偏光各代表什麼、一體成型軟框和可折鏡腳差在哪、怎麼看戴不戴得住，以及散步、海邊、雪地的需求。",
+      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
+      "alt": "兒童太陽眼鏡：幾歲可以戴、UV400 和偏光差在哪",
+      "cluster": "family",
+      "relatedArticles": [
+        "kietla-kids-sunglasses"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "兒童太陽眼鏡",
+        "兒童太陽眼鏡 需要嗎",
+        "寶寶 太陽眼鏡 幾歲",
+        "兒童太陽眼鏡 UV400",
+        "兒童太陽眼鏡 偏光"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "0ff8cdd66bbfd3c81a21bd73702710f3884d612d31126a9ac770177723421ef2"
+    },
+    {
       "slug": "kids-travel-packing-list",
       "url": "https://www.eaglish.store/blog/kids-travel-packing-list/",
       "title": "帶孩子出國行李清單：推車、收納袋、小睡床、太陽眼鏡怎麼帶",
@@ -2118,7 +2149,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7ae791facba192e594ae7040b3036a35b254464211370df904a236b2aaa483ec"
+      "sourceHash": "713b2a063236f94e997c1c6d93ca5645ff28d25cfbe9a82cee8731d839dfd0f3"
     },
     {
       "slug": "kids-typing",
@@ -2381,7 +2412,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "59bffa313ce4efab8c380e62807165c0a0743ccd2eec43abb991b6bb44a76627"
+      "sourceHash": "3d198556f7e624341437ee9ff611abd7e7c280cb45e2b4462b011c7b774501a5"
     },
     {
       "slug": "kinyo",
@@ -2559,7 +2590,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "4f1b6d35c12b97123a5ff3e80d6ddaedf3e3fb0e4f1f7c4cad0e78e7b406f1d6"
+      "sourceHash": "be6b96367120db32a32030ae8b24090d76dc98e325d6f77f71704ed040d16257"
     },
     {
       "slug": "leofoo",
@@ -3025,7 +3056,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "b8f120d58736a723c8894a881ae693e1fdfb201b222e2c896a93062800277ced"
+      "sourceHash": "963350227542e86387e7dae9abbc1e8619278d4fd7e36ed7a7d900700aeae903"
     },
     {
       "slug": "play-mat-guide",
@@ -3434,7 +3465,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "b87da70ae28b5db488dc240ad673ef28b6db727b0562c7f56cc0b8a850341efd"
+      "sourceHash": "ac5a1f37efa1b1926f729f8a5e6f10dbc884bacab6d8039f964bb53d683f263a"
     },
     {
       "slug": "storytime-toys",

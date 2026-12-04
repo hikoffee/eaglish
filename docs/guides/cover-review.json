@@ -1138,5 +1138,20 @@
       768,
       1440
     ]
+  },
+  "kids-sunglasses-guide": {
+    "identityVisible": true,
+    "imageSha256": "e397d27647a42ce4fb4fb57edff30d21f8f2ddcbbb362adb504a0db5cf99403e",
+    "mobileCardLegible": true,
+    "note": "左欄標題「兒童太陽眼鏡幾歲可以戴」（泛詞入口），右欄兩格：寶寶先遮蔭（在熙配戴照＋商品圖）、大孩子合臉戴得住（在恩配戴照＋商品圖），右欄標題單行；480 寬卡片字可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
