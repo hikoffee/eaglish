@@ -22,9 +22,9 @@ html,body{overflow-x:clip}
   /* Guide articles (build-guides template): the opening widens past the reading column; the headline and the cover share one row, both vertically centred, and the answer runs full width under them, so the hero ends inside the first screen. */
   [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb){display:grid;grid-template-columns:fit-content(600px) minmax(0,1fr);column-gap:56px;align-content:center;width:min(1120px,155%);position:relative;left:50%;transform:translateX(-50%);min-height:calc(100svh - 160px);box-sizing:border-box}
   [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>*{grid-column:1/-1}
-  [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>h1{grid-column:1;grid-row:3;align-self:center;margin-bottom:0}
+  [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>h1{grid-column:1;grid-row:3;align-self:center;margin-bottom:0;text-wrap:wrap}
   [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>.article-cover{grid-column:2;grid-row:3;align-self:center;justify-self:start;width:100%;max-width:560px;height:auto;margin:0}
-  [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>.answer{max-width:44em}
+  [data-hallmark-article].guide-article .article-body>section.opening:has(>.guide-crumb)>:is(.answer,.byline,.guide-crumb,.eyebrow){max-width:44em}
 
   /* Opening copy sits on its own ground so the first section after the hero has weight. */
   [data-hallmark-article] .lede-card{padding:32px 40px;background:var(--ha-ground);border-radius:4px}
