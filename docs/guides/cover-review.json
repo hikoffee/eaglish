@@ -1124,6 +1124,21 @@
       1440
     ]
   },
+  "kaohsiung-sailing": {
+    "identityVisible": true,
+    "imageSha256": "ed1f30cd2566039d888a2234db5a60d509089dc115089d84c6c6d9a629c3110a",
+    "mobileCardLegible": true,
+    "note": "影片 36:38 回航畫格（孩子握舵、另一個孩子坐在艙頂）完整保留在左側，右側卡片「高雄港搭帆船出海」與副標可讀、不和照片重複；選物誌列表卡在 320/390/768/1440 截圖看過，標題可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-04",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "living-room-play-space": {
     "identityVisible": true,
     "imageSha256": "c84440f1ed8b79765716a04548274c675707cf474d60b5e207b49a18ca66b094",

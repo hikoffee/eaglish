@@ -1735,6 +1735,23 @@
       "dateModified": "2026-12-03",
       "datePrepared": "2026-12-03"
     },
+    "kaohsiung-sailing": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 高雄帆船, 高雄港帆船, 小琉球帆船",
+      "title": "高雄港搭帆船到小琉球：帶孩子出海一整天，握舵、下水、揚帆回港",
+      "description": "我們家跟亞趣從高雄港搭帆船到小琉球外海的一天：清晨集合、出港過海巡查驗，去程開引擎讓孩子輪流握舵，到小琉球外海綁浮球停船、下水划 SUP，下午升帆靠風開回高雄港。寫這趟適合誰、不適合誰，也說明亞趣 3 小時的高雄外海帆船怎麼訂。",
+      "image": "/assets/guides/kaohsiung-sailing/cover.webp",
+      "alt": "高雄港搭帆船出海：到小琉球外海玩水、揚帆回港",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "kaohsiung-jingyuan"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "datePrepared": "2026-12-04"
+    },
     "living-room-play-space": {
       "mode": "explainer",
       "intent": "Migrated guide (選購指南): 客廳放電 玩具, 居家放電角落, 居家放電玩具",
