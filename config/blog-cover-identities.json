@@ -2830,6 +2830,28 @@
           1440
         ]
       }
+    },
+    "/blog/solid-food-checklist/": {
+      "identity": "副食品準備清單",
+      "image": "/assets/guides/solid-food-checklist/cover.webp",
+      "imageSha256": "7f30095e071c6587c5b8b30bbb2b925776fa30ae13f81ec806df4ec624249176",
+      "source": "/assets/guides/solid-food-checklist/cover-source.html",
+      "sourceSha256": "813596b50aebc2a0121a0a9a20291d4f921ae5b692cf75649274957778c73d38",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "7f30095e071c6587c5b8b30bbb2b925776fa30ae13f81ec806df4ec624249176",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewedBy": "Grace 寫稿助手（Claude）",
+        "reviewedOn": "2026-12-02",
+        "note": "封面與選物誌列表卡在 320/390/768/1440 用 Playwright 截圖逐張看過：左欄標題兩行不換行、可讀；右欄商品圖與標籤單行，不重複左欄文字。 右欄為 Meroware TAMI、GARY、GINA 商品圖。"
+      }
     }
   }
 }
