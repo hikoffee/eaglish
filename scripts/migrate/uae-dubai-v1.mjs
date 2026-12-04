@@ -77,6 +77,7 @@ const o={
  louvreHours:official('ae-o-louvre-hours','https://www.louvreabudhabi.ae/en/visit/plan-your-visit/opening-times','阿布達比羅浮宮開放時間'),
  louvreExplore:official('ae-o-louvre-explore','https://www.louvreabudhabi.ae/en/explore','阿布達比羅浮宮展覽與兒童博物館'),
  ferrari:official('ae-o-ferrari-hours','https://www.ferrariworldabudhabi.com/en/park-overview/opening-hours','法拉利樂園營業日曆'),
+ ferrariOutdoor:add({id:'ae-o-ferrari-outdoor',kind:'official',url:'https://www.yasisland.com/en/blog/best-time-to-visit-abu-dhabi',label:'亞斯島官方：法拉利樂園戶外雲霄飛車',checkedOn:'2026-12-05',rights:'第一方公開資訊摘要；照片不採用'}),
  zooFaq:official('ae-o-alainzoo-faq','https://www.alainzoo.com/en/plan-your-visit/faq','艾因動物園常見問題'),
  zooHours:official('ae-o-alainzoo-hours','https://www.alainzoo.com/en/plan-your-visit/opening-hours','艾因動物園開放日曆'),
  babKids:official('ae-o-bab-kids-club','https://www.babalshams.com/experiences/kids-club','Bab Al Shams 兒童俱樂部'),
@@ -132,15 +133,15 @@ const places=[
   story:story(['兒童博物館的第一關，是孩子自己在螢幕上一個字母一個字母拼名字。接下來每一關都要自己找答案，媽媽在旁邊忍不住想給提示，工作人員請她「Give the kids some moments.」，讓孩子自己想一下。',
    '這次我們其實只看了建築和兒童博物館，展廳一間都沒進去。最讓我們印象深刻的是工作人員：他們不只打個招呼，是真的主動跟孩子聊天、陪他們玩。'],[c.kids,c.louvreWrap]),
   links:[{label:'羅浮宮參觀資訊',url:'https://www.louvreabudhabi.ae/en/visit-us'},{label:'羅浮宮購票',url:'https://www.louvreabudhabi.ae/en/buy-ticket'}]}),
- place({id:'ferrari-world',stableId:'ae-abu-dhabi-ferrari-world',title:'法拉利樂園：大屋頂下的賽車主題樂園',sectionTitle:'法拉利樂園：大屋頂下的賽車主題樂園',locality:'阿布達比 Yas Island',
-  paragraphs:['法拉利樂園在阿布達比的 Yas Island，整個樂園在一個大屋頂底下，裡面是以法拉利和賽車為主題的遊樂設施，白天再熱也不用曬太陽。',
+ place({id:'ferrari-world',stableId:'ae-abu-dhabi-ferrari-world',title:'法拉利樂園：以室內為主的賽車主題樂園',sectionTitle:'法拉利樂園：以室內為主的賽車主題樂園',locality:'阿布達比 Yas Island',
+  paragraphs:['法拉利樂園位於阿布達比亞斯島（Yas Island），以法拉利和賽車為主題，以室內設施為主。Formula Rossa、Flying Aces 等雲霄飛車在戶外，出發前可查園方當日開放狀況。',
    '刺激的大型雲霄飛車和高塔要身高夠才能玩；年紀小的孩子可以玩兒童雲霄飛車、自己開的小船、兒童碰碰車，還有像童話故事場景的室內設施。'],
-  facts:{what:fact('是什麼','Yas Island 上的法拉利主題樂園，設施都在室內。',[c.ferrari]),
+  facts:{what:fact('是什麼','Yas Island 上的法拉利主題樂園，以室內設施為主；Formula Rossa、Flying Aces 等雲霄飛車在戶外。',[c.ferrari,o.ferrariOutdoor]),
    play:fact('玩什麼','兒童雲霄飛車、孩子自己開的小船、兒童碰碰車和故事場景設施。',[c.rides]),
    arrival:fact('怎麼去','我們前一晚住 Yas Island 的飯店，早上直接過去。',[c.yas,c.ferrari]),
    duration:fact('留多久','我們整個白天都在園內，中午在裡面吃披薩，玩完再開車去艾因。',[c.pizza,c.ferrariWrap]),
    availability:fact('何時能去','官網營業日曆上，2026 年 11 月底是 10:00–19:00。',[o.ferrari]),
-   conditions:fact('炎熱或特殊情況','全室內，熱天也能玩。很多刺激設施有身高限制，我們覺得 120 公分以上的孩子會玩得最盡興。',[c.ferrariWrap])},
+   conditions:fact('炎熱或特殊情況','以室內設施為主，熱天也能玩；Formula Rossa、Flying Aces 等雲霄飛車在戶外，出發前可查園方當日開放狀況。很多刺激設施有身高限制，我們覺得 120 公分以上的孩子會玩得最盡興。',[c.ferrariWrap,o.ferrariOutdoor])},
   story:story(['我們在 Yas Island 官網訂了一晚飯店，訂房送了三張樂園門票。我們 2024 年那次，一張門票大約台幣 2,500 元，等於住宿把門票錢省下來了。',
    '進去先挑孩子能玩的：兒童雲霄飛車、兒童碰碰車，還有孩子自己握方向盤開的小船。中午吃披薩，一片 AED 32、一整個 AED 65，一整個我們根本吃不完。'],[c.ferrari,c.rides,c.pizza]),
   links:[{label:'法拉利樂園營業日曆',url:'https://www.ferrariworldabudhabi.com/en/park-overview/opening-hours'}]}),
@@ -188,7 +189,7 @@ const chapters=[
  {id:'dubai',title:'杜拜：沙漠度假村與哈里發塔',paragraphs:['回到杜拜，我們先在郊區的沙漠度假村住一晚，再住樂高樂園旁的飯店，最後幾天在市區。樂高樂園寫在住宿段落，杜拜相框、水族館和唐人街寫在雨天替換段落。'],sourceIds:[c.babRoom,c.lapita,c.burj],placeIds:['bab-al-shams','burj-khalifa']}
 ];
 const short={'sheikh-zayed-mosque':'謝赫扎耶德大清真寺','louvre-abu-dhabi':'阿布達比羅浮宮','ferrari-world':'法拉利樂園','al-ain-zoo':'艾因動物園','bab-al-shams':'Bab Al Shams 沙漠度假村','burj-khalifa':'哈里發塔'};
-const cardPlay={'sheikh-zayed-mosque':'白色迴廊與禮拜大廳','louvre-abu-dhabi':'穹頂與兒童博物館','ferrari-world':'室內賽車主題樂園','al-ain-zoo':'坐 Safari 車餵長頸鹿','bab-al-shams':'騎駱駝、兒童俱樂部','burj-khalifa':'148 樓觀景與水舞'};
+const cardPlay={'sheikh-zayed-mosque':'白色迴廊與禮拜大廳','louvre-abu-dhabi':'穹頂與兒童博物館','ferrari-world':'賽車主題與兒童設施','al-ain-zoo':'坐 Safari 車餵長頸鹿','bab-al-shams':'騎駱駝、兒童俱樂部','burj-khalifa':'148 樓觀景與水舞'};
 const cardTime={'sheikh-zayed-mosque':'上午','louvre-abu-dhabi':'半天','ferrari-world':'一整天','al-ain-zoo':'半天','bab-al-shams':'住一晚','burj-khalifa':'一個晚上'};
 const sub=(id,title,paragraphs,sourceIds,links=[])=>({id,title,paragraphs,sourceIds,links,...(pics(id).length?{images:pics(id)}:{})});
 
@@ -242,7 +243,7 @@ const city={id:'dubai',countryId:'uae',path,name:'杜拜與阿布達比',english
      {title:'杜拜市區：哈里發塔',description:'白天去杜拜相框或 Dubai Mall 的水族館，晚上上哈里發塔、看塔前水舞。',stops:['burj-khalifa']}]},
    {id:'uae-3-days',label:'三天：阿布達比與杜拜市區',sightseeingDays:3,pace:'compact',note:'住杜拜市區的話，前兩天往返阿布達比各要約 1.5 小時車程。',sourceIds:[c.drive,c.ferrari,c.burj],
     days:[{title:'阿布達比：清真寺與羅浮宮',description:'上午清真寺，下午羅浮宮兒童博物館。',stops:['sheikh-zayed-mosque','louvre-abu-dhabi']},
-     {title:'Yas Island：法拉利樂園',description:'整天在室內的法拉利樂園。',stops:['ferrari-world']},
+     {title:'Yas Island：法拉利樂園',description:'整天在法拉利樂園，熱天以室內設施為主。',stops:['ferrari-world']},
      {title:'杜拜市區：哈里發塔',description:'白天去室內的水族館或杜拜相框，晚上上哈里發塔、看水舞。',stops:['burj-khalifa']}]}
   ]}
 };
