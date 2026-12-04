@@ -19,11 +19,11 @@ html,body{overflow-x:clip}
   [data-hallmark-article] header.hero>.cover{flex:1 1 0;min-height:280px;margin:0 auto;width:100%;max-width:900px}
   [data-hallmark-article] header.hero>.cover img{width:100%;height:100%;max-height:none;object-fit:contain;background:transparent}
 
-  /* Guide articles (build-guides template): the opening widens past the reading column; headline and byline run full width, the answer and the cover sit side by side, so the hero ends inside the first screen. */
-  [data-hallmark-article].guide-article .article-body>section.opening{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:48px;align-content:start;width:min(1120px,155%);position:relative;left:50%;transform:translateX(-50%);min-height:calc(100svh - 160px);box-sizing:border-box}
+  /* Guide articles (build-guides template): the opening widens past the reading column; the headline and the cover share one row, both vertically centred, and the answer runs full width under them, so the hero ends inside the first screen. */
+  [data-hallmark-article].guide-article .article-body>section.opening{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:56px;align-content:center;width:min(1120px,155%);position:relative;left:50%;transform:translateX(-50%);min-height:calc(100svh - 160px);box-sizing:border-box}
   [data-hallmark-article].guide-article .article-body>section.opening>*{grid-column:1/-1}
-  [data-hallmark-article].guide-article .article-body>section.opening>.answer{grid-column:1}
-  [data-hallmark-article].guide-article .article-body>section.opening>.article-cover{grid-column:2;align-self:start;width:100%;height:auto;margin-top:0}
+  [data-hallmark-article].guide-article .article-body>section.opening>h1{grid-column:1;grid-row:3;align-self:center;margin-bottom:0}
+  [data-hallmark-article].guide-article .article-body>section.opening>.article-cover{grid-column:2;grid-row:3;align-self:center;width:100%;height:auto;margin:0}
 
   /* Opening copy sits on its own ground so the first section after the hero has weight. */
   [data-hallmark-article] .lede-card{padding:32px 40px;background:var(--ha-ground);border-radius:4px}
