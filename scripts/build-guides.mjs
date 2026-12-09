@@ -27,6 +27,7 @@ export function checkGuide(g, today = taipeiToday()) {
   if (!existsSync(root + g.cover.photo.slice(1))) throw Error(`guides: ${g.slug} 封面照片不存在 ${g.cover.photo}`);
   if (g.kind === 'travel') for (const k of ['county', 'place']) if (!g[k]) throw Error(`guides: ${g.slug} 旅遊文缺 ${k}`);
   if (g.kind === 'travel') for (const k of ['name', 'mapsQuery', 'checkedOn', 'facts']) if (!g.place[k]) throw Error(`guides: ${g.slug} place 缺 ${k}`);
+  for (const a of inlineHtml(g).match(AFF_A) || []) if (!a.includes(`rel="${AFF_REL}"`) || !a.includes('target="_blank"')) throw Error(`guides: ${g.slug} 正文聯盟連結要 target="_blank" rel="${AFF_REL}"：${a}`);
   checkModified(g, today);
 }
 const isTravel = g => g.kind === 'travel';
@@ -53,6 +54,11 @@ const bylineDate = g => g.legacy
   : `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>${modified(g) !== published(g) ? `｜更新 <time datetime="${modified(g)}">${modified(g).replaceAll('-', '/')}</time>` : ''}`;
 const AFF_DISCLOSURE = '本文含聯盟連結，透過連結購買我們可能獲得分潤，價格不變。';
 const AFF_REL = 'sponsored nofollow noopener';
+// 正文裡的聯盟連結（Hiram 12/09：沒開團的文章要有聯盟連結、散在文中）。Klook／KKday／Agoda 的連結都要標 sponsored，頁尾要有揭露。
+const AFF_A = /<a\b[^>]*href="https:\/\/(?:[\w-]+\.)*(?:klook|kkday|agoda)\.com[^"]*"[^>]*>/g;
+const inlineHtml = g => [g.answer, ...g.sections.map(s => s[3]), ...g.faq.map(f => f[2] || '')].join('');
+export const hasInlineAff = g => (inlineHtml(g).match(AFF_A) || []).length > 0;
+const hasAff = g => !!g.book || hasInlineAff(g);
 const mapsUrl = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
 const url = g => `/blog/${g.slug}/`;
 const coverPath = g => `/assets/guides/${g.slug}/cover.webp`;
@@ -75,8 +81,8 @@ export function page(g) {
   const plan = isTravel(g) ? `<section id="plan" data-editorial-section><p class="section-label">${n(S.length)}・出發前</p><h2>出發前看一下</h2><dl class="guide-facts">${P.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl><p class="guide-plan-links"><a href="${attr(mapsUrl(P.mapsQuery))}" target="_blank" rel="noopener noreferrer">Google 地圖 ↗</a>${P.officialUrl ? `<a href="${attr(P.officialUrl)}" target="_blank" rel="noopener noreferrer">官方網站 ↗</a>` : ''}<a href="/trip/taiwan/">更多台灣親子景點 →</a></p><p class="guide-aff-note">${P.note ? esc(P.note) : `營業時間和票價是 ${esc(P.checkedOn)} 對照官網整理。`}</p></section>` : '';
   const faq = `<section id="faq" data-editorial-section><p class="section-label">${n(S.length + (isTravel(g) ? 1 : 0) + off + (g.nearby ? 1 : 0) + (g.book ? 1 : 0))}・常見問題</p><h2>常見問題</h2>${g.faq.map(([q, a, html]) => `<details><summary>${esc(q)}</summary><p>${html || esc(a)}</p></details>`).join('')}</section>`;
   const related = (g.related || []).length ? `<section id="series" data-editorial-section><p class="section-label">延伸閱讀</p><h2>接著讀</h2><ul class="guide-related">${g.related.map(([href, t]) => `<li><a href="${attr(href)}">${esc(t)}</a></li>`).join('')}</ul></section>` : '';
-  // 沒有綁團購的知識文：底部放 LINE 開團提醒和買物社入口（floating-offer.js 讓它在讀到一半時浮起來）。
-  const offer = `<section id="offer" class="purchase" data-editorial-section><p class="section-label">開團提醒</p><h2>想等我們下一次開團？</h2><p>我們會把用過、覺得值得的東西整理成團購。加入 LINE 社群，開團時第一時間通知你；也可以先到買物社看現在正在開團的好物。</p><a class="line-notify" href="${LINE_COMMUNITY}" target="_blank" rel="noopener noreferrer" data-line-notify="guide_offer" data-line-product="${attr(g.slug)}">開團通知我・加入 LINE<span aria-hidden="true">↗</span></a><a class="offer-link" href="/#catalog">看正在開團的好物 ↗</a></section>`;
+  // 每篇指南底部都放 LINE 開團提醒（Hiram 12/09：聯盟連結和「加入 LINE 社群，關注下次的開團」並列）；floating-offer.js 讓它在讀到一半時浮起來。
+  const offer = `<section id="offer" class="purchase" data-editorial-section><p class="section-label">開團提醒</p><h2>想等我們下一次開團？</h2><p>${hasAff(g) ? '現在想訂，可以用上面的連結；想等我們開團，加入我們的 LINE 社群，關注下次的開團，開團時第一時間通知你。' : '我們會把用過、覺得值得的東西整理成團購。加入 LINE 社群，開團時第一時間通知你；也可以先到買物社看現在正在開團的好物。'}</p><a class="line-notify" href="${LINE_COMMUNITY}" target="_blank" rel="noopener noreferrer" data-line-notify="guide_offer" data-line-product="${attr(g.slug)}">開團通知我・加入 LINE<span aria-hidden="true">↗</span></a><a class="offer-link" href="/#catalog">看正在開團的好物 ↗</a></section>`;
   const canonical = ORIGIN + url(g);
   const titleTag = `${g.title}｜鷹家選物誌`;
   const ld = {'@context': 'https://schema.org', '@graph': [
@@ -103,8 +109,8 @@ ${sections}
 
 ${plan}${nearby}${book}
 ${faq}
-${isTrip(g) || g.book ? '' : offer}
-${related}${g.book ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AFF_DISCLOSURE)}</p>` : ''}
+${offer}
+${related}${hasAff(g) ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AFF_DISCLOSURE)}</p>` : ''}
 </div></article></main>
 </body></html>
 `;
