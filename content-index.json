@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "4e6d477485b86669c9375a7eb930faa674a2271f8172c74987bda53b2f8b8567"
+      "sourceHash": "fb911f81d6f076bb2b5c3122b61d6c7690a41c6cff3ebbcd2d3bf2df65768170"
     },
     {
       "slug": "aisenuo-scissors",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "dc5caa32753dc99f8012f5e699cfa94815c4601fbc172481b7c1335018616c1f"
+      "sourceHash": "6b7f18cf1d9ae85b9335129d8aa862f6ae2efbd44b291153d3e1807643eed3f0"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1438,7 +1438,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "0c02612550685200e8c612811273f54f9c364c49e1e06b5619835105b7ff8709"
+      "sourceHash": "36b8857b02c9ae9d6fef7983ea421cb52f04f8eb793c35d3363e772118a6309c"
     },
     {
       "slug": "happymoon",
@@ -1688,7 +1688,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "b93e04622a35949d9a06f359d2e5b7124f7d163aed9abac35292f6294e1f26f0"
+      "sourceHash": "1173a1930e072124be12027640e8f7906ecf2ea7dea74a2575d275db611c3866"
     },
     {
       "slug": "janod-magnetibook",
@@ -1774,7 +1774,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "6c44c703fd395f4b8052fc1c021fb47c3549b2a262d33261a76040d74f2d9430"
+      "sourceHash": "9651209324dbdfb8e4720b29e1d62e2df13f91f141848e606e6c5c9791312efd"
     },
     {
       "slug": "kamee",
@@ -2085,37 +2085,6 @@
       "sourceHash": "fadccb1cab0ee65508a1e91e36ea158890987fa70571bfe24e6a6097c5476523"
     },
     {
-      "slug": "kids-sunglasses-guide",
-      "url": "https://www.eaglish.store/blog/kids-sunglasses-guide/",
-      "title": "兒童太陽眼鏡需要嗎？幾歲可以戴、UV400 和偏光差在哪",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 兒童太陽眼鏡, 兒童太陽眼鏡 需要嗎, 寶寶 太陽眼鏡 幾歲",
-      "productNames": [],
-      "productId": null,
-      "description": "兒童太陽眼鏡需要嗎？孩子的眼睛也要擋紫外線，但未滿 6 個月先靠遮蔭。整理寶寶幾歲可以戴、UV400 和鏡片深淺分類、偏光各代表什麼、一體成型軟框和可折鏡腳差在哪、怎麼看戴不戴得住，以及散步、海邊、雪地的需求。",
-      "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
-      "alt": "兒童太陽眼鏡：幾歲可以戴、UV400 和偏光差在哪",
-      "cluster": "family",
-      "relatedArticles": [
-        "kietla-kids-sunglasses"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "兒童太陽眼鏡",
-        "兒童太陽眼鏡 需要嗎",
-        "寶寶 太陽眼鏡 幾歲",
-        "兒童太陽眼鏡 UV400",
-        "兒童太陽眼鏡 偏光"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "0ff8cdd66bbfd3c81a21bd73702710f3884d612d31126a9ac770177723421ef2"
-    },
-    {
       "slug": "kids-travel-packing-list",
       "url": "https://www.eaglish.store/blog/kids-travel-packing-list/",
       "title": "帶孩子出國行李清單：推車、收納袋、小睡床、太陽眼鏡怎麼帶",
@@ -2149,7 +2118,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "713b2a063236f94e997c1c6d93ca5645ff28d25cfbe9a82cee8731d839dfd0f3"
+      "sourceHash": "7ae791facba192e594ae7040b3036a35b254464211370df904a236b2aaa483ec"
     },
     {
       "slug": "kids-typing",
@@ -2412,7 +2381,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "3d198556f7e624341437ee9ff611abd7e7c280cb45e2b4462b011c7b774501a5"
+      "sourceHash": "c881370be4bbc0d2b627c1732b4dd3b34107f8079294e1e26652038cce719f4c"
     },
     {
       "slug": "kinyo",
@@ -2458,7 +2427,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "7d8074702290388be3609de9d1f561de5133983da36ab74413bdc92947f6877a"
+      "sourceHash": "32d3dcbb77a58f9444212c66bed9d2e72e4a850013208687939a5e4bae532fd6"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2481,7 +2450,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "96f79e01d5a5c10645e2026598a4b30843863f8ab9761918d2eeba5167d0646e"
+      "sourceHash": "810dec98cbd11090dbd8152e4913a20cdea6ca496674c38c3b704c63683c8314"
     },
     {
       "slug": "knsh",
@@ -2578,7 +2547,7 @@
       "publicationState": "published",
       "datePrepared": "2026-11-29",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-09",
       "topics": [
         "行動電源怎麼選",
         "行動電源搭飛機",
@@ -2589,8 +2558,8 @@
       ],
       "prepared": "2026-11-29",
       "published": "2026-11-29",
-      "modified": "2026-12-03",
-      "sourceHash": "be6b96367120db32a32030ae8b24090d76dc98e325d6f77f71704ed040d16257"
+      "modified": "2026-12-09",
+      "sourceHash": "1a4f6ff914423d8d9042cd804917677686023a7a5addf74b3c6681bb129c9ac4"
     },
     {
       "slug": "leofoo",
@@ -2667,7 +2636,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "3c4078850e126340e9edd031f903d4ae0bd92e211808fc3631ccf49faadbd933"
+      "sourceHash": "598bf9db6af7f3739ae9e706d9c3f530ca1dc6bec2bbd88855a8860707718825"
     },
     {
       "slug": "luk",
@@ -2885,7 +2854,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-12-02",
-      "sourceHash": "0bda622f558de91a08fca1023f1d0b6e229fdb83c04e1104c04353950bd1919c"
+      "sourceHash": "423a3253ea0798335e3dc4e36df18ec30912fa56954eea98ee80b1637dba3195"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2931,7 +2900,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "ed8102c44f81627b95eb3ead17c52e53fafd8fbc08821f500c4a8b446bb738c5"
+      "sourceHash": "aedc326e06353b2c85f795e7a4d987595078a967a398309100bc0b6eb581872c"
     },
     {
       "slug": "mr-living",
@@ -3056,7 +3025,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "963350227542e86387e7dae9abbc1e8619278d4fd7e36ed7a7d900700aeae903"
+      "sourceHash": "adad30bec42a04c23271cb613466ea9d144f9907d65b7c6416e5c5c65f4cdcb3"
     },
     {
       "slug": "play-mat-guide",
@@ -3367,7 +3336,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "135ab99a86478aada774ada2267402b2a13e26466e40a54864f21c0e911efedd"
+      "sourceHash": "d46130e71796f43ec76f898782ba19109c368b1d012600eee475c45d02fa46b7"
     },
     {
       "slug": "smart-games",
@@ -3465,7 +3434,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "ac5a1f37efa1b1926f729f8a5e6f10dbc884bacab6d8039f964bb53d683f263a"
+      "sourceHash": "6405194505ac0eea3e03324ed04ad4725d542f1d7c66222f38bf3ecb7116c30b"
     },
     {
       "slug": "storytime-toys",
