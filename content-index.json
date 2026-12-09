@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "10345d2a55843adc7aeb323987c060812b0d8df90f8c46ee0dfc75537a8a2bf1"
+      "sourceHash": "fb911f81d6f076bb2b5c3122b61d6c7690a41c6cff3ebbcd2d3bf2df65768170"
     },
     {
       "slug": "aisenuo-scissors",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2f183df9922d625566dc277e659cf981875f04e995b5d5043469d3d287167822"
+      "sourceHash": "6b7f18cf1d9ae85b9335129d8aa862f6ae2efbd44b291153d3e1807643eed3f0"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1438,7 +1438,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "73eb17eb95c7f29a9bf132c7a7318067242a6b85ef3d8f56a59b72d53974453d"
+      "sourceHash": "36b8857b02c9ae9d6fef7983ea421cb52f04f8eb793c35d3363e772118a6309c"
     },
     {
       "slug": "happymoon",
@@ -1688,7 +1688,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "b93e04622a35949d9a06f359d2e5b7124f7d163aed9abac35292f6294e1f26f0"
+      "sourceHash": "1173a1930e072124be12027640e8f7906ecf2ea7dea74a2575d275db611c3866"
     },
     {
       "slug": "janod-magnetibook",
@@ -1774,7 +1774,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "e4ed20610a404f26f190db5ef0718d7ff58ae957ae333768aad25d20e434d38f"
+      "sourceHash": "9651209324dbdfb8e4720b29e1d62e2df13f91f141848e606e6c5c9791312efd"
     },
     {
       "slug": "kamee",
@@ -2118,42 +2118,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "0e5dc06fc2706b9ada18da3019577cb23599355461195a9d02dde2473ad4a16c"
-    },
-    {
-      "slug": "kids-trip-charging",
-      "url": "https://www.eaglish.store/blog/kids-trip-charging/",
-      "title": "帶小孩出遊充電怎麼準備：行動電源、充電線、萬國轉接頭怎麼帶",
-      "mode": "explainer",
-      "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",
-      "productNames": [],
-      "productId": null,
-      "description": "帶小孩出遊行動電源要帶多大？先算這趟要充幾台、離開插座多久，再決定行動電源、充電線和萬國轉接頭。整理出門一天、過夜、出國各要準備什麼，行動電源怎麼看容量和能不能登機，轉接頭為什麼不會變壓。",
-      "image": "/assets/guides/kids-trip-charging/cover.webp",
-      "alt": "帶小孩出遊充電：行動電源、充電線、萬國轉接頭",
-      "cluster": "family",
-      "relatedArticles": [
-        "guxon",
-        "kinyo-adapter",
-        "kinyo-travel-pot",
-        "flying-with-baby"
-      ],
-      "publicationState": "published",
-      "datePrepared": "2026-12-02",
-      "datePublished": "2026-12-02",
-      "dateModified": "2026-12-02",
-      "topics": [
-        "帶小孩出遊 行動電源",
-        "親子出遊充電",
-        "萬國轉接頭 怎麼選",
-        "行動電源 容量",
-        "GUXON 極方塊",
-        "KINYO 萬國轉接頭"
-      ],
-      "prepared": "2026-12-02",
-      "published": "2026-12-02",
-      "modified": "2026-12-02",
-      "sourceHash": "350bbf44a4e14db3a9f46b2afc2b1a89bd1596c8c92e04d8994c74c7f7ea2180"
+      "sourceHash": "7ae791facba192e594ae7040b3036a35b254464211370df904a236b2aaa483ec"
     },
     {
       "slug": "kids-typing",
@@ -2416,7 +2381,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "59bffa313ce4efab8c380e62807165c0a0743ccd2eec43abb991b6bb44a76627"
+      "sourceHash": "c881370be4bbc0d2b627c1732b4dd3b34107f8079294e1e26652038cce719f4c"
     },
     {
       "slug": "kinyo",
@@ -2462,7 +2427,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "34c5c76a44e348df9e788df8c67c11e3cf5681542bf12fe158bd9d4cc79b21dd"
+      "sourceHash": "32d3dcbb77a58f9444212c66bed9d2e72e4a850013208687939a5e4bae532fd6"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2485,7 +2450,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "632601a2c6f2355b576ba90a67f70e29bcb87ec4debcca5906f5a6cd51d21434"
+      "sourceHash": "810dec98cbd11090dbd8152e4913a20cdea6ca496674c38c3b704c63683c8314"
     },
     {
       "slug": "knsh",
@@ -2582,7 +2547,7 @@
       "publicationState": "published",
       "datePrepared": "2026-11-29",
       "datePublished": "2026-11-29",
-      "dateModified": "2026-12-03",
+      "dateModified": "2026-12-09",
       "topics": [
         "行動電源怎麼選",
         "行動電源搭飛機",
@@ -2593,8 +2558,8 @@
       ],
       "prepared": "2026-11-29",
       "published": "2026-11-29",
-      "modified": "2026-12-03",
-      "sourceHash": "fd592f26e951982f1b58fa2505a1ada5214c98dab3f242fcdb216370e079da15"
+      "modified": "2026-12-09",
+      "sourceHash": "1a4f6ff914423d8d9042cd804917677686023a7a5addf74b3c6681bb129c9ac4"
     },
     {
       "slug": "leofoo",
@@ -2671,7 +2636,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "3c4078850e126340e9edd031f903d4ae0bd92e211808fc3631ccf49faadbd933"
+      "sourceHash": "598bf9db6af7f3739ae9e706d9c3f530ca1dc6bec2bbd88855a8860707718825"
     },
     {
       "slug": "luk",
@@ -2889,7 +2854,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-12-02",
-      "sourceHash": "0bda622f558de91a08fca1023f1d0b6e229fdb83c04e1104c04353950bd1919c"
+      "sourceHash": "423a3253ea0798335e3dc4e36df18ec30912fa56954eea98ee80b1637dba3195"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2935,7 +2900,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "ed8102c44f81627b95eb3ead17c52e53fafd8fbc08821f500c4a8b446bb738c5"
+      "sourceHash": "aedc326e06353b2c85f795e7a4d987595078a967a398309100bc0b6eb581872c"
     },
     {
       "slug": "mr-living",
@@ -3060,7 +3025,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "b8f120d58736a723c8894a881ae693e1fdfb201b222e2c896a93062800277ced"
+      "sourceHash": "adad30bec42a04c23271cb613466ea9d144f9907d65b7c6416e5c5c65f4cdcb3"
     },
     {
       "slug": "play-mat-guide",
@@ -3371,7 +3336,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "135ab99a86478aada774ada2267402b2a13e26466e40a54864f21c0e911efedd"
+      "sourceHash": "d46130e71796f43ec76f898782ba19109c368b1d012600eee475c45d02fa46b7"
     },
     {
       "slug": "smart-games",
@@ -3469,7 +3434,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "7fc9d3c1604faae972e7b9894fe6cc3a1d23f29f47c8406b157bad73e1f9a156"
+      "sourceHash": "6405194505ac0eea3e03324ed04ad4725d542f1d7c66222f38bf3ecb7116c30b"
     },
     {
       "slug": "storytime-toys",

@@ -20,6 +20,26 @@ test('lapo：100–160Wh 那句出現在開頭、正文、讀者 FAQ 和生成�
   assert.ok(text(html).includes(WH), '正式頁');
 });
 
+// LAPO-DGR-2027（Kingdom PR #1 #7511662312）：IATA 第 68 版 2027-01-01 生效，§2.3.1.4 超過 100Wh 的鋰離子行動電源不得由旅客攜帶。
+// 2026 年依航空申請的例外要標明只到 2026 年底；剛好 100Wh 不算「超過」；不寫成台灣法令或所有航空已改。
+const Y2026 = '2026 年 12 月 31 日前，' + WH;
+const Y2027 = '2027 年 1 月 1 日起，依 IATA 第 68 版規範，超過 100Wh 的鋰離子行動電源不得由旅客攜帶，2026 年可向執飛航空申請的例外不再沿用。這是行動電源規則，不是相機等設備的一般備用電池規則；出發前仍請查實際執飛航空的規定。';
+test('lapo：2026 例外標明適用到 2026 年底，2027 起超過 100Wh 不能帶，四處同步', () => {
+  for (const [label, t] of [['開頭', text(g.answer)], ['讀者 FAQ', g.faq.map(([, a]) => a).join('\n')], ['生成 FAQPage', faqLd], ['正式頁', text(html)]]) {
+    assert.ok(t.includes(Y2026), `${label}：2026 例外要帶日期`);
+    assert.ok(t.includes(Y2027), `${label}：2027 規定`);
+  }
+  const fly = text(sec('fly')[3]);
+  assert.ok(fly.includes(Y2026), '搭飛機正文：2026 例外要帶日期');
+  assert.match(fly, /2027 年 1 月 1 日起，超過 100Wh 不能帶：依 IATA 2027 年版《危險物品規則》（第 68 版，重點 §2\.3\.1\.4），超過 100Wh 的鋰離子行動電源不得由旅客攜帶/);
+  assert.match(sec('fly')[3], /href="https:\/\/www\.iata\.org\/dgr-updates"/);
+  assert.match(sec('fly')[3], /href="https:\/\/www\.iata\.org\/contentassets\/9dece0d6bb3c41d2bd95456b18215908\/dgr-68-en-significant-changes\.pdf"/);
+  assert.match(text(g.answer), /100Wh 以下可以帶/, '剛好 100Wh 不算超過');
+  assert.match(text(g.answer), /10,000mAh 大約 37Wh，在 100Wh 以下/, 'LaPO 不受新上限影響');
+  const all = text(JSON.stringify(g)) + text(html);
+  assert.doesNotMatch(all, /(台灣|民航局|法令).{0,12}2027|2027.{0,30}(台灣法令|民航局規定|所有航空)/, '不寫成台灣法令或所有航空已改');
+});
+
 test('lapo：不把華航「備用電池」表當成行動電源規定，不再寫 100–160Wh 經航空公司同意就能帶', () => {
   const all = text(JSON.stringify(g));
   assert.doesNotMatch(all, /超過 100Wh ?(到|、不超過) ?160Wh[，,]?\s*要(先經)?航空公司同意/);
