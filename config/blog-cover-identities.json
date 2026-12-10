@@ -2830,6 +2830,28 @@
           1440
         ]
       }
+    },
+    "/blog/guishan-island/": {
+      "identity": "龜山島",
+      "image": "/assets/guides/guishan-island/cover.webp",
+      "imageSha256": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+      "source": "/assets/guides/guishan-island/cover-source.html",
+      "sourceSha256": "27b1dd42f5e9db3465618f270d1c84924642b79ba42b3948ac270c3895947911",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+        "mobileCardLegible": true,
+        "note": "影片畫格（YouTube 公開中段畫格，媽媽抱著老三在船上、背景是海）裁掉燒入字幕後完整放在左側，右側卡片「龜山島 出海看海豚」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-10",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
