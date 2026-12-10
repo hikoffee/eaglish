@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 190,
+    "pages": 191,
     "blocking": 0,
     "warnings": 53,
     "total": 53
@@ -18,7 +18,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 14242
+      "index": 14253
     },
     {
       "level": "warn",
@@ -32,7 +32,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13473
+      "index": 13462
     },
     {
       "level": "warn",
@@ -102,7 +102,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 12218
+      "index": 12226
     },
     {
       "level": "warn",
@@ -116,7 +116,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 12304
+      "index": 12312
     },
     {
       "level": "warn",
