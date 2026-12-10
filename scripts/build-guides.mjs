@@ -27,7 +27,11 @@ export function checkGuide(g, today = taipeiToday()) {
   if (!existsSync(root + g.cover.photo.slice(1))) throw Error(`guides: ${g.slug} 封面照片不存在 ${g.cover.photo}`);
   if (g.kind === 'travel') for (const k of ['county', 'place']) if (!g[k]) throw Error(`guides: ${g.slug} 旅遊文缺 ${k}`);
   if (g.kind === 'travel') for (const k of ['name', 'mapsQuery', 'checkedOn', 'facts']) if (!g.place[k]) throw Error(`guides: ${g.slug} place 缺 ${k}`);
-  for (const a of inlineHtml(g).match(AFF_A) || []) if (!a.includes(`rel="${AFF_REL}"`) || !a.includes('target="_blank"')) throw Error(`guides: ${g.slug} 正文聯盟連結要 target="_blank" rel="${AFF_REL}"：${a}`);
+  for (const a of inlineHtml(g).match(AFF_A) || []) {
+    const rel = (a.match(/\brel="([^"]*)"/) || [, ''])[1].split(/\s+/);
+    if (!AFF_REL.split(' ').every(t => rel.includes(t)) || !a.includes('target="_blank"')) throw Error(`guides: ${g.slug} 正文聯盟連結要 target="_blank"，rel 要含 ${AFF_REL}：${a}`);
+  }
+  if (hasInlineAff(g) && !disclosureText(g).includes('本文含聯盟連結') && !inlineHtml(g).includes('guide-aff-note')) throw Error(`guides: ${g.slug} 正文有聯盟連結，揭露要含「本文含聯盟連結」`);
   checkModified(g, today);
 }
 const isTravel = g => g.kind === 'travel';
@@ -54,11 +58,19 @@ const bylineDate = g => g.legacy
   : `<time datetime="${g.published}">${g.published.replaceAll('-', '/')}</time>${modified(g) !== published(g) ? `｜更新 <time datetime="${modified(g)}">${modified(g).replaceAll('-', '/')}</time>` : ''}`;
 const AFF_DISCLOSURE = '本文含聯盟連結，透過連結購買我們可能獲得分潤，價格不變。';
 const AFF_REL = 'sponsored nofollow noopener';
-// 正文裡的聯盟連結（Hiram 12/09：沒開團的文章要有聯盟連結、散在文中）。Klook／KKday／Agoda 的連結都要標 sponsored，頁尾要有揭露。
-const AFF_A = /<a\b[^>]*href="https:\/\/(?:[\w-]+\.)*(?:klook|kkday|agoda)\.com[^"]*"[^>]*>/g;
+// 正文裡的聯盟連結（Hiram 12/09：沒開團的文章要有聯盟連結、散在文中）。Klook／KKday／Agoda／momo／蝦皮／通路王與聯盟網短網址的連結都要標 sponsored，頁尾要有揭露。
+const AFF_A = /<a\b[^>]*href="https:\/\/(?:[\w-]+\.)*(?:klook\.com|kkday\.com|agoda\.com|momoshop\.com\.tw|shopee\.tw|whitehippo\.net|buyforfun\.biz|easyfun\.biz|dreamstore\.info|shopsquare\.co|iorange\.biz|oeya\.com\.tw|gamepark\.com\.tw|getcubo\.com)[^"]*"[^>]*>/g;
 const inlineHtml = g => [g.answer, ...g.sections.map(s => s[3]), ...g.faq.map(f => f[2] || '')].join('');
 export const hasInlineAff = g => (inlineHtml(g).match(AFF_A) || []).length > 0;
 const hasAff = g => !!g.book || hasInlineAff(g);
+// 正文有聯盟連結時，標準句一定要在；頁面自訂的揭露（團購、合作招待）接在後面。
+// 正文已有自己的揭露句（guide-aff-note）且沒有自訂揭露的頁面，不再重複。
+export const disclosureText = g => {
+  if (!hasAff(g)) return '';
+  if (!hasInlineAff(g)) return g.disclosure || AFF_DISCLOSURE;
+  if (!g.disclosure) return inlineHtml(g).includes('guide-aff-note') ? '' : AFF_DISCLOSURE;
+  return g.disclosure.includes('本文含聯盟連結') ? g.disclosure : AFF_DISCLOSURE + g.disclosure;
+};
 const mapsUrl = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
 const url = g => `/blog/${g.slug}/`;
 const coverPath = g => `/assets/guides/${g.slug}/cover.webp`;
@@ -110,7 +122,7 @@ ${sections}
 ${plan}${nearby}${book}
 ${faq}
 ${offer}
-${related}${hasAff(g) ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AFF_DISCLOSURE)}</p>` : ''}
+${related}${disclosureText(g) ? `\n<p class="itinerary-disclosure">${esc(disclosureText(g))}</p>` : ''}
 </div></article></main>
 </body></html>
 `;
