@@ -189,7 +189,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9e97a50614b6c4d9d62a0dc734f30b8c41c98bd16228cc091a0678d7566f3c28"
+      "sourceHash": "9a6fe1be80df2e2e1deecefb59bcc41fe880eec858a95671bfd3cd007c1539d3"
     },
     {
       "slug": "baby-feeding-gear",
@@ -225,7 +225,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "e0113377934d045e199f7dfe956b5ee7a8f5005f2de66c80a089f970fe81dab2"
+      "sourceHash": "69beb5437b904d0fef6df0d2c75f64a42f4492bf21f529215fa0cf048fb080cf"
     },
     {
       "slug": "baby-talk-talk",
@@ -259,7 +259,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b887c18a96b5cf6332a3b83698ed805eb4f4cc5457154f628c6b2dc73209c76c"
+      "sourceHash": "765243ed0ea5395e078ee2bcb2911e591d6a40ffa72e6084bd8ee184c28268f2"
     },
     {
       "slug": "bambiland",
@@ -453,7 +453,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e2feeff94f7f0d4ebd23bc17b8ac2fb1f282bd7867e50bce5e966d870f96ec9e"
+      "sourceHash": "91f5eec4c4f9a3acd63d2c3e6b9c6540e352f3678bb1427ad4d977da6a17da76"
     },
     {
       "slug": "bruno-iron",
@@ -508,7 +508,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "498c914502b5ee878c25d1d96fa87b6b08ecd00e4aa29a881e30a8806ca143cd"
+      "sourceHash": "3814baebd4e6bc54054a94c4bd235358311e93dcb674796166ff5913bde2c24a"
     },
     {
       "slug": "buddyphones",
@@ -718,7 +718,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "cfd4cdc9827235206c8e3983f785d5645ba7b0d45adca7f3ab2d07df583a7b4e"
+      "sourceHash": "e72347c459615ed063877826fa2c36e3b272c7d8a410e210cd7bca090db7828f"
     },
     {
       "slug": "cpc-museum",
@@ -783,7 +783,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "274f42cdf7eadc1e0ebc9c3c6e7e09c3711a04edb96b33d5544536d8efd233ac"
+      "sourceHash": "1d1b2e8a6217ab2efb76c10b87a1747522cb85639bb2797b4db0fe04efaf5176"
     },
     {
       "slug": "diaper-rash",
@@ -817,7 +817,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c1ff74d93915e1cc548aa360cade13f0786155e92f63f85ba61f4aea00cb211f"
+      "sourceHash": "f909194f21eeb8c6054b05ad1adb40ada2d52f1bec699017dacfe933189d64ab"
     },
     {
       "slug": "dirty-but-healthy",
@@ -851,7 +851,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2d904094ffdcbc84ba3b9ec073f5e82c6192221936929f9d77a79f53547550c2"
+      "sourceHash": "de0235905be2966c2f6ad72695d7e04397d94422ae1547f03673fbf1dd590cfd"
     },
     {
       "slug": "done-by-deer",
@@ -871,7 +871,7 @@
       "cluster": null,
       "published": "2026-10-22",
       "modified": "2026-10-22",
-      "sourceHash": "a27b01376f66a40df589197cb8b0b4d529cdc1615475309b86e96e3b3fd361c7"
+      "sourceHash": "fdaf46d7bf37c278e477ba61d9e2c73b0dcd7b0359461c6f9b75da1b50ae26ea"
     },
     {
       "slug": "dust-mite-vacuum",
@@ -1003,7 +1003,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b906ea4998f5844fbe907e8a7733d3dc402e69cca484538bd5c632233cd04a86"
+      "sourceHash": "09b2e0890664d7126b7aa072cd2d2ef19b6a17e6af9bf4277296fca0c6c6bb53"
     },
     {
       "slug": "eben-kombucha",
@@ -1047,7 +1047,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "c866228040b542b2287161bb3e0b8f4aeccf54c2d233eda265345eb2d8ffc796"
+      "sourceHash": "140814811150eb8b70d41a5bb1478e96740b706946350244bca20577fc13d71f"
     },
     {
       "slug": "elpheco",
@@ -1172,7 +1172,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0da38c16368d0e0b9b26a480fd410608a57fffbbed3d0028301e5dbb42f0e418"
+      "sourceHash": "dc0186d22c62dc81c0c9be0139412060177bc1a5e1686470fe62fd9999af366e"
     },
     {
       "slug": "feed-deer-tree",
@@ -1240,7 +1240,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "4fb8f0214299cbf07202af9c5c060136756baa639705654dbd0a844148be101c"
+      "sourceHash": "19c64c18758608cebdae123405cb755c8e7a05a6cded08f1272905f93c653cd5"
     },
     {
       "slug": "flying-with-baby",
@@ -1384,7 +1384,7 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "4b53e67ef6c08e53c751498feebbe4d83ff655c27d33725c7d64fc789a90f3eb"
+      "sourceHash": "e3b5f0eddec3f295ed8ea5349a21a9915e5c0af27cf2c7eed25f17ea9a31bc71"
     },
     {
       "slug": "grade1-prep",
@@ -1752,7 +1752,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "baee9611ae62364acb4fcc3e98dd54126701e9e5a047403748694dc4f95a7cc4"
+      "sourceHash": "28fc5d4f39c9c12cc31ccdd70f4a1a12472f3c60b17b19f42698dab363315f19"
     },
     {
       "slug": "jowua",
@@ -1926,7 +1926,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b4e427b049aacb89b5334130725d6b0c1f7d49a7093f4b7abd2f1b8131a2c755"
+      "sourceHash": "8ff654fdd9bc77cbbc37f7dab6c5aebfe2064d17d66cfd294139278321224bff"
     },
     {
       "slug": "kids-active-toys",
@@ -2490,7 +2490,7 @@
       "cluster": "family",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "c2a17c8fb160b13bb5d6fbec1b9f7134965c1eea86b99c2b5e978fc55a614dd3"
+      "sourceHash": "d3e9e3a90513018f76fedd10c4d3a89b67e607962c41bb73a636d93d6838006d"
     },
     {
       "slug": "laomei",
@@ -2778,7 +2778,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "6c95d27d847b436aa77d46813549ac2bde0eaa6766febdb0edaf1c58bc39c5cc"
+      "sourceHash": "7bc25e3813723b4deff24d7f813257e6e5abc274202280d1c869e2327fb67694"
     },
     {
       "slug": "melissa-doug",
@@ -2833,7 +2833,7 @@
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "19da9b2bc357b6e2f8d5492431a1d7d77b371e7aad0c9168660b8cbf89fa9fde"
+      "sourceHash": "bbcf66d0d3a5f2c13051e32b8de08e7fe3bbdd2b4fca847024350e06b68f0989"
     },
     {
       "slug": "miamily",
@@ -2970,7 +2970,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "54d5fd64337c2feb67fe91d53c524ebf195c6a7440ca9b6e2bfb0ee1ba070ee8"
+      "sourceHash": "c29d7cb3119ae20a9e36bdc53ac0e6a6444c8d6aca4b4ce9fcdc0cec103f40c2"
     },
     {
       "slug": "osmo",
@@ -3406,6 +3406,39 @@
       "sourceHash": "7575d9eb4370f17ec2611fb3f83ab52e17c8bc3dd655a87821ef81b59451b8d7"
     },
     {
+      "slug": "solid-food-checklist",
+      "url": "https://www.eaglish.store/blog/solid-food-checklist/",
+      "title": "寶寶副食品準備清單：食物、餐具、圍兜一次看，先買能開始的",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 副食品準備清單, 寶寶副食品要買什麼, 副食品 餐具 怎麼買",
+      "productNames": [],
+      "productId": null,
+      "description": "寶寶副食品要買什麼？這份副食品準備清單只談要準備的東西：先買能開始的餐椅、碗、湯匙和圍兜，再看自己做、冷凍食物磚、常溫副食品各適合什麼時候，餐具和水杯怎麼分階段添，哪些機器可以晚點再買。",
+      "image": "/assets/guides/solid-food-checklist/cover.webp",
+      "alt": "副食品準備清單：先買能開始的，不必一次買齊",
+      "cluster": "family",
+      "relatedArticles": [
+        "when-to-have-solid-food",
+        "eat-by-self",
+        "meroware"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "副食品準備清單",
+        "寶寶副食品要買什麼",
+        "副食品 餐具 怎麼買",
+        "副食品 圍兜",
+        "副食品 用品"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "1ab71e548ef908d3caa29d7d59c093d1bb2d53e5581af36e8c78fd12b935f060"
+    },
+    {
       "slug": "solid-state-power-bank",
       "url": "https://www.eaglish.store/blog/solid-state-power-bank/",
       "title": "固態電池行動電源是什麼？和一般鋰電池差在哪、怎麼挑",
@@ -3535,7 +3568,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "8854ef80235fbbe5b3f326a3babe8995b91a60a8608aad0fc8b9b20730ae16f9"
+      "sourceHash": "e96231a91d9d0fafb8f09c57f788491e6125fc97d199b65713c36dbe4a7b14a3"
     },
     {
       "slug": "vilac",
@@ -3622,7 +3655,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "453182b345f95927c3263c7721337e3f5fb38a722544945c96a1acf0c5e59e71"
+      "sourceHash": "f4cb622ab9d6c87a73cc1159c850c5d0b547f10a54cfc74bb9e039d509c0d854"
     },
     {
       "slug": "wenlu",
@@ -3717,7 +3750,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2e978de48f943be19fe00f0f85a721b27a2d571e6516a1077a738f4912bef15a"
+      "sourceHash": "1b78312cfea28a6f6b5b0bbfc8aebc30938e0ec29ed869dafc5675ba0dc97bbe"
     },
     {
       "slug": "when-to-learn-zhuyin",
@@ -3780,7 +3813,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "dd958e655d1b42b73d41fd5ae614496cb0f249fb27e0abc7cf1ad23fc1e8c0ef"
+      "sourceHash": "2daf164c9e2321e8d8cd0869e30d9c33c6bfd7ed221ef1b09c91add7021bb2a2"
     },
     {
       "slug": "window-on-world",
@@ -4039,7 +4072,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "ef7e1618e1d21921c738ecaad665cc7c775b2ed5c9d795b26f7a991c9c2e9f15"
+      "sourceHash": "12fd5be73403c3a1ef7a1021d3e9358b5c98562f930280ddd06cf4a135aef1e5"
     },
     {
       "slug": "zhuyin-apps",
