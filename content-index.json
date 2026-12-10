@@ -80,7 +80,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "5e8984d8f807134603960c7f6e84de30808f23a48aa802108ab342f7b81c107d"
+      "sourceHash": "af93ecf31e282e78b1e3ac10aeca36333d122eabebb092b88cbd4e4ec6fc53c2"
     },
     {
       "slug": "alzipmat",
@@ -189,7 +189,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9e97a50614b6c4d9d62a0dc734f30b8c41c98bd16228cc091a0678d7566f3c28"
+      "sourceHash": "aecd30b3f900b1146ee58ba5f1980ac74b8079a22245450e0368780639035f99"
     },
     {
       "slug": "baby-feeding-gear",
@@ -312,7 +312,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "5e4fa6875b4bd03f3160da31edf61ffd982084bc89004e220dd6b0077566f4be"
+      "sourceHash": "631aad70ffcd8516cdd2c5c8bb7091e50ca0923ab24d622fe13da44f6939b6ec"
     },
     {
       "slug": "bible-for-kids",
@@ -367,7 +367,7 @@
       "cluster": null,
       "published": "2026-10-19",
       "modified": "2026-10-22",
-      "sourceHash": "9d2b4125f65b29f833bb25fea511c54e99afb77c5a5df276ecbb3b89537d36ea"
+      "sourceHash": "be4b67043e449f56c01136fd9946a99efbe134904c04ca3be08507f1efca853e"
     },
     {
       "slug": "bonson",
@@ -400,7 +400,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a87c9155d588c1e3989ee14f889013e0a5c49ebd7ee306970127bc7d97e46dc3"
+      "sourceHash": "42cc78105d3e85e0cf5638eac6a863c1cb9138f3793bb5c64878f44afcda8997"
     },
     {
       "slug": "branden",
@@ -508,7 +508,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "498c914502b5ee878c25d1d96fa87b6b08ecd00e4aa29a881e30a8806ca143cd"
+      "sourceHash": "1fe3d1633165298f5bd67d6129dd96819d34a62ccccd0a8dda1d3beec8bfd543"
     },
     {
       "slug": "buddyphones",
@@ -685,7 +685,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "34c8a6bde2eee30d698ccda36b57ce0d512056b40f0b7a78bd1e72c6b8ac2972"
+      "sourceHash": "5dccaafd326e07ee6d06b774ad15871be4fbb78d6618ddfa6f5991725a539485"
     },
     {
       "slug": "confinement-center",
@@ -718,7 +718,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "cfd4cdc9827235206c8e3983f785d5645ba7b0d45adca7f3ab2d07df583a7b4e"
+      "sourceHash": "c13f1885f9a14053a2d8b20ca74888af4faf24d10389bb8ff94623bafdb4aa2f"
     },
     {
       "slug": "cpc-museum",
@@ -783,7 +783,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "274f42cdf7eadc1e0ebc9c3c6e7e09c3711a04edb96b33d5544536d8efd233ac"
+      "sourceHash": "48bf99d7d1be080d81f46452e235c55a5baefe72bf88f82232e9527b88b43e11"
     },
     {
       "slug": "diaper-rash",
@@ -817,7 +817,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c1ff74d93915e1cc548aa360cade13f0786155e92f63f85ba61f4aea00cb211f"
+      "sourceHash": "293cb02dbe181a6e2e22a03bb82727784d563fb417619276befa1b46980e794b"
     },
     {
       "slug": "dirty-but-healthy",
@@ -871,7 +871,7 @@
       "cluster": null,
       "published": "2026-10-22",
       "modified": "2026-10-22",
-      "sourceHash": "a27b01376f66a40df589197cb8b0b4d529cdc1615475309b86e96e3b3fd361c7"
+      "sourceHash": "3b573bbf02232a354183de05d83ff823809c5f7201503cc2a79f5a85d6da1b34"
     },
     {
       "slug": "dust-mite-vacuum",
@@ -904,7 +904,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b99d66a11580d45d5be4d91654028a60d6cd5c8c8935b6ddd9b8f75b3ca0793d"
+      "sourceHash": "01d87fccef628b9e325c7c9758e1f1cbd4cd9cdb460de5f1be0c8fcffc3e3adb"
     },
     {
       "slug": "e-long-farm",
@@ -1023,7 +1023,7 @@
       "cluster": null,
       "published": "2026-09-29",
       "modified": "2026-12-02",
-      "sourceHash": "d172542553a501a6eb77ba566175bfe33be23caf6cb6b7249f6ef63457341405"
+      "sourceHash": "991f75b55e3e68721d2db8ca5d2e5a4e29b4d7baa806d2a7b1a469f07036c656"
     },
     {
       "slug": "elodie-inchblue",
@@ -1047,7 +1047,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "c866228040b542b2287161bb3e0b8f4aeccf54c2d233eda265345eb2d8ffc796"
+      "sourceHash": "b3695b6f1d1b7853fd751470f3b0a9f3368a64c42aec9768e4d2381c3aa1d42f"
     },
     {
       "slug": "elpheco",
@@ -1070,7 +1070,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "099e5dd0c03e3dc840b2ead9e68a57953d883a39fc35d9a320ca9c2b1815713d"
+      "sourceHash": "f28443de21ee1f9d26ae80633c7c03ed347cddf153b04dbd150fd5822d92f17f"
     },
     {
       "slug": "english-picture-books",
@@ -1172,7 +1172,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0da38c16368d0e0b9b26a480fd410608a57fffbbed3d0028301e5dbb42f0e418"
+      "sourceHash": "360c80a02503a92a1c7da23d21606dfd06b599f9e1b8a63abb316f5a23d77f8c"
     },
     {
       "slug": "feed-deer-tree",
@@ -1296,7 +1296,7 @@
       "cluster": "table",
       "published": "2026-09-12",
       "modified": "2026-09-12",
-      "sourceHash": "da5a9cac1192240c27917eaefdf59f20f0107a14b9b88ab5de938d583d00f91d"
+      "sourceHash": "f16a9b9c1478f721860577deb101637ddcc257b8c28789bc80459034adf586a3"
     },
     {
       "slug": "futian-farm",
@@ -1585,12 +1585,12 @@
     {
       "slug": "hummus-guide",
       "url": "https://www.eaglish.store/blog/hummus-guide/",
-      "title": "鷹嘴豆泥是什麼？Hummus 怎麼吃、熱量、保存與哪裡買",
+      "title": "Hummus 是什麼？中文是鷹嘴豆泥，吃法與熱量",
       "mode": "explainer",
       "intent": "Non-brand hummus definition, Taiwan eating, calories/label reading, Taiwan-portion DIY (tahini vs roasted sesame paste, no-tahini), storage principles, kids/allergy, where to buy.",
       "productNames": [],
       "productId": null,
-      "description": "鷹嘴豆泥 Hummus 是熟鷹嘴豆加芝麻醬 Tahini、檸檬、蒜和橄欖油打成的鹹味豆泥。在台灣怎麼吃、熱量怎麼看標示、用台灣買得到的材料怎麼做（含不加芝麻醬的版本）、怎麼保存、小孩與芝麻過敏要注意什麼，以及哪裡買。",
+      "description": "Hummus 中文叫鷹嘴豆泥，是熟鷹嘴豆加芝麻醬、檸檬、蒜和橄欖油打成的鹹味豆泥。整理在台灣怎麼吃、熱量怎麼看、不加芝麻醬的做法、保存，以及哪裡買。",
       "image": "/assets/hummus-guide/cover-v1.webp",
       "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤，搭配鷹嘴豆泥吃法、營養與保存主題標題。",
       "cluster": "table",
@@ -1611,7 +1611,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-12-03",
-      "sourceHash": "2c490e9a64d1dc0ee0d0fbfbb218d8ab6548303c4294eaef7fcf38d6ea4bc93e"
+      "sourceHash": "834e71150417eeac9ccfdfe49c194757cd711bac131543fde9bc44cf78a21143"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1752,7 +1752,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "baee9611ae62364acb4fcc3e98dd54126701e9e5a047403748694dc4f95a7cc4"
+      "sourceHash": "37923cfc4683b72d44ec2e57f6d54cd929f048cf1093c38334f9d2efe9e4b4c4"
     },
     {
       "slug": "jowua",
@@ -1797,7 +1797,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "9f7d9139e442cb755dfa32c77497fb8aa2e8ade9901cbb9d77554673d31df37c"
+      "sourceHash": "732131e5c34d16001c507b65191419d00517bf1a2ace813ca64b314df45c9dd4"
     },
     {
       "slug": "kaohsiung-jingyuan",
@@ -1926,7 +1926,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "b4e427b049aacb89b5334130725d6b0c1f7d49a7093f4b7abd2f1b8131a2c755"
+      "sourceHash": "212399441230242c66433a199a110a67f5b445199c07f5c84336067f4b08453c"
     },
     {
       "slug": "kids-active-toys",
@@ -2692,7 +2692,7 @@
       "cluster": null,
       "published": "2026-11-29",
       "modified": "2026-12-03",
-      "sourceHash": "47422b4fcef944a8daab6535a4da8dae57e3bd3b0e05a5056c55cd51bafdee2c"
+      "sourceHash": "d2c4b8adf8eee08d44059fe6d3f30870d3caeb92c47bbef2aca799449cfbac58"
     },
     {
       "slug": "lunar-new-year-trip-kids",
@@ -2812,7 +2812,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "6c95d27d847b436aa77d46813549ac2bde0eaa6766febdb0edaf1c58bc39c5cc"
+      "sourceHash": "58532afb3a0907b94ad07f77ae838966b8a801d0df8c4fe5561a1dfc368fc410"
     },
     {
       "slug": "melissa-doug",
@@ -2867,7 +2867,7 @@
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "19da9b2bc357b6e2f8d5492431a1d7d77b371e7aad0c9168660b8cbf89fa9fde"
+      "sourceHash": "d6fbf60077a32855dcd6843478cbe2368eb4bc2e0efe2887e4bf20ba2695b58a"
     },
     {
       "slug": "miamily",
@@ -3004,7 +3004,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "54d5fd64337c2feb67fe91d53c524ebf195c6a7440ca9b6e2bfb0ee1ba070ee8"
+      "sourceHash": "85b38c82a48365824907d3f78bcf4e43e22090c271a5b8773dd2a9b8eaa3ed52"
     },
     {
       "slug": "osmo",
@@ -3115,7 +3115,7 @@
       "cluster": null,
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "5b0f801636612798a4b83ad412c41926d4f4faac8581a53e3fcef37df34423f0"
+      "sourceHash": "935ac8ca3c6e7e6142d2d3e2e299fa5ed9ae1d3ae380c60559078ccf8000767a"
     },
     {
       "slug": "playzu",
@@ -3623,7 +3623,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-12-03",
-      "sourceHash": "9dc8b6ea80f4f96090a7a63d854d087549a9d937cdcfb8d4117add8269374a6a"
+      "sourceHash": "dae88489d23820a4c07921bc0baf01d97b7ddb1c59baebd31fc4675336e74ec4"
     },
     {
       "slug": "wealthy-or-poor-education",
@@ -3751,7 +3751,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "2e978de48f943be19fe00f0f85a721b27a2d571e6516a1077a738f4912bef15a"
+      "sourceHash": "3b1241ad52d865d1a5365ad184e0cdbcfc4750c5a70a6b8ba1c65e5e290deabe"
     },
     {
       "slug": "when-to-learn-zhuyin",
@@ -3814,7 +3814,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "dd958e655d1b42b73d41fd5ae614496cb0f249fb27e0abc7cf1ad23fc1e8c0ef"
+      "sourceHash": "7e2bf172d4cb32208aa8ff6e14ce6889c9541f76d1d2e98217ca3bfe6a0f013e"
     },
     {
       "slug": "window-on-world",
@@ -3887,12 +3887,12 @@
     {
       "slug": "yehliu-ocean-world",
       "url": "https://www.eaglish.store/blog/yehliu-ocean-world/",
-      "title": "萬里野柳海洋世界親子攻略：海底世界探索館、生態解說場次和停留時間",
+      "title": "野柳海洋世界怎麼玩？解說場次、門票與交通",
       "mode": "explainer",
       "intent": "Migrated guide (親子旅行): 野柳海洋世界, 萬里親子景點, 新北親子景點",
       "productNames": [],
       "productId": null,
-      "description": "新北萬里的野柳海洋世界就在野柳地質公園旁，分成兩館：二樓戶外劇場的海洋精靈教育館，和室內洞穴造景的海底世界探索館。這篇整理現在怎麼玩、場次時間、留多久、怎麼去、下雨怎麼辦，也寫我們家那次推著推車逛海底隧道、看鱟和章魚的經驗。",
+      "description": "萬里野柳海洋世界分室內海底隧道和戶外解說劇場。整理平日解說場次、兩種門票怎麼分、建議留 3～4 小時、怎麼去和雨天怎麼逛，也寫我們家推車走海底隧道的經驗。",
       "image": "/assets/guides/yehliu-ocean-world/cover.webp",
       "alt": "野柳海洋世界：野柳地質公園旁的海洋館",
       "cluster": "travel",
@@ -3915,7 +3915,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "31be61887be33809c7d5b557c4cee573b5c43fc78f2128bb5ff94e96f27c8421"
+      "sourceHash": "c12b40148b6cafbdccbe9f3a179b0f6678535a3cd46fe450f4467228dcc8d23c"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -4073,7 +4073,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "ef7e1618e1d21921c738ecaad665cc7c775b2ed5c9d795b26f7a991c9c2e9f15"
+      "sourceHash": "60608cd57b3e4ecd7fb500619585f237e30f3f33ee4b3674299b54e936f01e6e"
     },
     {
       "slug": "zhuyin-apps",
