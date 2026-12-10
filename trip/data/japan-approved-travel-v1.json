@@ -370,6 +370,14 @@
       "rights": "第一方公開資訊摘要；照片不採用"
     },
     {
+      "id": "terra-teine-bus-2627",
+      "kind": "official",
+      "url": "https://sapporo-teine.com/snow/wp-content/uploads/2026/11/JRBusTimeTable_JP.pdf",
+      "label": "TEINE 26/27 手稻山線巴士時刻表",
+      "checkedOn": "2026-12-10",
+      "rights": "第一方公開資訊摘要；照片不採用"
+    },
+    {
       "id": "terra-shiroi",
       "kind": "official",
       "url": "https://www.shiroikoibitopark.jp/",
@@ -19051,7 +19059,8 @@
             "terra-iski-teine",
             "terra-teine",
             "terra-teine-tickets",
-            "terra-teine-access"
+            "terra-teine-access",
+            "terra-teine-bus-2627"
           ],
           "facts": {
             "what": {
@@ -19087,16 +19096,17 @@
             },
             "arrival": {
               "label": "怎麼去",
-              "value": "可搭 JR 到手稻站再安排上山；iSKI 基本課不含交通，Premium 方案含札幌來回接送，先確認集合區域。",
+              "value": "iSKI 基本課不含交通，Premium 方案含札幌來回接送。自己上山：從 JR 手稻站南口 3 號站牌搭手稻山線，先確認教練集合在 Olympia 還是 Highland，不是每班都到 Highland。冬季表定首班 08:15，通常 08:30 到 Olympia、08:40 到 Highland；離 09:00 上課只剩 20–30 分鐘，還沒算租具與換裝。需要現場租具的家庭，先跟教練確認報到時間和租具地點，再安排上山交通；出發前看當日巴士與雪場公告。",
               "sourceIds": [
                 "terra-iski-family",
                 "terra-iski-teine",
                 "terra-teine",
                 "terra-teine-tickets",
-                "terra-teine-access"
+                "terra-teine-access",
+                "terra-teine-bus-2627"
               ],
               "kind": "source_based",
-              "checkedOn": "2026-10-21"
+              "checkedOn": "2026-12-10"
             },
             "duration": {
               "label": "留多久",
