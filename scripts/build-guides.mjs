@@ -113,7 +113,7 @@ ${sections}
 ${plan}${nearby}${book}
 ${faq}
 ${offer}
-${related}${hasAff(g) ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AFF_DISCLOSURE)}</p>` : ''}
+${related}${hasAff(g) && !inlineHtml(g).includes('guide-aff-note') ? `\n<p class="itinerary-disclosure">${esc(g.disclosure || AFF_DISCLOSURE)}</p>` : ''}
 </div></article></main>
 </body></html>
 `;
