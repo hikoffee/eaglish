@@ -1751,6 +1751,25 @@
       "datePublished": "2026-12-04",
       "dateModified": "2026-12-04",
       "datePrepared": "2026-12-04"
+    },
+    "yilan-silks-place-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 宜蘭親子兩天一夜, 蘭城晶英, 蘭城晶英親子",
+      "title": "宜蘭親子兩天一夜：住蘭城晶英考兒童駕照、太平山搭蹦蹦車、清溝夜市",
+      "description": "我們家帶三個孩子的宜蘭兩天一夜：第一天回斑比山丘餵動物，入住蘭城晶英，讓孩子在兒童駕訓車道開車、考倒車入庫，晚上吃要預約的烤鴨；第二天開到太平山搭蹦蹦車，晚上第一次逛只有星期三開的清溝夜市。",
+      "image": "/assets/guides/yilan-silks-place-2d1n/cover.webp",
+      "alt": "蘭城晶英太平山：帶三個孩子的兩天一夜",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "bambiland",
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "datePrepared": "2026-12-10"
     }
   }
 }
