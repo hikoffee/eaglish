@@ -4,8 +4,8 @@
     "hummus-guide": {
       "mode": "explainer",
       "intent": "Non-brand hummus definition, Taiwan eating, calories/label reading, Taiwan-portion DIY (tahini vs roasted sesame paste, no-tahini), storage principles, kids/allergy, where to buy.",
-      "title": "鷹嘴豆泥是什麼？Hummus 怎麼吃、熱量、保存與哪裡買",
-      "description": "鷹嘴豆泥 Hummus 是熟鷹嘴豆加芝麻醬 Tahini、檸檬、蒜和橄欖油打成的鹹味豆泥。在台灣怎麼吃、熱量怎麼看標示、用台灣買得到的材料怎麼做（含不加芝麻醬的版本）、怎麼保存、小孩與芝麻過敏要注意什麼，以及哪裡買。",
+      "title": "Hummus 是什麼？中文是鷹嘴豆泥，吃法與熱量",
+      "description": "Hummus 中文叫鷹嘴豆泥，是熟鷹嘴豆加芝麻醬、檸檬、蒜和橄欖油打成的鹹味豆泥。整理在台灣怎麼吃、熱量怎麼看、不加芝麻醬的做法、保存，以及哪裡買。",
       "image": "/assets/hummus-guide/cover-v1.webp",
       "alt": "菇類與葉菜搭配鷹嘴豆泥的餐盤，搭配鷹嘴豆泥吃法、營養與保存主題標題。",
       "productNames": [],
@@ -1217,8 +1217,8 @@
     "yehliu-ocean-world": {
       "mode": "explainer",
       "intent": "Migrated guide (親子旅行): 野柳海洋世界, 萬里親子景點, 新北親子景點",
-      "title": "萬里野柳海洋世界親子攻略：海底世界探索館、生態解說場次和停留時間",
-      "description": "新北萬里的野柳海洋世界就在野柳地質公園旁，分成兩館：二樓戶外劇場的海洋精靈教育館，和室內洞穴造景的海底世界探索館。這篇整理現在怎麼玩、場次時間、留多久、怎麼去、下雨怎麼辦，也寫我們家那次推著推車逛海底隧道、看鱟和章魚的經驗。",
+      "title": "野柳海洋世界怎麼玩？解說場次、門票與交通",
+      "description": "萬里野柳海洋世界分室內海底隧道和戶外解說劇場。整理平日解說場次、兩種門票怎麼分、建議留 3～4 小時、怎麼去和雨天怎麼逛，也寫我們家推車走海底隧道的經驗。",
       "image": "/assets/guides/yehliu-ocean-world/cover.webp",
       "alt": "野柳海洋世界：野柳地質公園旁的海洋館",
       "productNames": [],
