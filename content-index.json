@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ee67e6d30dd6bba41c6d916c5567fa2544cd527aa1281e386889538d47f394e5"
+      "sourceHash": "0da8dd4314b6854206c0bcdcba0a6c1c03b2e218c0e6710c772b10d9fb7199ec"
     },
     {
       "slug": "fushan-gifts",
@@ -1665,7 +1665,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "bf7ee7ab2e6ba2a3402913c3e84440949fe16484d98ca3490a359d8015e25ada"
+      "sourceHash": "527b3f9d0fea8cf65f986dfb51a87487c142c6978b2f9677c8c3cc6df26465e0"
     },
     {
       "slug": "jan-jul-winter",
@@ -2451,6 +2451,40 @@
       "published": "2026-12-02",
       "modified": "2026-12-02",
       "sourceHash": "810dec98cbd11090dbd8152e4913a20cdea6ca496674c38c3b704c63683c8314"
+    },
+    {
+      "slug": "kkday-discount-code",
+      "url": "https://www.eaglish.store/blog/kkday-discount-code/",
+      "title": "KKday 折扣碼怎麼用？KKDAYZZ 使用方式與常見問題",
+      "mode": "explainer",
+      "intent": "Migrated guide (折扣碼): kkday 折扣碼, KKday 折扣碼, kkday 折扣碼 2026",
+      "productNames": [],
+      "productId": null,
+      "description": "說明 KKday 折扣碼 KKDAYZZ 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。",
+      "image": "/assets/guides/kkday-discount-code/cover.webp",
+      "alt": "KKday折扣碼：KKDAYZZ 在結帳頁輸入",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "e-long-farm",
+        "caesar-kenting",
+        "yilan-kids-2d1n"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "kkday 折扣碼",
+        "KKday 折扣碼",
+        "kkday 折扣碼 2026",
+        "kkday 優惠碼 怎麼用",
+        "KKDAYZZ"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "c6df9ed4d22a9e27a06a85abef0d1395e94bd6079f9efd616bd70a520467d151"
     },
     {
       "slug": "knsh",
