@@ -2,6 +2,32 @@
  "schema": "eaglish.play-media/v2",
  "note": "由 scripts/build-play-media.mjs 從已發布的選物誌內文照片產生（不含封面與商品卡），不要手改",
  "products": {
+  "美日發光 超級食物沙拉飲": [
+   {
+    "src": "/assets/meiri-salad-drink/dad-sachet-640.webp",
+    "alt": "康先生坐在餐桌前，手上拿著一包超級食物沙拉飲，面前是一大碗生菜沙拉"
+   },
+   {
+    "src": "/assets/meiri-salad-drink/pour-640.webp",
+    "alt": "隨行瓶放在冰箱出水口下面，瓶底已經有綠色的粉，正在加水"
+   },
+   {
+    "src": "/assets/meiri-salad-drink/matcha-boxes-640.webp",
+    "alt": "秀秀在廚房舉起一瓶泡好的綠色沙拉飲，桌上放著兩盒原味超級食物沙拉飲"
+   },
+   {
+    "src": "/assets/meiri-salad-drink/salad-pile-640.webp",
+    "alt": "康先生坐在餐桌前，看著面前一大碗堆得很高的生菜沙拉"
+   },
+   {
+    "src": "/assets/meiri-salad-drink/salad-box-640.webp",
+    "alt": "餐桌上一大碗生菜沙拉，前面立著一盒超級食物沙拉飲"
+   },
+   {
+    "src": "/assets/meiri-salad-drink/bottle-640.webp",
+    "alt": "手上拿著一瓶泡好的綠色沙拉飲，瓶身印著 Glowy Daily"
+   }
+  ],
   "Playmobil聖誕特賣": [
    {
     "src": "/assets/playmobil/advent-71088.webp",
