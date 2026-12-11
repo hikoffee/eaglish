@@ -2,7 +2,9 @@
 // - 團購總表 config/groupbuy-registry.json：依台北今天的日期算出哪些團購開團中；連結一律指向站內文章的 #offer。
 // - 常用商品連結總表 config/buy-links.json：一直有效的商品連結，沒有相關團購開團時才出現，最多 maxItems 項。
 // - 按鈕字 config/link-button-labels.json：開團中是 openLabel；其他時候 文章覆寫 > 分類預設 > 全站預設。
-// 這一支只放資料與規則（含 CI 檢查），不改任何頁面；按鈕與彈窗在之後的 PR 由部署時重算。
+// - 「正在開團」要 Sheet 也對得上（Elio 12/11）：總表的檔期到了，還要「現正開團」Sheet 那一列是開團中、截止日落在這一檔；
+//   Sheet 還沒上當檔賣場、仍是舊檔、或抓不到 Sheet，都不算開團，照原規則回常用商品連結或不放按鈕。
+// 按鈕與彈窗的 HTML 也在這裡產生（renderLinkBlock／applyLinkBlock），scripts/render-link-buttons.mjs 在 verify 與部署時套用。
 import {readFileSync, existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 
@@ -62,15 +64,39 @@ export function resolveLabel({slug, category, buttonLabel} = {}, {labels, articl
   return labels.categories?.[category] ?? labels.default;
 }
 
-// 一個按鈕位置：至少一個相關團購開團中 → openLabel，列出全部開團中的相關團購；
+// Sheet 確認（Elio 12/11 審 #143）：不靠 campaignFor（它要求同品牌只有一列，真的 Sheet 上 Kidsread 有現檔＋3 列即將開團）。
+// 只看這個團購品牌的列（ProductContent.catalog[catalogKey].brands），排除類型是即將開團／折扣碼／結團的列，
+// 挑出開團日和截止日都落在總表這一檔的那一列，再看它是不是開團中：今天在開團日～截止日之間（含截止當天）、
+// 有 https 連結、沒有標售完。日期欄可以是 YYYY-MM-DD 或試算表序號（parseSheetDate）。
+// rows = Sheet 列（ProductContent.sheetRows 的輸出）；沒有 rows（抓不到 Sheet、verify 時）一律不確認。
+const SKIP_TYPES = /即將|upcoming|折扣碼|coupon|結團|已結束|closed|ended/i;
+const sheetDate = value => { try { return String(value ?? '').trim() ? parseSheetDate(value) : null; } catch { return null; } };
+export function sheetConfirmer(rows, {catalog, today}) {
+  if (!Array.isArray(rows) || !rows.length || !catalog) return () => false;
+  return (item, round) => {
+    const brands = new Set((catalog[item.catalogKey]?.brands || []).map(b => String(b).trim()));
+    if (!brands.size) return false;
+    return rows.some(r => {
+      if (!brands.has(String(r['品牌'] || '').trim()) || SKIP_TYPES.test(String(r['類型'] || ''))) return false;
+      const start = sheetDate(r['開團日期']), end = sheetDate(r['結束日期']);
+      if (!start || !end || start < round.opens || end > round.closes) return false;
+      if (!(start <= today && today <= end)) return false;
+      if (!/^https:\/\//.test(String(r['連結'] || '').trim())) return false;
+      return String(r['庫存狀態'] || '').trim() !== '售完';
+    });
+  };
+}
+
+// 一個按鈕位置：至少一個相關團購開團中（日期到了而且 Sheet 確認）→ openLabel，列出全部開團中的相關團購；
 // 否則有相關的常用商品連結 → 照 resolveLabel 的字，最多 maxItems 項；兩者都沒有 → 不放按鈕（null）。
-// article = {slug, category, topics, buttonLabel?}
-export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOverrides}) {
+// article = {slug, category, topics, buttonLabel?}；confirmOpen(item, round) 沒給就是沒確認，不會出現「正在開團」。
+export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOverrides, confirmOpen = () => false}) {
   const topics = article?.topics || [];
   if (!topics.length) return null;
   const open = Object.entries(groupbuy.items)
-    .filter(([, item]) => overlaps(item.topics, topics) && openRound(item, today))
-    .map(([id, item]) => ({id, label: item.label, text: item.text, href: `${item.article}#offer`, closes: openRound(item, today).closes}));
+    .map(([id, item]) => ({id, item, round: overlaps(item.topics, topics) ? openRound(item, today) : null}))
+    .filter(({item, round}) => round && confirmOpen(item, round))
+    .map(({id, item, round}) => ({id, label: item.label, text: item.text, href: `${item.article}#offer`, closes: round.closes}));
   if (open.length) return {kind: 'groupbuy', label: labels.openLabel, title: labels.openLabel, items: open};
   const links = Object.entries(buyLinks.items)
     .filter(([, item]) => item.status !== 'ended' && overlaps(item.topics, topics))
@@ -84,6 +110,59 @@ export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOv
     .sort((a, b) => a.opens.localeCompare(b.opens));
   const label = resolveLabel(article, {labels, articleOverrides});
   return {kind: 'buy-links', label, title: label, disclosure: buyLinks.disclosure, items: links, upcoming};
+}
+
+const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
+const slashDate = iso => iso.replace(/^(\d{4})-(\d{2})-(\d{2})$/, (_, y, m, d) => `${y}/${Number(m)}/${Number(d)}`);
+
+export const LINK_BLOCK_START = '<!-- link-block:start -->';
+export const LINK_BLOCK_END = '<!-- link-block:end -->';
+export const LINK_BLOCK_ASSETS = {css: '/blog/link-block.css?v=20261211-1', js: '/blog/link-block.js?v=20261211-1'};
+
+// 按鈕＋面板的 HTML。面板是一般的 <aside>：沒有 JS 也讀得到，按鈕是連到面板的頁內錨點；
+// 有 JS 時 /blog/link-block.js 把面板收進 <dialog>，只有讀者點按鈕才打開（第九節）。
+// button = null 時輸出空的標記，部署時重算才有地方放。
+export function renderLinkBlock(button) {
+  if (!button) return `${LINK_BLOCK_START}${LINK_BLOCK_END}`;
+  const groupbuy = button.kind === 'groupbuy';
+  const items = button.items.map(item => {
+    const attrs = groupbuy
+      ? `href="${escapeHtml(item.href)}" data-link-kind="groupbuy" data-link-id="${escapeHtml(item.id)}"`
+      : `href="${escapeHtml(item.href)}" target="_blank" rel="${escapeHtml([...new Set(`${item.rel} noopener noreferrer`.split(/\s+/).filter(Boolean))].join(' '))}" data-link-kind="buy-link" data-link-id="${escapeHtml(item.id)}"`;
+    const closes = groupbuy && item.closes ? `<span class="link-panel-when">${slashDate(item.closes)} 23:59 截止，結束日依團購頁為準。</span>` : '';
+    return `<li><p>${escapeHtml(item.text)}${closes}</p><a class="link-panel-go" ${attrs}>${escapeHtml(item.label)}${groupbuy ? '' : ' <span aria-hidden="true">↗</span>'}</a></li>`;
+  }).join('');
+  // 下一檔日期不寫進面板：它會隨日期變，verify 的輸出就不固定；要看日期的人去 /calendar/。
+  const upcoming = !groupbuy && button.upcoming?.length ? '<p class="link-panel-note">之後的團購日期看<a href="/calendar/">開團行事曆</a>。</p>' : '';
+  const disclosure = groupbuy ? '' : `<p class="link-panel-disclosure">${escapeHtml(button.disclosure)}</p>`;
+  return `${LINK_BLOCK_START}<link rel="stylesheet" href="${LINK_BLOCK_ASSETS.css}">`
+    + `<aside class="link-block" data-link-block data-kind="${button.kind}" aria-label="${escapeHtml(button.label)}">`
+    + `<a class="link-block-button" href="#link-panel" data-link-open aria-controls="link-panel">${escapeHtml(button.label)}</a>`
+    + `<section class="link-panel" id="link-panel" aria-labelledby="link-panel-title">`
+    + `<div class="link-panel-head"><h2 id="link-panel-title">${escapeHtml(button.title)}</h2><button type="button" class="link-panel-close" data-link-close hidden>關閉</button></div>`
+    + `<ul class="link-panel-list">${items}</ul>${upcoming}${disclosure}</section></aside>`
+    + `<script defer src="${LINK_BLOCK_ASSETS.js}"></script>${LINK_BLOCK_END}`;
+}
+
+// 把區塊放進文章：一篇只有這一個按鈕位置，放在開頭區塊（class="opening" 的 <section>）之後；
+// 開頭後面緊接著文章目錄（data-reading-nav 的 <nav>）時，放在目錄之後，不把封面和目錄拆開。
+// 已有標記就先拿掉再放回同一個位置，重跑結果不變、不會重複插入。
+export function applyLinkBlock(html, block) {
+  const start = html.indexOf(LINK_BLOCK_START);
+  if (start !== -1) {
+    const end = html.indexOf(LINK_BLOCK_END, start);
+    if (end === -1) throw new Error('link-block 標記只有開頭沒有結尾');
+    if (html.indexOf(LINK_BLOCK_START, start + 1) !== -1) throw new Error('一篇只能有一個 link-block');
+    html = html.slice(0, start) + html.slice(end + LINK_BLOCK_END.length);
+  }
+  const opening = html.search(/<section\b[^>]*class="[^"]*\bopening\b[^"]*"[^>]*>/);
+  if (opening === -1) throw new Error('找不到開頭區塊（class="opening"），不知道按鈕放哪裡');
+  const close = html.indexOf('</section>', opening);
+  if (close === -1) throw new Error('開頭區塊沒有結尾');
+  let at = close + '</section>'.length;
+  const toc = html.slice(at).match(/^\s*<nav\b[^>]*data-reading-nav[^>]*>[\s\S]*?<\/nav>/);
+  if (toc) at += toc[0].length;
+  return html.slice(0, at) + block + html.slice(at);
 }
 
 const BANNED = /實測|實拍|實訪|聯盟行銷/;

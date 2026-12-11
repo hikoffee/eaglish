@@ -50,7 +50,8 @@ test('按鈕字：文章覆寫 > 分類預設 > 全站預設「在哪裡買」',
 
 test('一個按鈕位置：有開團中的相關團購 → 正在開團，列出全部；沒有 → 照設定的字（最多 3 項）；都沒有 → 不放', () => {
   const reg = loadRegistries();
-  const open = buttonFor(english, {...reg, today: '2026-12-11'});
+  assert.equal(buttonFor(english, {...reg, today: '2026-12-11'}).kind, 'buy-links', 'Sheet 沒確認 → 不出現正在開團');
+  const open = buttonFor(english, {...reg, today: '2026-12-11', confirmOpen: () => true});
   assert.equal(open.kind, 'groupbuy');
   assert.equal(open.label, '正在開團');
   assert.equal(open.title, '正在開團');
@@ -74,7 +75,7 @@ test('同時有好幾個相關團購開團時全部列出，不互相取代', ()
   const groupbuy = structuredClone(reg.groupbuy);
   groupbuy.items.knsh.topics = ['english'];
   groupbuy.items.knsh.rounds = [{opens: '2026-12-01', closes: '2026-12-31'}];
-  const b = buttonFor({...english, topics: ['english']}, {...reg, groupbuy, today: '2026-12-11'});
+  const b = buttonFor({...english, topics: ['english']}, {...reg, groupbuy, today: '2026-12-11', confirmOpen: () => true});
   assert.deepEqual(b.items.map(i => i.id).sort(), ['kidsread', 'knsh']);
 });
 
