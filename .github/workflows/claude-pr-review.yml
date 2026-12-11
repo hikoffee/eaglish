@@ -1,12 +1,14 @@
 name: Claude PR Review
 
-# Automatic review for newly opened, updated, or ready-for-review PRs.
+# Automatic review when a PR is opened (non-draft) or marked ready for review.
+# Pushes to an existing PR (synchronize) are not reviewed, to limit Claude API cost
+# (agreed on mykingdom PR #1, issuecomment-7611190630).
 # Drafts are skipped. On hikoffee/mykingdom only, PRs #1, #2, and #3 are
 # long-lived doorbell threads and are also excluded (not applied on eaglish).
 
 on:
   pull_request:
-    types: [opened, synchronize, ready_for_review]
+    types: [opened, ready_for_review]
 
 concurrency:
   group: claude-pr-review-${{ github.repository }}-${{ github.event.pull_request.number }}
