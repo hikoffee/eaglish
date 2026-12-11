@@ -46,7 +46,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14613
+      "index": 14637
     },
     {
       "level": "warn",
@@ -95,7 +95,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-luk",
       "file": "blog/luk/index.html",
-      "index": 19552
+      "index": 19531
     },
     {
       "level": "warn",
@@ -116,7 +116,7 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-playmobil",
       "file": "blog/playmobil/index.html",
-      "index": 14705
+      "index": 14763
     },
     {
       "level": "warn",
