@@ -10,3 +10,9 @@
 /trip/new-zealand/akaroa         /trip/new-zealand/christchurch/3-days/   301
 /trip/new-zealand/christchurch/  /trip/new-zealand/christchurch/3-days/   301
 /trip/new-zealand/christchurch   /trip/new-zealand/christchurch/3-days/   301
+
+# 暫時撤下（302）：Cloudflare Pages 會用舊部署繼續回刪掉的網址（200、x-robots-tag: noindex、s-maxage=604800），
+# zone purge 清不掉，所以撤下的頁面要在這裡轉走。頁面重新上線時，把對應的規則刪掉。
+# 2026-12-11 Hiram 09:18（東京）「#131 先撤下，換好封面再上」。
+/blog/yilan-silks-place-2d1n/  /blog/  302
+/blog/yilan-silks-place-2d1n   /blog/  302
