@@ -2874,6 +2874,27 @@
           1440
         ]
       }
+    },
+    "/blog/meiri-salad-drink/": {
+      "identity": "美日發光",
+      "image": "/assets/meiri-salad-drink/cover.webp",
+      "imageSha256": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+      "source": "/assets/meiri-salad-drink/cover-source.html",
+      "sourceSha256": "0e4f06c85b0774b58c3b3ed1e7f54a26837ad768dc0794d1d5d236fdaf28434d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "封面左側是 6/6 家庭拍攝原片畫格（秀秀拿著泡好的沙拉飲、桌上兩盒原味），完整顯示不裁切；右側卡片「美日發光 出國帶著喝」。在 320、390、768、1440 寬看過選物誌卡片與文章首圖，標題不斷行。"
+      }
     }
   }
 }
