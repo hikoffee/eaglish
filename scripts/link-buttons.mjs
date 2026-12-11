@@ -131,21 +131,24 @@ export function renderLinkBlock(button) {
     + `<script defer src="${LINK_BLOCK_ASSETS.js}"></script>${LINK_BLOCK_END}`;
 }
 
-// 把區塊放進文章：已有標記就換掉標記之間的內容（重跑不會重複插入）；
-// 沒有標記就放在開頭區塊（class="opening" 的 <section>）結束之後，一篇只有這一個按鈕位置。
+// 把區塊放進文章：一篇只有這一個按鈕位置，放在開頭區塊（class="opening" 的 <section>）之後；
+// 開頭後面緊接著文章目錄（data-reading-nav 的 <nav>）時，放在目錄之後，不把封面和目錄拆開。
+// 已有標記就先拿掉再放回同一個位置，重跑結果不變、不會重複插入。
 export function applyLinkBlock(html, block) {
   const start = html.indexOf(LINK_BLOCK_START);
   if (start !== -1) {
     const end = html.indexOf(LINK_BLOCK_END, start);
     if (end === -1) throw new Error('link-block 標記只有開頭沒有結尾');
     if (html.indexOf(LINK_BLOCK_START, start + 1) !== -1) throw new Error('一篇只能有一個 link-block');
-    return html.slice(0, start) + block + html.slice(end + LINK_BLOCK_END.length);
+    html = html.slice(0, start) + html.slice(end + LINK_BLOCK_END.length);
   }
   const opening = html.search(/<section\b[^>]*class="[^"]*\bopening\b[^"]*"[^>]*>/);
   if (opening === -1) throw new Error('找不到開頭區塊（class="opening"），不知道按鈕放哪裡');
   const close = html.indexOf('</section>', opening);
   if (close === -1) throw new Error('開頭區塊沒有結尾');
-  const at = close + '</section>'.length;
+  let at = close + '</section>'.length;
+  const toc = html.slice(at).match(/^\s*<nav\b[^>]*data-reading-nav[^>]*>[\s\S]*?<\/nav>/);
+  if (toc) at += toc[0].length;
   return html.slice(0, at) + block + html.slice(at);
 }
 

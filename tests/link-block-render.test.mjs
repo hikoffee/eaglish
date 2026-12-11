@@ -34,6 +34,8 @@ test('英文第一批 4 篇都有一個相關按鈕，提交的 HTML 跟重算�
     assert.equal(html.split(LINK_BLOCK_START).length, 2, `${slug} 只能有一個按鈕位置`);
     assert.equal(html.split('data-link-block').length, 2, `${slug} 只能有一個按鈕`);
     assert.ok(html.indexOf(LINK_BLOCK_START) > html.search(/class="opening"/), `${slug}：按鈕在開頭區塊之後`);
+    const toc = html.search(/<nav\b[^>]*data-reading-nav/);
+    if (toc !== -1 && toc < html.indexOf(LINK_BLOCK_START) + 2000) assert.ok(toc < html.indexOf(LINK_BLOCK_START), `${slug}：按鈕在文章目錄之後，不拆開封面和目錄`);
   }
 });
 

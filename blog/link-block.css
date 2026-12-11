@@ -16,6 +16,7 @@
 .link-panel-list p{margin:0 0 4px;font-size:16px;line-height:1.75}
 .link-panel-when{display:block;color:var(--lb-muted);font-size:15px}
 .link-panel-go{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--lb-green);font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.link-panel-go span{display:inline-block}
 .link-panel-go:hover{color:var(--lb-press);text-decoration-thickness:2px}
 .link-panel-note,.link-panel-disclosure{margin:12px 0 0;color:var(--lb-muted);font-size:15px;line-height:1.7}
 .link-panel-note a{color:var(--lb-green)}
