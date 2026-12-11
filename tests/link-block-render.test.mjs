@@ -24,7 +24,7 @@ test('英文第一批 4 篇都有一個相關按鈕，提交的 HTML 跟重算�
   assert.deepEqual(Object.keys(pages).sort(), ['6-kids-ytchannel', 'kids-books', 'kids-english-apps', 'teach-english-baby-bottle']);
   for (const today of ['2026-12-11', '2026-12-12', '2027-04-15']) {
     const results = renderLinkButtons({today, write: false});
-    for (const r of results) {
+    for (const r of results.filter(r => r.path.startsWith('/blog/') && r.slug in pages)) {
       assert.equal(r.changed, false, `${r.slug} 在 ${today} 重算後跟提交的不一樣：請跑 npm run build:link-buttons`);
       assert.equal(r.kind, 'buy-links', `${r.slug}：沒有 Sheet 確認就不會是正在開團`);
     }
@@ -86,21 +86,22 @@ test('真的 Sheet 結構：同品牌有現檔＋好幾列即將開團，也要�
 
 test('部署時重算：同一份 dist 換日、換 Sheet 都會切換按鈕，重跑不會重複插入', () => {
   const dir = mkdtempSync(join(tmpdir(), 'link-block-'));
-  for (const slug of Object.keys(loadPages())) {
+  for (const slug of [...Object.keys(loadPages()), 'leofoo']) {
     mkdirSync(join(dir, 'blog', slug), {recursive: true});
     cpSync(join(root, 'blog', slug, 'index.html'), join(dir, 'blog', slug, 'index.html'));
   }
   const rows = [row(kidsreadBrand, '2026-11-30', '2026-12-11')];
   const confirm = today => sheetConfirmer(rows, {catalog: PC.catalog, today});
   const first = renderLinkButtons({dir, today: '2026-12-11', confirmOpen: confirm('2026-12-11')});
-  assert.deepEqual(first.map(r => r.kind), ['groupbuy', 'groupbuy', 'buy-links', 'groupbuy'], 'kids-books 只有英文繪本主題，沒有相關團購');
+  assert.deepEqual(first.map(r => r.kind), ['groupbuy', 'groupbuy', 'buy-links', 'groupbuy', 'nearby'], 'kids-books 只有英文繪本主題，沒有相關團購；六福莊是周邊推薦');
   const html = readFileSync(join(dir, 'blog/teach-english-baby-bottle/index.html'), 'utf8');
   assert.match(blockOf(html), /data-kind="groupbuy"/);
   assert.match(blockOf(html), />正在開團</);
   assert.match(blockOf(html), /2026\/12\/11 23:59 截止/);
   assert.equal(renderLinkButtons({dir, today: '2026-12-11', confirmOpen: confirm('2026-12-11')}).some(r => r.changed), false, '同一天重跑不變');
   const next = renderLinkButtons({dir, today: '2026-12-12', confirmOpen: confirm('2026-12-12')});
-  assert.ok(next.every(r => r.kind === 'buy-links'), '截止隔天自動切回在哪裡買');
+  assert.ok(next.filter(r => r.slug !== 'leofoo').every(r => r.kind === 'buy-links'), '截止隔天自動切回在哪裡買');
+  assert.equal(next.find(r => r.slug === 'leofoo').kind, 'nearby', '周邊推薦不隨日期變');
   const after = readFileSync(join(dir, 'blog/teach-english-baby-bottle/index.html'), 'utf8');
   assert.equal(after, read('blog/teach-english-baby-bottle/index.html'), '切回來跟提交的版本一字不差');
 });

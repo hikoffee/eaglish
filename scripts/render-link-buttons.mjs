@@ -8,7 +8,7 @@ import {readFileSync, writeFileSync, existsSync} from 'node:fs';
 import {createRequire} from 'node:module';
 import {resolve, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {loadRegistries, buttonFor, renderLinkBlock, applyLinkBlock, sheetConfirmer, taipeiToday} from './link-buttons.mjs';
+import {loadRegistries, buttonFor, renderLinkBlock, applyLinkBlock, sheetConfirmer, taipeiToday, nearbyFor, renderNearbySection, applyNearbySection} from './link-buttons.mjs';
 
 const require = createRequire(import.meta.url);
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
@@ -17,18 +17,29 @@ export function loadPages() {
   return JSON.parse(readFileSync(join(root, 'config/link-button-pages.json'), 'utf8')).articles || {};
 }
 
+// 要放按鈕的頁面：config/link-button-pages.json 的文章，加上 config/nearby-picks.json 有登記的頁面（旅遊文）。
+export function pageList({pages = loadPages(), registries = loadRegistries()} = {}) {
+  const list = new Map();
+  for (const [slug, category] of Object.entries(pages)) list.set(`/blog/${slug}/`, {path: `/blog/${slug}/`, slug, category});
+  for (const path of Object.keys(registries.nearby?.pages || {})) {
+    if (!list.has(path)) list.set(path, {path, slug: path.split('/').filter(Boolean).at(-1), category: 'travel'});
+  }
+  return [...list.values()];
+}
+
 // 回傳每篇的結果 [{slug, kind, items, changed}]；write=false 只算不寫。
 export function renderLinkButtons({dir = root, today = taipeiToday(), confirmOpen, registries = loadRegistries(), pages = loadPages(), write = true} = {}) {
   const results = [];
-  for (const [slug, category] of Object.entries(pages)) {
-    const file = join(dir, 'blog', slug, 'index.html');
-    if (!existsSync(file)) throw new Error(`link-button-pages：找不到 blog/${slug}/index.html`);
+  for (const {path, slug, category} of pageList({pages, registries})) {
+    const file = join(dir, path.slice(1), 'index.html');
+    if (!existsSync(file)) throw new Error(`相關按鈕：找不到 ${path.slice(1)}index.html`);
     const topics = registries.topics.articles?.[slug] || [];
-    const button = buttonFor({slug, category, topics}, {...registries, today, confirmOpen});
+    const button = buttonFor({slug, path, category, topics}, {...registries, today, confirmOpen});
     const html = readFileSync(file, 'utf8');
-    const next = applyLinkBlock(html, renderLinkBlock(button));
+    let next = applyLinkBlock(html, renderLinkBlock(button));
+    next = applyNearbySection(next, renderNearbySection(nearbyFor(path, registries)));
     if (write && next !== html) writeFileSync(file, next);
-    results.push({slug, kind: button?.kind || 'none', items: button?.items.map(i => i.id) || [], changed: next !== html});
+    results.push({slug, path, kind: button?.kind || 'none', items: button?.items.map(i => i.id || i.label) || [], changed: next !== html});
   }
   return results;
 }
