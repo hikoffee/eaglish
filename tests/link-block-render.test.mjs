@@ -1,0 +1,133 @@
+// LINKMAP 第 3 支：相關按鈕寫進文章、部署時重算（Hiram 2026-12-11 10:56）＋ Elio 12/11 的上線前缺口。
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync, readdirSync, existsSync, mkdtempSync, mkdirSync, writeFileSync, cpSync} from 'node:fs';
+import {createRequire} from 'node:module';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {loadRegistries, buttonFor, renderLinkBlock, applyLinkBlock, sheetConfirmer, LINK_BLOCK_START, LINK_BLOCK_END} from '../scripts/link-buttons.mjs';
+import {renderLinkButtons, loadPages} from '../scripts/render-link-buttons.mjs';
+
+const require = createRequire(import.meta.url);
+const root = new URL('../', import.meta.url).pathname;
+const read = path => readFileSync(join(root, path), 'utf8');
+globalThis.ProductContent ??= require('../product-content.js');
+const PC = globalThis.ProductContent;
+const blockOf = html => html.slice(html.indexOf(LINK_BLOCK_START), html.indexOf(LINK_BLOCK_END) + LINK_BLOCK_END.length);
+
+// 「現正開團」Sheet 的一列（只放 campaignFor 要的欄位）。
+const row = (brand, start, end, url = 'https://gbf.tw/example') => ({品牌: brand, 連結: url, 類型: '限時', 開團日期: start, 結束日期: end, 庫存狀態: ''});
+const kidsreadBrand = PC.catalog.kidsread.brands[0];
+
+test('英文第一批 4 篇都有一個相關按鈕，提交的 HTML 跟重算結果一致（verify 不讀 Sheet，輸出不隨日期變）', () => {
+  const pages = loadPages();
+  assert.deepEqual(Object.keys(pages).sort(), ['6-kids-ytchannel', 'kids-books', 'kids-english-apps', 'teach-english-baby-bottle']);
+  for (const today of ['2026-12-11', '2026-12-12', '2027-04-15']) {
+    const results = renderLinkButtons({today, write: false});
+    for (const r of results) {
+      assert.equal(r.changed, false, `${r.slug} 在 ${today} 重算後跟提交的不一樣：請跑 npm run build:link-buttons`);
+      assert.equal(r.kind, 'buy-links', `${r.slug}：沒有 Sheet 確認就不會是正在開團`);
+    }
+  }
+  for (const slug of Object.keys(pages)) {
+    const html = read(`blog/${slug}/index.html`);
+    assert.equal(html.split(LINK_BLOCK_START).length, 2, `${slug} 只能有一個按鈕位置`);
+    assert.equal(html.split('data-link-block').length, 2, `${slug} 只能有一個按鈕`);
+    assert.ok(html.indexOf(LINK_BLOCK_START) > html.search(/class="opening"/), `${slug}：按鈕在開頭區塊之後`);
+  }
+});
+
+test('Sheet 確認：日期到了、Sheet 開團中而且截止日落在這一檔才算「正在開團」', () => {
+  const reg = loadRegistries();
+  const article = {slug: 'teach-english-baby-bottle', category: 'journal', topics: ['english']};
+  const at = (today, rows) => buttonFor(article, {...reg, today, confirmOpen: sheetConfirmer(rows, {campaignFor: PC.campaignFor, today})});
+  const open = at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-11')]);
+  assert.equal(open.kind, 'groupbuy');
+  assert.deepEqual(open.items.map(i => i.href), ['/blog/kidsread/#offer']);
+  // 已到登記開團日，但 Sheet 還是舊檔／還沒有當檔賣場／抓不到 → 不顯示可購買狀態，回常用商品連結
+  assert.equal(at('2027-04-12', [row(kidsreadBrand, '2026-11-30', '2026-12-11')]).kind, 'buy-links', 'Sheet 仍是舊檔');
+  assert.equal(at('2027-04-12', [row(kidsreadBrand, '2027-04-12', '2027-04-21', '')]).kind, 'buy-links', 'Sheet 還沒有賣場連結');
+  assert.equal(at('2027-04-12', [row('別的品牌', '2027-04-12', '2027-04-21')]).kind, 'buy-links', 'Sheet 沒有這一列');
+  assert.equal(at('2027-04-12', null).kind, 'buy-links', '抓不到 Sheet');
+  assert.equal(at('2027-04-12', [row(kidsreadBrand, '2027-04-12', '2027-04-21')]).kind, 'groupbuy', 'Sheet 上了當檔就切換');
+  // Sheet 開團中、但總表沒有這一檔 → 不算（兩邊都要對得上）
+  assert.equal(at('2027-01-05', [row(kidsreadBrand, '2027-01-01', '2027-01-10')]).kind, 'buy-links');
+});
+
+test('部署時重算：同一份 dist 換日、換 Sheet 都會切換按鈕，重跑不會重複插入', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'link-block-'));
+  for (const slug of Object.keys(loadPages())) {
+    mkdirSync(join(dir, 'blog', slug), {recursive: true});
+    cpSync(join(root, 'blog', slug, 'index.html'), join(dir, 'blog', slug, 'index.html'));
+  }
+  const rows = [row(kidsreadBrand, '2026-11-30', '2026-12-11')];
+  const confirm = today => sheetConfirmer(rows, {campaignFor: PC.campaignFor, today});
+  const first = renderLinkButtons({dir, today: '2026-12-11', confirmOpen: confirm('2026-12-11')});
+  assert.deepEqual(first.map(r => r.kind), ['groupbuy', 'groupbuy', 'buy-links', 'groupbuy'], 'kids-books 只有英文繪本主題，沒有相關團購');
+  const html = readFileSync(join(dir, 'blog/teach-english-baby-bottle/index.html'), 'utf8');
+  assert.match(blockOf(html), /data-kind="groupbuy"/);
+  assert.match(blockOf(html), />正在開團</);
+  assert.match(blockOf(html), /2026\/12\/11 23:59 截止/);
+  assert.equal(renderLinkButtons({dir, today: '2026-12-11', confirmOpen: confirm('2026-12-11')}).some(r => r.changed), false, '同一天重跑不變');
+  const next = renderLinkButtons({dir, today: '2026-12-12', confirmOpen: confirm('2026-12-12')});
+  assert.ok(next.every(r => r.kind === 'buy-links'), '截止隔天自動切回在哪裡買');
+  const after = readFileSync(join(dir, 'blog/teach-english-baby-bottle/index.html'), 'utf8');
+  assert.equal(after, read('blog/teach-english-baby-bottle/index.html'), '切回來跟提交的版本一字不差');
+});
+
+test('按鈕與面板：真正的 <a>、商品連結 sponsored nofollow、一行揭露、最多 3 項、沒有價格', () => {
+  for (const slug of Object.keys(loadPages())) {
+    const block = blockOf(read(`blog/${slug}/index.html`));
+    assert.match(block, /<a class="link-block-button" href="#link-panel" data-link-open/, `${slug}：沒有 JS 時按鈕是連到面板的頁內錨點`);
+    assert.match(block, /<section class="link-panel" id="link-panel"/);
+    const links = [...block.matchAll(/<a class="link-panel-go" ([^>]*)>/g)].map(m => m[1]);
+    assert.ok(links.length >= 1 && links.length <= 3, `${slug}：在哪裡買最多 3 項`);
+    for (const attrs of links) {
+      assert.match(attrs, /href="https:\/\//);
+      assert.match(attrs, /rel="[^"]*\bsponsored\b[^"]*\bnofollow\b/);
+    }
+    assert.match(block, /class="link-panel-disclosure">透過這裡的連結購買，我們可能獲得分潤，價格不變。</);
+    assert.doesNotMatch(block, /NT\$|原價|特價|售價|實測|實拍|實訪/);
+    assert.match(block, /\/blog\/link-block\.js/);
+  }
+  assert.equal(renderLinkBlock(null), `${LINK_BLOCK_START}${LINK_BLOCK_END}`, '沒有按鈕時留空標記，部署時才有地方放');
+  assert.throws(() => applyLinkBlock(`${LINK_BLOCK_START}x${LINK_BLOCK_END}${LINK_BLOCK_START}${LINK_BLOCK_END}`, ''), /只能有一個/);
+});
+
+test('團購連結指到的 #offer 在那篇文章裡真的有對應的 id（康軒補 #offer，保留 #buy）', () => {
+  const {groupbuy} = loadRegistries();
+  for (const [id, item] of Object.entries(groupbuy.items)) {
+    const html = read(item.article.slice(1) + 'index.html');
+    assert.match(html, /\bid="offer"/, `${id}：${item.article} 沒有 id="offer"`);
+  }
+  assert.match(read('blog/knsh/index.html'), /\bid="buy"/, '康軒原本的 #buy 保留');
+  // 產生出來的每個頁內連結 fragment 都要有對應 id
+  const reg = loadRegistries();
+  const open = buttonFor({slug: 'x', category: 'journal', topics: ['english', 'learning-magazine']}, {...reg, today: '2027-10-15', confirmOpen: () => true});
+  for (const item of open.items) {
+    const [path, hash] = item.href.split('#');
+    assert.match(read(path.slice(1) + 'index.html'), new RegExp(`\\bid="${hash}"`), item.href);
+  }
+});
+
+test('讀者看到的頁面都不出現「聯盟行銷」（全站 HTML 掃描）', () => {
+  const hits = [];
+  const walk = dir => {
+    for (const entry of readdirSync(join(root, dir), {withFileTypes: true})) {
+      if (entry.name.startsWith('.') || ['node_modules', 'docs', 'reports', 'tests', 'scripts'].includes(entry.name)) continue;
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) walk(path);
+      else if (entry.name.endsWith('.html') && read(path).includes('聯盟行銷')) hits.push(path);
+    }
+  };
+  walk('.');
+  assert.deepEqual(hits, []);
+});
+
+test('部署流程在上傳前重算按鈕，verify 也會跑', () => {
+  const deploy = read('.github/workflows/deploy-cloudflare.yml');
+  const step = deploy.indexOf('node scripts/render-link-buttons.mjs --dist /tmp/dist --sheet');
+  assert.ok(step > deploy.indexOf('git archive') && step < deploy.indexOf('wrangler'), '在打包之後、上傳之前');
+  assert.match(JSON.parse(read('package.json')).scripts.verify, /npm run build:content && npm run build:link-buttons/);
+  assert.ok(existsSync(join(root, 'blog/link-block.css')) && existsSync(join(root, 'blog/link-block.js')));
+});
