@@ -1,8 +1,6 @@
 {
-  "schema": "eaglish.favorites-registry/v1",
-  "note": "鷹家愛用總表（Hiram 2026-12-11 10:56）。我們文章裡用到、一直有效的商品連結（momo、博客來、Klook、KKday、Agoda 等）。沒有相關團購開團時，按鈕顯示 buttonLabel，彈窗列出主題相符的項目，最多 3 項。廠商商品暫時買不到時連結照留（status 改 paused 只做標記）；只有 Hiram 明確說要拿掉的才刪。不放價格、原價或品項卡片。",
-  "buttonLabel": "鷹家愛用",
-  "panelTitle": "鷹家愛用",
+  "schema": "eaglish.buy-links/v1",
+  "note": "常用商品連結總表（Hiram 2026-12-11 10:56、10:59）。我們文章裡用到、一直有效的商品連結（momo、博客來、Klook、KKday、Agoda 等）。沒有相關團購開團時，按鈕列出主題相符的項目，最多 maxItems 項；按鈕和彈窗標題的字由 config/link-button-labels.json 決定（文章覆寫 > 分類預設 > 全站預設），這裡不寫按鈕字。廠商商品暫時買不到時連結照留（status 改 paused 只做標記）；只有 Hiram 明確說要拿掉的才刪。不放價格、原價或品項卡片。",
   "disclosure": "透過這裡的連結購買，我們可能獲得分潤，價格不變。",
   "maxItems": 3,
   "items": {
@@ -11,30 +9,46 @@
       "platform": "momo",
       "url": "https://s.momoshop.com.tw/s/5SxqRxOQ",
       "rel": "sponsored nofollow noopener",
-      "topics": ["english-books"],
+      "topics": [
+        "english-books"
+      ],
       "text": "想自己挑英文繪本，可以先翻 momo 的外文繪本分類。",
       "status": "active",
-      "usedIn": ["/blog/6-kids-ytchannel/", "/blog/kids-books/", "/blog/english-picture-books/"]
+      "usedIn": [
+        "/blog/6-kids-ytchannel/",
+        "/blog/kids-books/",
+        "/blog/english-picture-books/"
+      ]
     },
     "books-english-picture-books": {
       "label": "博客來英文童書",
       "platform": "博客來（通路王）",
       "url": "https://whitehippo.net/3agWO",
       "rel": "sponsored nofollow noopener",
-      "topics": ["english-books"],
+      "topics": [
+        "english-books"
+      ],
       "text": "博客來的英文童書繪本分類，也可以一起比較。",
       "status": "active",
-      "usedIn": ["/blog/6-kids-ytchannel/", "/blog/kids-books/"]
+      "usedIn": [
+        "/blog/6-kids-ytchannel/",
+        "/blog/kids-books/",
+        "/blog/english-picture-books/"
+      ]
     },
     "momo-kids-english-picture-dictionary": {
       "label": "《兒童生活英語圖鑑字典》",
       "platform": "momo",
       "url": "https://s.momoshop.com.tw/s/UtW6vE3n",
       "rel": "sponsored nofollow noopener",
-      "topics": ["english"],
+      "topics": [
+        "english"
+      ],
       "text": "想從生活單字開始，可以看《兒童生活英語圖鑑字典》。",
       "status": "active",
-      "usedIn": ["/blog/teach-english-baby-bottle/"]
+      "usedIn": [
+        "/blog/teach-english-baby-bottle/"
+      ]
     }
   }
 }

@@ -1,20 +1,33 @@
 {
   "schema": "eaglish.groupbuy-registry/v1",
   "note": "團購總表（Hiram 2026-12-11 10:56）。正本是 Bingo 的「現正開團」Sheet；這裡只記狀態要用的日期（開團日、截止日，台北時間，含截止當天）和主題。連結一律指向站內商品文章的 #offer，實際購買網址由 Sheet 決定（決定 C），所以這裡不放購買網址。日期可以寫 YYYY-MM-DD，也可以照 Sheet 寫序號（例如 46366 = 2026-12-10）。",
-  "buttonLabel": "正在開團",
-  "panelTitle": "正在開團",
   "items": {
     "kidsread": {
       "label": "KidsRead 點讀筆",
       "catalogKey": "kidsread",
       "article": "/blog/kidsread/",
-      "topics": ["english", "point-reading"],
+      "topics": [
+        "english",
+        "point-reading"
+      ],
       "text": "想讓孩子自己點、自己聽英文，可以看 KidsRead 點讀筆和英文點讀教材。",
       "rounds": [
-        {"opens": "2026-11-30", "closes": "2026-12-11"},
-        {"opens": "2027-04-12", "closes": "2027-04-21"},
-        {"opens": "2027-08-02", "closes": "2027-08-11"},
-        {"opens": "2027-12-20", "closes": "2027-12-29"}
+        {
+          "opens": "2026-11-30",
+          "closes": "2026-12-11"
+        },
+        {
+          "opens": "2027-04-12",
+          "closes": "2027-04-21"
+        },
+        {
+          "opens": "2027-08-02",
+          "closes": "2027-08-11"
+        },
+        {
+          "opens": "2027-12-20",
+          "closes": "2027-12-29"
+        }
       ],
       "source": "Bingo 2026-12-11 依「現正開團」Sheet（Elio 交件 Kingdom PR #1 #7607043290）"
     },
@@ -22,10 +35,15 @@
       "label": "康軒學習雜誌",
       "catalogKey": "knsh",
       "article": "/blog/knsh/",
-      "topics": ["learning-magazine"],
+      "topics": [
+        "learning-magazine"
+      ],
       "text": "想每個月有一本新的讀物，可以看康軒學習雜誌。",
       "rounds": [
-        {"opens": "2027-10-14", "closes": "2027-10-24"}
+        {
+          "opens": "2027-10-14",
+          "closes": "2027-10-24"
+        }
       ],
       "source": "Bingo 2026-12-11 依「現正開團」Sheet；要不要放進英文第一批由 Hiram 決定（可選）"
     }

@@ -1,0 +1,20 @@
+{
+  "schema": "eaglish.link-button-labels/v1",
+  "note": "相關按鈕的字（Hiram 2026-12-11 10:59）。開團中固定是 openLabel；沒有開團時，按鈕字和彈窗標題依序取：文章覆寫（config/content-articles.json 的 buttonLabel，或下面 articles 的同名欄位）> 文章所屬分類的預設（categories）> 全站預設（default）。新分類可以直接加在 categories。讀者看到的字不能出現「聯盟行銷」或「實測／實拍／實訪」。",
+  "openLabel": "正在開團",
+  "default": "在哪裡買",
+  "categories": {
+    "journal": "在哪裡買",
+    "travel": "這趟怎麼訂"
+  },
+  "articles": {},
+  "alternatives": [
+    "文中提到的",
+    "這篇的東西",
+    "同款在這",
+    "家裡那一個",
+    "照著玩一遍",
+    "門票與住宿",
+    "我們這次帶的"
+  ]
+}
