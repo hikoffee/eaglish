@@ -5,7 +5,7 @@ import {readFileSync, readdirSync, existsSync, mkdtempSync, mkdirSync, writeFile
 import {createRequire} from 'node:module';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
-import {loadRegistries, buttonFor, renderLinkBlock, applyLinkBlock, sheetConfirmer, LINK_BLOCK_START, LINK_BLOCK_END} from '../scripts/link-buttons.mjs';
+import {loadRegistries, buttonFor, renderLinkBlock, applyLinkBlock, sheetConfirmer, validateRegistries, LINK_BLOCK_START, LINK_BLOCK_END} from '../scripts/link-buttons.mjs';
 import {renderLinkButtons, loadPages} from '../scripts/render-link-buttons.mjs';
 
 const require = createRequire(import.meta.url);
@@ -81,7 +81,8 @@ test('真的 Sheet 結構：同品牌有現檔＋好幾列即將開團，也要�
   // 售完、折扣碼列、截止日超出這一檔 → 不算
   assert.equal(at('2026-12-11', [{...row(kidsreadBrand, '2026-11-30', '2026-12-11'), 庫存狀態: '售完'}]).kind, 'buy-links');
   assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-11', 'https://gbf.tw/x', '折扣碼')]).kind, 'buy-links');
-  assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-20')]).kind, 'buy-links');
+  // Sheet 截止日比總表晚（延長）：改成「有重疊、今天在 Sheet 區間內」之後照算（Elio 7609429648 選做）；總表那一檔過了就不算，見下面的測試
+  assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-20')]).kind, 'groupbuy');
 });
 
 test('部署時重算：同一份 dist 換日、換 Sheet 都會切換按鈕，重跑不會重複插入', () => {
@@ -161,4 +162,49 @@ test('部署流程在上傳前重算按鈕，verify 也會跑', () => {
   assert.ok(step > deploy.indexOf('git archive') && step < deploy.indexOf('wrangler'), '在打包之後、上傳之前');
   assert.match(JSON.parse(read('package.json')).scripts.verify, /npm run build:content && npm run build:link-buttons/);
   assert.ok(existsSync(join(root, 'blog/link-block.css')) && existsSync(join(root, 'blog/link-block.js')));
+});
+
+// 常駐團購（Elio 7609429648，Hiram 12/11 13:00：團購分常駐與限時，常駐永遠開著，不需要 momo／蝦皮備援）
+test('常駐團購：Sheet「長期」列有連結 → 正在開團（不寫截止）；售完、沒連結、抓不到 → 不算，也不放常用商品連結', () => {
+  const reg = loadRegistries();
+  const groupbuy = structuredClone(reg.groupbuy);
+  groupbuy.items.playzu = {label: 'Playzu', catalogKey: 'playzu', article: '/blog/kidsread/', topics: ['english-books'], text: '想給孩子一套可以鋪在地上玩的拼圖，可以看 Playzu。', standing: true};
+  const article = {slug: 'kids-books', category: 'journal', topics: ['english-books']};
+  const at = (today, rows) => buttonFor(article, {...reg, groupbuy, today, confirmOpen: sheetConfirmer(rows, {catalog: PC.catalog, today})});
+  const longRow = (extra = {}) => ({品牌: 'Playzu', 連結: 'https://gbf.tw/playzu', 類型: '長期', 開團日期: '2026-09-01', 結束日期: '', 庫存狀態: '', ...extra});
+  const open = at('2026-12-20', [longRow()]);
+  assert.equal(open.kind, 'groupbuy');
+  assert.deepEqual(open.items.map(i => [i.id, i.closes]), [['playzu', null]]);
+  assert.doesNotMatch(renderLinkBlock(open), /截止/, '常駐沒有截止日，面板不寫 23:59 截止');
+  assert.equal(at('2026-12-20', [longRow({庫存狀態: '售完'})]), null, '售完不算；有常駐團購的主題也不放 momo／蝦皮備援');
+  assert.equal(at('2026-12-20', [longRow({連結: ''})]), null, '沒連結不算');
+  assert.equal(at('2026-12-20', [longRow({類型: '已結團'})]), null, '結團不算');
+  assert.equal(at('2026-12-20', null), null, '抓不到 Sheet 也不放備援');
+  // 限時團購不被「長期」列誤確認
+  const kidsread = {slug: 'teach-english-baby-bottle', category: 'journal', topics: ['english']};
+  const kr = (today, rows) => buttonFor(kidsread, {...reg, today, confirmOpen: sheetConfirmer(rows, {catalog: PC.catalog, today})});
+  assert.equal(kr('2026-12-11', [{品牌: kidsreadBrand, 連結: 'https://gbf.tw/x', 類型: '長期', 開團日期: '2026-11-30', 結束日期: '2026-12-11', 庫存狀態: ''}]).kind, 'buy-links');
+});
+
+test('限時團購：Sheet 那一列和總表這一檔有重疊、今天在那一列的區間內就算（提早開團、延長都認得）', () => {
+  const reg = loadRegistries();
+  const article = {slug: 'teach-english-baby-bottle', category: 'journal', topics: ['english']};
+  const at = (today, rows) => buttonFor(article, {...reg, today, confirmOpen: sheetConfirmer(rows, {catalog: PC.catalog, today})});
+  assert.equal(at('2026-12-01', [row(kidsreadBrand, '2026-11-28', '2026-12-11')]).kind, 'groupbuy', 'Sheet 提早兩天開團，總表檔期內照算');
+  assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-13')]).kind, 'groupbuy', 'Sheet 延長，總表最後一天照算');
+  assert.equal(at('2026-12-12', [row(kidsreadBrand, '2026-11-30', '2026-12-13')]).kind, 'buy-links', '總表這一檔已過（日期以總表為準）');
+  assert.equal(at('2026-12-05', [row(kidsreadBrand, '2026-12-06', '2026-12-11')]).kind, 'buy-links', '今天還沒到 Sheet 的開團日');
+});
+
+test('總表檢查：常駐團購可以不寫日期；standing 只能是布林值；限時團購仍要至少一檔', () => {
+  const reg = loadRegistries();
+  const ok = structuredClone(reg);
+  ok.groupbuy.items.playzu = {label: 'Playzu', catalogKey: 'playzu', article: '/blog/kidsread/', topics: ['english-books'], text: '想給孩子一套可以鋪在地上玩的拼圖，可以看 Playzu。', standing: true};
+  assert.deepEqual(validateRegistries(ok), []);
+  const bad = structuredClone(ok);
+  bad.groupbuy.items.playzu.standing = 'yes';
+  delete bad.groupbuy.items.knsh.rounds;
+  const errors = validateRegistries(bad).join('\n');
+  assert.match(errors, /playzu: standing 只能是 true 或 false/);
+  assert.match(errors, /knsh: 至少要一檔開團日期/);
 });

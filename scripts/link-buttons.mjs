@@ -50,11 +50,14 @@ export function roundsOf(item) {
 }
 
 // 截止日當天仍算開團中（Sheet 的截止是當天 23:59）。
+// 常駐團購（standing: true，Hiram 12/11 13:00）永遠算在檔期內，沒有開團日和截止日；實際有沒有開，交給 Sheet 確認。
 export function openRound(item, today) {
+  if (item.standing) return {opens: null, closes: null, standing: true};
   return roundsOf(item).find(r => r.opens <= today && today <= r.closes) || null;
 }
 
 export function nextOpens(item, today) {
+  if (item.standing) return null;
   return roundsOf(item).filter(r => r.opens > today).map(r => r.opens).sort()[0] || null;
 }
 
@@ -67,12 +70,15 @@ export function resolveLabel({slug, category, buttonLabel} = {}, {labels, articl
   return labels.categories?.[category] ?? labels.default;
 }
 
-// Sheet 確認（Elio 12/11 審 #143）：不靠 campaignFor（它要求同品牌只有一列，真的 Sheet 上 Kidsread 有現檔＋3 列即將開團）。
-// 只看這個團購品牌的列（ProductContent.catalog[catalogKey].brands），排除類型是即將開團／折扣碼／結團的列，
-// 挑出開團日和截止日都落在總表這一檔的那一列，再看它是不是開團中：今天在開團日～截止日之間（含截止當天）、
-// 有 https 連結、沒有標售完。日期欄可以是 YYYY-MM-DD 或試算表序號（parseSheetDate）。
+// Sheet 確認（Elio 12/11 審 #143、7609429648 常駐團購）：不靠 campaignFor（它要求同品牌只有一列）。
+// 只看這個團購品牌的列（ProductContent.catalog[catalogKey].brands），排除類型是即將開團／折扣碼／結團的列；
+// 要有 https 連結、沒有標售完。
+//   - 常駐團購（round.standing）：只認類型含「長期」的列，不看日期（常駐沒有結束日）。
+//   - 限時團購：不拿「長期」列確認；那一列的開團日～截止日要和總表這一檔有重疊，而且今天在那一列的區間內（含截止當天）。
+// 日期欄可以是 YYYY-MM-DD 或試算表序號（parseSheetDate）。
 // rows = Sheet 列（ProductContent.sheetRows 的輸出）；沒有 rows（抓不到 Sheet、verify 時）一律不確認。
 const SKIP_TYPES = /即將|upcoming|折扣碼|coupon|結團|已結束|closed|ended/i;
+const STANDING_TYPE = /長期|long/i;
 const sheetDate = value => { try { return String(value ?? '').trim() ? parseSheetDate(value) : null; } catch { return null; } };
 export function sheetConfirmer(rows, {catalog, today}) {
   if (!Array.isArray(rows) || !rows.length || !catalog) return () => false;
@@ -80,12 +86,14 @@ export function sheetConfirmer(rows, {catalog, today}) {
     const brands = new Set((catalog[item.catalogKey]?.brands || []).map(b => String(b).trim()));
     if (!brands.size) return false;
     return rows.some(r => {
-      if (!brands.has(String(r['品牌'] || '').trim()) || SKIP_TYPES.test(String(r['類型'] || ''))) return false;
+      const type = String(r['類型'] || '');
+      if (!brands.has(String(r['品牌'] || '').trim()) || SKIP_TYPES.test(type)) return false;
+      if (!/^https:\/\//.test(String(r['連結'] || '').trim()) || String(r['庫存狀態'] || '').trim() === '售完') return false;
+      if (round.standing) return STANDING_TYPE.test(type);
+      if (STANDING_TYPE.test(type)) return false;
       const start = sheetDate(r['開團日期']), end = sheetDate(r['結束日期']);
-      if (!start || !end || start < round.opens || end > round.closes) return false;
-      if (!(start <= today && today <= end)) return false;
-      if (!/^https:\/\//.test(String(r['連結'] || '').trim())) return false;
-      return String(r['庫存狀態'] || '').trim() !== '售完';
+      if (!start || !end || start > round.closes || end < round.opens) return false;
+      return start <= today && today <= end;
     });
   };
 }
@@ -114,6 +122,8 @@ export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOv
     return {kind: 'nearby', label, title: '周邊推薦', href: '#nearby', items: picks};
   }
   if (!topics.length) return null;
+  // 有相關的常駐團購（不論這次有沒有確認開團）就不放 momo／蝦皮備援；備援只給沒有常駐團購的商品（Elio 7609429648）。
+  if (Object.values(groupbuy.items).some(item => item.standing && overlaps(item.topics, topics))) return null;
   const links = Object.entries(buyLinks.items)
     .filter(([, item]) => item.status !== 'ended' && overlaps(item.topics, topics))
     .slice(0, buyLinks.maxItems)
@@ -259,9 +269,10 @@ export function validateRegistries({topics, groupbuy, buyLinks, labels, nearby, 
     if (!item.topics?.length) errors.push(`${where}: 至少要一個主題`);
     for (const t of item.topics || []) if (!topicIds.has(t)) errors.push(`${where}: 主題 ${t} 不在 config/article-topics.json`);
     checkText(where, item.text);
+    if ('standing' in item && typeof item.standing !== 'boolean') errors.push(`${where}: standing 只能是 true 或 false`);
     let rounds = [];
     try { rounds = roundsOf(item); } catch (e) { errors.push(`${where}: ${e.message}`); }
-    if (!rounds.length) errors.push(`${where}: 至少要一檔開團日期`);
+    if (!rounds.length && !item.standing) errors.push(`${where}: 至少要一檔開團日期（常駐團購寫 standing: true，不用寫日期）`);
     rounds.forEach((r, i) => {
       if (r.opens > r.closes) errors.push(`${where}: 第 ${i + 1} 檔開團日晚於截止日`);
       if (i && rounds[i - 1].closes >= r.opens) errors.push(`${where}: 第 ${i + 1} 檔和前一檔重疊或沒照時間排`);
