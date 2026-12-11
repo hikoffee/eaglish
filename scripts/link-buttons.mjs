@@ -64,13 +64,26 @@ export function resolveLabel({slug, category, buttonLabel} = {}, {labels, articl
   return labels.categories?.[category] ?? labels.default;
 }
 
-// Sheet 確認：「現正開團」那一列（ProductContent.campaignFor 的結果）是開團中，而且截止日落在總表這一檔裡。
+// Sheet 確認（Elio 12/11 審 #143）：不靠 campaignFor（它要求同品牌只有一列，真的 Sheet 上 Kidsread 有現檔＋3 列即將開團）。
+// 只看這個團購品牌的列（ProductContent.catalog[catalogKey].brands），排除類型是即將開團／折扣碼／結團的列，
+// 挑出開團日和截止日都落在總表這一檔的那一列，再看它是不是開團中：今天在開團日～截止日之間（含截止當天）、
+// 有 https 連結、沒有標售完。日期欄可以是 YYYY-MM-DD 或試算表序號（parseSheetDate）。
 // rows = Sheet 列（ProductContent.sheetRows 的輸出）；沒有 rows（抓不到 Sheet、verify 時）一律不確認。
-export function sheetConfirmer(rows, {campaignFor, today}) {
-  if (!Array.isArray(rows) || !rows.length || typeof campaignFor !== 'function') return () => false;
+const SKIP_TYPES = /即將|upcoming|折扣碼|coupon|結團|已結束|closed|ended/i;
+const sheetDate = value => { try { return String(value ?? '').trim() ? parseSheetDate(value) : null; } catch { return null; } };
+export function sheetConfirmer(rows, {catalog, today}) {
+  if (!Array.isArray(rows) || !rows.length || !catalog) return () => false;
   return (item, round) => {
-    const c = campaignFor(rows, item.catalogKey, today);
-    return c?.state === 'open' && Boolean(c.url) && Boolean(c.end) && round.opens <= c.end && c.end <= round.closes;
+    const brands = new Set((catalog[item.catalogKey]?.brands || []).map(b => String(b).trim()));
+    if (!brands.size) return false;
+    return rows.some(r => {
+      if (!brands.has(String(r['品牌'] || '').trim()) || SKIP_TYPES.test(String(r['類型'] || ''))) return false;
+      const start = sheetDate(r['開團日期']), end = sheetDate(r['結束日期']);
+      if (!start || !end || start < round.opens || end > round.closes) return false;
+      if (!(start <= today && today <= end)) return false;
+      if (!/^https:\/\//.test(String(r['連結'] || '').trim())) return false;
+      return String(r['庫存狀態'] || '').trim() !== '售完';
+    });
   };
 }
 
@@ -115,7 +128,7 @@ export function renderLinkBlock(button) {
   const items = button.items.map(item => {
     const attrs = groupbuy
       ? `href="${escapeHtml(item.href)}" data-link-kind="groupbuy" data-link-id="${escapeHtml(item.id)}"`
-      : `href="${escapeHtml(item.href)}" target="_blank" rel="${escapeHtml(item.rel)} noopener noreferrer" data-link-kind="buy-link" data-link-id="${escapeHtml(item.id)}"`;
+      : `href="${escapeHtml(item.href)}" target="_blank" rel="${escapeHtml([...new Set(`${item.rel} noopener noreferrer`.split(/\s+/).filter(Boolean))].join(' '))}" data-link-kind="buy-link" data-link-id="${escapeHtml(item.id)}"`;
     const closes = groupbuy && item.closes ? `<span class="link-panel-when">${slashDate(item.closes)} 23:59 截止，結束日依團購頁為準。</span>` : '';
     return `<li><p>${escapeHtml(item.text)}${closes}</p><a class="link-panel-go" ${attrs}>${escapeHtml(item.label)}${groupbuy ? '' : ' <span aria-hidden="true">↗</span>'}</a></li>`;
   }).join('');

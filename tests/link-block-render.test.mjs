@@ -15,8 +15,8 @@ globalThis.ProductContent ??= require('../product-content.js');
 const PC = globalThis.ProductContent;
 const blockOf = html => html.slice(html.indexOf(LINK_BLOCK_START), html.indexOf(LINK_BLOCK_END) + LINK_BLOCK_END.length);
 
-// 「現正開團」Sheet 的一列（只放 campaignFor 要的欄位）。
-const row = (brand, start, end, url = 'https://gbf.tw/example') => ({品牌: brand, 連結: url, 類型: '限時', 開團日期: start, 結束日期: end, 庫存狀態: ''});
+// 「現正開團」Sheet 的一列（只放判斷要用的欄位）。
+const row = (brand, start, end, url = 'https://gbf.tw/example', type = '短期') => ({品牌: brand, 連結: url, 類型: type, 開團日期: start, 結束日期: end, 庫存狀態: ''});
 const kidsreadBrand = PC.catalog.kidsread.brands[0];
 
 test('英文第一批 4 篇都有一個相關按鈕，提交的 HTML 跟重算結果一致（verify 不讀 Sheet，輸出不隨日期變）', () => {
@@ -42,7 +42,7 @@ test('英文第一批 4 篇都有一個相關按鈕，提交的 HTML 跟重算�
 test('Sheet 確認：日期到了、Sheet 開團中而且截止日落在這一檔才算「正在開團」', () => {
   const reg = loadRegistries();
   const article = {slug: 'teach-english-baby-bottle', category: 'journal', topics: ['english']};
-  const at = (today, rows) => buttonFor(article, {...reg, today, confirmOpen: sheetConfirmer(rows, {campaignFor: PC.campaignFor, today})});
+  const at = (today, rows) => buttonFor(article, {...reg, today, confirmOpen: sheetConfirmer(rows, {catalog: PC.catalog, today})});
   const open = at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-11')]);
   assert.equal(open.kind, 'groupbuy');
   assert.deepEqual(open.items.map(i => i.href), ['/blog/kidsread/#offer']);
@@ -56,6 +56,34 @@ test('Sheet 確認：日期到了、Sheet 開團中而且截止日落在這一�
   assert.equal(at('2027-01-05', [row(kidsreadBrand, '2027-01-01', '2027-01-10')]).kind, 'buy-links');
 });
 
+test('真的 Sheet 結構：同品牌有現檔＋好幾列即將開團，也要認得出現檔（Elio 12/11 審 #143）', () => {
+  const reg = loadRegistries();
+  const article = {slug: 'teach-english-baby-bottle', category: 'journal', topics: ['english']};
+  const at = (today, rows) => buttonFor(article, {...reg, today, confirmOpen: sheetConfirmer(rows, {catalog: PC.catalog, today})});
+  // 2026-12-11 實際 Sheet：Kidsread 一列短期 11/30–12/11，加三列即將開團（下一檔還沒有連結）
+  const live = [
+    row(kidsreadBrand, '2026-11-30', '2026-12-11'),
+    row(kidsreadBrand, '2027-04-12', '2027-04-21', '', '即將開團'),
+    row(kidsreadBrand, '2027-08-02', '2027-08-11', '', '即將開團'),
+    row(kidsreadBrand, '2027-12-20', '2027-12-29', '', '即將開團'),
+    row('別的品牌', '2026-12-01', '2026-12-31'),
+  ];
+  assert.equal(PC.campaignFor(live, 'kidsread', '2026-12-11').state, 'unavailable', '舊做法遇到多列會判成沒開團');
+  assert.equal(at('2026-12-11', live).kind, 'groupbuy', '截止當天、現檔那一列 → 正在開團');
+  assert.equal(at('2026-12-12', live).kind, 'buy-links', '截止隔天 → 在哪裡買');
+  // 下一檔日期到了，但 Sheet 上那一列還是「即將開團」、沒有連結 → 不算
+  assert.equal(at('2027-04-12', live).kind, 'buy-links');
+  // 換成短期、有連結 → 算
+  const next = live.map((r, i) => i === 1 ? row(kidsreadBrand, '2027-04-12', '2027-04-21') : r);
+  assert.equal(at('2027-04-12', next).kind, 'groupbuy');
+  // Sheet 日期是序號（46366 = 2026-12-10）也看得懂
+  assert.equal(at('2026-12-11', [row(kidsreadBrand, 46356, 46367)]).kind, 'groupbuy');
+  // 售完、折扣碼列、截止日超出這一檔 → 不算
+  assert.equal(at('2026-12-11', [{...row(kidsreadBrand, '2026-11-30', '2026-12-11'), 庫存狀態: '售完'}]).kind, 'buy-links');
+  assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-11', 'https://gbf.tw/x', '折扣碼')]).kind, 'buy-links');
+  assert.equal(at('2026-12-11', [row(kidsreadBrand, '2026-11-30', '2026-12-20')]).kind, 'buy-links');
+});
+
 test('部署時重算：同一份 dist 換日、換 Sheet 都會切換按鈕，重跑不會重複插入', () => {
   const dir = mkdtempSync(join(tmpdir(), 'link-block-'));
   for (const slug of Object.keys(loadPages())) {
@@ -63,7 +91,7 @@ test('部署時重算：同一份 dist 換日、換 Sheet 都會切換按鈕，�
     cpSync(join(root, 'blog', slug, 'index.html'), join(dir, 'blog', slug, 'index.html'));
   }
   const rows = [row(kidsreadBrand, '2026-11-30', '2026-12-11')];
-  const confirm = today => sheetConfirmer(rows, {campaignFor: PC.campaignFor, today});
+  const confirm = today => sheetConfirmer(rows, {catalog: PC.catalog, today});
   const first = renderLinkButtons({dir, today: '2026-12-11', confirmOpen: confirm('2026-12-11')});
   assert.deepEqual(first.map(r => r.kind), ['groupbuy', 'groupbuy', 'buy-links', 'groupbuy'], 'kids-books 只有英文繪本主題，沒有相關團購');
   const html = readFileSync(join(dir, 'blog/teach-english-baby-bottle/index.html'), 'utf8');
