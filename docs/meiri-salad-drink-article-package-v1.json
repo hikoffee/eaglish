@@ -1,0 +1,33 @@
+{
+  "slug": "meiri-salad-drink",
+  "ticket": "GB-083（2026-12-11 單，Bingo 發件）",
+  "form": "food-and-drink（範本 /blog/eben-kombucha/）",
+  "sources": [
+    "團購 Sheet「現正開團」第 54 列：品牌、商品描述、方案詳情 Q&A（不用舊團的滿額贈與抽獎）",
+    "美日發光合作 Reels 腳本 v7 的品牌法規：不寫療效，只用品牌核可的「溫和幫助排便順暢／補充蔬果纖維／日常循環」",
+    "Hiram Drive「美日發光」資料夾：合作海報 IMG_7890（家人的話）、品牌圖 glowy-6（可可新口味）",
+    "Hiram Drive「沙拉飲」資料夾：6/6 家庭拍攝原片 IMG_5532、5552、5553、5555、5560、5562、5563 的畫格"
+  ],
+  "technicalSeo": {
+    "datePublished": "2026-12-13"
+  },
+  "siteIntegration": {
+    "brand": "美日發光 超級食物沙拉飲",
+    "category": "沖泡飲",
+    "journalCategory": "食品",
+    "catalogKey": "meiriSaladDrink",
+    "excerpt": "倒水搖勻就能喝的沖泡粉：原味抹茶和可可差在哪、怎麼泡，我們出國時怎麼帶著喝。",
+    "readLabel": "看抹茶和可可怎麼挑 →",
+    "cover": "/assets/meiri-salad-drink/cover.webp",
+    "coverSource": "/assets/meiri-salad-drink/cover-source.html",
+    "coverIdentity": "美日發光",
+    "coverReview": {
+      "identityVisible": true,
+      "realPhotoPreserved": true,
+      "mobileCardLegible": true,
+      "viewportWidths": [320, 390, 768, 1440],
+      "reviewer": "Grace",
+      "reviewScope": "封面左側是 6/6 家庭拍攝原片畫格（秀秀拿著泡好的沙拉飲、桌上兩盒原味），完整顯示不裁切；右側卡片「美日發光 出國帶著喝」。在 320、390、768、1440 寬看過選物誌卡片與文章首圖，標題不斷行。"
+    }
+  }
+}
