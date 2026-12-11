@@ -24,7 +24,7 @@
 .link-dialog{box-sizing:border-box;width:100%;max-width:100%;max-height:min(80vh,640px);margin:auto 0 0;padding:0;border:0;border-radius:18px 18px 0 0;background:var(--lb-paper);color:var(--lb-ink);box-shadow:0 -12px 40px rgba(30,35,28,.18);overflow:auto;overscroll-behavior:contain}
 .link-dialog::backdrop{background:rgba(30,35,28,.45)}
 .link-dialog .link-panel{margin:0;border-top:0;padding:6px 20px calc(20px + env(safe-area-inset-bottom,0px))}
-.link-dialog .link-panel-head{position:sticky;top:0;background:var(--lb-paper);padding-top:12px}
+.link-dialog .link-panel-head{position:relative;padding-top:12px}
 .link-dialog .link-panel-head::before{content:"";position:absolute;top:4px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--lb-line)}
 .link-dialog[open]{animation:link-sheet-in .22s cubic-bezier(.2,.8,.2,1)}
 @keyframes link-sheet-in{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
