@@ -20,6 +20,7 @@ export function loadRegistries() {
     buyLinks: readJson('config/buy-links.json'),
     labels: readJson('config/link-button-labels.json'),
     nearby: readJson('config/nearby-picks.json'),
+    articles: readJson('config/content-articles.json').articles || {},
     articleOverrides: Object.fromEntries(Object.entries(readJson('config/content-articles.json').articles || {})
       .filter(([, a]) => 'buttonLabel' in a).map(([slug, a]) => [slug, a.buttonLabel])),
   };
@@ -121,14 +122,27 @@ export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOv
     const label = resolveLabel({...article, category: 'travel'}, {labels, articleOverrides});
     return {kind: 'nearby', label, title: '周邊推薦', href: '#nearby', items: picks};
   }
-  if (!topics.length) return null;
+  const fallback = () => {
+    // 文章本身已有聯盟連結：列出文中的連結（最多 3 個），揭露沿用頁面原本那一行（Hiram 12/11 每篇都要有 CTA）。
+    if (article?.inlineLinks?.length) {
+      const label = resolveLabel(article, {labels, articleOverrides});
+      return {kind: 'inline', label, title: label, items: article.inlineLinks.slice(0, 3)};
+    }
+    // 什麼都沒有：「繼續閱讀」連到站內 1～3 篇有團購或聯盟連結的相關文章。
+    if (article?.readItems?.length) {
+      const label = labels.readLabel || '繼續閱讀';
+      return {kind: 'read', label, title: label, items: article.readItems.slice(0, 3)};
+    }
+    return null;
+  };
+  if (!topics.length) return fallback();
   // 有相關的常駐團購（不論這次有沒有確認開團）就不放 momo／蝦皮備援；備援只給沒有常駐團購的商品（Elio 7609429648）。
-  if (Object.values(groupbuy.items).some(item => item.standing && overlaps(item.topics, topics))) return null;
+  if (Object.values(groupbuy.items).some(item => item.standing && overlaps(item.topics, topics))) return fallback();
   const links = Object.entries(buyLinks.items)
     .filter(([, item]) => item.status !== 'ended' && overlaps(item.topics, topics))
     .slice(0, buyLinks.maxItems)
     .map(([id, item]) => ({id, label: item.label, text: item.text, href: item.url, rel: item.rel}));
-  if (!links.length) return null;
+  if (!links.length) return fallback();
   const upcoming = Object.values(groupbuy.items)
     .filter(item => overlaps(item.topics, topics))
     .map(item => ({label: item.label, opens: nextOpens(item, today)}))
@@ -157,6 +171,22 @@ export function renderLinkBlock(button) {
       + `<a class="link-block-button" href="#nearby" data-link-nearby>${escapeHtml(button.label)}</a></aside>${LINK_BLOCK_END}`;
   }
   const groupbuy = button.kind === 'groupbuy';
+  if (button.kind === 'inline' || button.kind === 'read') {
+    const read = button.kind === 'read';
+    const list = button.items.map(item => {
+      const attrs = read
+        ? `href="${escapeHtml(item.href)}" data-link-kind="read" data-link-id="${escapeHtml(item.id)}"`
+        : `href="${escapeHtml(item.href)}" target="_blank" rel="${escapeHtml([...new Set(`${item.rel} noopener noreferrer`.split(/\s+/).filter(Boolean))].join(' '))}" data-link-kind="inline"`;
+      return `<li><p>${escapeHtml(item.text)}</p><a class="link-panel-go" ${attrs}>${escapeHtml(item.label)}${read ? '' : ' <span aria-hidden="true">↗</span>'}</a></li>`;
+    }).join('');
+    return `${LINK_BLOCK_START}<link rel="stylesheet" href="${LINK_BLOCK_ASSETS.css}">`
+      + `<aside class="link-block" data-link-block data-kind="${button.kind}" aria-label="${escapeHtml(button.label)}">`
+      + `<a class="link-block-button" href="#link-panel" data-link-open aria-controls="link-panel">${escapeHtml(button.label)}</a>`
+      + `<section class="link-panel" id="link-panel" aria-labelledby="link-panel-title">`
+      + `<div class="link-panel-head"><h2 id="link-panel-title">${escapeHtml(button.title)}</h2><button type="button" class="link-panel-close" data-link-close hidden>關閉</button></div>`
+      + `<ul class="link-panel-list">${list}</ul></section></aside>`
+      + `<script defer src="${LINK_BLOCK_ASSETS.js}"></script>${LINK_BLOCK_END}`;
+  }
   const items = button.items.map(item => {
     const attrs = groupbuy
       ? `href="${escapeHtml(item.href)}" data-link-kind="groupbuy" data-link-id="${escapeHtml(item.id)}"`
@@ -248,6 +278,7 @@ export function validateRegistries({topics, groupbuy, buyLinks, labels, nearby, 
   if (!groupbuy.items || !Object.keys(groupbuy.items).length) errors.push('groupbuy: 沒有項目');
   if (!buyLinks.items || !Object.keys(buyLinks.items).length) errors.push('buyLinks: 沒有項目');
   checkReaderText('labels.openLabel', labels.openLabel);
+  if ('readLabel' in labels) checkReaderText('labels.readLabel', labels.readLabel);
   checkReaderText('labels.default', labels.default);
   for (const required of ['journal', 'travel']) if (!(required in (labels.categories || {}))) errors.push(`labels.categories: 缺 ${required} 的預設`);
   for (const [cat, text] of Object.entries(labels.categories || {})) checkReaderText(`labels.categories.${cat}`, text);
