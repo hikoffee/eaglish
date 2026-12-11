@@ -40,5 +40,5 @@ test('photo correction does not rewrite facts, stories, planner, source rights, 
  assert.equal(value.sources.filter(s=>refreshSources.includes(s.id)).length,5);value.sources=value.sources.filter(s=>!refreshSources.includes(s.id));
  const oldEurope=JSON.parse(readFileSync(new URL('trip/data/europe-approved-travel-v1.json',root),'utf8'));
  const nl=value.countries.find(c=>c.id==='netherlands'),oldNl=oldEurope.countries.find(c=>c.id==='netherlands');nl.image=oldNl.image;nl.discovery.assetId=oldNl.discovery.assetId;
- assert.equal(hash(JSON.stringify(value)),'2d0bbe97c7d469dbb5fbb048a3c0580b5d3bbadd033808d8273da3935dc5ca7f'); // Hiram 2026-12-02 16:43 拿掉實訪；全站審查 2026-12-02 B-9 meta、B-11 延伸閱讀後重新凍結；Hiram 2026-12-03 歐洲 16 景點 fact key 改正（arrival／duration 對調，標籤與內容不變）後重新凍結；Elio 單 7608055256（Hiram 12/11 11:31 全站聯盟連結）第 1 批：檳城 THE TOP、Entopia、升旗山加 booking 後重新凍結
+ assert.equal(hash(JSON.stringify(value)),'ed46866aa8b5ba0247002fc05650d593b4f0037204a07971e8850e3c45979aad'); // Hiram 2026-12-02 16:43 拿掉實訪；全站審查 2026-12-02 B-9 meta、B-11 延伸閱讀後重新凍結；Hiram 2026-12-03 歐洲 16 景點 fact key 改正（arrival／duration 對調，標籤與內容不變）後重新凍結；Elio 單 7608055256（Hiram 12/11 11:31 全站聯盟連結）第 1 批：檳城 THE TOP、Entopia、升旗山加 booking 後重新凍結
 });

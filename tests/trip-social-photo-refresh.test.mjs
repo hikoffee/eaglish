@@ -45,5 +45,5 @@ test('Jewel rejects duplicate sources, cross-venue heroes, missing pairs and swa
  const d=structuredClone(sg);d.article.sections.find(s=>s.id==='jewel').images[0].lineage.sourceSha256=d.article.heroImages[0].lineage.sourceSha256;assert.throws(()=>resolveSingaporeNavigation(d.article,d.navigationView));
 });
 test('the full released Malaysia country, both cities and all 99 media records remain byte-equivalent in data',()=>{
- const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'768396c478e8c0f7c5eb2cf9f884422b53abd6050637c5bee123d1083a206b7d'); // Hiram 2026-12-02 16:43 拿掉實訪後重新凍結；Elio 單 7608055256（Hiram 12/11 11:31 全站聯盟連結）第 1 批：檳城 THE TOP、Entopia、升旗山加 booking 後重新凍結
+ const protectedData={country:eu.countries.find(c=>c.id==='malaysia'),cities:eu.cities.filter(c=>c.countryId==='malaysia'),assets:eu.assets.filter(a=>a.assetId.startsWith('my-'))};assert.equal(hash(JSON.stringify(protectedData)),'83e9d38cccbfd2bcd1879b681014409ebda86a786fc8fdd4682df015ee32b72a'); // Hiram 2026-12-02 16:43 拿掉實訪後重新凍結；Elio 單 7608055256（Hiram 12/11 11:31 全站聯盟連結）第 1 批：檳城 THE TOP、Entopia、升旗山加 booking 後重新凍結
 });
