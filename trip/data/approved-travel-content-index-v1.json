@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "publication": true
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "packageSha256": "12bc0dab704f0c7e8645e5b8f4bab62439a370ced8fe9d91a7cb3c8c86093a3b",
       "publication": true
     },
     {
@@ -40,7 +40,7 @@
   "pages": [
     {
       "path": "/trip/norway/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "挪威旅行，這次想往哪裡走？",
       "description": "挪威親子旅行怎麼排：比較奧斯陸、特羅姆瑟與斯瓦巴長年鎮的玩法，怎麼飛到斯瓦巴、季節與衣物，再串機票、住宿與跨城移動日。",
       "updatedOn": "2026-10-04",
@@ -145,7 +145,7 @@
     },
     {
       "path": "/trip/netherlands/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "荷蘭旅行，城市與近郊怎麼搭？",
       "description": "荷蘭親子旅行：阿姆斯特丹城市日逛 ARTIS，羊角村另排完整日遊，Zeewolde 的童話鬆餅屋可以加選，附往返交通、訂位與住宿安排。",
       "updatedOn": "2026-10-04",
@@ -184,7 +184,7 @@
     },
     {
       "path": "/trip/malaysia/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "馬來西亞親子旅行",
       "description": "從爸爸熟悉的檳城吃食，到孩子想見朋友的吉隆坡，整理鷹式一家的照片、旅行故事、景點與住宿經驗，搭配兩城交通及親子行程規劃。",
       "updatedOn": "2026-10-12",
@@ -206,7 +206,7 @@
     },
     {
       "path": "/trip/guides/oslo-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "奧斯陸親子攻略：恐龍、維京展品與極地船",
       "description": "整理奧斯陸自然史博物館、歷史博物館與 Fram 博物館的親子玩法，加上機場進城、住宿位置，以及一到兩個完整城市日、雨天與時差的排法。",
       "updatedOn": "2026-10-04",
@@ -241,7 +241,7 @@
     },
     {
       "path": "/trip/guides/svalbard-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "斯瓦巴親子攻略：長年鎮、種子庫與冰川船行",
       "description": "帶孩子在長年鎮住五天：輪式狗車、博物館、全球種子庫與冰川船行的紀錄，搭配種子備份的故事、Radisson住宿及SAS航線。",
       "updatedOn": "2026-10-05",
@@ -293,7 +293,7 @@
     },
     {
       "path": "/trip/guides/tromso-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "特羅姆瑟親子攻略：海豹、馴鹿與山頂景色",
       "description": "整理特羅姆瑟 Polaria 海豹、馴鹿與薩米文化、Fjellheisen 纜車和極地博物館的親子玩法，附餐食、住宿、市區交通，雨天和極光分開安排。",
       "updatedOn": "2026-10-04",
@@ -332,7 +332,7 @@
     },
     {
       "path": "/trip/guides/amsterdam-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "阿姆斯特丹親子攻略：ARTIS 與羊角村日遊",
       "description": "以阿姆斯特丹為基地，ARTIS 城市日與羊角村船遊分天安排，Zeewolde 的 Hans & Grietje 另作加選；整理交通、住宿與親子玩法。",
       "updatedOn": "2026-10-04",
@@ -370,7 +370,7 @@
     },
     {
       "path": "/trip/guides/penang-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "檳城親子旅行",
       "description": "跟著鷹式一家逛喬治市與姓氏橋、聽娘惹宅邸導覽、試榴槤，再到光大、Entopia 與升旗山。包含照片、食宿故事、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
@@ -381,11 +381,11 @@
         "my-youtube-ayuc0px5ctc",
         "my-youtube-uro4dhm3dpk"
       ],
-      "sha256": "c21c3d88a4fa7366d022fbb22ac74486c4fa7a18b4a06f10c9a52df6f3bed965"
+      "sha256": "5f5cbd686cd3655bef2dfa65f8854a782891f04f61d74e2cad15bebbcdb387e6"
     },
     {
       "path": "/trip/guides/kuala-lumpur-with-kids/",
-      "packageSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "packageSha256": "5d98562b09240adb5804e071bc704a3355279a72fe99b00ff36d25afda0969f0",
       "title": "吉隆坡親子旅行",
       "description": "為了孩子與朋友相見出發，整理吉隆坡塔、Petrosains、老城、REXKL 與 KidZania 的家庭行程，搭配 Skyline 公寓經驗、交通與二至四日行程。",
       "updatedOn": "2026-10-12",
@@ -637,7 +637,7 @@
     },
     {
       "path": "/trip/thailand/",
-      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "packageSha256": "12bc0dab704f0c7e8645e5b8f4bab62439a370ced8fe9d91a7cb3c8c86093a3b",
       "title": "泰國親子旅行：曼谷、清邁、清萊",
       "description": "泰國親子自由行：看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
       "updatedOn": "2026-09-27",
@@ -650,7 +650,7 @@
     },
     {
       "path": "/trip/guides/bangkok-with-kids/",
-      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "packageSha256": "12bc0dab704f0c7e8645e5b8f4bab62439a370ced8fe9d91a7cb3c8c86093a3b",
       "title": "曼谷親子景點與行程：市集、搭船、動物園與侏羅紀體驗",
       "description": "曼谷親子自由行去哪玩？整理恰圖恰、兒童館、SEA LIFE、Safari World、侏羅紀體驗、河濱夜市、暹羅蛇園、老屋餐廳與空邦龍運河搭船，附照片、地圖、交通、雨備與 2～5 日區域行程。",
       "updatedOn": "2026-09-27",
@@ -671,7 +671,7 @@
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
-      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "packageSha256": "12bc0dab704f0c7e8645e5b8f4bab62439a370ced8fe9d91a7cb3c8c86093a3b",
       "title": "清邁親子自由行：穿泰服逛古城、動手造紙，走進飛機咖啡廳",
       "description": "清邁親子自由行去哪玩？古城泰服、Elefin 大象咖啡廳、Jing Jai、週日市集、大象紙園、飛機咖啡廳、One Nimman 與動物園，附實景照片、Google Maps、營業提醒、雨備及可依星期調整的行程試排。",
       "updatedOn": "2026-09-27",
@@ -684,11 +684,11 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "fa10af63ad54f81b7e379768cc3dd5bab7249017a139ff0153ac2a72a73d85bd"
+      "sha256": "1898ac6fdf471ba3c1057e03e5510addd453c19b5b7dad7e22a4936a9cb736a7"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
-      "packageSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "packageSha256": "12bc0dab704f0c7e8645e5b8f4bab62439a370ced8fe9d91a7cb3c8c86093a3b",
       "title": "清萊親子自由行：花園、農場與夜市，白廟黑屋分兩區玩",
       "description": "清萊親子自由行怎麼排？Singha Park、Lalitta 花園、Akha FarmVille 山景與羊群、村落文化參訪和夜市，搭配白廟、黑屋的分區路線。附實景照片、Google Maps、雨備與互動行程。",
       "updatedOn": "2026-09-27",

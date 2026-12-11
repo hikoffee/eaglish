@@ -42,11 +42,12 @@ function runtime({path = '/', hostname = 'www.eaglish.store', breadcrumbs = []} 
   return {context, events, click};
 }
 
-const leofooLinks = [...read('blog/leofoo/index.html').matchAll(/<a href="(https:\/\/[^"]*(?:agoda|klook|kkday)\.com[^"]*)"[^>]*rel="sponsored nofollow noopener"/g)]
-  .map(match => match[1].replaceAll('&amp;', '&'));
+// 同一個目的地在文中可以出現不只一次（Elio 單 7608055256：首次提及處也放連結），這裡比的是不重複的三個聯盟目的地。
+const leofooLinks = [...new Set([...read('blog/leofoo/index.html').matchAll(/<a href="(https:\/\/[^"]*(?:agoda|klook|kkday)\.com[^"]*)"[^>]*rel="sponsored nofollow noopener"/g)]
+  .map(match => match[1].replaceAll('&amp;', '&')))];
 
 test('/blog/leofoo/ Agoda, Klook and KKday links each send one outbound_travel_click with their provider', () => {
-  assert.equal(leofooLinks.length, 3, 'the article keeps its three affiliate links');
+  assert.equal(leofooLinks.length, 3, 'the article keeps its three affiliate destinations');
   const r = runtime({path: '/blog/leofoo/'});
   for (const href of leofooLinks) r.click(href);
   const events = r.events();
