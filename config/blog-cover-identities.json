@@ -2830,6 +2830,28 @@
           1440
         ]
       }
+    },
+    "/blog/yilan-silks-place-2d1n/": {
+      "identity": "蘭城晶英",
+      "image": "/assets/guides/yilan-silks-place-2d1n/cover.webp",
+      "imageSha256": "bcb785106c94b29d99535927657724c69ce70efa0f27e3fbb8e96599f347c4e8",
+      "source": "/assets/guides/yilan-silks-place-2d1n/cover-source.html",
+      "sourceSha256": "ac55bc45bbb7056bd5eca16c978c4d85e72effd35aa53521669beb39eb2ec62d",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "bcb785106c94b29d99535927657724c69ce70efa0f27e3fbb8e96599f347c4e8",
+        "mobileCardLegible": true,
+        "note": "暫用影片畫格（YouTube 公開中段畫格，媽媽在車上比 OK；裁掉頂部器材浮水印）放左側，右側卡片「蘭城晶英 太平山」與副標可讀、480/960 縮圖不斷行。已請 Hugo 從原片截飯店駕訓車道、太平山蹦蹦車、清溝夜市畫格，到了再換。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-10",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
