@@ -1,0 +1,11 @@
+{
+  "schema": "eaglish.article-topics/v1",
+  "note": "主題標籤（Hiram 2026-12-11 10:51 決定 A、10:56 修正）。這一版只定主題清單，給團購總表和常用商品連結總表標主題用；各篇文章的主題在下一支 PR 補上（延伸閱讀同類 4 條優先排同主題）。",
+  "topics": {
+    "english": "英語啟蒙",
+    "english-books": "英文繪本與閱讀",
+    "point-reading": "點讀筆與點讀教材",
+    "learning-magazine": "學習雜誌"
+  },
+  "articles": {}
+}
