@@ -3,7 +3,7 @@
   "packages": [
     {
       "dataPath": "trip/data/europe-malaysia-approved-travel-v1.json",
-      "expectedSha256": "f2913519b0a4b7c57e0bc47abce2a986be86fa492804edddf77399794ee3e255",
+      "expectedSha256": "33f02ef4b335e3d86dcd46923e9be766413ae057fd080560a4bb86a40ce11bef",
       "countryIds": [
         "norway",
         "netherlands",
@@ -48,7 +48,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "7d9c30499546994a744f976aa3d52d5be2e2f19f663005219db8140ab0e381e5",
+      "expectedSha256": "29260c5e08e309d1fdf390e155cfea2364233f7fc59b7bafda8523e73c74017d",
       "countryIds": [
         "thailand"
       ],

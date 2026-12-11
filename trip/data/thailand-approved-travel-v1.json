@@ -8565,7 +8565,19 @@
               "label": "Google Maps",
               "url": "https://www.google.com/maps/search/?api=1&query=Tha%20Phae%20Gate%20Chiang%20Mai"
             }
-          ]
+          ],
+          "booking": {
+            "title": "想預約古城泰服體驗？",
+            "intro": "先看兒童尺寸、配件與妝髮是否包含、可以外借多久，以及店址離塔佩門多遠。",
+            "links": [
+              {
+                "label": "Klook：清邁古城泰服體驗",
+                "url": "https://www.klook.com/zh-TW/activity/188213-costume-rental-by-chut-thai-thaphae-studio-in-chiang-mai/?aid=43858",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         },
         {
           "id": "sunday",
@@ -9087,7 +9099,19 @@
               "label": "看我們的體驗片段",
               "url": "https://www.youtube.com/watch?v=Qd5Mnwfa4lc&t=20s"
             }
-          ]
+          ],
+          "booking": {
+            "title": "想預先買清邁動物園門票？",
+            "intro": "一日通行證包含哪些展館、園內交通是否另計，購買前看清楚商品頁；水族館要不要加，照上面的說明另外決定。",
+            "links": [
+              {
+                "label": "Klook：清邁動物園＆水族館一日通行證",
+                "url": "https://www.klook.com/zh-TW/activity/10769-zoo-aquarium-one-day-pass-chiang-mai/?aid=43858",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         },
         {
           "id": "rantong",
@@ -9186,7 +9210,19 @@
               "label": "看我們的體驗片段",
               "url": "https://www.youtube.com/watch?v=tP4X3XKEaX0&t=18s"
             }
-          ]
+          ],
+          "booking": {
+            "title": "想預約 Ran-Tong 大象體驗？",
+            "intro": "先問能否不接觸參觀、兒童限制、接送和用餐，再比較半日與全日方案；接送時間以訂單為準。",
+            "links": [
+              {
+                "label": "KKday：清邁冉通大象保護區體驗",
+                "url": "https://www.kkday.com/zh-tw/product/531110?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         }
       ],
       "cards": [
