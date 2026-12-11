@@ -1,11 +1,165 @@
 {
   "schema": "eaglish.article-topics/v1",
-  "note": "主題標籤（Hiram 2026-12-11 10:51 決定 A、10:56 修正）。這一版只定主題清單，給團購總表和常用商品連結總表標主題用；各篇文章的主題在下一支 PR 補上（延伸閱讀同類 4 條優先排同主題）。",
+  "note": "主題標籤（Hiram 2026-12-11 10:51 決定 A）。延伸閱讀「同類 4 條」先排和這篇共同主題多的文章（文中人工指定的相關文章仍然最優先），總數、分類和樣式不變。團購總表和常用商品連結總表也用同一份主題配對。新文章沒標主題不會擋建置，只照原本的排序。",
   "topics": {
     "english": "英語啟蒙",
     "english-books": "英文繪本與閱讀",
     "point-reading": "點讀筆與點讀教材",
+    "zhuyin": "注音",
+    "learning-apps": "學習 App 與數位工具",
+    "reading": "童書與共讀",
+    "building-toys": "積木與組裝玩具",
+    "logic-games": "益智與邏輯遊戲",
+    "play-mats": "地墊",
+    "active-play": "放電與大肢體",
+    "art": "畫畫與黏土",
     "learning-magazine": "學習雜誌"
   },
-  "articles": {}
+  "articles": {
+    "6-kids-ytchannel": [
+      "english",
+      "english-books"
+    ],
+    "alzipmat": [
+      "play-mats"
+    ],
+    "bible-for-kids": [
+      "reading"
+    ],
+    "english-picture-books": [
+      "english",
+      "english-books",
+      "reading"
+    ],
+    "english-reading-learning": [
+      "english"
+    ],
+    "grade1-prep": [
+      "zhuyin"
+    ],
+    "happymoon": [
+      "active-play"
+    ],
+    "how-to-pick-english-name": [
+      "english"
+    ],
+    "ilovekids-rotating-bookcase": [
+      "reading"
+    ],
+    "kids-active-toys": [
+      "active-play"
+    ],
+    "kids-books": [
+      "english-books",
+      "reading"
+    ],
+    "kids-crayons": [
+      "art"
+    ],
+    "kids-english-apps": [
+      "english",
+      "learning-apps"
+    ],
+    "kids-learning-apps": [
+      "learning-apps"
+    ],
+    "kids-typing": [
+      "zhuyin",
+      "learning-apps"
+    ],
+    "kidsread": [
+      "point-reading"
+    ],
+    "kidsread-chinese": [
+      "point-reading",
+      "reading"
+    ],
+    "kidsread-english": [
+      "english",
+      "english-books",
+      "point-reading"
+    ],
+    "kidsread-pen": [
+      "point-reading"
+    ],
+    "kidsread-phonics-roadmap": [
+      "english",
+      "point-reading"
+    ],
+    "kidsread-zhuyin": [
+      "point-reading",
+      "zhuyin"
+    ],
+    "knsh": [
+      "reading",
+      "learning-magazine"
+    ],
+    "luk": [
+      "logic-games"
+    ],
+    "magnetic-tiles": [
+      "building-toys"
+    ],
+    "mamayo-clay": [
+      "art"
+    ],
+    "mitoy-rice-blocks": [
+      "building-toys"
+    ],
+    "osmo": [
+      "learning-apps",
+      "logic-games"
+    ],
+    "play-mat-guide": [
+      "play-mats"
+    ],
+    "playmobil": [
+      "building-toys"
+    ],
+    "playzu": [
+      "play-mats"
+    ],
+    "puzzle": [
+      "logic-games"
+    ],
+    "qbi": [
+      "building-toys"
+    ],
+    "rollybike": [
+      "active-play"
+    ],
+    "smart-games": [
+      "logic-games"
+    ],
+    "sobble-mat": [
+      "play-mats"
+    ],
+    "storytime-toys": [
+      "building-toys"
+    ],
+    "teach-english-baby-bottle": [
+      "english"
+    ],
+    "vilac": [
+      "building-toys"
+    ],
+    "wenlu": [
+      "zhuyin",
+      "learning-apps"
+    ],
+    "wenlu-price": [
+      "zhuyin",
+      "learning-apps"
+    ],
+    "when-to-learn-zhuyin": [
+      "zhuyin"
+    ],
+    "zhuyin-apps": [
+      "zhuyin",
+      "learning-apps"
+    ],
+    "zhuyin-game-vs-flashcards": [
+      "zhuyin"
+    ]
+  }
 }

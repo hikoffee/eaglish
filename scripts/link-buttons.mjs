@@ -111,6 +111,11 @@ export function validateRegistries({topics, groupbuy, buyLinks, labels, articleO
   for (const [cat, text] of Object.entries(labels.categories || {})) checkReaderText(`labels.categories.${cat}`, text);
   for (const [slug, text] of Object.entries(labels.articles || {})) checkReaderText(`labels.articles.${slug}`, text);
   for (const [slug, text] of Object.entries(articleOverrides)) checkReaderText(`content-articles.${slug}.buttonLabel`, text);
+  for (const [slug, list] of Object.entries(topics.articles || {})) {
+    if (!/^[a-z0-9-]+$/.test(slug) || !existsSync(root + `blog/${slug}/index.html`)) errors.push(`article-topics.${slug}: 找不到文章`);
+    if (!Array.isArray(list) || !list.length) errors.push(`article-topics.${slug}: 至少要一個主題`);
+    for (const t of list || []) if (!topicIds.has(t)) errors.push(`article-topics.${slug}: 主題 ${t} 不在主題清單`);
+  }
   checkReaderText('buyLinks.disclosure', buyLinks.disclosure);
   if (!(Number.isInteger(buyLinks.maxItems) && buyLinks.maxItems >= 1 && buyLinks.maxItems <= 3)) errors.push('buyLinks: maxItems 要是 1～3');
   for (const [id, item] of Object.entries(groupbuy.items || {})) {
