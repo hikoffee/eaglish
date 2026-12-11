@@ -28,10 +28,10 @@
   "title": "蘭城晶英<br>太平山",
   "sub": "帶三個孩子的兩天一夜"
  },
- "answer": "<p><strong>先講重點：</strong>這趟宜蘭兩天一夜，我們第一天先到<b>斑比山丘</b>餵動物，下午入住<b>蘭城晶英</b>：孩子在飯店的兒童駕訓車道開車、考倒車入庫，入住還能免費看電影，晚上吃要先預約的烤鴨。第二天開車到<b>太平山</b>（導航要一小時四十五分）搭蹦蹦車，晚上回宜蘭市區逛<b>清溝夜市</b>，它只在星期三開。整趟在我們的<a href=\"https://www.youtube.com/watch?v=mmgl1t2US4s\" target=\"_blank\" rel=\"noopener noreferrer\">影片</a>裡。</p>",
+ "answer": "<p><strong>先講重點：</strong>這趟宜蘭兩天一夜，我們第一天先到<b>斑比山丘</b>餵動物，下午入住<b>蘭城晶英</b>：孩子在飯店的兒童駕訓車道開車、考倒車入庫，入住還能免費看電影，晚上吃要先預約的烤鴨。第二天開車到<b>太平山</b>（導航要一小時四十五分）搭蹦蹦車，晚上到冬山鄉逛<b>清溝夜市</b>，它只在星期三開。整趟在我們的<a href=\"https://www.youtube.com/watch?v=mmgl1t2US4s\" target=\"_blank\" rel=\"noopener noreferrer\">影片</a>裡。</p>",
  "timeline": {
   "h2": "這兩天怎麼排：斑比山丘、蘭城晶英、太平山、清溝夜市",
-  "intro": "<p>時間是我們那次的實際經驗；太平山離宜蘭市區比較遠，第二天要留整個白天。</p>",
+  "intro": "<p>時間是我們那次的實際經驗；太平山離飯店比較遠（導航顯示一小時四十五分），第二天要留整個白天。</p>",
   "days": [
    [
     "第一天（斑比山丘、蘭城晶英）",
@@ -79,7 +79,7 @@
      ],
      [
       "晚上",
-      "下山回宜蘭市區，逛清溝夜市"
+      "下山後到冬山鄉，逛清溝夜市"
      ]
     ]
    ]
@@ -114,13 +114,13 @@
    "market",
    "清溝夜市",
    "第二天晚上：只在星期三開的清溝夜市",
-   "<p>下山後回宜蘭市區逛清溝夜市。我們來宜蘭超過 20 次，這是第一次來，因為它<b>只有星期三開</b>。網路上有人說清溝夜市沒有雷，我們吃的幾攤都很好吃，只是熱門的都要排很久；我們請姐姐先幫忙排隊，才吃得到。</p><p>印象最深的是現做的蝦餅，攤位把蝦子和麵粉壓成一片脆餅，我們點了蝦子口味；還有一攤是油炸的，口感有點像銀絲捲。清溝夜市在影片<a href=\"https://www.youtube.com/watch?v=mmgl1t2US4s&amp;t=2161s\" target=\"_blank\" rel=\"noopener noreferrer\">36:01</a>起。</p>"
+   "<p>下山後到冬山鄉的清溝路逛清溝夜市（地點和時間看<a href=\"https://travel.yilan.gov.tw/zh-tw/attraction/462/\" target=\"_blank\" rel=\"noopener noreferrer\">宜蘭縣政府的觀光網</a>）。我們來宜蘭超過 20 次，這是第一次來，因為它<b>只有星期三開</b>。網路上有人說清溝夜市沒有雷，我們吃的幾攤都很好吃，只是熱門的都要排很久；我們請姐姐先幫忙排隊，才吃得到。</p><p>印象最深的是現做的蝦餅，攤位把蝦子和麵粉壓成一片脆餅，我們點了蝦子口味；還有一攤是油炸的，口感有點像銀絲捲。清溝夜市在影片<a href=\"https://www.youtube.com/watch?v=mmgl1t2US4s&amp;t=2161s\" target=\"_blank\" rel=\"noopener noreferrer\">36:01</a>起。</p>"
   ]
  ],
  "book": {
   "label": "想自己去",
   "h2": "想自己去：斑比山丘和太平山的門票",
-  "intro": "<p>這兩個都是我們這趟去過的地方。可以用的日期、方案和取消規定，請看各自的商品頁。</p>",
+  "intro": "<p>這兩個都是我們這趟去過的地方。可以用的日期、方案和取消規定，請看各自的商品頁。太平山的門票只含園區入場，<b>蹦蹦車要另外買票</b>，時刻和票價看<a href=\"https://recreation.forest.gov.tw/Forestry/FR?typ_id=0100041\" target=\"_blank\" rel=\"noopener noreferrer\">林業署的太平山頁面</a>。</p>",
   "links": [
    [
     "Klook：宜蘭斑比山丘門票・特色套票",
@@ -130,7 +130,7 @@
    [
     "Klook：太平山國家森林遊樂區門票",
     "https://www.klook.com/zh-TW/activity/40635-taipingshan-national-forest-recreation-area-ticket-yilan/?aid=43858",
-    "第二天搭蹦蹦車的地方"
+    "只含園區入場，蹦蹦車另外買票"
    ]
   ],
   "codes": [
