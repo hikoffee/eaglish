@@ -54,13 +54,14 @@ async function sheetRows() {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const at = args.indexOf('--dist');
-  const dir = at === -1 ? root : resolve(args[at + 1] || '');
+  if (at !== -1 && (!args[at + 1] || args[at + 1].startsWith('--'))) throw new Error('--dist 後面要接資料夾，例如 --dist /tmp/dist');
+  const dir = at === -1 ? root : resolve(args[at + 1]);
   const today = taipeiToday();
   let confirmOpen = () => false;
   if (args.includes('--sheet')) {
     try {
       const rows = await sheetRows();
-      confirmOpen = sheetConfirmer(rows, {campaignFor: globalThis.ProductContent.campaignFor, today});
+      confirmOpen = sheetConfirmer(rows, {catalog: globalThis.ProductContent.catalog, today});
     } catch (error) {
       // 抓不到 Sheet：不確認任何團購，照常用商品連結或不放按鈕（Elio 12/11），不擋部署。
       console.warn(`link buttons: Sheet 讀不到，這次不顯示「正在開團」（${error.message}）`);
