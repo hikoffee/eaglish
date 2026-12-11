@@ -58,3 +58,10 @@ test('empty groups get the same empty-state text as the live page', () => {
   const html = renderCalendarHtml(read('calendar/index.html'), products.slice(1, 2), now);
   assert.match(html, /<div class="calendar-items" data-group="closing"><\/div><p class="calendar-empty">目前沒有 3 天內截止的團。<\/p>/);
 });
+
+// Elio 驗 #130 正式站（2026-12-11）：只寫在 product-content contentUrl 的選物誌（smartgames），SSR 也要有「看選物誌」。
+test('calendar SSR links the journal from contentUrl like the live page does', () => {
+  const items = [product('只有 contentUrl', 'open', '2026-11-28', '2026-12-20', {article: {article: null, contentUrl: '/blog/smart-games/'}})];
+  const html = renderCalendarHtml(read('calendar/index.html'), items, now);
+  assert.match(html, /<a class="cal-link" href="\/blog\/smart-games\/">看選物誌<\/a>/);
+});
