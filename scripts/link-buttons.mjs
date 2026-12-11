@@ -4,6 +4,8 @@
 // - 按鈕字 config/link-button-labels.json：開團中是 openLabel；其他時候 文章覆寫 > 分類預設 > 全站預設。
 // - 「正在開團」要 Sheet 也對得上（Elio 12/11）：總表的檔期到了，還要「現正開團」Sheet 那一列是開團中、截止日落在這一檔；
 //   Sheet 還沒上當檔賣場、仍是舊檔、或抓不到 Sheet，都不算開團，照原規則回常用商品連結或不放按鈕。
+// - 周邊推薦 config/nearby-picks.json（Hiram 12/11 11:54，docs/nearby-block-design.md）：旅遊文的住宿／門票／行程／交通，
+//   沒有團購開團時優先於常用商品連結；按鈕點了捲到同一頁的 #nearby 區塊。
 // 按鈕與彈窗的 HTML 也在這裡產生（renderLinkBlock／applyLinkBlock），scripts/render-link-buttons.mjs 在 verify 與部署時套用。
 import {readFileSync, existsSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
@@ -17,6 +19,7 @@ export function loadRegistries() {
     groupbuy: readJson('config/groupbuy-registry.json'),
     buyLinks: readJson('config/buy-links.json'),
     labels: readJson('config/link-button-labels.json'),
+    nearby: readJson('config/nearby-picks.json'),
     articleOverrides: Object.fromEntries(Object.entries(readJson('config/content-articles.json').articles || {})
       .filter(([, a]) => 'buttonLabel' in a).map(([slug, a]) => [slug, a.buttonLabel])),
   };
@@ -74,17 +77,30 @@ export function sheetConfirmer(rows, {campaignFor, today}) {
   };
 }
 
-// 一個按鈕位置：至少一個相關團購開團中（日期到了而且 Sheet 確認）→ openLabel，列出全部開團中的相關團購；
-// 否則有相關的常用商品連結 → 照 resolveLabel 的字，最多 maxItems 項；兩者都沒有 → 不放按鈕（null）。
-// article = {slug, category, topics, buttonLabel?}；confirmOpen(item, round) 沒給就是沒確認，不會出現「正在開團」。
-export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOverrides, confirmOpen = () => false}) {
+// 周邊推薦：這一頁登記的項目裡，status 是 active 的（paused／ended 先不出現，資料照留）。
+export function nearbyFor(path, {nearby} = {}) {
+  return (nearby?.pages?.[path]?.picks || []).filter(p => p.status === 'active');
+}
+
+// 一個按鈕位置，優先順序固定（Hiram 12/11 10:56、11:54）：
+//   1. 至少一個相關團購開團中（日期到了而且 Sheet 確認）→ openLabel，列出全部開團中的相關團購；
+//   2. 這一頁有周邊推薦 → 旅遊分類的字（預設「這趟怎麼訂」），點了捲到 #nearby；主題標籤是空的也照樣出現；
+//   3. 有相關的常用商品連結 → 照 resolveLabel 的字，最多 maxItems 項；
+//   都沒有 → 不放按鈕（null）。
+// article = {slug, path?, category, topics, buttonLabel?}；confirmOpen(item, round) 沒給就是沒確認，不會出現「正在開團」。
+export function buttonFor(article, {today, groupbuy, buyLinks, labels, articleOverrides, nearby, confirmOpen = () => false}) {
   const topics = article?.topics || [];
-  if (!topics.length) return null;
   const open = Object.entries(groupbuy.items)
     .map(([id, item]) => ({id, item, round: overlaps(item.topics, topics) ? openRound(item, today) : null}))
     .filter(({item, round}) => round && confirmOpen(item, round))
     .map(({id, item, round}) => ({id, label: item.label, text: item.text, href: `${item.article}#offer`, closes: round.closes}));
   if (open.length) return {kind: 'groupbuy', label: labels.openLabel, title: labels.openLabel, items: open};
+  const picks = article?.path ? nearbyFor(article.path, {nearby}) : [];
+  if (picks.length) {
+    const label = resolveLabel({...article, category: 'travel'}, {labels, articleOverrides});
+    return {kind: 'nearby', label, title: '周邊推薦', href: '#nearby', items: picks};
+  }
+  if (!topics.length) return null;
   const links = Object.entries(buyLinks.items)
     .filter(([, item]) => item.status !== 'ended' && overlaps(item.topics, topics))
     .slice(0, buyLinks.maxItems)
@@ -111,6 +127,12 @@ export const LINK_BLOCK_ASSETS = {css: '/blog/link-block.css?v=20261211-1', js: 
 // button = null 時輸出空的標記，部署時重算才有地方放。
 export function renderLinkBlock(button) {
   if (!button) return `${LINK_BLOCK_START}${LINK_BLOCK_END}`;
+  // 周邊推薦：按鈕只是捲到同一頁的 #nearby，不開彈窗（區塊本身由 renderNearbySection 產生）。
+  if (button.kind === 'nearby') {
+    return `${LINK_BLOCK_START}<link rel="stylesheet" href="${LINK_BLOCK_ASSETS.css}">`
+      + `<aside class="link-block" data-link-block data-kind="nearby" aria-label="${escapeHtml(button.label)}">`
+      + `<a class="link-block-button" href="#nearby" data-link-nearby>${escapeHtml(button.label)}</a></aside>${LINK_BLOCK_END}`;
+  }
   const groupbuy = button.kind === 'groupbuy';
   const items = button.items.map(item => {
     const attrs = groupbuy
@@ -152,11 +174,42 @@ export function applyLinkBlock(html, block) {
   return html.slice(0, at) + block + html.slice(at);
 }
 
+export const NEARBY_START = '<!-- nearby:start -->';
+export const NEARBY_END = '<!-- nearby:end -->';
+export const NEARBY_KINDS = {lodging: '看住宿', ticket: '看門票', tour: '看行程', transport: '看交通'};
+const NEARBY_NOUNS = {lodging: '住宿', ticket: '門票', tour: '行程', transport: '交通'};
+
+// 周邊推薦區塊（docs/nearby-block-design.md「版面」）：H2「周邊推薦」＋一句導語；項目單欄直排，
+// 左邊 88px 縮圖、右邊名稱與一行說明、下面整列寬的按鈕。名稱不用 H3；揭露沿用頁面原本那一句，這裡不再放。
+export function renderNearbySection(picks) {
+  if (!picks?.length) return '';
+  const items = picks.map(p => `<li class="nearby-item"><img src="${escapeHtml(p.image.src)}" alt="${escapeHtml(p.image.alt)}" width="88" height="88" loading="lazy" decoding="async">`
+    + `<div class="nearby-text"><p class="nearby-name">${escapeHtml(p.label)}</p><p>${escapeHtml(p.text)}</p></div>`
+    + `<a class="nearby-go" href="${escapeHtml(p.url)}" target="_blank" rel="${escapeHtml(p.rel)}" data-link-kind="nearby" data-nearby-kind="${escapeHtml(p.kind)}">${NEARBY_KINDS[p.kind]} <span aria-hidden="true">↗</span></a></li>`).join('');
+  return `${NEARBY_START}<section id="nearby" class="nearby" aria-labelledby="nearby-title"><h2 id="nearby-title">周邊推薦</h2>`
+    + `<p class="nearby-intro">${[...new Set(picks.map(p => NEARBY_NOUNS[p.kind]))].join('、')}，照這趟會用到的順序排。</p><ul class="nearby-list">${items}</ul></section>${NEARBY_END}`;
+}
+
+// 放在文末「接著讀」之前；沒有「接著讀」就放在頁尾資料來源或文章本文結束之前。已有就先拿掉再放回，重跑不變。
+export function applyNearbySection(html, section) {
+  const start = html.indexOf(NEARBY_START);
+  if (start !== -1) {
+    const end = html.indexOf(NEARBY_END, start);
+    if (end === -1) throw new Error('nearby 標記只有開頭沒有結尾');
+    html = html.slice(0, start) + html.slice(end + NEARBY_END.length);
+  }
+  if (!section) return html;
+  const spots = [html.search(/<section\b[^>]*\bid="series"/), html.search(/<footer\b[^>]*class="[^"]*\bsources\b/), html.indexOf('</div></article>')].filter(i => i !== -1);
+  if (!spots.length) throw new Error('找不到周邊推薦要放的位置（接著讀／頁尾／文章結尾）');
+  const at = Math.min(...spots);
+  return html.slice(0, at) + section + html.slice(at);
+}
+
 const BANNED = /實測|實拍|實訪|聯盟行銷/;
 const PRICE = /NT\$|＄|\$\s*\d|\d+\s*元|原價|特價|售價|價格/;
 
 // CI 檢查：回傳錯誤清單（空陣列 = 通過）。
-export function validateRegistries({topics, groupbuy, buyLinks, labels, articleOverrides = {}} = loadRegistries(), {catalogKeys} = {}) {
+export function validateRegistries({topics, groupbuy, buyLinks, labels, nearby, articleOverrides = {}} = loadRegistries(), {catalogKeys} = {}) {
   const errors = [];
   const topicIds = new Set(Object.keys(topics.topics || {}));
   const articleExists = path => /^\/blog\/[a-z0-9-]+\/$/.test(path) && existsSync(root + path.slice(1) + 'index.html');
@@ -200,6 +253,37 @@ export function validateRegistries({topics, groupbuy, buyLinks, labels, articleO
       if (r.opens > r.closes) errors.push(`${where}: 第 ${i + 1} 檔開團日晚於截止日`);
       if (i && rounds[i - 1].closes >= r.opens) errors.push(`${where}: 第 ${i + 1} 檔和前一檔重疊或沒照時間排`);
     });
+  }
+  const NEARBY_HOSTS = {klook: [/(^|\.)klook\.com$/, /[?&]aid=43858\b/], kkday: [/(^|\.)kkday\.com$/, /[?&]cid=22159\b/], agoda: [/(^|\.)agoda\.com$/, /[?&]cid=1957330\b/]};
+  const pageExists = path => /^\/(blog|trip|guides)\/[a-z0-9/-]*\/$/.test(path) && !path.includes('..') && existsSync(root + path.slice(1) + 'index.html');
+  for (const [path, page] of Object.entries(nearby?.pages || {})) {
+    const where = `nearby.${path}`;
+    if (!pageExists(path)) errors.push(`${where}: 找不到頁面`);
+    const picks = page?.picks || [];
+    if (picks.length < 1 || picks.length > 4) errors.push(`${where}: 每頁 1～4 項`);
+    const urls = picks.map(p => p.url);
+    if (new Set(urls).size !== urls.length) errors.push(`${where}: 同一頁的網址不能重複`);
+    picks.forEach((p, i) => {
+      const at = `${where}[${i}]`;
+      if (!(p.kind in NEARBY_KINDS)) errors.push(`${at}: kind 只能是 lodging、ticket、tour、transport`);
+      if (!['active', 'paused', 'ended'].includes(p.status)) errors.push(`${at}: status 只能是 active、paused、ended`);
+      checkReaderText(`${at}.label`, p.label);
+      checkText(at, p.text);
+      if (/gbf\.tw/i.test(JSON.stringify(p))) errors.push(`${at}: 不放 gbf.tw，團購一律指向站內 #offer`);
+      let u = null;
+      try { u = new URL(p.url); } catch { errors.push(`${at}: url 不是網址`); }
+      const rule = NEARBY_HOSTS[p.platform];
+      if (!rule) errors.push(`${at}: platform 只能是 klook、kkday、agoda`);
+      else if (u && (u.protocol !== 'https:' || !rule[0].test(u.hostname) || !rule[1].test(u.search))) errors.push(`${at}: url 要是 https 的 ${p.platform}，而且帶我們的 aid／cid`);
+      const rel = String(p.rel || '').split(/\s+/);
+      if (!rel.includes('sponsored') || !rel.includes('nofollow')) errors.push(`${at}: rel 要有 sponsored nofollow`);
+      if (!p.image?.src || !String(p.image.alt || '').trim()) errors.push(`${at}: 縮圖和 alt 都要有`);
+      else if (!existsSync(root + String(p.image.src).replace(/^\//, '').split('?')[0])) errors.push(`${at}: 找不到縮圖 ${p.image.src}`);
+    });
+    if (pageExists(path)) {
+      const html = readFileSync(root + path.slice(1) + 'index.html', 'utf8');
+      if (!/聯盟連結/.test(html) || !/(分潤|回饋)/.test(html)) errors.push(`${where}: 頁面要有一行聯盟揭露（本文含聯盟連結…）`);
+    }
   }
   for (const [id, item] of Object.entries(buyLinks.items || {})) {
     const where = `buyLinks.${id}`;
