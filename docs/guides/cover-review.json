@@ -1183,5 +1183,20 @@
       768,
       1440
     ]
+  },
+  "gangshan-aviation-museum": {
+    "identityVisible": true,
+    "imageSha256": "8b6c24a3b4aeb345f0f151bab68439181ded672a759ad9d269b937cc2ba02e32",
+    "mobileCardLegible": true,
+    "note": "影片畫格（YouTube 公開成片 Di3ztLCIU6c 2:59 附近（179 秒），總統專機高級隨員艙，秀秀站在走道、兩旁是大座椅）裁掉下方燒入字幕後完整放在左側，右側卡片「岡山航空教育展示館／走進總統專機」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-12",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
