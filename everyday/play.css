@@ -109,6 +109,10 @@ h1 { font-size: clamp(1.7rem, 5vw, 2.6rem); margin: 6px 0 12px; }
 .scene.event .time { border-color: #6b5ca5; color: #6b5ca5; }
 .scene h3 { margin: 0 0 4px; font-size: 1.15rem; }
 .scene-text { margin: 0 0 8px; }
+/* 遠行所連結（Hiram 12/12 選 B）。 */
+.scene-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin: 0 0 10px; font-size: 14px; }
+.scene-read span { color: var(--muted); font-size: 12px; letter-spacing: .08em; }
+.scene-read a { color: inherit; text-decoration: underline; text-underline-offset: 3px; min-height: 32px; display: inline-flex; align-items: center; }
 .locked h3, .locked-text { color: #a29d90; }
 .scene.event > div { background: #f1eef8; border-radius: 14px; padding: 10px 14px; }
 .need { margin: 0 0 6px; background: #fff6e8; border-left: 4px solid var(--orange); padding: 6px 10px; border-radius: 6px; }
