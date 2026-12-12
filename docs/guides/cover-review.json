@@ -1168,5 +1168,20 @@
       768,
       1440
     ]
+  },
+  "matsu-kids-3d2n": {
+    "identityVisible": true,
+    "imageSha256": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+    "mobileCardLegible": true,
+    "note": "影片畫格（YouTube 公開成片 26:01 附近（1561 秒），金沙聚落海邊木棧道，媽媽和孩子背影、後方沙灣與山）裁掉底部燒入字幕後完整放在左側，右側卡片「淡季的馬祖」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-12",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }
