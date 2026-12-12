@@ -2939,6 +2939,28 @@
           1440
         ]
       }
+    },
+    "/blog/taiwan-kids-hotels/": {
+      "identity": "親子飯店",
+      "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
+      "imageSha256": "c4a08bc7d3138a53d6800ee0240969e47c7d094fcca0d75f2592211e236d4906",
+      "source": "/assets/guides/taiwan-kids-hotels/cover-source.html",
+      "sourceSha256": "565a2f80468a41726e7b468aef268dd84f8dd5cd140281f42c19e31f44475161",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "c4a08bc7d3138a53d6800ee0240969e47c7d094fcca0d75f2592211e236d4906",
+        "mobileCardLegible": true,
+        "note": "悅川家庭房的站內舊照完整保留在左側（媽媽和孩子在床上、弟弟站在窗邊）；右側卡片「親子飯店／怎麼選」兩行各自不換行，左右內容不重複。選物誌列表卡在 320/390/768/1440 看過。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-03",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
