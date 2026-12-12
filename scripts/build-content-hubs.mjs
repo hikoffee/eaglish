@@ -28,6 +28,8 @@ const readingEntry=slug=>entries.find(p=>p.article===`/blog/${slug}/`)||knowledg
 const shelfPath=new URL('config/reading-shelves.json',root);
 const shelfConfig=existsSync(shelfPath)?JSON.parse(readFileSync(shelfPath,'utf8')):null;
 if(shelfConfig&&(shelfConfig.version!==1||!Array.isArray(shelfConfig.shelves)||!shelfConfig.articles))throw Error('Invalid reading shelves');
+const topicConfigPath=new URL('config/article-topics.json',root);
+const topicTags=existsSync(topicConfigPath)?JSON.parse(readFileSync(topicConfigPath,'utf8')).articles||{}:{};
 const shelves=shelfConfig?shelfConfig.shelves:[{id:'all',title:'延伸閱讀',intro:'',neighbors:[]}];
 const shelfById=new Map(shelves.map(s=>[s.id,s]));
 for(const s of shelves)for(const n of s.neighbors)if(!shelfById.has(n)||n===s.id)throw Error('Unknown neighbor shelf: '+n);
@@ -75,13 +77,17 @@ const pages=readdirSync(new URL('blog/',root),{withFileTypes:true}).filter(x=>x.
   date:publication.modified||publication.published||publication.prepared||'',county:guide?.county||null,
   // 文中「接著讀」已經列過的文章，底部就不再重複。
   series:new Set((guide?.related||[]).map(([href])=>href)),
-  manual:[...new Set([...(identity.relatedArticles||[]),...(metadata.articles[slug]?.relatedArticles||[])])]}];
+  manual:[...new Set([...(identity.relatedArticles||[]),...(metadata.articles[slug]?.relatedArticles||[])])],
+  topicTags:topicTags[slug]||[]}];
 });
 const bySlug=new Map(pages.map(p=>[p.slug,p]));
 const spread=(from,to)=>parseInt(createHash('sha256').update(from+'>'+to).digest('hex').slice(0,8),16);
 const rank=(page,list)=>list.filter(c=>c.slug!==page.slug&&!page.series.has(c.href)).sort((a,b)=>{
  const ma=page.manual.indexOf(a.slug),mb=page.manual.indexOf(b.slug);
  if((ma>=0)!==(mb>=0))return ma>=0?-1:1;if(ma>=0&&ma!==mb)return ma-mb;
+ // Hiram 12/11 10:51 決定 A：同類裡先排和這篇共同主題多的（config/article-topics.json）。
+ const pt=page.topicTags||[],ta=(a.topicTags||[]).filter(t=>pt.includes(t)).length,tb=(b.topicTags||[]).filter(t=>pt.includes(t)).length;
+ if(ta!==tb)return tb-ta;
  const ca=!!(page.county&&a.county===page.county),cb=!!(page.county&&b.county===page.county);
  if(ca!==cb)return ca?-1:1;
  // 相關度：原本同一個大主題（cluster）的排前面。

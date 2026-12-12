@@ -1,9 +1,9 @@
 {
   "counts": {
-    "pages": 191,
+    "pages": 194,
     "blocking": 0,
-    "warnings": 53,
-    "total": 53
+    "warnings": 54,
+    "total": 54
   },
   "findings": [
     {
@@ -11,119 +11,126 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-aisenuo-scissors",
       "file": "blog/aisenuo-scissors/index.html",
-      "index": 10992
+      "index": 11194
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elodie-inchblue",
       "file": "blog/elodie-inchblue/index.html",
-      "index": 14242
+      "index": 14492
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-elpheco",
       "file": "blog/elpheco/index.html",
-      "index": 13187
+      "index": 13197
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-giaretti",
       "file": "blog/giaretti/index.html",
-      "index": 13473
+      "index": 13641
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-guxon",
       "file": "blog/guxon/index.html",
-      "index": 12968
+      "index": 13208
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-happymoon",
       "file": "blog/happymoon/index.html",
-      "index": 14712
+      "index": 14854
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 13192
+      "index": 13405
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 13969
+      "index": 14120
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kamee",
       "file": "blog/kamee/index.html",
-      "index": 11568
+      "index": 17901
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9639
+      "index": 9629
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 11524
+      "index": 11678
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-travel-pot",
       "file": "blog/kinyo-travel-pot/index.html",
-      "index": 12253
+      "index": 12521
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-luk",
       "file": "blog/luk/index.html",
-      "index": 19552
+      "index": 19676
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-maylily-copper-pearl",
       "file": "blog/maylily-copper-pearl/index.html",
-      "index": 12218
+      "index": 12444
+    },
+    {
+      "level": "warn",
+      "category": "links",
+      "message": "Link fragment not found on destination page: /#product-meiri-salad-drink",
+      "file": "blog/meiri-salad-drink/index.html",
+      "index": 13999
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-playmobil",
       "file": "blog/playmobil/index.html",
-      "index": 14705
+      "index": 14764
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-yookidoo-trixie",
       "file": "blog/yookidoo-trixie/index.html",
-      "index": 12304
+      "index": 12475
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /trip/guides/chiang-mai-with-kids/#reels-2023",
       "file": "trip/guides/chiang-rai-with-kids/index.html",
-      "index": 100433
+      "index": 103279
     },
     {
       "level": "warn",
@@ -158,112 +165,112 @@
       "category": "images",
       "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/branden/index.html",
-      "index": 7135
+      "index": 7249
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (375KB): /assets/caesar-kenting/journal/pool-detail.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/caesar-kenting/index.html",
-      "index": 18078
+      "index": 18304
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/christmas-gifts-kids/index.html",
-      "index": 7482
+      "index": 8988
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (357KB): /assets/kids-active-toys/scoot-ride-sit.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kids-active-toys/index.html",
-      "index": 6758
+      "index": 6999
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "blog/kidsread/index.html",
-      "index": 7126
+      "index": 7271
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread/index.html",
-      "index": 49885
+      "index": 50030
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 13572
+      "index": 13645
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (365KB): /assets/kidsread/2026-07-IMG_9543.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 40255
+      "index": 40328
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image exceeds 350KB (443KB): /assets/kidsread/2026-07-IMG_9537.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/kidsread-english/index.html",
-      "index": 52927
+      "index": 53000
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6562
+      "index": 7361
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6712
+      "index": 7511
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 6862
+      "index": 7661
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/spray-8h-classic.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7024
+      "index": 7823
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-6h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7761
+      "index": 8560
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-7h.jpg",
       "file": "blog/parakito/index.html",
-      "index": 7916
+      "index": 8715
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /assets/parakito/rollon-8h-intensive.jpg",
       "file": "blog/parakito/index.html",
-      "index": 8071
+      "index": 8870
     },
     {
       "level": "warn",
@@ -291,7 +298,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (387KB): /assets/zoofamily-kids-camera/hiram-06.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/zoofamily-kids-camera/index.html",
-      "index": 5926
+      "index": 6088
     },
     {
       "level": "warn",
@@ -312,49 +319,49 @@
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9323
+      "index": 9307
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9437
+      "index": 9421
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9551
+      "index": 9535
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9664
+      "index": 9648
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Image missing meaningful alt text",
       "file": "index.html",
-      "index": 9778
+      "index": 9762
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Raster image is not webp/avif: /logo-eaglish-text.png",
       "file": "index.html",
-      "index": 66920
+      "index": 66904
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Below-fold image missing loading=\"lazy\" (existing exceptions are warned, not blocked)",
       "file": "index.html",
-      "index": 66920
+      "index": 66904
     },
     {
       "level": "warn",
@@ -368,14 +375,14 @@
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/new-zealand/index.html",
-      "index": 47390
+      "index": 47400
     },
     {
       "level": "warn",
       "category": "images",
       "message": "Hero/first image should not be lazy-loaded",
       "file": "trip/thailand/index.html",
-      "index": 46403
+      "index": 46413
     }
   ]
 }
