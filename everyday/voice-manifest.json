@@ -42,11 +42,11 @@
  "items": {
   "shihan/intro": {
    "file": "/assets/play/voice/shihan/intro.mp3",
-   "hash": "351f0f52844fb5ed",
-   "text": "黃詩涵，35歲，雙薪家庭的媽媽，會計。詩涵和先生阿哲都上班。早上趕小麥上學、送小米去幼兒園，晚上煮飯、功課、洗澡，一樣一樣排得井井有條。她常常多煮一點，裝一盒送去對門。她的目標是：把兩個女兒和這個家顧得好好的，也留一點時間給自己。",
+   "hash": "cc72182cf3e88480",
+   "text": "黃詩涵，35歲，雙薪家庭的媽媽，會計。詩涵是會計，年底結帳天天加班；先生阿哲負責接送。兩個女兒從十二月一號就開始數還有幾天聖誕節。她常常多煮一點，裝一盒送去對門。她的目標是：把兩個女兒和這個家顧得好好的，也留一點時間給自己。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 115
+   "quota": 112
   },
   "shihan/s0": {
    "file": "/assets/play/voice/shihan/s0.mp3",
@@ -66,8 +66,8 @@
   },
   "shihan/s1": {
    "file": "/assets/play/voice/shihan/s1.mp3",
-   "hash": "ed64f09192dcfecb",
-   "text": "早上七點十五分，小麥早上吃不下。小麥說早上沒胃口，粥只吃了兩口。詩涵想讓她出門前至少吃一點東西。",
+   "hash": "7f446e167375e9e4",
+   "text": "早上七點十五分，天冷吃不下。冬天早上小麥說沒胃口，粥只吃了兩口。詩涵想讓她出門前至少吃一點東西。",
    "speaker": "詠芯",
    "style": "旁白",
    "quota": 48
@@ -82,11 +82,11 @@
   },
   "shihan/s2": {
    "file": "/assets/play/voice/shihan/s2.mp3",
-   "hash": "1e8a3da26280d828",
-   "text": "下午五點四十分，小米在客廳翻跟斗。從幼兒園回來，小米精力還是滿的，在沙發和地板之間跳來跳去，樓下應該也聽得到。",
+   "hash": "741ceb895d9569fd",
+   "text": "下午五點四十分，冷到不想出門。下雨又冷，公園去不成。小米精力還是滿的，在沙發和地板之間跳來跳去，樓下應該也聽得到。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 55
+   "quota": 57
   },
   "shihan/r2": {
    "file": "/assets/play/voice/shihan/r2.mp3",
@@ -98,11 +98,11 @@
   },
   "shihan/s3": {
    "file": "/assets/play/voice/shihan/s3.mp3",
-   "hash": "474cb4b9a8b39ed6",
-   "text": "晚上六點半，多煮了一點，拿去！。今天煎了一大盤雞腿，詩涵照例裝了一盒，端去對門給雅婷家。",
+   "hash": "8563c58a1b26c4b6",
+   "text": "冬至，多煮了一點，拿去！。冬至晚上煮了湯圓，又煎了一大盤雞腿。詩涵照例裝了一盒，端去對門給雅婷家。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 44
+   "quota": 49
   },
   "shihan/r3": {
    "file": "/assets/play/voice/shihan/r3.mp3",
@@ -114,27 +114,27 @@
   },
   "shihan/s4": {
    "file": "/assets/play/voice/shihan/s4.mp3",
-   "hash": "2cbfa1b0564d861c",
-   "text": "晚上七點半，姊姊寫功課，妹妹要人陪。小麥在寫數學，小米一直跑來問「陪我玩」。詩涵想給小米一樣能自己專心玩一陣子的東西。",
+   "hash": "65d3bc69e94f2e3a",
+   "text": "晚上七點半，聖誕禮物還沒買。小米寫好給聖誕老公公的信，說想要「可以一直玩的東西」。詩涵想挑一樣拆開之後，姊妹都會玩很久的。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 59
+   "quota": 61
   },
   "shihan/r4": {
    "file": "/assets/play/voice/shihan/r4.mp3",
-   "hash": "837383bea9142418",
-   "text": "妹妹蓋好一座城堡，姊姊的功課也寫完了。",
+   "hash": "3cc645cf386c15fa",
+   "text": "聖誕節早上，姊妹倆在樹下玩到忘了吃早餐。",
    "speaker": "樂晰",
    "style": "聊天",
-   "quota": 19
+   "quota": 20
   },
   "shihan/s5": {
    "file": "/assets/play/voice/shihan/s5.mp3",
-   "hash": "6986656bb974660a",
-   "text": "晚上八點十五分，玩具散滿地。睡前客廳又像被颱風掃過。詩涵想要一個姊妹倆自己就會收的收納。",
+   "hash": "edadc80c179740f7",
+   "text": "週六，年底大掃除。寒假快到了，客廳的玩具、衣櫃的夏天衣服都要整理。詩涵想要一個姊妹倆自己就會收的收納。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 44
+   "quota": 51
   },
   "shihan/r5": {
    "file": "/assets/play/voice/shihan/r5.mp3",
@@ -146,51 +146,51 @@
   },
   "kexin/intro": {
    "file": "/assets/play/voice/kexin/intro.mp3",
-   "hash": "f9fd6fa208c2fe19",
+   "hash": "7813e6666ba02e2c",
+   "text": "林可昕，22歲，剛畢業的行銷助理。十二月的可昕忙到忘了今天星期幾：白天趕年底結案，晚上排尾牙的表演。天一冷，早上更難爬起來。她給自己一個小目標：再忙也要好好吃飯，跨年那天約大學同學來家裡吃火鍋。她的目標是：把第一份工作做好，也把自己照顧好。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 109,
-   "text": "林可昕，22歲，剛畢業的行銷助理。可昕每天搭捷運四十分鐘進公司，早上手忙腳亂、中午吃什麼總是隨便、下班時眼睛和肩膀一起抗議。她開始想：除了把工作做好，也要把自己的日子顧好。她的目標是：把第一份工作做好，也把自己照顧好。"
+   "quota": 120
   },
   "kexin/s0": {
    "file": "/assets/play/voice/kexin/s0.mp3",
-   "hash": "bf118d38926f7197",
-   "text": "早上七點半，來不及吃早餐。鬧鐘按掉兩次，換好衣服就得衝去捷運站。早餐又要空著肚子撐到中午了。",
+   "hash": "a9ed9216b2c903cf",
+   "text": "早上七點二十分，被窩離不開。寒流來的早上，鬧鐘按掉三次才爬起來。換好衣服就得衝去捷運站，早餐又要空著肚子撐到中午。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 46
+   "quota": 57
   },
   "kexin/r0": {
    "file": "/assets/play/voice/kexin/r0.mp3",
-   "hash": "233b788e2dc92d06",
-   "text": "冰箱拿一瓶就出門，捷運上也有早餐。",
+   "hash": "93cb768825684e9e",
+   "text": "冰箱拿一杯就走，到公司再慢慢吃。",
    "speaker": "竹均",
    "style": "開心",
-   "quota": 17
+   "quota": 16
   },
   "kexin/s1": {
    "file": "/assets/play/voice/kexin/s1.mp3",
-   "hash": "5fc76b311e61959a",
-   "text": "中午十二點半，午餐又是便利商店。連續第五天微波便當。她想找點簡單、可以抹可以沾、帶到公司也不麻煩的東西。",
+   "hash": "75589f11c2f7e0b1",
+   "text": "中午十二點半，午餐只剩十分鐘。年底結案，會議一場接一場。她想找點簡單、可以抹可以沾、帶到公司也不麻煩的東西。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 52
+   "quota": 54
   },
   "kexin/r1": {
    "file": "/assets/play/voice/kexin/r1.mp3",
-   "hash": "8c4f9a40eac91819",
-   "text": "配蔬菜棒和全麥餅乾，午餐突然像樣多了。",
+   "hash": "9565ec431d974d87",
+   "text": "配蔬菜棒和餅乾，開會前也算好好吃過一頓。",
    "speaker": "竹均",
    "style": "開心",
-   "quota": 19
+   "quota": 20
   },
   "kexin/s2": {
    "file": "/assets/play/voice/kexin/s2.mp3",
-   "hash": "0ebe5a94ebed20d5",
-   "text": "下午四點，盯螢幕一整天。簡報改到第七版，眼睛乾澀。她想了解保健食品怎麼挑，但也知道要先看清楚標示和自己的狀況。",
+   "hash": "af81b55f184fd60d",
+   "text": "下午四點，盯螢幕一整天。年終簡報改到第七版。同事在聊保健食品，她也想了解怎麼挑，但知道要先看清楚標示和自己的狀況。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 55
+   "quota": 57
   },
   "kexin/r2": {
    "file": "/assets/play/voice/kexin/r2.mp3",
@@ -202,59 +202,59 @@
   },
   "kexin/s3": {
    "file": "/assets/play/voice/kexin/s3.mp3",
-   "hash": "cad04c09b84d9a6d",
-   "text": "晚上七點半，第一次自己下廚。搬來日常大樓後，她想學著自己煮。超市站了很久，不知道該買哪一瓶油。",
+   "hash": "dc552021fe5ba0e2",
+   "text": "週五，部門交換禮物。聖誕節前的部門聚餐要交換禮物，她抽到的是平常很照顧她的主管。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 47
+   "quota": 40
   },
   "kexin/r3": {
    "file": "/assets/play/voice/kexin/r3.mp3",
-   "hash": "adf1c0a6567f1eb3",
-   "text": "煎了一顆荷包蛋，隔壁的宜蓁說聞起來好香。",
+   "hash": "60d735ab1d06aad4",
+   "text": "主管說這箱要帶回去給爸媽喝，我有被誇到。",
    "speaker": "竹均",
    "style": "開心",
    "quota": 20
   },
   "kexin/s4": {
    "file": "/assets/play/voice/kexin/s4.mp3",
-   "hash": "54f418a458f63f08",
-   "text": "週末，跟大學朋友去海邊。第一次用自己的薪水安排小旅行，陽光很大。",
+   "hash": "29c951253042ff30",
+   "text": "跨年夜，第一次在家請客。大學同學要來吃火鍋。她想先煎一盤菇、炒兩樣菜，翻開櫥櫃才發現油快用完了。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 32
+   "quota": 48
   },
   "kexin/r4": {
    "file": "/assets/play/voice/kexin/r4.mp3",
-   "hash": "d786b163188e8c61",
-   "text": "拍照也好看，這是給自己的畢業禮物。",
+   "hash": "5440b497f42b0644",
+   "text": "倒數之前，大家把菜都吃光了。",
    "speaker": "竹均",
    "style": "開心",
-   "quota": 17
+   "quota": 14
   },
   "jiahao/intro": {
    "file": "/assets/play/voice/jiahao/intro.mp3",
-   "hash": "f1b0f50d3edf2967",
+   "hash": "3c9146f78ae4d099",
+   "text": "陳家豪，37歲，軟體工程師，兩個孩子的爸爸。家豪下午四點半準時下班去接孩子，那是他和太太說好的分工。段考一結束，兩個孩子就開始討平板。他想趁寒假前，多找幾件可以一起動手的事。他的目標是：少一點螢幕，多一點和孩子一起動手。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 110,
-   "text": "陳家豪，37歲，軟體工程師，兩個孩子的爸爸。家豪下午四點半準時下班去接孩子，那是他和太太說好的分工。回家後功課、晚餐、洗澡、共讀，他想讓孩子少一點螢幕、多一點一起動手的時間。他的目標是：少一點螢幕，多一點和孩子一起動手。"
+   "quota": 110
   },
   "jiahao/s0": {
    "file": "/assets/play/voice/jiahao/s0.mp3",
-   "hash": "c033e7ea9430dbc8",
-   "text": "下午五點，寫功課姿勢歪歪。品睿趴在餐桌寫作業，越寫越低，背也駝了。",
+   "hash": "0c687a0ff4f4e514",
+   "text": "下午五點，段考考完想放空。品睿段考考完，一進門就說腦袋累了、想看影片。家豪想找一樣不用螢幕、可以坐下來慢慢玩的東西。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 33
+   "quota": 58
   },
   "jiahao/r0": {
    "file": "/assets/play/voice/jiahao/r0.mp3",
-   "hash": "52c9a8d079e7a5fe",
-   "text": "桌面斜一點，他坐得比較直了。",
+   "hash": "073a8edac04e4d29",
+   "text": "我們一人一局，晚餐前都沒人提平板。",
    "speaker": "子墨",
    "style": "開心",
-   "quota": 14
+   "quota": 17
   },
   "jiahao/s1": {
    "file": "/assets/play/voice/jiahao/s1.mp3",
@@ -274,11 +274,11 @@
   },
   "jiahao/s2": {
    "file": "/assets/play/voice/jiahao/s2.mp3",
-   "hash": "352c5130d8de0aec",
-   "text": "週六上午，下雨出不去。原本要去公園，結果下起大雨。兩個孩子在家跑來跑去，精力完全沒處發洩。",
+   "hash": "c16099b155455c83",
+   "text": "週六上午，寒流來，出不去。原本要去公園，結果氣溫掉到十度，還下著雨。兩個孩子在家跑來跑去，精力完全沒處發洩。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 45
+   "quota": 54
   },
   "jiahao/r2": {
    "file": "/assets/play/voice/jiahao/r2.mp3",
@@ -290,51 +290,51 @@
   },
   "jiahao/s3": {
    "file": "/assets/play/voice/jiahao/s3.mp3",
-   "hash": "c705ad9c932139ce",
-   "text": "週六下午，跟孩子做一件作品。家豪想陪孩子做點手作，最後可以留在家裡當紀念。",
+   "hash": "6d85853c10dbc32f",
+   "text": "週六下午，做一份聖誕禮物。品妍說要做一份禮物送宜蓁阿姨。家豪想陪孩子做點手作，最後可以留在家裡當紀念。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 37
+   "quota": 51
   },
   "jiahao/r3": {
    "file": "/assets/play/voice/jiahao/r3.mp3",
-   "hash": "575c44c1ffb5cc47",
-   "text": "這台木車是我們三個一起做的。",
+   "hash": "e8e7377d6a18ef8c",
+   "text": "這台木車是我們三個一起做的，品妍說要綁蝴蝶結。",
    "speaker": "子墨",
    "style": "開心",
-   "quota": 14
+   "quota": 23
   },
   "jiahao/s4": {
    "file": "/assets/play/voice/jiahao/s4.mp3",
-   "hash": "bd0e5b6e3c23e2f7",
-   "text": "週日，品妍想拍宜蓁阿姨的貓。品妍每次去宜蓁家都想拍麻粬，借爸爸的手機又怕摔。",
+   "hash": "23acebb3dcf3a15f",
+   "text": "週日，品妍想拍宜蓁阿姨的貓。送禮物那天，品妍又想拍麻粬，借爸爸的手機又怕摔。",
    "speaker": "詠芯",
    "style": "旁白",
    "quota": 38
   },
   "jiahao/r4": {
    "file": "/assets/play/voice/jiahao/r4.mp3",
-   "hash": "e7d868b7b4d7b18c",
-   "text": "她把麻粬拍成一本小相簿，說要送給宜蓁阿姨。",
+   "hash": "4c54652961df43cf",
+   "text": "她把麻粬拍成一本小相簿，夾在禮物裡一起送。",
    "speaker": "子墨",
    "style": "開心",
    "quota": 21
   },
   "yating/intro": {
    "file": "/assets/play/voice/yating/intro.mp3",
-   "hash": "0031c6d9aa2e49f1",
+   "hash": "912dc5adf05a7476",
+   "text": "王雅婷，38歲，業務主管，兩寶媽。雅婷平常工作很滿，旅行是她給全家的固定約會。這次先帶全家去宜蘭兩天一夜，順便練習帶小豆出遠門；春節的出國行程，她已經開始做功課了。她的目標是：讓全家輕鬆出門、開心回家。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 101,
-   "text": "王雅婷，38歲，業務主管，兩寶媽。雅婷平常工作很滿，旅行是她給全家的固定約會。她最怕的是行李爆量、孩子曬傷被叮、到了現場才發現房型不適合。所以她習慣把功課做在前面。她的目標是：讓全家輕鬆出門、開心回家。"
+   "quota": 101
   },
   "yating/s0": {
    "file": "/assets/play/voice/yating/s0.mp3",
-   "hash": "afcc085672c774d8",
-   "text": "週四，打包四個人的行李。衣服、尿布、玩具、外套……行李箱關不起來。",
+   "hash": "0ecc286558c8dfb4",
+   "text": "週四晚上，四個人的冬衣。外套、毛衣、尿布、玩具……冬天的行李特別佔位子，行李箱關不起來。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 33
+   "quota": 44
   },
   "yating/r0": {
    "file": "/assets/play/voice/yating/r0.mp3",
@@ -346,59 +346,59 @@
   },
   "yating/s1": {
    "file": "/assets/play/voice/yating/s1.mp3",
-   "hash": "b912858a2800cc7a",
-   "text": "出發日，小豆走不動了。逛到一半小豆說腳痠，要抱抱。雅婷手上還提著包包。",
+   "hash": "bc08d0b64c8baa08",
+   "text": "出發前，手機一路都要有電。導航、拍照、查餐廳都靠手機，雅婷也怕人多的地方一家人走散。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 35
+   "quota": 42
   },
   "yating/r1": {
    "file": "/assets/play/voice/yating/r1.mp3",
-   "hash": "8e1e8e523c55bf2c",
-   "text": "坐上去就不吵了，我的手也空出來了。",
+   "hash": "8306db6723cab3b4",
+   "text": "手機有電，走散了也找得到彼此，心裡踏實一點。",
    "speaker": "璦廷",
    "style": "聊天",
-   "quota": 17
+   "quota": 22
   },
   "yating/s2": {
    "file": "/assets/play/voice/yating/s2.mp3",
-   "hash": "ab5e2bb5d68521b5",
-   "text": "下午，海邊太陽好大。阿樂在沙灘上跑，瞇著眼睛說好刺眼，帽子戴不到五分鐘就拿掉。",
+   "hash": "e23ffb76e43d7eac",
+   "text": "抵達，小豆走不動了。下了車往飯店走，才走一半小豆就說腳痠要抱抱。雅婷一手拖行李，一手還提著包包。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 39
+   "quota": 48
   },
   "yating/r2": {
    "file": "/assets/play/voice/yating/r2.mp3",
+   "hash": "8790a6ad6f72a8d7",
+   "text": "坐上去就不吵了，我們一路推到櫃台 check-in。",
+   "speaker": "璦廷",
+   "style": "聊天",
+   "quota": 26
+  },
+  "yating/s3": {
+   "file": "/assets/play/voice/yating/s3.mp3",
+   "hash": "2bef82f8c83453d8",
+   "text": "下午，冬天的太陽也刺眼。去牧場餵鹿，天氣放晴，草地反光，阿樂瞇著眼睛說好刺眼，帽子戴不到五分鐘就拿掉。",
+   "speaker": "詠芯",
+   "style": "旁白",
+   "quota": 51
+  },
+  "yating/r3": {
+   "file": "/assets/play/voice/yating/r3.mp3",
    "hash": "15ed2f23bef37f4a",
    "text": "挑了他喜歡的顏色，終於肯戴了。",
    "speaker": "璦廷",
    "style": "聊天",
    "quota": 15
   },
-  "yating/s3": {
-   "file": "/assets/play/voice/yating/s3.mp3",
-   "hash": "cd17e0d52a5300f7",
-   "text": "傍晚，兄弟倆都想玩水。看到淺水池，阿樂和小豆都衝過去。雅婷想讓他們玩得開心，自己也不用一直追。",
-   "speaker": "詠芯",
-   "style": "旁白",
-   "quota": 47
-  },
-  "yating/r3": {
-   "file": "/assets/play/voice/yating/r3.mp3",
-   "hash": "e102d90d4d3fafe4",
-   "text": "一人一個，玩到不想回房間。",
-   "speaker": "璦廷",
-   "style": "聊天",
-   "quota": 13
-  },
   "yating/s4": {
    "file": "/assets/play/voice/yating/s4.mp3",
-   "hash": "2ff874ac2f8f9869",
-   "text": "晚上，小豆睡不慣。住的地方沒有嬰兒床，小豆在大床上翻來翻去，一直滾到邊邊。",
+   "hash": "4ddc011fe947922d",
+   "text": "晚上，小豆睡不慣。大床對小豆來說太大了，他翻來翻去，一直滾到邊邊。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 37
+   "quota": 33
   },
   "yating/r4": {
    "file": "/assets/play/voice/yating/r4.mp3",
@@ -410,19 +410,19 @@
   },
   "peishan/intro": {
    "file": "/assets/play/voice/peishan/intro.mp3",
-   "hash": "5c7af3b60a72955b",
-   "text": "吳佩珊，30歲，育嬰假中的新手媽媽。佩珊請了半年育嬰假。她發現新手媽媽的一天沒有上下班，只有餵奶、拍嗝、洗澡和偶爾的十分鐘。她想把家裡的小事安排好，留一點力氣給自己。她的目標是：照顧好寶寶，也找回自己的節奏。",
+   "hash": "4971564530182135",
+   "text": "吳佩珊，30歲，育嬰假中的新手媽媽。佩珊請了半年育嬰假。新手媽媽的一天沒有上下班，只有餵奶、拍嗝、洗澡和偶爾的十分鐘。過年要第一次帶小葡萄回志豪的老家，她已經開始緊張了。她的目標是：照顧好寶寶，也找回自己的節奏。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 104
+   "quota": 106
   },
   "peishan/s0": {
    "file": "/assets/play/voice/peishan/s0.mp3",
-   "hash": "c7b6073374da63d6",
-   "text": "早上十點，小葡萄開始練趴。醫師說可以讓寶寶多趴一趴。客廳的木地板太硬，佩珊想鋪一塊軟一點的地方。",
+   "hash": "ad370acdf6dae04d",
+   "text": "早上十點，小葡萄開始練趴。醫師說可以讓寶寶多趴一趴。冬天的木地板又冷又硬，佩珊想鋪一塊軟一點的地方。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 48
+   "quota": 50
   },
   "peishan/r0": {
    "file": "/assets/play/voice/peishan/r0.mp3",
@@ -482,11 +482,11 @@
   },
   "shufen/intro": {
    "file": "/assets/play/voice/shufen/intro.mp3",
-   "hash": "da73bea18423c07d",
+   "hash": "9d1c2faafbc77f6b",
+   "text": "許淑芬，56歲，剛退休、幫忙帶孫的阿嬤。淑芬退休後，生活重心變成孫子和家裡。她很會持家，但膝蓋和腰開始不聽話。每到年底，她就是張羅冬至湯圓、家族聚餐和過年送禮的那個人。她的目標是：顧好孫子、顧好家，也顧好自己的膝蓋。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 101,
-   "text": "許淑芬，56歲，剛退休、幫忙帶孫的阿嬤。淑芬退休後，生活重心變成孫子和家裡。她很會持家，但膝蓋和腰開始不聽話；逢年過節，她總是張羅送禮和家族聚餐的那個人。她的目標是：顧好孫子、顧好家，也顧好自己的膝蓋。"
+   "quota": 108
   },
   "shufen/s0": {
    "file": "/assets/play/voice/shufen/s0.mp3",
@@ -506,11 +506,11 @@
   },
   "shufen/s1": {
    "file": "/assets/play/voice/shufen/s1.mp3",
-   "hash": "bc2cab40c65044ca",
-   "text": "早上十點半，小豆跑太快。小豆在客廳跑來跑去，跌倒了就哭。阿嬤的膝蓋蹲下去扶他，也越來越吃力。",
+   "hash": "a989eac5a4ccafc9",
+   "text": "早上十點半，小豆跑太快。天冷不出門，小豆在客廳跑來跑去，跌倒了就哭。阿嬤的膝蓋蹲下去扶他，也越來越吃力。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 46
+   "quota": 52
   },
   "shufen/r1": {
    "file": "/assets/play/voice/shufen/r1.mp3",
@@ -522,11 +522,11 @@
   },
   "shufen/s2": {
    "file": "/assets/play/voice/shufen/s2.mp3",
-   "hash": "eb94043016d80d05",
-   "text": "下午三點，準備送禮。要送親戚和女兒公婆，想要大家都喝得慣、拿得出手的。",
+   "hash": "659d72cac5ffc242",
+   "text": "下午三點，準備年節送禮。要送親戚和女兒的公婆，想要大家都喝得慣、拿得出手的。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 35
+   "quota": 38
   },
   "shufen/r2": {
    "file": "/assets/play/voice/shufen/r2.mp3",
@@ -538,11 +538,11 @@
   },
   "shufen/s3": {
    "file": "/assets/play/voice/shufen/s3.mp3",
-   "hash": "931b88f22be96a0f",
-   "text": "晚上六點，家族聚餐加菜。週末阿明伯從台南上來，全家回來吃飯。她想煎一盤魚、多炒兩道菜。",
+   "hash": "fa8dfaa3d8eecdc1",
+   "text": "冬至，家族聚餐加菜。阿明伯從台南上來，全家回來吃湯圓。她想煎一盤魚、多炒兩道菜。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 43
+   "quota": 40
   },
   "shufen/r3": {
    "file": "/assets/play/voice/shufen/r3.mp3",
@@ -554,35 +554,35 @@
   },
   "shufen/s4": {
    "file": "/assets/play/voice/shufen/s4.mp3",
-   "hash": "0da8b33e208b6508",
-   "text": "週末，帶孫子去公園。雅婷要加班，阿嬤帶阿樂和小豆去公園。太陽一出來，兩個孩子都說好刺眼。",
+   "hash": "23101dccb2dbeb28",
+   "text": "晚上，收拾聚餐的廚房。聚餐完，廚房的垃圾一袋接一袋。淑芬手上不是油就是水，每丟一次都要用手肘去頂垃圾桶的蓋子。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 44
+   "quota": 55
   },
   "shufen/r4": {
    "file": "/assets/play/voice/shufen/r4.mp3",
-   "hash": "39811ce9863993c0",
-   "text": "戴上去像兩個小明星，阿嬤拍了好多張。",
+   "hash": "0990d30cb1a407cb",
+   "text": "手不用碰蓋子，阿嬤說這個好。",
    "speaker": "悅青",
    "style": "預設",
-   "quota": 18
+   "quota": 14
   },
   "chenghan/intro": {
    "file": "/assets/play/voice/chenghan/intro.mp3",
-   "hash": "b529058259ef9e9c",
-   "text": "李承翰，32歲，第一次一個人帶女兒出遊的爸爸。太太出差，承翰決定帶女兒去住一晚農場。他列了一張清單，還是很緊張：防曬、玩水、吃飯、晚上無聊怎麼辦？他的目標是：和女兒完成第一次兩個人的小旅行。",
+   "hash": "3f09158529eb2581",
+   "text": "李承翰，32歲，第一次一個人帶女兒出遊的爸爸。太太出差，承翰決定帶朵朵去宜蘭住一晚：白天去餵梅花鹿和小羊，晚上住飯店。他列了一張清單，還是很緊張：冷不冷、玩什麼、吃飯怎麼辦、晚上無聊怎麼辦？他的目標是：和女兒完成第一次兩個人的小旅行。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 95
+   "quota": 117
   },
   "chenghan/s0": {
    "file": "/assets/play/voice/chenghan/s0.mp3",
-   "hash": "e0076d2502347b03",
-   "text": "週五晚上，打包父女倆的行李。太太小麗出差前交代了一張清單。承翰照著打包，還是塞不進一個袋子。",
+   "hash": "cab2a2f9f2bd1706",
+   "text": "週五晚上，打包父女倆的行李。太太小麗出差前交代了一張清單：外套、毛帽、換洗衣服。承翰照著打包，還是塞不進一個袋子。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 46
+   "quota": 57
   },
   "chenghan/r0": {
    "file": "/assets/play/voice/chenghan/r0.mp3",
@@ -594,43 +594,43 @@
   },
   "chenghan/s1": {
    "file": "/assets/play/voice/chenghan/s1.mp3",
-   "hash": "3ab2bea5addbf45a",
+   "hash": "b6e1ff68a53fa878",
+   "text": "週六上午，去看梅花鹿。山上放晴了，朵朵站在鹿群旁邊，瞇著眼睛說太陽好刺眼。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 27,
-   "text": "週六上午，太陽好大。女兒在草地上跑，瞇著眼睛說好刺眼。"
+   "quota": 37
   },
   "chenghan/r1": {
    "file": "/assets/play/voice/chenghan/r1.mp3",
-   "hash": "f82a953be3dace8e",
+   "hash": "198524a42f71cf07",
+   "text": "她說戴上去像明星，還要我幫她跟鹿合照。",
    "speaker": "諭書",
    "style": "開心",
-   "quota": 17,
-   "text": "她說戴上去像明星，還要我幫她拍照。"
+   "quota": 19
   },
   "chenghan/s2": {
    "file": "/assets/play/voice/chenghan/s2.mp3",
-   "hash": "d16f34cc7173dcdd",
-   "text": "週六下午，朵朵看到小溪。農場旁邊有一條淺淺的小溪，朵朵站在旁邊看了很久，說想玩水。",
+   "hash": "9d93f3b4ab21b5f5",
+   "text": "週六下午，朵朵要自己背飼料。到了牧場，朵朵堅持飼料要自己拿、自己餵小羊，雙手卻已經抱著水壺和外套。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 41
+   "quota": 49
   },
   "chenghan/r2": {
    "file": "/assets/play/voice/chenghan/r2.mp3",
-   "hash": "7acd02d376297a99",
-   "text": "她背著自己的小背包，冷靜地玩了一個下午。",
+   "hash": "b96b5d341ff5cfc4",
+   "text": "她背著自己的小背包，冷靜地餵了一整袋。",
    "speaker": "諭書",
    "style": "開心",
-   "quota": 20
+   "quota": 19
   },
   "chenghan/s3": {
    "file": "/assets/play/voice/chenghan/s3.mp3",
-   "hash": "c03200700bc0d2ea",
+   "hash": "2d5dad66e85cc0b4",
+   "text": "晚餐，女兒要自己吃。飯店的晚餐，朵朵堅持要用自己的碗和杯子。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 23,
-   "text": "晚餐，女兒要自己吃。她堅持要用自己的碗和杯子。"
+   "quota": 30
   },
   "chenghan/r3": {
    "file": "/assets/play/voice/chenghan/r3.mp3",
@@ -642,35 +642,35 @@
   },
   "chenghan/s4": {
    "file": "/assets/play/voice/chenghan/s4.mp3",
-   "hash": "7dd372b1760beca5",
-   "text": "睡前，沒有電視的晚上。房間沒有平板，朵朵也不吵，拿出白天的相機一張一張翻。",
+   "hash": "da01e39203d35a1a",
+   "text": "睡前，沒有平板的晚上。房間沒有平板，朵朵也不吵，拿出白天的相機一張一張翻。",
    "speaker": "詠芯",
    "style": "旁白",
    "quota": 37
   },
   "chenghan/r4": {
    "file": "/assets/play/voice/chenghan/r4.mp3",
-   "hash": "e2cc82489c8a294a",
-   "text": "她拍了四十張，有三十張是我。",
+   "hash": "5de79b6a76ff9165",
+   "text": "她拍了四十張，有三十張是鹿，剩下的是我。",
    "speaker": "諭書",
    "style": "開心",
-   "quota": 14
+   "quota": 20
   },
   "yizhen/intro": {
    "file": "/assets/play/voice/yizhen/intro.mp3",
-   "hash": "a87b67cb71cf8e94",
-   "text": "蔡宜蓁，27歲，新婚、在家工作的插畫家。宜蓁在家接案，家就是辦公室。小套房東西一多就亂，午餐也常常忘了吃。她想要的是：每樣東西都有位置，生活不被家事追著跑。她的目標是：12 坪也能住得清爽、工作得順。",
+   "hash": "554dab7bbbf39c1a",
+   "text": "蔡宜蓁，27歲，新婚、在家工作的插畫家。宜蓁在家接案，家就是辦公室。年底賀年卡的案子排滿，冬天的外套和棉被又把小套房塞得更滿。她想要的是：每樣東西都有位置，生活不被家事追著跑。她的目標是：12 坪也能住得清爽、工作得順。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 100
+   "quota": 110
   },
   "yizhen/s0": {
    "file": "/assets/play/voice/yizhen/s0.mp3",
-   "hash": "72520875922d709e",
+   "hash": "e0550de81eb217d1",
+   "text": "早上八點半，冬衣拿出來，衣櫃塞爆。厚外套和棉被拿出來，夏天的衣服沒地方放。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 33,
-   "text": "早上八點半，換季，衣櫃塞爆。冬天的外套拿出來，夏天的衣服沒地方放。"
+   "quota": 37
   },
   "yizhen/r0": {
    "file": "/assets/play/voice/yizhen/r0.mp3",
@@ -682,8 +682,8 @@
   },
   "yizhen/s1": {
    "file": "/assets/play/voice/yizhen/s1.mp3",
-   "hash": "1f1de34dd307e1bf",
-   "text": "中午十二點半，一個人的午餐。工作時常常忘了吃飯。她想要冰箱裡有一樣隨手就能配的東西。",
+   "hash": "007ab63acbd735e7",
+   "text": "中午十二點半，一個人的午餐。趕稿時常常忘了吃飯。她想要冰箱裡有一樣隨手就能配的東西。",
    "speaker": "詠芯",
    "style": "旁白",
    "quota": 42
@@ -698,11 +698,11 @@
   },
   "yizhen/s2": {
    "file": "/assets/play/voice/yizhen/s2.mp3",
-   "hash": "00c3ff6169f280b3",
-   "text": "下午三點半，下午卡關。稿子卡住，想喝點不一樣的轉換一下。",
+   "hash": "0c43033eba13251f",
+   "text": "下午三點半，下午卡關。第十張賀年卡畫不下去，想喝點不一樣的轉換一下。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 28
+   "quota": 34
   },
   "yizhen/r2": {
    "file": "/assets/play/voice/yizhen/r2.mp3",
@@ -714,50 +714,114 @@
   },
   "yizhen/s3": {
    "file": "/assets/play/voice/yizhen/s3.mp3",
-   "hash": "a453d207a8e9711e",
-   "text": "晚上，阿岳想試保健食品。健身教練阿岳說想吃點保健食品，宜蓁要他先搞清楚自己需要什麼。",
+   "hash": "73adc505365b97dd",
+   "text": "下午五點，手上都是顏料。畫到一半要丟擦筆的紙，手上都是顏料，掀垃圾桶蓋又怕弄髒。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 42
+   "quota": 40
   },
   "yizhen/r3": {
    "file": "/assets/play/voice/yizhen/r3.mp3",
-   "hash": "8423e5043d39b64c",
-   "text": "先看成分、問清楚，再決定。",
+   "hash": "7d16134cb71a5b47",
+   "text": "手一揮蓋子就開了，畫筆都不用放下。",
    "speaker": "凡萱",
    "style": "預設",
-   "quota": 13
+   "quota": 17
   },
   "yizhen/s4": {
    "file": "/assets/play/voice/yizhen/s4.mp3",
-   "hash": "d6cf59a9d1fe0173",
-   "text": "週末，品妍來家裡畫畫。巷子裡的品妍又來找宜蓁畫畫，還一直想拍麻粬。宜蓁想送她一個小禮物。",
+   "hash": "b701c776d870088a",
+   "text": "晚上，阿岳又找不到鑰匙。健身教練阿岳出門前翻遍沙發，第三次找不到鑰匙。",
    "speaker": "詠芯",
    "style": "旁白",
-   "quota": 44
+   "quota": 35
   },
   "yizhen/r4": {
    "file": "/assets/play/voice/yizhen/r4.mp3",
-   "hash": "ed6d0241731edf01",
-   "text": "她說長大要跟宜蓁阿姨一樣，把日常畫下來。",
+   "hash": "aa85e8d09d826506",
+   "text": "出門前，他多了一個先找的地方。",
    "speaker": "凡萱",
    "style": "預設",
-   "quota": 20
+   "quota": 15
   },
   "shihan/s6": {
    "file": "/assets/play/voice/shihan/s6.mp3",
-   "hash": "31d25b71e9911538",
-   "text": "週末，小麥想當攝影師。小麥一直借媽媽的手機拍照，拍了一百張小米的鬼臉。詩涵想讓她有一台自己的相機。",
+   "hash": "c50e63b0d672c202",
+   "text": "聖誕表演，小麥想自己拍。小米的幼兒園有聖誕表演，小麥說要自己拍妹妹上台，不要再借媽媽的手機。",
+   "speaker": "詠芯",
+   "style": "旁白",
+   "quota": 46
+  },
+  "shihan/r6": {
+   "file": "/assets/play/voice/shihan/r6.mp3",
+   "hash": "0618736894041c23",
+   "text": "她拍的妹妹，比我拍的還好看。",
+   "speaker": "樂晰",
+   "style": "聊天",
+   "quota": 14
+  },
+  "yating/s5": {
+   "file": "/assets/play/voice/yating/s5.mp3",
+   "hash": "1d723da699815af8",
+   "text": "回家後，開始排春節出國。孩子睡了，雅婷打開筆電排春節行程。上次出國最麻煩的是插頭不合，還有小豆半夜想吃點熱的。",
+   "speaker": "詠芯",
+   "style": "旁白",
+   "quota": 55
+  },
+  "yating/r5": {
+   "file": "/assets/play/voice/yating/r5.mp3",
+   "hash": "688429ae4387f8f1",
+   "text": "清單先寫好，這次一定比上次輕鬆。",
+   "speaker": "璦廷",
+   "style": "聊天",
+   "quota": 16
+  },
+  "peishan/s4": {
+   "file": "/assets/play/voice/peishan/s4.mp3",
+   "hash": "f37d8633c81970d7",
+   "text": "晚上，過年回南部要帶什麼。志豪列了一張回老家的清單，佩珊越看越長：換洗衣服、尿布，還有小葡萄晚上睡哪裡？",
+   "speaker": "詠芯",
+   "style": "旁白",
+   "quota": 52
+  },
+  "peishan/r4": {
+   "file": "/assets/play/voice/peishan/r4.mp3",
+   "hash": "db8cbecc0c6c79ae",
+   "text": "先在家裡試睡兩晚，小葡萄看起來比我們還鎮定。",
+   "speaker": "欣妤",
+   "style": "預設",
+   "quota": 22
+  },
+  "shufen/s5": {
+   "file": "/assets/play/voice/shufen/s5.mp3",
+   "hash": "089b5859656274c8",
+   "text": "週末，帶孫子去公園。難得出太陽，阿嬤帶阿樂和小豆去公園。冬天的陽光斜斜照過來，兩個孩子都說好刺眼。",
    "speaker": "詠芯",
    "style": "旁白",
    "quota": 49
   },
-  "shihan/r6": {
-   "file": "/assets/play/voice/shihan/r6.mp3",
-   "hash": "a3f91594ec51dbc0",
-   "text": "她拍的全家福，比我拍的還好看。",
-   "speaker": "樂晰",
-   "style": "聊天",
+  "shufen/r5": {
+   "file": "/assets/play/voice/shufen/r5.mp3",
+   "hash": "39811ce9863993c0",
+   "text": "戴上去像兩個小明星，阿嬤拍了好多張。",
+   "speaker": "悅青",
+   "style": "預設",
+   "quota": 18
+  },
+  "yizhen/s5": {
+   "file": "/assets/play/voice/yizhen/s5.mp3",
+   "hash": "6d4d0bf796129385",
+   "text": "週末，品妍送來聖誕禮物。巷子裡的品妍帶著木作禮物和一本麻粬相簿來。宜蓁想回送她一份可以慢慢玩的小禮物。",
+   "speaker": "詠芯",
+   "style": "旁白",
+   "quota": 51
+  },
+  "yizhen/r5": {
+   "file": "/assets/play/voice/yizhen/r5.mp3",
+   "hash": "c8dd22f55f126abd",
+   "text": "她說要把這個也畫進下一張畫裡。",
+   "speaker": "凡萱",
+   "style": "預設",
    "quota": 15
   }
  },
@@ -787,6 +851,15 @@
    "usageBefore": 73281,
    "usageAfter": 70660,
    "usageDrop": 2621,
+   "match": true
+  },
+  {
+   "at": "2026-12-12T08:44:50.654Z",
+   "segments": 69,
+   "quotaHeaders": 3114,
+   "usageBefore": 14912,
+   "usageAfter": 11798,
+   "usageDrop": 3114,
    "match": true
   }
  ]
