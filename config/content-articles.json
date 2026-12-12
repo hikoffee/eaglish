@@ -1809,6 +1809,24 @@
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
     },
+    "kaohsiung-dad-hometown-day": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 高雄親子一日遊, 壽山動物園, 龍虎塔",
+      "title": "高雄親子一日遊：果貿早餐、龍虎塔、壽山動物園，被猴子嚇退改去美術館",
+      "description": "爸爸帶我們走一趟他小時候的高雄：果貿社區吃早餐、蓮池潭龍虎塔看地獄和天界，到壽山動物園被一隻直直走過來的猴子嚇得原路折返，臨時改去美術館，晚上在大港橋旁的餐廳收尾。",
+      "image": "/assets/guides/kaohsiung-dad-hometown-day/cover.webp",
+      "alt": "跟著爸爸回高雄：早餐、龍虎塔，還有一群猴子",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "kaohsiung-jingyuan",
+        "kaohsiung-sailing"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
+    },
     "kkday-discount-code": {
       "mode": "explainer",
       "intent": "Migrated guide (折扣碼): kkday 折扣碼, KKday 折扣碼, kkday 折扣碼 2026",
