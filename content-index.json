@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "540024da28b35b72a2a8295f8a53c446f9a98cb3387e67b37431ca1dca7fa4e5"
+      "sourceHash": "ffa2813329b301d69e7763c9005bc235891d7c5ed8ad4768c1adcf734aa750c6"
     },
     {
       "slug": "fushan-gifts",
@@ -1699,7 +1699,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "527b5c3285b35402a1803507d8bfc2169b727e05215d923b71545b9049e88603"
+      "sourceHash": "f180a9ff5a9950cc1e56b854833b957614a575b3f6b3a55280b4b8b0ecca1127"
     },
     {
       "slug": "jan-jul-winter",
@@ -2485,6 +2485,40 @@
       "published": "2026-12-02",
       "modified": "2026-12-02",
       "sourceHash": "0cfbd0006b40c5231a28b846dfd7b49260d7679349ab432d7e34575d5422741d"
+    },
+    {
+      "slug": "klook-discount-code",
+      "url": "https://www.eaglish.store/blog/klook-discount-code/",
+      "title": "Klook 折扣碼怎麼用？ZZKLOOK 使用方式與常見問題",
+      "mode": "explainer",
+      "intent": "Migrated guide (折扣碼): klook 折扣碼, Klook 折扣碼, klook 優惠碼 怎麼用",
+      "productNames": [],
+      "productId": null,
+      "description": "說明 Klook 折扣碼 ZZKLOOK 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 ZZKLOOK，以結帳頁為準。",
+      "image": "/assets/guides/klook-discount-code/cover.webp",
+      "alt": "Klook折扣碼：ZZKLOOK 在結帳頁輸入",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "e-long-farm",
+        "yehliu-ocean-world",
+        "yilan-kids-2d1n"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "klook 折扣碼",
+        "Klook 折扣碼",
+        "klook 優惠碼 怎麼用",
+        "klook 折扣碼 2026",
+        "ZZKLOOK"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "76f6cd6be3a6bd3c409dc20cdb12ac0439e73878aa5135f6d5efa018471af2b3"
     },
     {
       "slug": "knsh",
