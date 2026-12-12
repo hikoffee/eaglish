@@ -1808,6 +1808,25 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "taipei-taoyuan-plane-spotting": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 台北看飛機, 桃園機場看飛機, 松山機場飛機巷",
+      "title": "台北桃園看飛機景點：機師爸爸帶路，從松山飛機巷到桃園機場觀景台",
+      "description": "開飛機的爸爸帶我們一天跑完北部看飛機的地方：在松山的河濱公園用 App 等起飛、到飛機巷看降落，再去桃園機場的跑道頭、旋轉餐廳、第二航廈北側觀景台和第三航廈咖啡廳，順便講跑道號碼是什麼意思。",
+      "image": "/assets/guides/taipei-taoyuan-plane-spotting/cover.webp",
+      "alt": "一天跑完看飛機：機師帶路，從松山到桃園機場",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "kaohsiung-jingyuan",
+        "pusin-ranch",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
     }
   }
 }

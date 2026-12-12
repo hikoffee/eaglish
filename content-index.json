@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "8b6b7ed6d6f990212d946941c937136f6d02550438c91b06f14c88d90e797f1d"
+      "sourceHash": "07626b2f17ceca8e5db4b273697f7bd7ba724c48b598d57070f968cd67f4d822"
     },
     {
       "slug": "aisenuo-scissors",
@@ -419,7 +419,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "1ecd7c1964a314979ca21b5a8f57726109444928078966710afb6e0fe1a0a701"
+      "sourceHash": "f61fbe98d8fdd27a7a5cec62be6a5b64a797a182c8ca6fdf85f436f4c6dc1024"
     },
     {
       "slug": "breast-pump",
@@ -564,7 +564,7 @@
       "cluster": "travel",
       "published": "2026-09-13",
       "modified": "2026-12-02",
-      "sourceHash": "4db23e895592ec60ed3003097488d1320090a2cc8ed8b681196e05cbe4cba4e1"
+      "sourceHash": "6b9281bf462d6b74b1a3b82c3d2a1e09bebb8d1e82a12b0ff8be44a395abf2c6"
     },
     {
       "slug": "camelbak-eddy",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a108c4f42521de3c4584b8e9eda2fde649676d9acb1ada71b88feff0bdd39479"
+      "sourceHash": "fb87127ea9bcdd1bc80f1d5d16156bf62ee2b9c5fa345385c97901f98e7197f2"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -629,7 +629,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a2c87e2e6056549c6fab8b3bb17684f590889d4caf60dac470cc3890d063a905"
+      "sourceHash": "aea661551a77da57306b25336c1d750ef8b0761bb71d54b72d8b32fc6ecebd7d"
     },
     {
       "slug": "christmas-gifts-kids",
@@ -750,7 +750,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "58044fed3acbdf03024f263622e87a7e7ffd405b85fb16110d31744c55e2bf94"
+      "sourceHash": "9e217d9595a46db99cfb224949055d0baad24c3d6bac3cef55e0097c6e615867"
     },
     {
       "slug": "cubo-ai-baby-monitor",
@@ -1206,7 +1206,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e973421b3f0bc8b5008c6940b0c460374da82b4913e2b344297be738bdbc5a37"
+      "sourceHash": "a0c07c948d85827817ba6170d5fc5b7a4c21ce0d23f0135394cfd436d54794f0"
     },
     {
       "slug": "first-birthday-party",
@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "540024da28b35b72a2a8295f8a53c446f9a98cb3387e67b37431ca1dca7fa4e5"
+      "sourceHash": "13276fd9400e265f0c21e78fc496d883baac89d360e65ba071210b4e5db5f242"
     },
     {
       "slug": "fushan-gifts",
@@ -1329,7 +1329,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a0e7ee0f0c0fd4a3aae7a9ce675ef0822cc42395fc7e751b2f11870b9dbfee89"
+      "sourceHash": "50a5d95a16adda0f891059c249d99b4f6c772c434cc96e40f20d79b60e52dd6b"
     },
     {
       "slug": "fuxing-park",
@@ -1361,7 +1361,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "80141c2cb465a66fe8a1b4e8a9e0cac26ce6642e2c9301d3023e15ec45acc46b"
+      "sourceHash": "3a8fef226f86e1dd0867ba66b27a8939e9053ad86590a244791267245095e284"
     },
     {
       "slug": "giaretti",
@@ -1449,7 +1449,7 @@
       "prepared": "2026-12-10",
       "published": "2026-12-10",
       "modified": "2026-12-10",
-      "sourceHash": "71ef8aa56817ac7b6dcf0c448e0cec28ea53b66ba5c54ddc82a36da36a4a8d02"
+      "sourceHash": "bb31315a5796abecbf4c68cce170905a71a7e8e5a0e8c2b17acc92de3f953be4"
     },
     {
       "slug": "guxon",
@@ -1472,7 +1472,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "559c492a1d2c0ca83cc1d40f32199b811e8a92ece3446d617310d5aca9634d86"
+      "sourceHash": "4eeaad92c2ac895fed30319ebb040a8170c7be1822f869d6377bd1f75ee5a464"
     },
     {
       "slug": "happymoon",
@@ -1518,7 +1518,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "987027f6706e93c549c7eabfb597634f979782cc037fbeac14f3a4f018ef6914"
+      "sourceHash": "a8c61d3238ed9bb265a7185045df31d3560e17858bbc45b0d8b5d00745b43424"
     },
     {
       "slug": "how-to-pick-english-name",
@@ -1582,7 +1582,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d9e7760c249de9f594b8e92f5d2dff95641c5ee738bc54a1e93935ae6e30b3ce"
+      "sourceHash": "3778d8eaa87934cdc9a5956dd796e73d69a2a2b88c9835388a3250bb701cb4f1"
     },
     {
       "slug": "hummus-breakfast",
@@ -1699,7 +1699,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "527b5c3285b35402a1803507d8bfc2169b727e05215d923b71545b9049e88603"
+      "sourceHash": "c871b5dd2739d1b53dbad13f151d3d9fd0d985013e63df4f661e05856bb934a8"
     },
     {
       "slug": "jan-jul-winter",
@@ -1722,7 +1722,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "ea31671a62c838f9724fbf4ebc863e6af5bb9726a910b4f82a8f61f4704df884"
+      "sourceHash": "905a0cc834ba7ab5b792070c4d5b082e43044fee7ecf617eac74400288e750e2"
     },
     {
       "slug": "janod-magnetibook",
@@ -1808,7 +1808,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "685277d8c0cc8f3eab35be9b83e5133c3f03ad557e570274a87d92e9eb39828e"
+      "sourceHash": "ba8990b0c73bbd4d5cafd52ed9e7f76f92d075e24ea8746da065ff85dab0e331"
     },
     {
       "slug": "kamee",
@@ -1863,7 +1863,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "e03a3b361705c7495439f4f0a94b594b5405963e57c6daf69a55ac7bb1efb233"
+      "sourceHash": "2a652806db89d41d8b7ec7216feb9b99f3a8b96c6fd0b3ea5f04be75b1bf2179"
     },
     {
       "slug": "kaohsiung-sailing",
@@ -1895,7 +1895,7 @@
       "prepared": "2026-12-04",
       "published": "2026-12-04",
       "modified": "2026-12-04",
-      "sourceHash": "9527be1a96101238f6a4f2cc9ec07d63fc71c5d24cd1f99b2ca9ae0b61730742"
+      "sourceHash": "5df14dd86eca621081faed62e3b16454c3ddc6e9890ba9ca8e9cee7acb52dd4c"
     },
     {
       "slug": "kenting-kids-2d1n",
@@ -1926,7 +1926,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a9ae9f64961d1f17f00836b5d8d09beb2e7c36b5fee630d0d6db9bd817350eca"
+      "sourceHash": "4eec2cd22a462b006dfa36a19abdc3f37c94b3c408d0c032734b52fbfc4dca76"
     },
     {
       "slug": "kid-cal",
@@ -2152,7 +2152,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "e165b82e7569ae29003e741bad9ba7825c643d1879ccb024fd1d7e2f70a209ae"
+      "sourceHash": "1e8b222f7844b8d2a72dc67751ed8a0b68e34fb56d205d14063f430815c8acd4"
     },
     {
       "slug": "kids-typing",
@@ -2415,7 +2415,7 @@
       "cluster": "travel",
       "published": "2026-09-11",
       "modified": "2026-09-11",
-      "sourceHash": "f851fde4aa1728d2709bd7df682bfa6bdffb5a08cd334a91116bc8a452dd0ad6"
+      "sourceHash": "cb0e20ea68c33de8209e2c5bdae8ef6812f0cdf8ca89c665bfd2f8070adab9d6"
     },
     {
       "slug": "kinyo",
@@ -2438,7 +2438,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "ac0cde35ce47415f20256abc9c433e6d971a725cd55ba30453bd89bbb967e2d1"
+      "sourceHash": "4f4c2eb5c0f00d5857995a0b527ca66ddcbad0c921b0b006024f18d5913dad85"
     },
     {
       "slug": "kinyo-adapter",
@@ -2461,7 +2461,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "75ce97a8ad12edbaff97a7bc3fa40570fcdb49a65ba93108a31504298c7fc610"
+      "sourceHash": "10b87ddb2ea14e51c11e8bef001fafde6a55aec84a141ae61fbd358938cc85e1"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2484,7 +2484,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "0cfbd0006b40c5231a28b846dfd7b49260d7679349ab432d7e34575d5422741d"
+      "sourceHash": "b07685fecf09c921545d8e20f8832fe7bd54af5b6e372c15cde93f12edbcefa4"
     },
     {
       "slug": "knsh",
@@ -2558,7 +2558,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "69d5436eac9f69cb195507bc3879050c52042fb7e3b82f4e923667eb83234082"
+      "sourceHash": "e7612957e5612e12a1fcc8098cc952f7a50155530f7b3ca5009b5594b69dd9e8"
     },
     {
       "slug": "lapo",
@@ -2593,7 +2593,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-09",
-      "sourceHash": "131cdcc57dab8308ea3a956156c07292bdacdbcb353b98d3012843d0aa9b90af"
+      "sourceHash": "b4386630787a782b85c054b9e63458791de020b6553e78f27a845c3b8d90f46a"
     },
     {
       "slug": "leofoo",
@@ -2618,7 +2618,7 @@
       "cluster": "travel",
       "published": "2026-10-02",
       "modified": "2026-12-02",
-      "sourceHash": "797e99adeeda8bfa38218d408a7aa3d834247562d15b674ac819039bfd40f180"
+      "sourceHash": "4d042f5ead4f383f167e310e897afcfddbbe2ecc77e1f754bee2291317cb6a30"
     },
     {
       "slug": "leofoo-2d1n",
@@ -2649,7 +2649,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "be62629ad3f23e5e1802a8fcc064e012913a46968df09053151d6d1272307a06"
+      "sourceHash": "404fb96f0b461aed2dd55a384d73dbad94f7e7cd7ce776e7531b4a5b588e7ddc"
     },
     {
       "slug": "locknlock",
@@ -2670,7 +2670,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "ba6bc2e5d438e68c04e4279ea631fa45d04d785aac6b6978b6da259d6aabdc19"
+      "sourceHash": "c16a41ee034d7657e42890f5a9b2cd3258452a5506d4c1ad2ccf19b57a6cded2"
     },
     {
       "slug": "luk",
@@ -2724,7 +2724,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "5e6deb1a30cb88931459e5ba3164eca5af3bf222fd27b5f3861d13c2b012aa22"
+      "sourceHash": "d371195679373fe3667294759227c0524c27121d5bf948d1a5be30392dd1ce4b"
     },
     {
       "slug": "magnetic-tiles",
@@ -2825,7 +2825,7 @@
       "prepared": "2026-12-12",
       "published": "2026-12-12",
       "modified": "2026-12-12",
-      "sourceHash": "e031eb78b5747e00246a3c4f09d4b546412082838456601fd849289371201786"
+      "sourceHash": "86829f1601ea1ecf1931eb565448ad455d96ca6507dc9a632aaea12bf9102df2"
     },
     {
       "slug": "maylily-copper-pearl",
@@ -2944,7 +2944,7 @@
       "cluster": "travel",
       "published": "2026-09-16",
       "modified": "2026-12-02",
-      "sourceHash": "9f06d90d6e859a67fc20a6739725d9b6f3cb7497158b3422580c980273efd88d"
+      "sourceHash": "21f834daf8bb3fd89ddd64191c33284c9be442c3e3b0422dc56be73346b02856"
     },
     {
       "slug": "mitoy-rice-blocks",
@@ -2990,7 +2990,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "ec136dd8f2bd31e5e140a580929200688d55584db6d8dcc1620ac348624bf5f2"
+      "sourceHash": "7b00aeb16c0b116297633cbe8dbd9f84e13977b5f10c5df720fa02250b7029cf"
     },
     {
       "slug": "mr-living",
@@ -3115,7 +3115,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "a3a2505d5480cfb258afa49d42b87ebbe8b43e392f9b30c34e8910979dda5579"
+      "sourceHash": "284f16f2591ff42b31ab04cfce18db1328eea2c879d3c2b970dda173fe19de06"
     },
     {
       "slug": "play-mat-guide",
@@ -3225,7 +3225,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "62a6097ed6dbdb09db9ac7ebf13c8454147ebaf1365975695e0180b027c25687"
+      "sourceHash": "e797b031017e37cdf8d9b78306ef3a7e3ca84945157391b14ac365dd024d7ee3"
     },
     {
       "slug": "puzzle",
@@ -3293,7 +3293,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "0b9c07416f37f7ca8f06b778e37f31420c568bc351a10355b039b88f2dfe1632"
+      "sourceHash": "efc3d9e83a2071f85f93163453ff8f2dfff15e8cd7eccb3bd3acfc926cffd824"
     },
     {
       "slug": "qbi",
@@ -3383,7 +3383,7 @@
       "cluster": "travel",
       "published": "2026-10-23",
       "modified": "2026-10-23",
-      "sourceHash": "dadb1aee29c5489bf05be40770cc91feac41bf011bcea9b289010ae8aa320453"
+      "sourceHash": "bb07a79562e025eecac2360011d13495ab2e01e7c92ad3dd223f22b631c5b705"
     },
     {
       "slug": "shinwa-living",
@@ -3426,7 +3426,7 @@
       "cluster": "travel",
       "published": "2026-09-17",
       "modified": "2026-12-02",
-      "sourceHash": "0729032e236a7e911bc75faa966af48a418e19c9244024c0b829300d11930026"
+      "sourceHash": "15d876f599c338a4a2db14e54ba64fa9d2434a7b9285931284182cb242d10289"
     },
     {
       "slug": "smart-games",
@@ -3524,7 +3524,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "f6ce453481f77fecb619827e917497758b49c6b2b1ac312bbd042635c4eeb20b"
+      "sourceHash": "3734ea80ff232785ea989665dc55bbc777254a0cefb19b220f91612f5e99307a"
     },
     {
       "slug": "storytime-toys",
@@ -3559,6 +3559,40 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "4d29ef677018b5b9f9a004b41c77acff1327ee34ec8649b97bcb1fa7354aced1"
+    },
+    {
+      "slug": "taipei-taoyuan-plane-spotting",
+      "url": "https://www.eaglish.store/blog/taipei-taoyuan-plane-spotting/",
+      "title": "台北桃園看飛機景點：機師爸爸帶路，從松山飛機巷到桃園機場觀景台",
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 台北看飛機, 桃園機場看飛機, 松山機場飛機巷",
+      "productNames": [],
+      "productId": null,
+      "description": "開飛機的爸爸帶我們一天跑完北部看飛機的地方：在松山的河濱公園用 App 等起飛、到飛機巷看降落，再去桃園機場的跑道頭、旋轉餐廳、第二航廈北側觀景台和第三航廈咖啡廳，順便講跑道號碼是什麼意思。",
+      "image": "/assets/guides/taipei-taoyuan-plane-spotting/cover.webp",
+      "alt": "一天跑完看飛機：機師帶路，從松山到桃園機場",
+      "cluster": "travel",
+      "relatedArticles": [
+        "kaohsiung-jingyuan",
+        "pusin-ranch",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-12",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "topics": [
+        "台北看飛機",
+        "桃園機場看飛機",
+        "松山機場飛機巷",
+        "桃園機場觀景台",
+        "親子看飛機",
+        "Flightradar24"
+      ],
+      "prepared": "2026-12-12",
+      "published": "2026-12-12",
+      "modified": "2026-12-12",
+      "sourceHash": "78bc428f3f39ef15cb28b96de6272b430d3b754643052f82d417040899b45a53"
     },
     {
       "slug": "teach-english-baby-bottle",
@@ -3903,7 +3937,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "262d109fd6f8ac72145f73f1563f658db6ba5c267dcf130b3d182ab5b0df7c07"
+      "sourceHash": "09c103956aedfe22f4ff6ca5cf9091682b31ff87b9730949334af52ebcad365b"
     },
     {
       "slug": "winter-break-north-taiwan-kids",
@@ -3938,7 +3972,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "690f40803ed8b129afd0dbc90a88b0284f16535247d9db5105cd81248b28c66d"
+      "sourceHash": "c2928701607f5d8f8118f5517cc2facefa3f2954ee43126fb7016832f79b21ce"
     },
     {
       "slug": "yehliu-ocean-world",
@@ -3971,7 +4005,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a4cd99b84de8a99b3b7b4a553f38452337da7de6350d421d91394661ab436e74"
+      "sourceHash": "5aa9310c1ffe6b94eade6e2d2515068db5372f291c96db55e598d37188abf9af"
     },
     {
       "slug": "yilan-kids-2d1n",
@@ -4110,7 +4144,7 @@
       "prepared": "2026-12-10",
       "published": "2026-12-10",
       "modified": "2026-12-10",
-      "sourceHash": "6c7ee8310c9eb9ed4c40f48968c1966b3a4c297735e6345512aa485f72a6706f"
+      "sourceHash": "d33c956fd197d0d36084f2d718e9d7074935fad0a13a5cec04315ab93570b3ba"
     },
     {
       "slug": "yilan-walden-hotel",

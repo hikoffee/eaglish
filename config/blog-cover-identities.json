@@ -2917,6 +2917,28 @@
           1440
         ]
       }
+    },
+    "/blog/taipei-taoyuan-plane-spotting/": {
+      "identity": "看飛機",
+      "image": "/assets/guides/taipei-taoyuan-plane-spotting/cover.webp",
+      "imageSha256": "c388bc8cb53d52166fe9b3d088136c4a091eed56168091cb3343c7c8b9a6d046",
+      "source": "/assets/guides/taipei-taoyuan-plane-spotting/cover-source.html",
+      "sourceSha256": "12186de3040e539214fb59844bc0e7a5a06fb74d159428f5fc84a04798fac77e",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "c388bc8cb53d52166fe9b3d088136c4a091eed56168091cb3343c7c8b9a6d046",
+        "mobileCardLegible": true,
+        "note": "影片畫格（YouTube 公開成片 07:33 附近（453 秒），松山機場飛機巷，兩個孩子扶著紅色圍牆看一架客機正對跑道降下來，無燒入字幕、無車牌）完整放在左側，右側卡片「一天跑完看飛機」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-12",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
