@@ -372,7 +372,19 @@
   let current = null;
   const eventFor = {};
   const swapAt = {};
-  function scenePool(s) { return [...new Set([...s.options, ...(s.alts || [])])]; }
+  // Hiram 12/12 選 A：拿到即時團購資料時，已結團或不在團購表上的商品不顯示，改顯示同一刻還開團的備選；
+  // 即時資料拿不到（快照）時，只略過快照裡沒有的商品。全部都不在時才照原樣顯示，至少看得到故事。
+  function available(b) {
+    if (live === "live") return ["open", "upcoming"].includes(info(b).status.key);
+    return P.permanentBrands.includes(b) || products.has(b);
+  }
+  function scenePool(s) {
+    const all = [...new Set([...s.options, ...(s.alts || [])])];
+    const ok = all.filter(available);
+    return ok.length ? ok : all;
+  }
+  // Hiram 12/12 選 B：旅行的時刻接上遠行所文章。
+  const readLinks = (s) => (s.read && s.read.length ? `<p class="scene-read"><span>遠行所</span>${s.read.map((r) => `<a href="${esc(r.href)}">${esc(r.label)}</a>`).join("")}</p>` : "");
   function renderDay() {
     const c = current && getChar(current);
     if (!c) return;
@@ -385,9 +397,9 @@
       const pick = asList(d.picks[i]);
       let body;
       if (pick && pick.length) {
-        body = `<p class="scene-text">${esc(s.text)}</p><p class="reaction"><span aria-hidden="true">💬</span> ${esc(s.reaction)}</p><div class="chosen-list">${pick.map((b) => productCard(b, { mode: "compact" })).join("")}</div><button type="button" class="text-link" data-redo="${i}">改選</button>`;
+        body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="reaction"><span aria-hidden="true">💬</span> ${esc(s.reaction)}</p><div class="chosen-list">${pick.map((b) => productCard(b, { mode: "compact" })).join("")}</div><button type="button" class="text-link" data-redo="${i}">改選</button>`;
       } else if (pick === null) {
-        body = `<p class="scene-text">${esc(s.text)}</p><p class="skipped">這一刻不需要額外的東西。</p><button type="button" class="text-link" data-redo="${i}">改選</button>`;
+        body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="skipped">這一刻不需要額外的東西。</p><button type="button" class="text-link" data-redo="${i}">改選</button>`;
       } else if (i === firstOpen) {
         const pool = scenePool(s);
         const per = Math.min(2, pool.length);
@@ -395,7 +407,7 @@
         const shown = Array.from({ length: per }, (_, n) => pool[(offset + n) % pool.length]);
         const sel = chosenTemp[tempKey(c.id, i)] || [];
         const hidden = sel.filter((b) => !shown.includes(b));
-        body = `<p class="scene-text">${esc(s.text)}</p><p class="need"><strong>卡住的是：</strong>${esc(s.need)}</p>
+        body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="need"><strong>卡住的是：</strong>${esc(s.need)}</p>
           <p class="choose-hint">${c.mine ? "這一刻，有什麼幫得上你？" : `這一刻，有什麼幫得上${esc(c.nick)}？`}<span class="small">可以選好幾個</span></p>
           <div class="options">${shown.map((b) => productCard(b, { mode: "choose", scene: i, selected: sel.includes(b) })).join("")}</div>
           ${hidden.length ? `<p class="also-picked">也選了：${hidden.map((b) => `<button type="button" class="chip on" data-toggle="${i}" data-brand="${esc(b)}" aria-label="取消${esc(b)}">${esc(b)} ✕</button>`).join("")}</p>` : ""}
