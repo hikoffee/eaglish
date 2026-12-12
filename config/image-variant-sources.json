@@ -507,6 +507,14 @@
     "source": "36aef2e4e3dc39b2eafb8ad1d029a67f9797b705c29b6f1328da7cc2679507ee",
     "variant": "ba8839fedb590ab37ac0b55fe71f7f291d9a1fdc502babf6019ceff182ed6efb"
   },
+  "/assets/guides/guishan-island/cover-480.webp": {
+    "source": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+    "variant": "02d7d9e1e1331e337b65288cdf5ef7f871cb8ea79b2fe51f7158af1073393138"
+  },
+  "/assets/guides/guishan-island/cover-960.webp": {
+    "source": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+    "variant": "fe1dda3976d3b818704f6ddf1fa897b2e712a071246af8c9cd4ce5ea80c96517"
+  },
   "/assets/guides/how-to-pick-english-name/cover-480.webp": {
     "source": "82884edf82119af017ea8c9dbea5dd83bc535ab674eca165bfded21f4b5d06e7",
     "variant": "ed90a47bf03c3adfc6de1624748d9b282fccae7f0daa029a6f4df8314ddfc55b"
@@ -650,6 +658,14 @@
   "/assets/guides/mamayo-clay/cover-960.webp": {
     "source": "d1fee1b2a54e8bf0d57ba93a216461c2a7126c73f135a0c4b148bbca0d44dff3",
     "variant": "7cfa7e0be1db3c2828704290b910522fe672af8fba1b53bc56acf93b364b4fa3"
+  },
+  "/assets/guides/matsu-kids-3d2n/cover-480.webp": {
+    "source": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+    "variant": "5a610a0acffa37b9d4ab984a29a31f69ef3417ba523e02fa1a583f037e7f209d"
+  },
+  "/assets/guides/matsu-kids-3d2n/cover-960.webp": {
+    "source": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+    "variant": "02ad2db957f806267983c487cd6181926c5d40b8037bb7f6d9c22cd4bc637db5"
   },
   "/assets/guides/melissa-doug/cover-480.webp": {
     "source": "e643539fc74b1bd36acf25db3e041c85eb3a1500354e5b4c5b0d2e3a0ad492cf",
@@ -866,6 +882,14 @@
   "/assets/guides/yilan-rainy-day-kids/cover-960.webp": {
     "source": "ace27625378df960c10ddd2812eab08673cdf772c62acba12eb9bedd08c7eb54",
     "variant": "98dd5ffeac7f2a79e2b81d23a4063adc26bc305176239b0a1d36b7a2128dd61c"
+  },
+  "/assets/guides/yilan-silks-place-2d1n/cover-480.webp": {
+    "source": "e1a9456d255ab13d6d26427858cad42d858a0b7b405854a3adbcf0ae81631865",
+    "variant": "d529328bd6f44481806566fcf30ae03f034424af53a1cec6397d405cde2839a9"
+  },
+  "/assets/guides/yilan-silks-place-2d1n/cover-960.webp": {
+    "source": "e1a9456d255ab13d6d26427858cad42d858a0b7b405854a3adbcf0ae81631865",
+    "variant": "71cfef74b568a68daf7ad7282a57bcdde21d78b2c56b9ba8eb6cdf2bd5332fbb"
   },
   "/assets/guides/yilan-walden-hotel/cover-480.webp": {
     "source": "df7d29f494c485ca950a68546b37de97e999f4c3d9fe7b8f33ff742a49eb013c",
@@ -1210,6 +1234,14 @@
   "/assets/maylily-copper-pearl/cover-960.webp": {
     "source": "734050dbb20f4bbc692fc69e38f78190715f4e9273b23f2fe3aa33dd2bf66830",
     "variant": "55ddd7d871e58f83239ea9dca90f1e2d0582256d84925283de8d02cb3ccfedb5"
+  },
+  "/assets/meiri-salad-drink/cover-480.webp": {
+    "source": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+    "variant": "ae2ea7ea36b1b6dc82bdde244d10cceaf5e19b9338aa2f3c08cfa2dcbc03af9a"
+  },
+  "/assets/meiri-salad-drink/cover-960.webp": {
+    "source": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+    "variant": "a0fbb5b275961cdfb0d7fb182a037964513b825fc906169aecbbffc593247f78"
   },
   "/assets/meroware/blog-cover-v1-480.webp": {
     "source": "7d07f7365a74ed458f1859eb837e6575e370ec46837938940ece86de0e324683",
