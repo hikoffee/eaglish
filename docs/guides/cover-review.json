@@ -1198,5 +1198,20 @@
       768,
       1440
     ]
+  },
+  "kids-trip-charging": {
+    "identityVisible": true,
+    "imageSha256": "a3aef47e3c9c4d7121bb64e9e7ca51d314e3bd38e5785612ecdc48c071e213b4",
+    "mobileCardLegible": true,
+    "note": "左欄標題「帶小孩出遊充電怎麼準備」，右欄兩格：自帶線行動電源（GUXON 賣場商品圖）、萬國轉接頭（KINYO 賣場商品圖），右欄標題單行；480 寬卡片字可讀。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-02",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
   }
 }

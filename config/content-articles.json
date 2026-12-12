@@ -1826,6 +1826,26 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "kids-trip-charging": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",
+      "title": "帶小孩出遊充電怎麼準備：行動電源、充電線、萬國轉接頭怎麼帶",
+      "description": "帶小孩出遊行動電源要帶多大？先算這趟要充幾台、離開插座多久，再決定行動電源、充電線和萬國轉接頭。整理出門一天、過夜、出國各要準備什麼，行動電源怎麼看容量和能不能登機，轉接頭為什麼不會變壓。",
+      "image": "/assets/guides/kids-trip-charging/cover.webp",
+      "alt": "帶小孩出遊充電：行動電源、充電線、萬國轉接頭",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon",
+        "kinyo-adapter",
+        "kinyo-travel-pot",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
