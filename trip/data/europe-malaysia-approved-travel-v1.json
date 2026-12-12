@@ -20763,7 +20763,24 @@
               "label": "Tech Dome tickets",
               "url": "https://www.techdomepenang.org/tickets/"
             }
-          ]
+          ],
+          "booking": {
+            "title": "想預先買 THE TOP 門票？",
+            "intro": "觀景台和館內的恐龍、鏡子迷宮、水族館不一定是同一張票，先看商品頁包含哪些區域，再比較日期與兒童票。",
+            "links": [
+              {
+                "label": "Klook：THE TOP 門票",
+                "url": "https://www.klook.com/zh-TW/activity/6245-the-top-at-komtar-penang/?aid=43858",
+                "sponsored": true
+              },
+              {
+                "label": "KKday：THE TOP 門票",
+                "url": "https://www.kkday.com/zh-tw/product/124452?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         },
         {
           "id": "my-penang-top-jurassic",
@@ -21331,7 +21348,24 @@
               "url": "https://www.entopia.com/nature-learning-activities/"
             }
           ],
-          "sectionTitle": "等一隻蝴蝶停下來"
+          "sectionTitle": "等一隻蝴蝶停下來",
+          "booking": {
+            "title": "想預先買 Entopia 蝴蝶園門票？",
+            "intro": "先看開放時間、兒童票條件和退改規定；室內外展區都有，怎麼排照上面的說明。",
+            "links": [
+              {
+                "label": "Klook：Entopia 門票",
+                "url": "https://www.klook.com/zh-TW/activity/6792-entopia-butterfly-park-penang/?aid=43858",
+                "sponsored": true
+              },
+              {
+                "label": "KKday：蝴蝶園門票",
+                "url": "https://www.kkday.com/zh-tw/product/27299?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         },
         {
           "id": "my-penang-hill",
@@ -21433,7 +21467,19 @@
               "url": "https://www.penanghill.gov.my/index.php/en/faq"
             }
           ],
-          "sectionTitle": "沿軌道看城市慢慢展開"
+          "sectionTitle": "沿軌道看城市慢慢展開",
+          "booking": {
+            "title": "想預先買升旗山纜車票？",
+            "intro": "先確認票種包含來回、兒童票條件和使用日期；假日排隊時間另外抓。",
+            "links": [
+              {
+                "label": "KKday：升旗山纜車",
+                "url": "https://www.kkday.com/zh-tw/product/261646?cid=22159",
+                "sponsored": true
+              }
+            ],
+            "note": "此處含聯盟行銷連結；透過連結購買，我們可能獲得佣金，不影響你的購買價格。請比較方案包含內容與最終結帳金額。"
+          }
         }
       ],
       "cards": [

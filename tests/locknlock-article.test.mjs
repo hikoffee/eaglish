@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url), P=require('../product-content.js');
 const read=path=>fs.readFileSync(new URL('../'+path,import.meta.url),'utf8');
-const html=read('blog/locknlock/index.html');
+// H1 的 <span class="ph"> 只是手機換行用的詞組包裹（H1-EM-MOBILE-AUDIT），比對文字前先拿掉。
+const html=read('blog/locknlock/index.html').replace(/<span class="ph">([\s\S]*?)<\/span>/g,'$1');
 const row={'品牌':'樂扣樂扣','開團日期':'2026-10-08','結束日期':'2026-10-15','類型':'短期','連結':'https://kindays.my1shop.com/z1fmcp'};
 test('LocknLock resolves the exact live campaign and closes after October 15',()=>{
   assert.equal(P.campaignFor([row],'locknlock','2026-10-08').url,row['連結']);

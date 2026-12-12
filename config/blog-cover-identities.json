@@ -2831,6 +2831,93 @@
         ]
       }
     },
+    "/blog/guishan-island/": {
+      "identity": "龜山島",
+      "image": "/assets/guides/guishan-island/cover.webp",
+      "imageSha256": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+      "source": "/assets/guides/guishan-island/cover-source.html",
+      "sourceSha256": "27b1dd42f5e9db3465618f270d1c84924642b79ba42b3948ac270c3895947911",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+        "mobileCardLegible": true,
+        "note": "影片畫格（YouTube 公開中段畫格，媽媽抱著老三在船上、背景是海）裁掉燒入字幕後完整放在左側，右側卡片「龜山島 出海看海豚」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-10",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/yilan-silks-place-2d1n/": {
+      "identity": "蘭城晶英",
+      "image": "/assets/guides/yilan-silks-place-2d1n/cover.webp",
+      "imageSha256": "e1a9456d255ab13d6d26427858cad42d858a0b7b405854a3adbcf0ae81631865",
+      "source": "/assets/guides/yilan-silks-place-2d1n/cover-source.html",
+      "sourceSha256": "ac55bc45bbb7056bd5eca16c978c4d85e72effd35aa53521669beb39eb2ec62d",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "e1a9456d255ab13d6d26427858cad42d858a0b7b405854a3adbcf0ae81631865",
+        "mobileCardLegible": true,
+        "note": "Hiram 12/11 10:24 選的封面 3：影片 31:02 太平山檜木林裡兩台黃色蹦蹦車（裁掉頂部相機浮水印和底部字幕，車子完整），照片完整放在左側；右側卡片「蘭城晶英 太平山」與副標可讀；480/960 縮圖不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-11",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
+    "/blog/meiri-salad-drink/": {
+      "identity": "美日發光",
+      "image": "/assets/meiri-salad-drink/cover.webp",
+      "imageSha256": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+      "source": "/assets/meiri-salad-drink/cover-source.html",
+      "sourceSha256": "0e4f06c85b0774b58c3b3ed1e7f54a26837ad768dc0794d1d5d236fdaf28434d",
+      "review": {
+        "identityVisible": true,
+        "realPhotoPreserved": true,
+        "imageSha256": "8a838b523e1189ebcc640a904ce101f595e1dc580ea81bd7f6659b548c986b10",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ],
+        "mobileCardLegible": true,
+        "reviewer": "Grace",
+        "reviewScope": "封面左側是 6/6 家庭拍攝原片畫格（秀秀拿著泡好的沙拉飲、桌上兩盒原味），完整顯示不裁切；右側卡片「美日發光 出國帶著喝」。在 320、390、768、1440 寬看過選物誌卡片與文章首圖，標題不斷行。"
+      }
+    },
+    "/blog/matsu-kids-3d2n/": {
+      "identity": "馬祖",
+      "image": "/assets/guides/matsu-kids-3d2n/cover.webp",
+      "imageSha256": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+      "source": "/assets/guides/matsu-kids-3d2n/cover-source.html",
+      "sourceSha256": "49125400cd39e0348936465c2d7bd661318691aebc3b186c9e1033bc21a06ebe",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+        "mobileCardLegible": true,
+        "note": "影片畫格（YouTube 公開成片 26:01 附近（1561 秒），金沙聚落海邊木棧道，媽媽和孩子背影、後方沙灣與山）裁掉底部燒入字幕後完整放在左側，右側卡片「淡季的馬祖」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-12",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/kids-sunglasses-guide/": {
       "identity": "兒童太陽眼鏡",
       "image": "/assets/guides/kids-sunglasses-guide/cover.webp",
