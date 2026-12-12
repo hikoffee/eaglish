@@ -80,7 +80,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "71857964098fbf175d7afd4b295ebf66401c70892e26c3703e1b20e9df2fe137"
+      "sourceHash": "50a5d158788f74fc71356d1568e6d3ea25f78ede38e735a2252bf3a97066b3d5"
     },
     {
       "slug": "alzipmat",
@@ -134,7 +134,7 @@
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "1fb43a1a895d88c9032af3a749e43dc23bf19a70835a7d42d11d04c29911be1b"
+      "sourceHash": "3db147186e9c714ec33322bfa0f916b5b80dc72aa4b3c0ecb27c319af8f64c8d"
     },
     {
       "slug": "atojet",
@@ -155,7 +155,7 @@
       "cluster": "home",
       "published": "2026-09-08",
       "modified": "2026-09-11",
-      "sourceHash": "158ad5946f4d8f1ddb4702a060019fe525d18f26c276cca9824d5d84304a335e"
+      "sourceHash": "4edf9cb2230f4ad8015452f48bf7adb722735ac94ff59f046b4745b02eed2c6c"
     },
     {
       "slug": "baby-bottles",
@@ -189,7 +189,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c9696ad5b5be1b63bebe6af5c19bb5093f2ec5c1cbacfae61d2ff1832e47ac70"
+      "sourceHash": "b808957b2a52a593dedc04a9261c1b45b5332f0cf835efe3e2b4c73572995624"
     },
     {
       "slug": "baby-feeding-gear",
@@ -225,7 +225,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "ef428dfc8ac0f38d068d85e78f4255894d32c4b938d04ba5d571a92f34045c68"
+      "sourceHash": "05aa89fe513d247a3890e4dc8db72d2e98ed46720a0509e8f90c8cbb038493d2"
     },
     {
       "slug": "baby-talk-talk",
@@ -259,7 +259,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "3b9cf9d91529847e20a4d97a23f953bf54e227e32ef6e9fe95db3a5fed49ac30"
+      "sourceHash": "b3392d859aaf1512cbdced38a26cbcd65c44503469692befe4ece6892cc13f0c"
     },
     {
       "slug": "bambiland",
@@ -312,7 +312,7 @@
       "cluster": null,
       "published": "2026-11-06",
       "modified": "2026-11-06",
-      "sourceHash": "bb7761f2b813c24c4aa9cde26000914d36f0d1745b7ac53d5b87ac7eab99bced"
+      "sourceHash": "aae890ff6904559a4a2058ed4c1bd588e7ee10aada06522439eab2d9adc50780"
     },
     {
       "slug": "bible-for-kids",
@@ -367,7 +367,7 @@
       "cluster": null,
       "published": "2026-10-19",
       "modified": "2026-10-22",
-      "sourceHash": "97317e397b860121c6d758b6703dcf735d2346fcc32b6e44c502d13d6b84a861"
+      "sourceHash": "f2b8b2ffb6b6abef776f40ab09954b689bf17695813d0f009789b18b05005292"
     },
     {
       "slug": "bonson",
@@ -400,7 +400,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9e6a7154ee9dfe8b5a32074f0d19254828c68ebe7b17efdf442ab0a6194c03b6"
+      "sourceHash": "278932081385bdea1c52ced55ca82b2d6c2fcd6e3385dc506698b941dd9ba9a9"
     },
     {
       "slug": "branden",
@@ -453,7 +453,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "581292bbdf9bbcf5d05fc18b262caf7bede0aba3dfa45f7e9da2b4fe32275500"
+      "sourceHash": "97721073cd6708ca0d500656955fc086f107ef4e5491c50bd0ff2bff24cb7fa9"
     },
     {
       "slug": "bruno-iron",
@@ -486,7 +486,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "5f9fc58123502b76bc3e9a6cc5f900616762afddb81df2dc2f0ed8d286d2b062"
+      "sourceHash": "6b15138937ca0ef4e003e2339f8c1a996810e798fdf52f9ad7ea171ddf25bf46"
     },
     {
       "slug": "brush-baby",
@@ -508,7 +508,7 @@
       "cluster": null,
       "published": "2026-11-13",
       "modified": "2026-12-01",
-      "sourceHash": "2a9ac7bce769cb682d81cda2c685981c16dadad0ca6285283a463fa85e43281e"
+      "sourceHash": "d3de5fc5bf375813e6266bc501777ded9aabdf0d4c1e853000cc2f75fff45911"
     },
     {
       "slug": "buddyphones",
@@ -685,7 +685,7 @@
       "cluster": "table",
       "published": "2026-09-10",
       "modified": "2026-09-11",
-      "sourceHash": "9549ce045c4a27cc12f6fe9bc3aca3ae89aacd0d359c67db088bfab4acf113e4"
+      "sourceHash": "f6ffa59941ce0cd6ba7fc7f6bb360d3c4ff32c677b68a002abe3db947bac6b92"
     },
     {
       "slug": "confinement-center",
@@ -718,7 +718,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9ac8b4591bc4e20e90d2d449dcc255ee3b0d3af98706c5142f7f37a582b5ca53"
+      "sourceHash": "2f8e14b87b395e306e302749dc2f8f98b75f91f0f6566cafaa771cee0be9c547"
     },
     {
       "slug": "cpc-museum",
@@ -783,7 +783,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "637d8b3470112e8872c77e6952080924801b02bdbb29430a8046485b3556f2e7"
+      "sourceHash": "df820f817e0e6381ff416075c4aeb502d7f159e3446c589779bbcfac02d5face"
     },
     {
       "slug": "diaper-rash",
@@ -817,7 +817,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "bcecfa6c238bbfe8d17b7f37d8bd8259a4a2be79965732c3d0cbe8a16b18867b"
+      "sourceHash": "14d74fb19fb53194a1a88c71323db6da48e8a5551c10131e87131ad23eed48fe"
     },
     {
       "slug": "dirty-but-healthy",
@@ -851,7 +851,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "bb7fd5d62db28e36d993d5819c598c26bdd29cabfe3a64903d065b24baa69ec1"
+      "sourceHash": "cfda5b7a2f1622425ae518a703acb8fa47c664690ee416c85ad69c4b5523ca98"
     },
     {
       "slug": "done-by-deer",
@@ -871,7 +871,7 @@
       "cluster": null,
       "published": "2026-10-22",
       "modified": "2026-10-22",
-      "sourceHash": "7cb193296580ed58cde8a3e101dda9998b76f0ce9e91bdf75ab7536f6dc1d60b"
+      "sourceHash": "8860c9fb7fc5fc0d590612511fda3c1eb8de14f65dec7a481db8bb6040310de3"
     },
     {
       "slug": "dust-mite-vacuum",
@@ -904,7 +904,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "fe893ccf542d11bec6efd94fd7eeff8517be47a898eda961ee5f8b6c9c9a4485"
+      "sourceHash": "1e32ac9d3f6fb83c8374d1b15fa9c77bd0bc3a8885994831423bf32c4847419d"
     },
     {
       "slug": "e-long-farm",
@@ -1003,7 +1003,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "d5d0774fd3560734cbf34d5b27b04bc7d5d80fab5211594f9e0532f98de82caf"
+      "sourceHash": "58e771113b9a41dded459ffc5c52f64305b8092fe3a502515d3ffb4ed95a6b04"
     },
     {
       "slug": "eben-kombucha",
@@ -1023,7 +1023,7 @@
       "cluster": null,
       "published": "2026-09-29",
       "modified": "2026-12-02",
-      "sourceHash": "f14c3d2d6ab02d8735d7de8befa6e77ba28c0a70f87f38c07b862bbc2beef9b5"
+      "sourceHash": "b872c2b6ca6ac4adb7441e008cd8cd2d3d223f7b55925f2532e79c9bc898dff1"
     },
     {
       "slug": "elodie-inchblue",
@@ -1047,7 +1047,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "47ff7292405463bbb53d03de2972038045dab3c808e526fbcf2c04017600cacf"
+      "sourceHash": "f8aea2578dcd0003e2c775d47a1ce2952f047b2f799f87a39d98f472ea2f61c8"
     },
     {
       "slug": "elpheco",
@@ -1070,7 +1070,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-01",
-      "sourceHash": "7aae7d1bb2ee225713a22073051114cf16f816f51d40def4e8ba51e129d887ff"
+      "sourceHash": "077969862a0a68cad2a23478c35e380a05d9ce0f0e139bdb24520a5a81167afe"
     },
     {
       "slug": "english-picture-books",
@@ -1172,7 +1172,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ebc5254760b6dff6d79c6d4ac2ba73b7a722f0541bf721fe16d77a6f08031fda"
+      "sourceHash": "b90961c3675980315583fa014632790571982c192fdbd8f2111dfd2df3a25da9"
     },
     {
       "slug": "feed-deer-tree",
@@ -1240,7 +1240,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "fba9f1ab6fa6821e76eb9d753e0d0260356ad91f82860c3c405aa763ca0d985c"
+      "sourceHash": "5265aa318f8e375bd2a7eb13638d92db20ecfba60f5b8186a521a96fcd9c4096"
     },
     {
       "slug": "flying-with-baby",
@@ -1296,7 +1296,7 @@
       "cluster": "table",
       "published": "2026-09-12",
       "modified": "2026-09-12",
-      "sourceHash": "276918fc8cb345b26c25435f2c4525e58261ad7d52001e051f31f2a70140faca"
+      "sourceHash": "c57457224e44fd81a888a04701a6f12226635b981d40349cd310a0aaec288ee7"
     },
     {
       "slug": "futian-farm",
@@ -1384,7 +1384,7 @@
       "cluster": null,
       "published": "2026-11-27",
       "modified": "2026-11-27",
-      "sourceHash": "5efdfc1e4d590168296a48252628c088137db05aa14c59ba1a617480867e7f80"
+      "sourceHash": "03e530ed240f81ea15d3c2b1dbcaa9bb4d181a86874509d251be4293129307ad"
     },
     {
       "slug": "grade1-prep",
@@ -1614,7 +1614,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "a5e65d4b8df61538334e96841a4a436576e7459c9e3e49cf4cd0012bde331d9c"
+      "sourceHash": "365b2f5a4eb6508ef3a9390f0bc74333c79707bb25a1080b42205493240893ec"
     },
     {
       "slug": "hummus-guide",
@@ -1645,7 +1645,7 @@
       "prepared": "2026-10-13",
       "published": "2026-10-13",
       "modified": "2026-12-03",
-      "sourceHash": "7b9a8a38d6e4a99b4d43c431dd19069f84914014368fe2c851297996d86f2d63"
+      "sourceHash": "4a8c6f7cb824e3f92a26fa0655963e9e458a98af6a71cd30d02ad051f33f019f"
     },
     {
       "slug": "ilovekids-rotating-bookcase",
@@ -1786,7 +1786,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "7c82eb2cd224b45e812945a5c4b91ef74ce4812403cee9a6507694de3c5853bf"
+      "sourceHash": "e62daadd1137e329cd79159f47ffaa4aafb39b8937b6063398138e21b638a07d"
     },
     {
       "slug": "jowua",
@@ -1830,8 +1830,8 @@
       ],
       "cluster": null,
       "published": "2026-12-01",
-      "modified": "2026-12-01",
-      "sourceHash": "2285b577b4d6161fa0e3c42e88fb8758f32c2474b604a3cf154a060d963d4f04"
+      "modified": "2026-12-12",
+      "sourceHash": "faebc51ece7cc3fefd5d61251e45d8784bcb1bfb0a15785dccbf29bc8f3269f8"
     },
     {
       "slug": "kaohsiung-jingyuan",
@@ -1960,7 +1960,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "289a2c07729df434e9be6631079173c63f55ee837fa4df7a6ea150835917559d"
+      "sourceHash": "6ba87aed5f1cb69d1583972414e7a4531f29f353719a1a3e350c70a4471cc412"
     },
     {
       "slug": "kids-active-toys",
@@ -2524,7 +2524,7 @@
       "cluster": "family",
       "published": "2026-09-17",
       "modified": "2026-09-17",
-      "sourceHash": "40960507166bf483d1aa834ff2686aa100a9d243cd0500961c64e9fdc2969957"
+      "sourceHash": "1dc74ba3bf4fa7e3a20a4de3b0d18c48b3de4b13ea2959d17727b551193bc52d"
     },
     {
       "slug": "laomei",
@@ -2812,7 +2812,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "d2a428fb3127c6aba6aad6c48453d37fee63db122a7111095a5c7e9e15cac147"
+      "sourceHash": "e96b106f95ba9a124b48ab140a9fbdfa8b700d30b7fbc325decc0f12f473937b"
     },
     {
       "slug": "meiri-salad-drink",
@@ -2834,7 +2834,7 @@
       "cluster": null,
       "published": "2026-12-11",
       "modified": "2026-12-11",
-      "sourceHash": "41d945957e2769110a6e7147dc15a0d716e2ae6006bc6d8cecd4cea30187aee7"
+      "sourceHash": "b6c529c3845b48f7d522e0cf12fcf0ced8a171e6a1df169b8a742335697dc2a9"
     },
     {
       "slug": "melissa-doug",
@@ -2889,7 +2889,7 @@
       "cluster": "family",
       "published": "2026-09-09",
       "modified": "2026-09-11",
-      "sourceHash": "4ff09ef79f7229530949e3a545e43f1d018a5698a325c4fc1ce0baaddb990668"
+      "sourceHash": "f86ba655e9f13584627d75ef42b9b2dcf39fa43faac183f1ffd41a319c47b306"
     },
     {
       "slug": "miamily",
@@ -2989,7 +2989,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "830cc7202e301e117452381f47e428986b19caa02b8ab8c211769d556edceadc"
+      "sourceHash": "507c202570d045361e489d2057113141dbb2f371974017a5e89604d90f4b6f3d"
     },
     {
       "slug": "newborn-essentials",
@@ -3026,7 +3026,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "22ac00bf7796aa63d0727ffe40a735ca4980eb78192818b717fadc808959557b"
+      "sourceHash": "05773a8615e3291415f6dc7a1e3e86147f492772ad001c676c905f2725f12a7b"
     },
     {
       "slug": "osmo",
@@ -3371,7 +3371,7 @@
       "cluster": "home",
       "published": "2026-10-14",
       "modified": "2026-10-14",
-      "sourceHash": "2bc3c78f010ce9bd632a897614c69915828b8cef5d16484667da0505be669ff7"
+      "sourceHash": "9f4ca59d965df8515b89c68e4209d991a9e54e5d68f0a91396551f824449e628"
     },
     {
       "slug": "shoumaji",
@@ -3591,7 +3591,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "209398bea96426d8f07a8454121df6f711d7829afd7d3568a6685f4d8329aff3"
+      "sourceHash": "b856e6f7bd81b90c9864817cf4995f3aa510a1af8e8c3cb850302cbf436c20c3"
     },
     {
       "slug": "vilac",
@@ -3645,7 +3645,7 @@
       "cluster": "table",
       "published": "2026-09-08",
       "modified": "2026-12-03",
-      "sourceHash": "e67328172ced5015e67b5dc986988903a7358da8c2515be824fd8b9f04d41d4e"
+      "sourceHash": "a89f8547de268912fbedb39c98b40234f52614d6524f0bec16e4e7a96948c141"
     },
     {
       "slug": "wealthy-or-poor-education",
@@ -3678,7 +3678,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "a9f46d9278ea3fb08fbbde41e2d7959cd58b92d3d4baaa16de0f85bb82c13054"
+      "sourceHash": "8330bf535cef4a75c86c5fa4d6f6f196083b73fbb92e7c307cec9c647e39bf4e"
     },
     {
       "slug": "wenlu",
@@ -3773,7 +3773,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "c46386be45eb9758e52a8db11587de60aa65e097ab28836ae96aac884abb3641"
+      "sourceHash": "a76299ba1193ff8331d6ea1d518bfa8f70567b8411ffc37595ec53c3f9cd2ae8"
     },
     {
       "slug": "when-to-learn-zhuyin",
@@ -3836,7 +3836,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "ea33de4ec1b5c55245e8442ee66e3c55ea97518f812a374461c92df81e11c628"
+      "sourceHash": "cb6166d060e597f11d5ea4cf76eea4218e9220c3c23e4dacd257d9f3d5440281"
     },
     {
       "slug": "window-on-world",
@@ -4129,7 +4129,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "3f085e9995a5fd0d0e6b2603d20332fe2a126debed669d162e38ce59a09c4d87"
+      "sourceHash": "a9744b87e30203963dae22172fbd0d5c4919f4d88dd3582708070d18f8012047"
     },
     {
       "slug": "zhuyin-apps",
