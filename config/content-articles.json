@@ -1808,6 +1808,25 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "north-coast-ufo-houses-dolphins": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 北海岸親子, 北海岸一日遊, 翡翠灣飛碟屋",
+      "title": "北海岸親子一日遊：翡翠灣飛碟屋、野柳海洋世界看海豚",
+      "description": "三天兩夜的最後一天，我們從宜蘭一路往北海岸：去看爸爸疫情時在防疫旅館天天看的翡翠灣飛碟屋、到野柳海洋世界聽海豚的叫聲、吃火鍋和爸爸學生時代的肉粽，最後在海邊咖啡廳前的沙灘玩水。",
+      "image": "/assets/guides/north-coast-ufo-houses-dolphins/cover.webp",
+      "alt": "隨興的北海岸：飛碟屋、海豚和沙灘",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "yehliu-ocean-world",
+        "laomei",
+        "qbdays"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
     }
   }
 }
