@@ -2918,6 +2918,28 @@
         ]
       }
     },
+    "/blog/kaohsiung-dad-hometown-day/": {
+      "identity": "高雄",
+      "image": "/assets/guides/kaohsiung-dad-hometown-day/cover.webp",
+      "imageSha256": "2b8a86863f4d1cf36f2a6ae9315d710163e833b458cba047abae98855ab888ee",
+      "source": "/assets/guides/kaohsiung-dad-hometown-day/cover-source.html",
+      "sourceSha256": "f1175025e9c96793891d28c42db7861f72d37b044501cdb707b6f26ff34aece1",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "2b8a86863f4d1cf36f2a6ae9315d710163e833b458cba047abae98855ab888ee",
+        "mobileCardLegible": true,
+        "note": "影片畫格（YouTube 公開成片開頭 0 秒，果貿社區弧形大樓前，爸爸媽媽自拍、孩子在下方）裁掉底部燒入字幕後完整放在左側，右側卡片「跟著爸爸回高雄」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-12",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
+    },
     "/blog/taiwan-kids-hotels/": {
       "identity": "親子飯店",
       "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
