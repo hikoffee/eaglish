@@ -28,6 +28,7 @@
   };
   // 限時團購（短期、即將開團）。Hiram 12/12 選 A：開團中的短期團也能進故事；
   // 頁面拿到即時團購資料時，已結團或不在表上的商品自動不顯示，改顯示同一刻的長期團備選（play.js scenePool）。
+  // 找不到對得上的長期團時（Elio 12/12），那一刻標 seasonal：只放限時團，全部結團後整段不顯示、自動算走過。
   const T = {
     momax: "Momax 定位器 X 鷹式一家",
     guxon: "GUXON 極方塊固態雙線行動電源",
@@ -68,7 +69,7 @@
       day: [
         { time: "07:20", title: "被窩離不開", text: "寒流來的早上，鬧鐘按掉三次才爬起來。換好衣服就得衝去捷運站，早餐又要空著肚子撐到中午。", need: "出門前拿了就走的早餐", options: [B.yogurt], alts: [B.juice], reaction: "「冰箱拿一杯就走，到公司再慢慢吃。」" },
         { time: "12:30", title: "午餐只剩十分鐘", text: "年底結案，會議一場接一場。她想找點簡單、可以抹可以沾、帶到公司也不麻煩的東西。", need: "十分鐘也吃得像樣的午餐", options: [B.wave], alts: [B.avocado], reaction: "「配蔬菜棒和餅乾，開會前也算好好吃過一頓。」" },
-        { time: "16:00", title: "盯螢幕一整天", text: "年終簡報改到第七版，眼睛乾、肩膀硬。她想了解保健食品怎麼挑，但也知道要先看清楚標示和自己的狀況。", need: "先弄懂怎麼挑，再決定要不要買", options: [B.kamee], alts: [], reaction: "「我先把成分標示看懂，有疑問再問藥師。」" },
+        { time: "16:00", title: "盯螢幕一整天", text: "年終簡報改到第七版。同事在聊保健食品，她也想了解怎麼挑，但知道要先看清楚標示和自己的狀況。", need: "先弄懂怎麼挑，再決定要不要買", options: [B.kamee], alts: [], reaction: "「我先把成分標示看懂，有疑問再問藥師。」" },
         { time: "週五", title: "部門交換禮物", text: "聖誕節前的部門聚餐要交換禮物，她抽到的是平常很照顧她的主管。", need: "拿得出手、大家都喝得慣的小禮物", options: [B.juice], alts: [B.rieti], reaction: "「主管說這箱要帶回去給爸媽喝，我有被誇到。」" },
         { time: "跨年夜", title: "第一次在家請客", text: "大學同學要來吃火鍋。她想先煎一盤菇、炒兩樣菜，翻開櫥櫃才發現油快用完了。", need: "煎炒都順手的一瓶油", options: [B.avocado], alts: [B.wave], reaction: "「倒數之前，大家把菜都吃光了。」" },
       ],
@@ -86,9 +87,9 @@
         { time: "07:15", title: "天冷吃不下", text: "冬天早上小麥說沒胃口，粥只吃了兩口。詩涵想讓她出門前至少吃一點東西。", need: "孩子早上吃得下的一小份", options: [B.yogurt], alts: [B.juice], reaction: "「一小杯就好，至少不是空著肚子去上學。」" },
         { time: "17:40", title: "冷到不想出門", text: "下雨又冷，公園去不成。小米精力還是滿的，在沙發和地板之間跳來跳去，樓下應該也聽得到。", need: "孩子在家跳跳跑跑的柔軟地面", options: [B.alzip, B.playzu], alts: [B.happymoon], reaction: "「鋪好之後，翻跟斗也不怕了，樓下也安靜多了。」" },
         { time: "冬至", title: "多煮了一點，拿去！", text: "冬至晚上煮了湯圓，又煎了一大盤雞腿。詩涵照例裝了一盒，端去對門給雅婷家。", need: "大火煎炒也順手的一瓶油", options: [B.avocado], alts: [B.wave], reaction: "「我多煮了一點，拿去！盒子下次再還我就好。」" },
-        { time: "19:30", title: "聖誕禮物還沒買", text: "小米寫好給聖誕老公公的信，說想要「可以一直玩的東西」。詩涵想挑一樣拆開之後，姊妹都會玩很久的。", need: "聖誕節拆開能玩很久的禮物", options: [T.playmobil, T.luk], alts: [B.mitoy, B.shinwa], reaction: "「聖誕節早上，姊妹倆在樹下玩到忘了吃早餐。」" },
-        { time: "週六", title: "年底大掃除", text: "要放寒假了，客廳的玩具、衣櫃的夏天衣服都要整理。詩涵想要一個姊妹倆自己就會收的收納。", need: "孩子也能一起收的收納", options: [B.plafarm], alts: [B.shoumaji], reaction: "「我們來比賽，誰先把積木放回家！」" },
-        { time: "聖誕表演", title: "小麥想自己拍", text: "學校聖誕表演，小麥說要自己拍妹妹上台，不要再借媽媽的手機。", need: "讓孩子用自己的眼睛記錄生活", options: [B.zoo], alts: [], reaction: "「她拍的妹妹，比我拍的還好看。」" },
+        { time: "19:30", title: "聖誕禮物還沒買", text: "小米寫好給聖誕老公公的信，說想要「可以一直玩的東西」。詩涵想挑一樣拆開之後，姊妹都會玩很久的。", need: "聖誕節拆開能玩很久的禮物", options: [T.playmobil], alts: [B.mitoy, B.shinwa, T.luk], reaction: "「聖誕節早上，姊妹倆在樹下玩到忘了吃早餐。」" },
+        { time: "週六", title: "年底大掃除", text: "寒假快到了，客廳的玩具、衣櫃的夏天衣服都要整理。詩涵想要一個姊妹倆自己就會收的收納。", need: "孩子也能一起收的收納", options: [B.plafarm], alts: [B.shoumaji], reaction: "「我們來比賽，誰先把積木放回家！」" },
+        { time: "聖誕表演", title: "小麥想自己拍", text: "小米的幼兒園有聖誕表演，小麥說要自己拍妹妹上台，不要再借媽媽的手機。", need: "讓孩子用自己的眼睛記錄生活", options: [B.zoo], alts: [], reaction: "「她拍的妹妹，比我拍的還好看。」" },
       ],
     },
     {
@@ -97,10 +98,10 @@
       color: "#4f7a6a", tagline: "品睿 9 歲、品妍 6 歲，太太輪班，寒假前的每個晚上都是他的。",
       goal: "少一點螢幕，多一點和孩子一起動手", goalShort: "陪孩子動手",
       match: { ages: ["30 多歲", "40 多歲"], kids: ["school", "preschool"], rhythms: ["commute", "home-work"], goals: ["kids"] },
-      story: "家豪下午四點半準時下班去接孩子，那是他和太太說好的分工。期末考一結束，兩個孩子就開始討平板。他想趁寒假前，多找幾件可以一起動手的事。",
+      story: "家豪下午四點半準時下班去接孩子，那是他和太太說好的分工。段考一結束，兩個孩子就開始討平板。他想趁寒假前，多找幾件可以一起動手的事。",
       avatar: { skin: "#e8bf9c", hair: "#1f1a17", style: "short", shirt: "#4f7a6a", acc: "glasses", kid: { skin: "#efc9a8", hair: "#1f1a17" } },
       day: [
-        { time: "17:00", title: "考完試想放空", text: "品睿期末考考完，一進門就說腦袋累了、想看影片。家豪想找一樣不用螢幕、又會讓他動腦的東西。", need: "不用螢幕也能動腦的遊戲", options: [T.smartgames, T.luk], alts: [B.mitoy], reaction: "「他自己過了三關，還要我出題目給他。」" },
+        { time: "17:00", title: "段考考完想放空", text: "品睿段考考完，一進門就說腦袋累了、想看影片。家豪想找一樣不用螢幕、可以坐下來慢慢玩的東西。", need: "不用螢幕、可以慢慢玩的東西", options: [T.smartgames, T.luk], alts: [B.mitoy], reaction: "「我們一人一局，晚餐前都沒人提平板。」" },
         { time: "19:30", title: "晚餐後不想給平板", text: "孩子說無聊。家豪想要一個全家能一起玩、又會動手的東西。", need: "全家一起玩、會動手的東西", options: [B.mitoy], alts: [B.shinwa], reaction: "「爸爸你蓋的城堡歪了！再一座！」" },
         { time: "週六上午", title: "寒流來，出不去", text: "原本要去公園，結果氣溫掉到十度，還下著雨。兩個孩子在家跑來跑去，精力完全沒處發洩。", need: "冷天在家也能放電", options: [B.happymoon], alts: [B.alzip, B.playzu], reaction: "「玩了一個早上，午覺睡得特別熟。」" },
         { time: "週六下午", title: "做一份聖誕禮物", text: "品妍說要做一份禮物送宜蓁阿姨。家豪想陪孩子做點手作，最後可以留在家裡當紀念。", need: "親子一起動手的木作", options: [B.shinwa], alts: [B.mitoy, T.playtoys], reaction: "「這台木車是我們三個一起做的，品妍說要綁蝴蝶結。」" },
@@ -116,12 +117,12 @@
       story: "雅婷平常工作很滿，旅行是她給全家的固定約會。這次先帶全家去宜蘭兩天一夜，順便練習帶小豆出遠門；春節的出國行程，她已經開始做功課了。",
       avatar: { skin: "#f0cbae", hair: "#4a3326", style: "ponytail", shirt: "#3f7f9a", acc: "sunglasses", kid: { skin: "#f4d5bd", hair: "#4a3326" } },
       day: [
-        { time: "週四晚上", title: "四個人的冬衣", text: "外套、毛衣、尿布、玩具……冬天的行李特別佔位子，行李箱關不起來。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「一人一袋，到飯店直接拿出來，不用翻。」", read: [R.packing] },
-        { time: "出發前", title: "手機一路都要有電", text: "導航、拍照、查餐廳都靠手機，雅婷也怕一家人在人多的地方走散。", need: "出門一整天的電，和找得到人的安心", options: [T.guxon, T.momax], alts: [B.shoumaji], reaction: "「電夠用，我就敢讓阿樂自己跑去看鹿了。」" },
-        { time: "上午", title: "小豆走不動了", text: "在牧場走到一半，小豆說腳痠要抱抱。雅婷手上還提著包包和一袋飼料。", need: "長時間抱孩子的輔助", options: [B.miamily], alts: [], reaction: "「坐上去就不吵了，我的手也空出來餵鹿。」", read: [R.yilan2d, R.bambi] },
+        { time: "週四晚上", title: "四個人的冬衣", text: "外套、毛衣、尿布、玩具……冬天的行李特別佔位子，行李箱關不起來。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「一人一袋，到飯店直接拿出來，不用翻。」", read: [R.yilan2d] },
+        { time: "出發前", title: "手機一路都要有電", text: "導航、拍照、查餐廳都靠手機，雅婷也怕人多的地方一家人走散。", need: "出門一整天的電，和找彼此的方法", options: [T.guxon, T.momax], alts: [], seasonal: true, reaction: "「手機有電，走散了也找得到彼此，心裡踏實一點。」" },
+        { time: "上午", title: "小豆走不動了", text: "在牧場走到一半，小豆說腳痠要抱抱。雅婷手上還提著包包和一袋飼料。", need: "孩子走累了可以坐上去的行李箱", options: [B.miamily], alts: [], reaction: "「坐上去就不吵了，我的手也空出來餵鹿。」", read: [R.yilan2d, R.bambi] },
         { time: "下午", title: "冬天的太陽也刺眼", text: "天氣放晴，草地反光，阿樂瞇著眼睛說好刺眼，帽子戴不到五分鐘就拿掉。", need: "孩子戶外的太陽眼鏡", options: [B.kietla], alts: [B.rieti], reaction: "「挑了他喜歡的顏色，終於肯戴了。」" },
-        { time: "晚上", title: "小豆睡不慣", text: "飯店沒有嬰兒床，小豆在大床上翻來翻去，一直滾到邊邊。", need: "旅行時孩子自己的小床", options: [B.maylily], alts: [], reaction: "「睡在自己的小床上，他一下就睡著了。」", read: [R.silks] },
-        { time: "回家後", title: "開始排春節出國", text: "孩子睡了，雅婷打開筆電排春節行程。上次出國最麻煩的是插頭不合，還有小豆半夜想吃點熱的。", need: "出國用得上的轉接頭和小鍋", options: [T.kinyoAdapter, T.kinyoPot], alts: [B.maylily], reaction: "「清單先寫好，這次一定比上次輕鬆。」", read: [R.lunar, R.flying] },
+        { time: "晚上", title: "小豆睡不慣", text: "大床對小豆來說太大了，他翻來翻去，一直滾到邊邊。", need: "旅行時孩子自己的小床", options: [B.maylily], alts: [], reaction: "「睡在自己的小床上，他一下就睡著了。」", read: [R.silks] },
+        { time: "回家後", title: "開始排春節出國", text: "孩子睡了，雅婷打開筆電排春節行程。上次出國最麻煩的是插頭不合，還有小豆半夜想吃點熱的。", need: "出國用得上的轉接頭和小鍋", options: [T.kinyoAdapter, T.kinyoPot], alts: [], seasonal: true, reaction: "「清單先寫好，這次一定比上次輕鬆。」", read: [R.lunar, R.packing, R.flying] },
       ],
     },
     {
@@ -137,7 +138,7 @@
         { time: "13:00", title: "自己也要吃好", text: "午餐常常站著扒兩口。她想把營養顧回來，但會先問醫師或藥師。", need: "產後的營養補給（先諮詢專業）", options: [B.kamee], alts: [B.wave], reaction: "「把成分表帶去問藥師，安心很多。」" },
         { time: "14:30", title: "白天只肯在客廳睡", text: "小葡萄白天一放回房間就醒。佩珊想讓他在客廳也有一個自己的小床。", need: "白天在客廳也能睡的小床", options: [B.maylily], alts: [], reaction: "「他在小床上睡著，我終於能坐下來喝口水。」" },
         { time: "16:00", title: "想喝點不一樣的", text: "白開水喝膩了，想要一點果香和甜味，冰箱裡放一瓶就好。", need: "冰箱裡的一點小確幸", options: [B.juice], alts: [B.yogurt], reaction: "「餵完奶喝一口，像重新開機。」" },
-        { time: "晚上", title: "過年回南部要帶什麼", text: "志豪列了一張回老家的清單，佩珊越看越長：小床、背巾、換洗衣服，車子塞得下嗎？", need: "抱寶寶出遠門的輔助", options: [B.miamily], alts: [B.maylily, B.shoumaji], reaction: "「先在社區走一圈練習，小葡萄看起來比我們還鎮定。」", read: [R.packing] },
+        { time: "晚上", title: "過年回南部要帶什麼", text: "志豪列了一張回老家的清單，佩珊越看越長：換洗衣服、尿布，還有小葡萄晚上睡哪裡？", need: "寶寶出遠門也睡得慣的小床", options: [B.maylily], alts: [], reaction: "「先在家裡試睡兩晚，小葡萄看起來比我們還鎮定。」", read: [R.taiwan] },
       ],
     },
     {
@@ -153,7 +154,7 @@
         { time: "10:30", title: "小豆跑太快", text: "天冷不出門，小豆在客廳跑來跑去，跌倒了就哭。阿嬤的膝蓋蹲下去扶他，也越來越吃力。", need: "孩子跌倒也不怕的地墊", options: [B.playzu, B.alzip], alts: [B.happymoon], reaction: "「跌倒了自己爬起來，阿嬤也不用一直蹲。」" },
         { time: "15:00", title: "準備年節送禮", text: "要送親戚和女兒的公婆，想要大家都喝得慣、拿得出手的。", need: "大家都喝得慣的伴手禮", options: [B.juice], alts: [B.avocado], reaction: "「老人家和小孩都能喝，送起來剛剛好。」" },
         { time: "冬至", title: "家族聚餐加菜", text: "阿明伯從台南上來，全家回來吃湯圓。她想煎一盤魚、多炒兩道菜。", need: "煎炒都順手的一瓶油", options: [B.avocado], alts: [B.wave], reaction: "「煎得金金黃黃，大家都說好吃。」" },
-        { time: "晚上", title: "年底大掃除", text: "聚餐完，廚房的垃圾一下就滿了，櫃子裡也堆了一年的東西。淑芬想趁過年前把家整理清爽。", need: "讓家裡清爽、東西有位置", options: [T.elpheco], alts: [B.plafarm], reaction: "「手不用碰蓋子，阿嬤說這個好。」" },
+        { time: "晚上", title: "收拾聚餐的廚房", text: "聚餐完，廚房的垃圾一袋接一袋。淑芬手上不是油就是水，每丟一次都要用手肘去頂垃圾桶的蓋子。", need: "手髒手濕也不用碰蓋子的垃圾桶", options: [T.elpheco], alts: [], seasonal: true, reaction: "「手不用碰蓋子，阿嬤說這個好。」" },
         { time: "週末", title: "帶孫子去公園", text: "難得出太陽，阿嬤帶阿樂和小豆去公園。冬天的陽光斜斜照過來，兩個孩子都說好刺眼。", need: "孫子們的太陽眼鏡", options: [B.kietla], alts: [], reaction: "「戴上去像兩個小明星，阿嬤拍了好多張。」" },
       ],
     },
@@ -166,7 +167,7 @@
       story: "太太出差，承翰決定帶朵朵去宜蘭住一晚：白天去餵梅花鹿和小羊，晚上住飯店。他列了一張清單，還是很緊張：冷不冷、玩什麼、吃飯怎麼辦、晚上無聊怎麼辦？",
       avatar: { skin: "#e5b993", hair: "#231c18", style: "short2", shirt: "#5a6fa6", acc: "beard", kid: { skin: "#ecc4a2", hair: "#231c18" } },
       day: [
-        { time: "週五晚上", title: "打包父女倆的行李", text: "太太小麗出差前交代了一張清單：外套、毛帽、換洗衣服。承翰照著打包，還是塞不進一個袋子。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「清單上的都裝進去了……吧？」", read: [R.packing] },
+        { time: "週五晚上", title: "打包父女倆的行李", text: "太太小麗出差前交代了一張清單：外套、毛帽、換洗衣服。承翰照著打包，還是塞不進一個袋子。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「清單上的都裝進去了……吧？」", read: [R.yilan2d] },
         { time: "週六上午", title: "去看梅花鹿", text: "山上放晴了，朵朵站在鹿群旁邊，瞇著眼睛說太陽好刺眼。", need: "孩子的太陽眼鏡", options: [B.kietla], alts: [B.rieti], reaction: "「她說戴上去像明星，還要我幫她跟鹿合照。」", read: [R.bambi] },
         { time: "週六下午", title: "朵朵要自己背飼料", text: "到了牧場，朵朵堅持飼料要自己拿、自己餵小羊，雙手卻已經抱著水壺和外套。", need: "孩子自己的小背包", options: [B.yookido], alts: [], reaction: "「她背著自己的小背包，冷靜地餵了一整袋。」", read: [R.elong, R.yilan2d] },
         { time: "晚餐", title: "女兒要自己吃", text: "飯店的晚餐，朵朵堅持要用自己的碗和杯子。", need: "孩子自己的餐具", options: [B.meroware], alts: [], reaction: "「帶著自己的餐具，在哪裡吃飯都像在家。」" },
@@ -185,9 +186,9 @@
         { time: "08:30", title: "冬衣拿出來，衣櫃塞爆", text: "厚外套和棉被拿出來，夏天的衣服沒地方放。", need: "把換季衣物收小", options: [B.shoumaji, B.plafarm], alts: [], reaction: "「捲一捲壓一壓，衣櫃多出一整格。」" },
         { time: "12:30", title: "一個人的午餐", text: "趕稿時常常忘了吃飯。她想要冰箱裡有一樣隨手就能配的東西。", need: "隨手就能配的食物", options: [B.wave], alts: [B.avocado], reaction: "「抹在吐司上，五分鐘解決一餐，還吃得到豆子。」" },
         { time: "15:30", title: "下午卡關", text: "第十張賀年卡畫不下去，想喝點不一樣的轉換一下。", need: "下午換個心情的飲料", options: [B.juice], alts: [B.yogurt], reaction: "「冰冰的一口，靈感回來了一點。」" },
-        { time: "17:00", title: "小套房的味道", text: "窗戶關著的冬天，垃圾桶和麻粬的貓砂味道特別明顯。客戶等一下要視訊。", need: "讓小空間保持清爽", options: [T.elpheco], alts: [B.plafarm], reaction: "「視訊的時候，客戶只看到麻粬在背景睡覺。」" },
-        { time: "晚上", title: "阿岳又找不到鑰匙", text: "健身教練阿岳出門前翻遍沙發，第三次找不到鑰匙。宜蓁想讓小東西都有固定的位置。", need: "鑰匙和小東西找得到", options: [T.momax], alts: [B.plafarm], reaction: "「現在他出門前會先看手機，不會再翻沙發了。」" },
-        { time: "週末", title: "品妍送來聖誕禮物", text: "巷子裡的品妍帶著木作禮物來，還想拍麻粬。宜蓁想回送她一份小禮物。", need: "送小朋友的禮物", options: [B.zoo], alts: [B.shinwa, T.playmobil], reaction: "「她說長大要跟宜蓁阿姨一樣，把日常畫下來。」" },
+        { time: "17:00", title: "手上都是顏料", text: "畫到一半要丟擦筆的紙，手上都是顏料，掀垃圾桶蓋又怕弄髒。", need: "手髒也不用碰蓋子的垃圾桶", options: [T.elpheco], alts: [], seasonal: true, reaction: "「手一揮蓋子就開了，畫筆都不用放下。」" },
+        { time: "晚上", title: "阿岳又找不到鑰匙", text: "健身教練阿岳出門前翻遍沙發，第三次找不到鑰匙。", need: "鑰匙不見時有地方可以先找", options: [T.momax], alts: [], seasonal: true, reaction: "「出門前，他多了一個先找的地方。」" },
+        { time: "週末", title: "品妍送來聖誕禮物", text: "巷子裡的品妍帶著木作禮物和一本麻粬相簿來。宜蓁想回送她一份可以慢慢玩的小禮物。", need: "送小朋友的禮物", options: [B.shinwa], alts: [B.mitoy, T.playmobil], reaction: "「她說要把這個也畫進下一張畫裡。」" },
       ],
     },
   ];
@@ -220,7 +221,7 @@
     mia: { name: "Mia", role: "轉角咖啡店長・30 歲", note: "聽大家說心事，十二月的窗上畫滿雪花", home: "社區", art: A("mia") },
     chunmei: { name: "春美", role: "黃昏市場菜攤阿姨・52 歲", note: "嗓門大，冬至前最愛送蔥和湯圓", home: "社區", art: A("chunmei") },
     akai: { name: "阿凱", role: "春美的兒子・17 歲高二", note: "嘴笨但很會照顧人", home: "社區", art: A("akai") },
-    xiaoqing: { name: "小晴", role: "陳伯的孫女・16 歲高二", note: "成績好、會害羞，期末考前天天在大廳讀書", home: "社區", art: A("xiaoqing") },
+    xiaoqing: { name: "小晴", role: "陳伯的孫女・16 歲高二", note: "成績好、會害羞，段考前天天在大廳讀書", home: "社區", art: A("xiaoqing") },
     boyu: { name: "柏宇", role: "上班族・28 歲", note: "常被自家的狗拉著走", home: "社區", art: A("boyu") },
     pudding: { name: "布丁", role: "柏宇的狗", note: "一看到可昕就衝過去，冬天穿著毛衣", home: "社區", art: A("pudding") },
     teacherlin: { name: "林老師", role: "小樹苗幼兒園老師・28 歲", note: "孩子們的小祕密她都知道，正在排聖誕表演", home: "社區", art: A("teacherlin") },
@@ -280,15 +281,15 @@
     baby: { order: 20, time: "13:00", title: "寶寶白天的小睡", text: "{kid}白天一放回房間就醒，想在客廳也有一個自己的小床。", kid: ["baby"], need: "白天在客廳也能睡的小床", options: [B.maylily], alts: [B.alzip], reaction: "「{kid}睡著了，終於能坐下來喝口水。」" },
     lunch: { order: 30, time: "12:30", title: "午餐又隨便吃", text: "年底忙起來就隨便扒兩口，吃完也不覺得飽。", need: "簡單又能讓午餐像樣一點的食物", options: [B.wave], alts: [B.avocado, B.juice], reaction: "「五分鐘也能吃得像樣。」" },
     treat: { order: 36, time: "15:30", title: "給自己一點小獎勵", text: "下午有點累，想喝點不一樣的轉換心情。", need: "下午的一點小確幸", options: [B.juice], alts: [B.yogurt, B.kamee], reaction: "「喝一口，重新開機。」" },
-    homework: { order: 40, time: "17:00", title: "考完試想放空", text: "{kid}考完期末考，一回家就想看影片。你想找一樣不用螢幕、又會動腦的東西。", kid: ["school"], need: "不用螢幕也能動腦的遊戲", options: [T.smartgames, T.luk], alts: [B.mitoy], reaction: "「{kid}自己過了三關，還要再一題。」" },
+    homework: { order: 40, time: "17:00", title: "段考考完想放空", text: "{kid}段考考完，一回家就想看影片。你想找一樣不用螢幕、可以慢慢玩的東西。", kid: ["school"], need: "不用螢幕、可以慢慢玩的東西", options: [T.smartgames, T.luk], alts: [B.mitoy], reaction: "「{kid}說：再一局！」" },
     toddler: { order: 44, time: "18:40", title: "邊煮飯邊顧孩子", text: "要準備晚餐，需要一樣{kid}能專心玩一陣子的東西。", kid: ["toddler", "preschool"], need: "讓孩子自己專心玩一陣子", options: [B.mitoy], alts: [B.shinwa, T.playtoys], reaction: "「湯煮好了，{kid}也蓋好一座城堡。」" },
     meals: { order: 46, time: "18:30", title: "孩子吃飯一團亂", text: "{kid}堅持自己吃，桌上地上都是飯粒。", kid: ["preschool", "toddler"], need: "孩子自己練習吃飯的餐具", options: [B.meroware], alts: [], reaction: "「讓{kid}自己吃，練習本來就會弄髒。」" },
     cooking: { order: 48, time: "19:00", title: "冬至自己下廚", text: "想煎一盤菜、炒兩道青菜，翻開櫥櫃發現油快用完了。", need: "煎炒都順手的一瓶油", options: [B.avocado], alts: [B.wave], reaction: "「煎得金金黃黃，家裡都說好吃。」" },
     screen: { order: 50, time: "19:30", title: "又在討平板", text: "晚餐後{kid}說無聊。你想試試平板以外的辦法。", kid: ["school", "preschool"], need: "不用螢幕也好玩的東西", options: [B.mitoy, B.zoo], alts: [B.shinwa, B.happymoon, T.luk], reaction: "「{kid}說：再一次！」" },
     gift: { order: 90, time: "節日前", title: "送禮送什麼", text: "聖誕節和過年都快到了，要送長輩、親戚和朋友，想要大家都喝得慣、拿得出手的。", need: "大家都喝得慣的伴手禮", options: [B.juice], alts: [B.avocado], reaction: "「這份心意，送得剛剛好。」" },
     rain: { order: 55, time: "週六", title: "寒流來，出不去", text: "原本要出門，結果又冷又下雨，{kid}在家跑來跑去。", kid: ["toddler", "preschool", "school"], need: "冷天在家也能放電", options: [B.happymoon], alts: [B.alzip, B.playzu], reaction: "「玩了一個早上，午覺睡得特別熟。」" },
-    clutter: { order: 60, time: "20:30", title: "年底大掃除", text: "客廳、衣櫃、玩具區，每個角落都在提醒你該整理了。", need: "讓東西都有自己的位置", options: [B.plafarm, B.shoumaji], alts: [T.elpheco], reaction: "「收好之後，家像大了一點。」" },
-    packing: { order: 82, time: "出發前", title: "冬天的行李箱關不起來", text: "外套、毛衣、孩子的東西，怎麼塞都塞不下。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [B.miamily, T.kinyoAdapter], reaction: "「一人一袋，到了直接拿。」", read: [R.packing, R.taiwan] },
+    clutter: { order: 60, time: "20:30", title: "年底大掃除", text: "客廳、衣櫃、玩具區，每個角落都在提醒你該整理了。", need: "讓東西都有自己的位置", options: [B.plafarm, B.shoumaji], alts: [], reaction: "「收好之後，家像大了一點。」" },
+    packing: { order: 82, time: "出發前", title: "冬天的行李箱關不起來", text: "外套、毛衣、孩子的東西，怎麼塞都塞不下。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [B.miamily], reaction: "「一人一袋，到了直接拿。」", read: [R.packing, R.taiwan] },
     outdoor: { order: 84, time: "出遊日", title: "冬天的太陽也刺眼", text: "難得放晴，在戶外玩得正開心，陽光斜斜照過來，睜不開眼睛。", need: "戶外的太陽眼鏡", options: [B.kietla, B.rieti], alts: [B.yookido], reaction: "「玩得盡興，眼睛也舒服。」", read: [R.winter] },
   };
 

@@ -28,12 +28,21 @@ test('every moment keeps a long-term product, so an ended campaign is replaced a
   assert.ok(!P.permanentBrands.includes('斜面式氣動升降伴讀桌'), 'the closed desk campaign is gone');
   for (const [where, s] of allScenes()) {
     assert.ok(s.options.length >= 1 && s.options.length <= 3, where);
-    assert.ok([...s.options, ...(s.alts || [])].some((b) => P.permanentBrands.includes(b)), `${where} has no long-term fallback`);
+    const pool = [...s.options, ...(s.alts || [])];
+    if (s.seasonal) {
+      // Elio 12/12：找不到對得上的長期團，就讓那一刻結團後不顯示，不要硬換。
+      assert.deepEqual(pool.filter((x) => !P.timedBrands.includes(x)), [], `${where}: a seasonal moment only holds timed campaigns`);
+    } else {
+      assert.ok(pool.some((x) => P.permanentBrands.includes(x)), `${where} has no long-term fallback`);
+    }
   }
+  assert.ok(allScenes().some(([, s]) => s.seasonal));
   assert.ok(P.timedBrands.length >= 1);
   const js = read('everyday/play.js');
   assert.match(js, /function available\(b\)[\s\S]*?\["open", "upcoming"\]\.includes\(info\(b\)\.status\.key\)/, 'live data hides ended campaigns');
   assert.match(js, /const ok = all\.filter\(available\);\s*return ok\.length \? ok : all;/, 'falls back to the remaining products');
+  assert.match(js, /const hiddenScene = \(s\) => !!s\.seasonal && !\[\.\.\.s\.options, \.\.\.\(s\.alts \|\| \[\]\)\]\.some\(\(b\) => available\(b\)\)/, 'a seasonal moment disappears once all its campaigns end');
+  assert.match(js, /d\.picks\[i\] !== undefined \|\| hiddenScene\(s\)/, 'a hidden moment still counts as walked through');
 });
 
 test('travel moments link to 遠行所 articles that exist (Hiram 12/12 B)', () => {
@@ -45,6 +54,9 @@ test('travel moments link to 遠行所 articles that exist (Hiram 12/12 B)', () 
     assert.ok(r.label, where);
   }
   for (const id of ['yating', 'chenghan']) assert.ok(P.characters.find((c) => c.id === id).day.some((s) => s.read), id);
+  // Elio 12/12：國內行程不接出國行李清單；出國清單只給雅婷的春節出國。
+  const abroad = allScenes().filter(([, s]) => (s.read || []).some((r) => r.href === '/blog/kids-travel-packing-list/')).map(([w]) => w);
+  assert.deepEqual(abroad.filter((w) => !/開始排春節出國|冬天的行李箱/.test(w) && w !== 'packing'), []);
   assert.match(read('everyday/play.js'), /class="scene-read"/);
 });
 
