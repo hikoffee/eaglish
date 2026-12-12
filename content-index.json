@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "ade53c9bf381f6ee0d305a7595999dcab8c084110f9b2b3acc253830ddbf3e6f"
+      "sourceHash": "1dd95d6cccda3051ab33fee492c160d0521f6c26ac5526daa47842557b15c260"
     },
     {
       "slug": "aisenuo-scissors",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "cdb2f82b737ff96ba784c1be8ef7d8ce70143e1de3d50a38f76edeaabda4ec88"
+      "sourceHash": "2d4ccd589c66f57d5f385f61c455310e2902008020a899e3c8b850b46cad3f8d"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1808,7 +1808,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "ca250f78b400b705b2907b4f6df4edfcf2962debfbb2809504901161256be004"
+      "sourceHash": "99a2ab0e184e7ffe9aaa072cd3a0cb3f8867f09bc389469420d302e878844fd6"
     },
     {
       "slug": "kamee",
@@ -2185,7 +2185,42 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "dcdd164cca501e42e3b46d940addb56d4a1d298e8ceeee8fe6883ae964dc5c67"
+      "sourceHash": "21548e9c5d135a9dbb144bc73b8d4f8787a989ed5ee929036732f315b301a497"
+    },
+    {
+      "slug": "kids-trip-charging",
+      "url": "https://www.eaglish.store/blog/kids-trip-charging/",
+      "title": "帶小孩出遊充電怎麼準備：行動電源、充電線、萬國轉接頭怎麼帶",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",
+      "productNames": [],
+      "productId": null,
+      "description": "帶小孩出遊行動電源要帶多大？先算這趟要充幾台、離開插座多久，再決定行動電源、充電線和萬國轉接頭。整理出門一天、過夜、出國各要準備什麼，行動電源怎麼看容量和能不能登機，轉接頭為什麼不會變壓。",
+      "image": "/assets/guides/kids-trip-charging/cover.webp",
+      "alt": "帶小孩出遊充電：行動電源、充電線、萬國轉接頭",
+      "cluster": "family",
+      "relatedArticles": [
+        "guxon",
+        "kinyo-adapter",
+        "kinyo-travel-pot",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-02",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "topics": [
+        "帶小孩出遊 行動電源",
+        "親子出遊充電",
+        "萬國轉接頭 怎麼選",
+        "行動電源 容量",
+        "GUXON 極方塊",
+        "KINYO 萬國轉接頭"
+      ],
+      "prepared": "2026-12-02",
+      "published": "2026-12-02",
+      "modified": "2026-12-02",
+      "sourceHash": "f17f22558c8894d4155c488631399c3e4327119e875bf72cf6308bd4f9077030"
     },
     {
       "slug": "kids-typing",
@@ -2626,7 +2661,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-09",
-      "sourceHash": "7ee441c4efd829ed5d39750d2a4fd1d071c31e1137f2c699c4baacacd9d391ef"
+      "sourceHash": "79d594977beeb7d6e52e0e49d39fed463c4763774ce23fe2fafb9aebf2ff425e"
     },
     {
       "slug": "leofoo",
@@ -3557,7 +3592,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "4a8d476e7a65dc217ef7f3cc60dbd8f95061646d547941f859f4b2fa5ba01bd6"
+      "sourceHash": "05fcfa2962a6c0cba961c7eaeabf2e4f904b719070a9ce2204b559d21db56fff"
     },
     {
       "slug": "storytime-toys",
