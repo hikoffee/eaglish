@@ -1,4 +1,4 @@
-/* 角色卡體驗（GB-028，測試版）。進度只存在這台裝置的瀏覽器（localStorage），不上傳。 */
+/* 鷹家日常圖鑑（GB-028 起；2026-12-12 外觀換新，Hiram 選 C）。進度只存在這台裝置的瀏覽器（localStorage），不上傳。 */
 (function () {
   "use strict";
   const P = window.PlayCharacters;
@@ -101,15 +101,15 @@
   };
 
   const BADGES = [
-    { id: "first", icon: "✦", label: "第一個選擇", test: () => Object.values(state.done).some((d) => Object.keys(d.picks || {}).length) },
-    { id: "day", icon: "☀", label: "陪伴一整天", test: () => completedIds().length >= 1 },
-    { id: "moms", icon: "♡", label: "媽媽的後援", test: () => ["shihan", "yating", "peishan"].every((i) => completedIds().includes(i)) },
-    { id: "dads", icon: "⚑", label: "爸爸同盟", test: () => ["jiahao", "chenghan"].every((i) => completedIds().includes(i)) },
-    { id: "travel", icon: "✈", label: "旅行規劃師", test: () => ["yating", "chenghan"].every((i) => completedIds().includes(i)) },
-    { id: "like", icon: "☺", label: "這就是我", test: () => !!state.likeMe },
-    { id: "mine", icon: "✎", label: "建立我的角色", test: () => !!state.me },
-    { id: "myday", icon: "⌂", label: "過完我的一天", test: () => !!state.done.me?.completed },
-    { id: "all", icon: "★", label: "全圖鑑完成", test: () => completedIds().length === P.characters.length },
+    { id: "first", label: "第一個選擇", test: () => Object.values(state.done).some((d) => Object.keys(d.picks || {}).length) },
+    { id: "day", label: "陪伴一整天", test: () => completedIds().length >= 1 },
+    { id: "moms", label: "媽媽的後援", test: () => ["shihan", "yating", "peishan"].every((i) => completedIds().includes(i)) },
+    { id: "dads", label: "爸爸同盟", test: () => ["jiahao", "chenghan"].every((i) => completedIds().includes(i)) },
+    { id: "travel", label: "旅行規劃師", test: () => ["yating", "chenghan"].every((i) => completedIds().includes(i)) },
+    { id: "like", label: "這就是我", test: () => !!state.likeMe },
+    { id: "mine", label: "建立我的角色", test: () => !!state.me },
+    { id: "myday", label: "過完我的一天", test: () => !!state.done.me?.completed },
+    { id: "all", label: "全圖鑑完成", test: () => completedIds().length === P.characters.length },
   ];
   const LEVELS = [
     { min: 0, label: "剛認識" },
@@ -283,8 +283,8 @@
       `<div class="stat"><span class="stat-label">你和大家的關係</span><strong>${level()}</strong></div>` +
       `<div class="stat"><span class="stat-label">陪伴過的一天</span><strong>${completedIds().length} / ${P.characters.length}</strong></div>` +
       `<div class="stat"><span class="stat-label">購物清單</span><strong><button type="button" class="link-button" id="open-cart">${state.cart.length} 件</button></strong></div>` +
-      `<div class="stat badges-stat"><span class="stat-label">徽章 ${got.length} / ${BADGES.length}</span><span class="badges">${BADGES.map((b) => `<span class="badge${b.test() ? " got" : ""}" title="${esc(b.label)}"><span aria-hidden="true">${b.icon}</span><span class="sr-only">${esc(b.label)}${b.test() ? "（已獲得）" : "（未獲得）"}</span></span>`).join("")}</span></div>`;
-    $("#open-me").textContent = state.me ? "✎ 我的角色" : "✎ 建立我的角色";
+      `<div class="stat badges-stat"><span class="stat-label">徽章 ${got.length} / ${BADGES.length}</span><span class="badges">${BADGES.map((b) => `<span class="badge${b.test() ? " got" : ""}">${esc(b.label)}<span class="sr-only">${b.test() ? "（已獲得）" : "（未獲得）"}</span></span>`).join("")}</span></div>`;
+    $("#open-me").textContent = state.me ? "我的角色" : "建立我的角色";
     updateFab();
   }
   function renderFilters() {
@@ -318,7 +318,7 @@
       ${avatar(c, 112)}
       <span class="char-name">${esc(c.name)}<small>${esc(c.mine ? c.ageLabel : c.age + " 歲")}</small></span>
       <span class="char-role">${esc(c.role)}</span>
-      <span class="char-goal">🎯 ${esc(c.goal)}</span>
+      <span class="char-goal"><span class="goal-tag">目標</span>${esc(c.goal)}</span>
       <span class="char-meter"><span class="meter-label">目標進度</span>${meter(progressPct(c), c.color)}</span>
     </button>`;
   }
@@ -401,7 +401,7 @@
       const pick = asList(d.picks[i]);
       let body;
       if (pick && pick.length) {
-        body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="reaction"><span aria-hidden="true">💬</span> ${esc(s.reaction)}</p><div class="chosen-list">${pick.map((b) => productCard(b, { mode: "compact" })).join("")}</div><button type="button" class="text-link" data-redo="${i}">改選</button>`;
+        body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="reaction">${esc(s.reaction)}</p><div class="chosen-list">${pick.map((b) => productCard(b, { mode: "compact" })).join("")}</div><button type="button" class="text-link" data-redo="${i}">改選</button>`;
       } else if (pick === null) {
         body = `<p class="scene-text">${esc(s.text)}</p>${readLinks(s)}<p class="skipped">這一刻不需要額外的東西。</p><button type="button" class="text-link" data-redo="${i}">改選</button>`;
       } else if (i === firstOpen) {
@@ -422,7 +422,7 @@
       const evHtml = i === 2 && (firstOpen === -1 || firstOpen > 2)
         ? `<li class="scene event"><span class="time">意外</span><div><h3>${esc(ev.title)}</h3><p class="scene-text">${esc(ev.text)}</p></div></li>` : "";
       const cls = pick && pick.length ? " done" : pick === null ? " skip" : i === firstOpen ? " current" : " locked";
-      const listen = pick === undefined && i === firstOpen && voiceFor(c.id, "s" + i) ? ` <button type="button" class="listen" data-play="${c.id}/s${i}" aria-label="聽這一段">▶ 聽</button>` : "";
+      const listen = pick === undefined && i === firstOpen && voiceFor(c.id, "s" + i) ? ` <button type="button" class="listen" data-play="${c.id}/s${i}" aria-label="聽這一段"><svg class="ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg>聽</button>` : "";
       return evHtml + `<li class="scene${cls}" data-scene="${i}"><span class="time">${esc(s.time)}</span><div><h3>${esc(s.title)}${listen}</h3>${body}</div></li>`;
     }).join("");
     let summary = "";
@@ -430,8 +430,8 @@
       const chosen = c.day.flatMap((_, i) => asList(d.picks[i]) || []);
       const unique = [...new Set(chosen)];
       const skipped = c.day.filter((_, i) => d.picks[i] === null).map((s) => s.title);
-      summary = `<section class="summary" aria-labelledby="summary-title"><h3 id="summary-title">${c.mine ? "你的一天走完了" : `${esc(c.nick)}離目標又近了一步`} ☀</h3>
-        <p class="goal-line">🎯 ${esc(c.goal)}</p>
+      summary = `<section class="summary" aria-labelledby="summary-title"><h3 id="summary-title">${c.mine ? "你的一天走完了" : `${esc(c.nick)}離目標又近了一步`}</h3>
+        <p class="goal-line"><span class="goal-tag">目標</span>${esc(c.goal)}</p>
         ${unique.length ? `<p>打包清單：勾選想要的，放進購物清單。</p><ul class="pack">${unique.map((b) => `<li><label><input type="checkbox" name="pack" value="${esc(b)}" checked> ${esc(b)} ${statusBadge(info(b))}</label></li>`).join("")}</ul>` : `<p>這一天都不需要額外的東西，也很好。</p>`}
         ${skipped.length ? `<p class="small">不需要的時刻：${skipped.map(esc).join("、")}</p>` : ""}
         <div class="summary-actions">${unique.length ? `<button type="button" class="button primary" id="pack-cart">${d.packed ? "再放一次" : "放進購物清單"}</button>` : ""}<button type="button" class="button" id="share">分享這張角色卡</button>${c.mine ? "" : `<button type="button" class="button" id="next-char">認識下一位</button>`}</div></section>`;
@@ -444,9 +444,9 @@
         <p class="goal-box"><span>${c.mine ? "我想要" : c.gender === "m" ? "他想要" : "她想要"}</span>${esc(c.goal)}</p>
         <p class="story">${esc(c.story)}</p>
         ${peopleOf(c)}
-        ${voiceFor(c.id, "intro") ? `<div class="voice-row"><button type="button" class="button ghost" data-play="${c.id}/intro">▶ 聽${esc(c.nick)}的故事</button><label class="auto-read"><input type="checkbox" id="auto-read" ${state.autoRead ? "checked" : ""}> 自動朗讀</label></div><p class="small">語音由 AI（VoAI）生成。</p>` : ""}
+        ${voiceFor(c.id, "intro") ? `<div class="voice-row"><button type="button" class="button ghost" data-play="${c.id}/intro"><svg class="ico" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false"><path d="M5 3.5v9l7-4.5z" fill="currentColor"/></svg>聽${esc(c.nick)}的故事</button><label class="auto-read"><input type="checkbox" id="auto-read" ${state.autoRead ? "checked" : ""}> 自動朗讀</label></div><p class="small">語音由 AI（VoAI）生成。</p>` : ""}
         <div class="profile-meter"><span class="meter-label">目標進度 ${progressPct(c)}%</span>${meter(progressPct(c), c.color)}</div>
-        ${c.mine ? `<button type="button" class="button" id="edit-me">修改我的角色</button>` : `<button type="button" class="button like${state.likeMe === c.id ? " on" : ""}" id="like-me" aria-pressed="${state.likeMe === c.id}">${state.likeMe === c.id ? "☺ 這就是我" : "這就是我！"}</button>`}
+        ${c.mine ? `<button type="button" class="button" id="edit-me">修改我的角色</button>` : `<button type="button" class="button like${state.likeMe === c.id ? " on" : ""}" id="like-me" aria-pressed="${state.likeMe === c.id}">${state.likeMe === c.id ? "✓ 這就是我" : "這就是我！"}</button>`}
         <p class="data-note small">${live === "live" ? "商品開團狀態為即時資料。" : "開團狀態以首頁為準。"}</p>
       </aside>
       <div class="timeline"><ol>${scenes}</ol>${summary}</div>`;
@@ -550,7 +550,7 @@
   const blankDraft = () => ({ avatar: P.extraAvatars[0].id, nick: "", age: "", rhythm: "", hasKids: null, kids: [], elder: false, pet: { type: "", name: "" }, goal: "", worries: [] });
   function withDraft(fn) { const keep = state.me; state.me = draft; try { return fn(); } finally { state.me = keep; } }
   function miniCard(c, label) {
-    return `<div class="reveal-card" style="--c:${c.color}"><span class="reveal-label">${label}</span>${avatar(c, 120)}<strong class="char-name">${esc(c.name)}<small>${esc(c.mine ? c.ageLabel : c.age + " 歲")}</small></strong><span class="char-role">${esc(c.role)}</span><span class="char-goal">🎯 ${esc(c.goal)}</span></div>`;
+    return `<div class="reveal-card" style="--c:${c.color}"><span class="reveal-label">${label}</span>${avatar(c, 120)}<strong class="char-name">${esc(c.name)}<small>${esc(c.mine ? c.ageLabel : c.age + " 歲")}</small></strong><span class="char-role">${esc(c.role)}</span><span class="char-goal"><span class="goal-tag">目標</span>${esc(c.goal)}</span></div>`;
   }
   function renderWizard() {
     const d = draft;

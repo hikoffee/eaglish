@@ -319,3 +319,77 @@ button.person:focus-visible { outline: 3px solid var(--orange); outline-offset: 
 .person small { font-size: 13px; color: #6b6257; line-height: 1.4; }
 .person small.note { color: #8a8075; }
 .neighbors { margin-top: 40px; }
+
+/* v5：編輯風格（Hiram 12/12 選 C，Kingdom decisions/2026-12-12-hiram-everyday-refresh.md）。
+   跟選物誌／遠行所同一組米白、墨綠、鐵鏽色；細線分隔，不用色塊泡泡與 emoji。 */
+:root {
+  --paper: #fcfaf5;
+  --ink: #343b32;
+  --muted: #646b60;
+  --olive: #365949;
+  --line: #dddcd0;
+  --orange: #9a4b31;
+  --cream: #f3efe4;
+  --open: #2f6b3d;
+  --serif: "Eaglish Heading Serif", "Songti TC", "Noto Serif TC", "PMingLiU", serif;
+  --radius: 12px;
+}
+h1, h2, h3 { font-weight: 500; letter-spacing: .01em; text-wrap: balance; }
+.topbar { border-bottom: 1px solid var(--line); padding: 16px; }
+.back { font-weight: 500; letter-spacing: .04em; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center; }
+.hero { background: none; border-radius: 0; padding: 40px 0 28px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+.hero::after { content: none; }
+.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .18em; color: var(--orange); }
+h1 { font-size: clamp(2rem, 5.4vw, 3.2rem); line-height: 1.4; margin: 10px 0 16px; }
+.lead { color: var(--muted); font-size: 1.02rem; line-height: 1.95; max-width: 36em; }
+.button { border-radius: 12px; border-width: 1px; font-weight: 600; letter-spacing: .02em; }
+.button.primary { background: var(--olive); border-color: var(--olive); }
+.button.ghost { border-color: var(--line); }
+.stats { gap: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.stat { background: none; border-radius: 0; padding: 12px 14px 12px 0; }
+.stat-label { font-size: 12px; letter-spacing: .08em; }
+.stat strong { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; }
+.badges-stat { grid-column: 1 / -1; border-top: 1px solid var(--line); }
+.badges { gap: 6px 8px; }
+.badge { width: auto; height: auto; border-radius: 6px; padding: 2px 8px; font-size: 12px; background: none; border: 1px solid var(--line); color: #6b6a60; }
+.badge.got { background: none; border-color: var(--olive); color: var(--olive); font-weight: 600; }
+.badge.got::before { content: "✓ "; }
+.section-head h2, .neighbors h2, .how h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
+.chip { border-radius: 8px; min-height: 40px; }
+.chip.on { background: var(--olive); border-color: var(--olive); }
+.char-card { border-radius: var(--radius); border-top: 3px solid var(--c); padding: 20px 16px 18px; gap: 6px; }
+.char-card:hover { transform: none; box-shadow: 0 8px 22px rgba(52,59,50,.08); border-color: #cfcdbf; border-top-color: var(--c); }
+.char-name { font-weight: 500; font-size: 1.35rem; }
+.char-role { font-weight: 500; color: var(--muted); font-size: .95rem; }
+.char-goal, .reveal-card .char-goal { background: none; padding: 6px 0 0; margin-top: 4px; border-top: 1px solid var(--line); width: 100%; font-size: .9rem; line-height: 1.7; }
+.goal-tag { display: inline-block; margin-right: 8px; font-size: 11px; font-weight: 600; letter-spacing: .14em; color: var(--orange); vertical-align: 1px; }
+.goal-line { font-weight: 500; }
+.card-flag { border-radius: 6px; font-size: 12px; }
+.meter { height: 4px; background: #ebe8de; }
+.how { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 28px 0 0; }
+.how ol { padding-left: 1.2em; line-height: 1.9; }
+.neighbors { border-top: 1px solid var(--line); padding-top: 28px; }
+.person { border-radius: 10px; border-color: var(--line); }
+.sheet-bar { background: rgba(252,250,245,.96); }
+.sheet-bar .close { border-radius: 10px; }
+.profile { border-radius: var(--radius); border-top: 3px solid var(--c); }
+.profile .role { font-weight: 500; color: var(--muted); }
+.scene .time { border-width: 1px; border-radius: 8px; font-weight: 600; letter-spacing: .02em; }
+.scene.current .time { background: #fff; }
+.scene h3 { font-size: 1.2rem; }
+.need { background: none; border-left: 2px solid var(--orange); border-radius: 0; padding: 2px 0 2px 12px; }
+.need strong { font-weight: 600; color: var(--orange); }
+.reaction { display: block; background: none; border: 0; border-left: 2px solid var(--line); border-radius: 0; padding: 2px 0 2px 12px; font-family: var(--serif); font-size: 1.05rem; color: var(--ink); }
+.scene.event > div { background: var(--cream); border-radius: 10px; }
+.scene.event .time { border-color: var(--olive); color: var(--olive); }
+.product { border-radius: 10px; }
+.status { border-radius: 6px; }
+.summary { border: 1px solid var(--line); border-top: 3px solid var(--olive); border-radius: var(--radius); }
+.cart-fab { background: var(--olive); border-radius: 14px; box-shadow: 0 8px 22px rgba(30,50,40,.25); }
+.cart-fab .fab-count { color: var(--olive); }
+.ico { display: inline-block; flex: none; vertical-align: -2px; margin-right: 4px; }
+.listen { border-radius: 8px; }
+.toast { border-radius: 12px; }
+/* Elio 12/12：手機上浮動的購物清單按鈕不要蓋住最後一段的文字。 */
+.timeline { padding-bottom: 104px; }
+.day-body { padding-bottom: 96px; }

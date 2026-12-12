@@ -119,8 +119,8 @@
       day: [
         { time: "週四晚上", title: "四個人的冬衣", text: "外套、毛衣、尿布、玩具……冬天的行李特別佔位子，行李箱關不起來。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「一人一袋，到飯店直接拿出來，不用翻。」", read: [R.yilan2d] },
         { time: "出發前", title: "手機一路都要有電", text: "導航、拍照、查餐廳都靠手機，雅婷也怕人多的地方一家人走散。", need: "出門一整天的電，和找彼此的方法", options: [T.guxon, T.momax], alts: [], seasonal: true, reaction: "「手機有電，走散了也找得到彼此，心裡踏實一點。」" },
-        { time: "上午", title: "小豆走不動了", text: "在牧場走到一半，小豆說腳痠要抱抱。雅婷手上還提著包包和一袋飼料。", need: "孩子走累了可以坐上去的行李箱", options: [B.miamily], alts: [], reaction: "「坐上去就不吵了，我的手也空出來餵鹿。」", read: [R.yilan2d, R.bambi] },
-        { time: "下午", title: "冬天的太陽也刺眼", text: "天氣放晴，草地反光，阿樂瞇著眼睛說好刺眼，帽子戴不到五分鐘就拿掉。", need: "孩子戶外的太陽眼鏡", options: [B.kietla], alts: [B.rieti], reaction: "「挑了他喜歡的顏色，終於肯戴了。」" },
+        { time: "抵達", title: "小豆走不動了", text: "下了車往飯店走，才走一半小豆就說腳痠要抱抱。雅婷一手拖行李，一手還提著包包。", need: "孩子走累了可以坐上去的行李箱", options: [B.miamily], alts: [], reaction: "「坐上去就不吵了，我們一路推到櫃台 check-in。」", read: [R.yilan2d] },
+        { time: "下午", title: "冬天的太陽也刺眼", text: "去牧場餵鹿，天氣放晴，草地反光，阿樂瞇著眼睛說好刺眼，帽子戴不到五分鐘就拿掉。", need: "孩子戶外的太陽眼鏡", options: [B.kietla], alts: [B.rieti], reaction: "「挑了他喜歡的顏色，終於肯戴了。」", read: [R.bambi] },
         { time: "晚上", title: "小豆睡不慣", text: "大床對小豆來說太大了，他翻來翻去，一直滾到邊邊。", need: "旅行時孩子自己的小床", options: [B.maylily], alts: [], reaction: "「睡在自己的小床上，他一下就睡著了。」", read: [R.silks] },
         { time: "回家後", title: "開始排春節出國", text: "孩子睡了，雅婷打開筆電排春節行程。上次出國最麻煩的是插頭不合，還有小豆半夜想吃點熱的。", need: "出國用得上的轉接頭和小鍋", options: [T.kinyoAdapter, T.kinyoPot], alts: [], seasonal: true, reaction: "「清單先寫好，這次一定比上次輕鬆。」", read: [R.lunar, R.packing, R.flying] },
       ],
@@ -289,7 +289,7 @@
     gift: { order: 90, time: "節日前", title: "送禮送什麼", text: "聖誕節和過年都快到了，要送長輩、親戚和朋友，想要大家都喝得慣、拿得出手的。", need: "大家都喝得慣的伴手禮", options: [B.juice], alts: [B.avocado], reaction: "「這份心意，送得剛剛好。」" },
     rain: { order: 55, time: "週六", title: "寒流來，出不去", text: "原本要出門，結果又冷又下雨，{kid}在家跑來跑去。", kid: ["toddler", "preschool", "school"], need: "冷天在家也能放電", options: [B.happymoon], alts: [B.alzip, B.playzu], reaction: "「玩了一個早上，午覺睡得特別熟。」" },
     clutter: { order: 60, time: "20:30", title: "年底大掃除", text: "客廳、衣櫃、玩具區，每個角落都在提醒你該整理了。", need: "讓東西都有自己的位置", options: [B.plafarm, B.shoumaji], alts: [], reaction: "「收好之後，家像大了一點。」" },
-    packing: { order: 82, time: "出發前", title: "冬天的行李箱關不起來", text: "外套、毛衣、孩子的東西，怎麼塞都塞不下。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [B.miamily], reaction: "「一人一袋，到了直接拿。」", read: [R.packing, R.taiwan] },
+    packing: { order: 82, time: "出發前", title: "冬天的行李箱關不起來", text: "外套、毛衣、孩子的東西，怎麼塞都塞不下。", need: "把衣物壓小、分類", options: [B.shoumaji], alts: [], reaction: "「一人一袋，到了直接拿。」", read: [R.packing, R.taiwan] },
     outdoor: { order: 84, time: "出遊日", title: "冬天的太陽也刺眼", text: "難得放晴，在戶外玩得正開心，陽光斜斜照過來，睜不開眼睛。", need: "戶外的太陽眼鏡", options: [B.kietla, B.rieti], alts: [B.yookido], reaction: "「玩得盡興，眼睛也舒服。」", read: [R.winter] },
   };
 
