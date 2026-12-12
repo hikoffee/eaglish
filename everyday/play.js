@@ -27,7 +27,10 @@
   const asList = (v) => (v === undefined ? undefined : v === null ? null : Array.isArray(v) ? v : [v]);
   const chosenTemp = {};
   const tempKey = (cid, i) => `${cid}:${i}`;
-  const answered = (d, c) => c.day.filter((_, i) => d && d.picks[i] !== undefined).length;
+  // 限時時刻（seasonal）：只放限時團，全部結團後整段不顯示，進度上當作已經走過（Elio 12/12）。
+  const hiddenScene = (s) => !!s.seasonal && ![...s.options, ...(s.alts || [])].some((b) => available(b));
+  const isOpenScene = (d, s, i) => d.picks[i] === undefined && !hiddenScene(s);
+  const answered = (d, c) => c.day.filter((s, i) => d && (d.picks[i] !== undefined || hiddenScene(s))).length;
 
   // ---------- 角色（預設角色＋自己建立的角色） ----------
   const B = P.builder;
@@ -392,8 +395,9 @@
     const evPool = c.events || P.events;
     if (eventFor[c.id] === undefined || eventFor[c.id] >= evPool.length) eventFor[c.id] = Math.floor(Math.random() * evPool.length);
     const ev = evPool[eventFor[c.id]];
-    const firstOpen = c.day.findIndex((_, i) => d.picks[i] === undefined);
+    const firstOpen = c.day.findIndex((s, i) => isOpenScene(d, s, i));
     const scenes = c.day.map((s, i) => {
+      if (d.picks[i] === undefined && hiddenScene(s)) return "";
       const pick = asList(d.picks[i]);
       let body;
       if (pick && pick.length) {
@@ -476,7 +480,7 @@
     renderAll();
     scrollToCurrent();
     if (state.autoRead && brands && brands.length && !c.mine) {
-      const next = c.day.findIndex((_, i) => d.picks[i] === undefined);
+      const next = c.day.findIndex((s, i) => isOpenScene(d, s, i));
       play(`${c.id}/r${sceneIndex}`, next >= 0 ? () => { if (current === c.id) play(`${c.id}/s${next}`); } : null);
     }
   }
@@ -658,7 +662,7 @@
     if (state.autoRead && current) {
       const c = getChar(current);
       const d = progress(c.id);
-      const i = c.day.findIndex((_, n) => d.picks[n] === undefined);
+      const i = c.day.findIndex((s, n) => isOpenScene(d, s, n));
       play(i >= 0 ? `${c.id}/s${i}` : `${c.id}/intro`);
     }
   });
