@@ -2939,6 +2939,28 @@
           1440
         ]
       }
+    },
+    "/blog/living-room-play-space/": {
+      "identity": "放電角落",
+      "image": "/assets/guides/living-room-play-space/cover.webp",
+      "imageSha256": "c84440f1ed8b79765716a04548274c675707cf474d60b5e207b49a18ca66b094",
+      "source": "/assets/guides/living-room-play-space/cover-source.html",
+      "sourceSha256": "fd9d4faf56456a49b44366b2527270492bbe68fc5d07dfcbfc2f2aef3f28e75e",
+      "review": {
+        "identityVisible": true,
+        "imageSha256": "c84440f1ed8b79765716a04548274c675707cf474d60b5e207b49a18ca66b094",
+        "mobileCardLegible": true,
+        "note": "左欄標題「客廳放電角落怎麼布置」，右欄兩格：動的（Happymoon 拱形架）、收得掉（PLAFARM 收納箱與拉拉車，賣場圖裁切），右欄標題單行；480 寬卡片字可讀。",
+        "realPhotoPreserved": true,
+        "reviewedBy": "Grace",
+        "reviewedOn": "2026-12-02",
+        "viewportWidths": [
+          320,
+          390,
+          768,
+          1440
+        ]
+      }
     }
   }
 }
