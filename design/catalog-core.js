@@ -244,8 +244,10 @@
     const dropped = new Set();
     for (const group of groups.values()) {
       if (group.length < 2) continue;
-      const byStart = [...group].sort((a, b) => String(a.start).localeCompare(String(b.start)));
-      const separate = group.every(p => p.start && p.end) && byStart.every((p, i) => i === 0 || byStart[i - 1].end < p.start);
+      // The earliest campaign may leave 開團日期 blank (LUK row 9, GB-088): it has an end date and the
+      // next campaign starts after it, so the campaigns are still separate. Any other gap stays blocked.
+      const byStart = [...group].sort((a, b) => String(a.start || "").localeCompare(String(b.start || "")));
+      const separate = group.every(p => p.end) && byStart.every((p, i) => i === 0 || (p.start && byStart[i - 1].end < p.start));
       if (!separate) {
         group.forEach(p => { p.status = { ...p.status, key: "unknown", label: "商品資料待確認" }; });
         continue;
