@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 194,
+    "pages": 195,
     "blocking": 0,
     "warnings": 54,
     "total": 54
@@ -165,7 +165,7 @@
       "category": "images",
       "message": "Image exceeds 350KB (454KB): /assets/branden/gen2-1.webp. File weight alone does not guarantee ranking; only flagged for review.",
       "file": "blog/branden/index.html",
-      "index": 7249
+      "index": 7331
     },
     {
       "level": "warn",
