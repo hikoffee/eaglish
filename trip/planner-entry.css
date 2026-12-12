@@ -37,7 +37,6 @@
 .trip-places-name{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .trip-places-go{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--tc-784b39);font-size:15px;font-weight:700;text-decoration:none}
 .trip-places-go:hover{text-decoration:underline;text-underline-offset:4px}
-.trip-places-own{color:#6b625a;font-size:14px}
 .trip-places-plan{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:10px 20px;border-radius:999px;background:var(--tc-784b39);color:#fff;font-weight:700;text-decoration:none}
 .trip-places-plan:hover{background:#5f3a2c;color:#fff}
 .trip-places-disclosure{margin:12px 0 0;color:#6b625a;font-size:14px;line-height:1.7}

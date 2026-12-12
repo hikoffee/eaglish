@@ -36,9 +36,9 @@ test('面板在伺服器輸出的 HTML 裡、放在 #plan 前面，按鈕沒有 
       assert.match(a, /href="https:\/\/(www\.)?(klook|kkday|agoda)\.com\//);
     }
     // 有聯盟連結才放揭露和「訂票入口」那句；沒有就不放。
-    if (/trip-places-go/.test(panel)) assert.match(panel, /<p class="trip-places-disclosure">含 [^<]*聯盟連結/);
+    if (/trip-places-go/.test(panel)) assert.match(panel, /<p class="trip-places-disclosure">本區含合作連結，透過連結購買我們可能獲得分潤。<\/p>/);
     else assert.doesNotMatch(panel, /trip-places-disclosure|訂票入口/);
-    assert.doesNotMatch(panel, /實測|實拍|實訪|NT\$|TWD|THB|元起/);
+    assert.doesNotMatch(panel, /實測|實拍|實訪|聯盟|NT\$|TWD|THB|元起/);
   }
 });
 
@@ -54,9 +54,10 @@ test('景點的訂票連結：段落裡的按鈕（↗）優先，資料來源�
 <section id="c" data-place-id="x-c"><h2>丙景點</h2><a href="https://www.kkday.com/p/2?cid=1" rel="sponsored nofollow noopener">KKday：資料頁</a></section>`;
   const places = placesOf(html);
   assert.deepEqual(places.map(p => [p.id, p.name, p.link?.label || null]), [['a', '甲景點', 'Klook：比較方案'], ['b', '乙&景點', null], ['c', '丙景點', 'KKday：資料頁']]);
-  const panel = renderPanel(places, {title: '我們去過的景點'});
-  assert.match(panel, /含 Klook、KKday 聯盟連結/);
-  assert.match(panel, /href="#b">乙&amp;景點<\/a><span class="trip-places-own">/);
+  const panel = renderPanel(places, {title: '我們去過的景點', names: {'x-c': '丙景點正式名'}});
+  assert.match(panel, /本區含合作連結/);
+  assert.match(panel, /href="#b">乙&amp;景點<\/a><\/li>/);
+  assert.match(panel, /href="#c">丙景點正式名<\/a>/, '段落標題不是景點名時用 config.names');
 });
 
 test('重跑不重複；沒有 #plan 或按鈕時直接報錯', () => {
@@ -66,4 +67,16 @@ test('重跑不重複；沒有 #plan 或按鈕時直接報錯', () => {
   assert.equal(applyPanel(once, panel), once);
   assert.equal(applyPanel(once, ''), base, '拿掉面板時按鈕也換回 #plan');
   assert.throws(() => applyPanel('<main></main>', panel), /id="plan"/);
+});
+
+test('檳城：段落標題是一句話的景點，面板用正式名稱（Hugo 7643029152）', () => {
+  const panel = panelOf(read('trip/guides/penang-with-kids/index.html'));
+  for (const name of ['娘惹博物館', 'Durian Tree House 榴槤果園', 'Entopia 蝴蝶園', '升旗山']) assert.match(panel, new RegExp(`>${name}</a>`), name);
+  assert.doesNotMatch(panel, /聽懂一座宅邸|等一隻蝴蝶|沿軌道看城市|到果園試一口/);
+});
+
+test('清邁古城泰服段不再寫「不列代訂連結」，和面板的 Klook 連結不衝突（Elio 7639862161）', () => {
+  const html = read('trip/guides/chiang-mai-with-kids/index.html');
+  assert.doesNotMatch(html, /代訂連結/);
+  assert.match(panelOf(html), /Klook：古城泰服體驗/);
 });

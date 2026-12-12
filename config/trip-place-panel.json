@@ -36,5 +36,12 @@
     "/trip/new-zealand/wanaka-tekapo/",
     "/trip/new-zealand/wellington/",
     "/trip/singapore/"
-  ]
+  ],
+  "names": {
+    "my-penang-peranakan-mansion": "娘惹博物館",
+    "my-penang-durian-tree-house": "Durian Tree House 榴槤果園",
+    "my-penang-butterfly-garden": "Entopia 蝴蝶園",
+    "my-penang-hill": "升旗山"
+  },
+  "namesNote": "段落標題是一句話（不是景點名）時，面板改用這裡的景點名稱（Hugo 7643029152）；key 是 data-place-id。"
 }
