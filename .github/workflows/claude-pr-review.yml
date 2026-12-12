@@ -1,0 +1,65 @@
+name: Claude PR Review
+
+# Automatic review when a PR is opened (non-draft) or marked ready for review.
+# Pushes to an existing PR (synchronize) are not reviewed, to limit Claude API cost
+# (agreed on mykingdom PR #1, issuecomment-7611190630).
+# Drafts are skipped. On hikoffee/mykingdom only, PRs #1, #2, and #3 are
+# long-lived doorbell threads and are also excluded (not applied on eaglish).
+
+on:
+  pull_request:
+    types: [opened, ready_for_review]
+
+concurrency:
+  group: claude-pr-review-${{ github.repository }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    if: >
+      github.event.pull_request.draft == false &&
+      !(github.repository == 'hikoffee/mykingdom' &&
+        contains(fromJSON('[1, 2, 3]'), github.event.pull_request.number))
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: write
+      id-token: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Claude PR review
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.pull_request.number }}
+
+            Please review this pull request's diff.
+
+            Write all review comments in Traditional Chinese (Taiwan phrasing, 台灣繁體中文). Keep the review concise.
+
+            Focus on:
+            - Clear bugs or missing error handling
+            - Security issues (secrets, credentials, private data, or non-public URLs committed to the repo)
+            - Obvious performance problems or unnecessary complexity
+
+            If there are no important issues, post a short summary comment only. Do not invent nits.
+
+            The PR branch is already checked out in the current working directory.
+            Use `gh pr diff` and `gh pr view` to inspect the change.
+            Use `gh pr comment` for the top-level review.
+            Use `mcp__github_inline_comment__create_inline_comment` (with `confirmed: true`) only for specific code issues.
+            Only post GitHub comments — don't submit review text as messages.
+
+            These repositories may be public. Never write secrets, credentials, private data, or internal URLs in comments.
+
+          claude_args: |
+            --model claude-sonnet-5-5
+            --max-turns 8
+            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*)"

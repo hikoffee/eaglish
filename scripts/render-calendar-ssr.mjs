@@ -48,7 +48,7 @@ function itemMarkup({product: p, leofooPlans}, group, now) {
   const title = leofoo ? '六福莊住宿｜三種方案' : p.brand;
   const image = p.images[0] || '';
   const thumb = /^https:\/\/lh3\.googleusercontent\.com\/d\/[^\s]+=w\d+$/.test(image) ? image.replace(/=w\d+$/, '=w240') : image;
-  const reading = leofoo ? '/blog/leofoo/' : (p.article?.article || p.blogUrl || '');
+  const reading = leofoo ? '/blog/leofoo/' : (p.article?.article || p.article?.contentUrl || p.blogUrl || '');
   const countdown = CatalogCore.timedCampaign(p)
     ? `<span class="cal-countdown${CatalogCore.isClosingSoon(p.end, now) ? ' is-urgent' : ''}" data-closing-date="${esc(p.end)}">${CatalogCore.countdownText(p.end, now)}</span>`
     : '';
