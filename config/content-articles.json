@@ -1789,6 +1789,25 @@
       "datePublished": "2026-12-10",
       "dateModified": "2026-12-10",
       "datePrepared": "2026-12-10"
+    },
+    "matsu-kids-3d2n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 馬祖親子, 馬祖三天兩夜, 大坵梅花鹿",
+      "title": "馬祖親子三天兩夜：帶半歲寶寶第一次搭飛機，北竿大坵看梅花鹿",
+      "description": "淡季帶三個孩子和阿婆去馬祖：舟夏第一次搭飛機，南竿吃老酒麵線和繼光餅，打了三家船家才湊到船去大坵看野生梅花鹿。",
+      "image": "/assets/guides/matsu-kids-3d2n/cover.webp",
+      "alt": "淡季的馬祖：寶寶第一次搭飛機，去大坵看梅花鹿",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "guishan-island",
+        "flying-with-baby",
+        "kids-travel-packing-list"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
     }
   }
 }

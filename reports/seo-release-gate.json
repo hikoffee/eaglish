@@ -1,6 +1,6 @@
 {
   "counts": {
-    "pages": 193,
+    "pages": 194,
     "blocking": 0,
     "warnings": 54,
     "total": 54
@@ -53,14 +53,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jan-jul-winter",
       "file": "blog/jan-jul-winter/index.html",
-      "index": 13206
+      "index": 13189
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-jowua",
       "file": "blog/jowua/index.html",
-      "index": 13969
+      "index": 13952
     },
     {
       "level": "warn",
@@ -74,14 +74,14 @@
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo",
       "file": "blog/kinyo/index.html",
-      "index": 9646
+      "index": 9629
     },
     {
       "level": "warn",
       "category": "links",
       "message": "Link fragment not found on destination page: /#product-kinyo-adapter",
       "file": "blog/kinyo-adapter/index.html",
-      "index": 11503
+      "index": 11486
     },
     {
       "level": "warn",
