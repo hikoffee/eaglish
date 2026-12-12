@@ -77,6 +77,6 @@ test('檳城：段落標題是一句話的景點，面板用正式名稱（Hugo 
 
 test('清邁古城泰服段不再寫「不列代訂連結」，和面板的 Klook 連結不衝突（Elio 7639862161）', () => {
   const html = read('trip/guides/chiang-mai-with-kids/index.html');
-  assert.doesNotMatch(html, /代訂連結/);
+  assert.doesNotMatch(html, /代訂連結|不列舊價|不要套用影片中的舊價/, '寫給自己看的審稿用語不留在頁面上（Elio 7645292091）');
   assert.match(panelOf(html), /Klook：古城泰服體驗/);
 });

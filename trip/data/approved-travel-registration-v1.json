@@ -48,7 +48,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "expectedSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "expectedSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "countryIds": [
         "thailand"
       ],

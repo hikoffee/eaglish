@@ -13,7 +13,7 @@
     },
     {
       "dataPath": "trip/data/thailand-approved-travel-v1.json",
-      "packageSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "packageSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "publication": true
     },
     {
@@ -637,7 +637,7 @@
     },
     {
       "path": "/trip/thailand/",
-      "packageSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "packageSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "title": "泰國親子旅行：曼谷、清邁、清萊",
       "description": "泰國親子自由行：看照片挑曼谷、清邁與清萊的市集、手作、水族館、白廟與山景，依天數和步調串起三城旅行，再看各城完整攻略。",
       "updatedOn": "2026-09-27",
@@ -650,7 +650,7 @@
     },
     {
       "path": "/trip/guides/bangkok-with-kids/",
-      "packageSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "packageSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "title": "曼谷親子景點與行程：市集、搭船、動物園與侏羅紀體驗",
       "description": "曼谷親子自由行去哪玩？整理恰圖恰、兒童館、SEA LIFE、Safari World、侏羅紀體驗、河濱夜市、暹羅蛇園、老屋餐廳與空邦龍運河搭船，附照片、地圖、交通、雨備與 2～5 日區域行程。",
       "updatedOn": "2026-09-27",
@@ -671,7 +671,7 @@
     },
     {
       "path": "/trip/guides/chiang-mai-with-kids/",
-      "packageSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "packageSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "title": "清邁親子自由行：穿泰服逛古城、動手造紙，走進飛機咖啡廳",
       "description": "清邁親子自由行去哪玩？古城泰服、Elefin 大象咖啡廳、Jing Jai、週日市集、大象紙園、飛機咖啡廳、One Nimman 與動物園，附實景照片、Google Maps、營業提醒、雨備及可依星期調整的行程試排。",
       "updatedOn": "2026-09-27",
@@ -684,11 +684,11 @@
         "o-gingerfarmkitchen-com-welcome",
         "o-gingerfarmkitchen-com-reservations"
       ],
-      "sha256": "7d35192e93145053fb648499b25a2ad1724bc2c9a24c79071d25369da44dbb75"
+      "sha256": "12b357d5692d75866ae5dbcd9c75b00e2186798653904ed17dc79aeb0ae16cc2"
     },
     {
       "path": "/trip/guides/chiang-rai-with-kids/",
-      "packageSha256": "00aa27a82309929c254e18848d5432e71949661708cae1835901b29c4745a402",
+      "packageSha256": "0a1be555a3e5ec77e7a5aa147fcec7016c59938f6f9b493df0506c78d259b089",
       "title": "清萊親子自由行：花園、農場與夜市，白廟黑屋分兩區玩",
       "description": "清萊親子自由行怎麼排？Singha Park、Lalitta 花園、Akha FarmVille 山景與羊群、村落文化參訪和夜市，搭配白廟、黑屋的分區路線。附實景照片、Google Maps、雨備與互動行程。",
       "updatedOn": "2026-09-27",
