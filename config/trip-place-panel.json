@@ -1,0 +1,9 @@
+{
+  "schema": "eaglish.trip-place-panel/v1",
+  "note": "LINKMAP 第 4 支（Hiram 2026-12-11 10:51）：遠行所「行程規劃」浮動按鈕改成景點面板，列出我們去過的景點；有 Klook／KKday／Agoda 的景點連到聯盟商品，沒有的連到本頁段落。先試做下面幾頁，其他頁照舊捲到 #plan。",
+  "title": "我們去過的景點",
+  "pages": [
+    "/trip/guides/bangkok-with-kids/",
+    "/trip/guides/chiang-mai-with-kids/"
+  ]
+}
