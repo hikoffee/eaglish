@@ -351,7 +351,7 @@ h1 { font-size: clamp(2rem, 5.4vw, 3.2rem); line-height: 1.4; margin: 10px 0 16p
 .stat strong { font-family: var(--serif); font-weight: 500; font-size: 1.2rem; }
 .badges-stat { grid-column: 1 / -1; border-top: 1px solid var(--line); }
 .badges { gap: 6px 8px; }
-.badge { width: auto; height: auto; border-radius: 6px; padding: 2px 8px; font-size: 12px; background: none; border: 1px solid var(--line); color: #8a877d; }
+.badge { width: auto; height: auto; border-radius: 6px; padding: 2px 8px; font-size: 12px; background: none; border: 1px solid var(--line); color: #6b6a60; }
 .badge.got { background: none; border-color: var(--olive); color: var(--olive); font-weight: 600; }
 .badge.got::before { content: "✓ "; }
 .section-head h2, .neighbors h2, .how h2 { font-size: clamp(1.4rem, 3vw, 1.8rem); }
@@ -390,3 +390,6 @@ h1 { font-size: clamp(2rem, 5.4vw, 3.2rem); line-height: 1.4; margin: 10px 0 16p
 .ico { display: inline-block; flex: none; vertical-align: -2px; margin-right: 4px; }
 .listen { border-radius: 8px; }
 .toast { border-radius: 12px; }
+/* Elio 12/12：手機上浮動的購物清單按鈕不要蓋住最後一段的文字。 */
+.timeline { padding-bottom: 104px; }
+.day-body { padding-bottom: 96px; }
