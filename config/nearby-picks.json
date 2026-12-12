@@ -1,0 +1,30 @@
+{
+  "schema": "eaglish.nearby-picks/v1",
+  "note": "周邊推薦（Hiram 2026-12-11 11:54「每一個都要有 Call to Action」；設計：docs/nearby-block-design.md）。只放旅遊文。每頁 1～4 項，kind 是 lodging／ticket／tour／transport，platform 是 klook／kkday／agoda（帶我們的 aid／cid），rel 一律 sponsored nofollow noopener。說明一行，不放價格；縮圖取自該文該節，alt 必填。改完重跑 npm run verify。",
+  "pages": {
+    "/blog/leofoo/": {
+      "picks": [
+        {
+          "kind": "lodging",
+          "label": "關西六福莊生態度假旅館",
+          "text": "先挑住得順的房，可以從六福莊的房型與位置開始比較。",
+          "platform": "agoda",
+          "url": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1957330&hl=zh-tw&hid=237243",
+          "rel": "sponsored nofollow noopener",
+          "status": "active",
+          "image": {"src": "/assets/leofoo/congo-fast-480.webp", "alt": "剛果原野客房的兩張床與單層走道"}
+        },
+        {
+          "kind": "ticket",
+          "label": "六福村門票",
+          "text": "行程確定後，可以先看六福村門票的票券內容與使用方式。",
+          "platform": "kkday",
+          "url": "https://www.kkday.com/zh-tw/product/6370-taiwan-leofoo-village-theme-park-ticket?cid=22159",
+          "rel": "sponsored nofollow noopener",
+          "status": "active",
+          "image": {"src": "/assets/leofoo/park-train-fast-480.webp", "alt": "Queenie 牽著孩子準備登上六福村紅色遊園列車"}
+        }
+      ]
+    }
+  }
+}

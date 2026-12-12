@@ -236,9 +236,28 @@
       if (i < 0) products.push(p);
       else if (!p.kind && products[i].kind) products[i] = p;
     }
-    const counts = new Map();
-    products.forEach(p => counts.set(p.key, (counts.get(p.key) || 0) + 1));
-    products.forEach(p => { if (counts.get(p.key) > 1) p.status = { ...p.status, key: "unknown", label: "商品資料待確認" }; });
+    // One card per brand. A brand scheduled again later (Kidsread's rows for the next
+    // quarters) keeps only the campaign that matters today: open, else the next upcoming,
+    // else the latest closed. Overlapping or undated repeats are still a data conflict.
+    const groups = new Map();
+    products.forEach(p => groups.set(p.key, [...(groups.get(p.key) || []), p]));
+    const dropped = new Set();
+    for (const group of groups.values()) {
+      if (group.length < 2) continue;
+      // The earliest campaign may leave 開團日期 blank (LUK row 9, GB-088): it has an end date and the
+      // next campaign starts after it, so the campaigns are still separate. Any other gap stays blocked.
+      const byStart = [...group].sort((a, b) => String(a.start || "").localeCompare(String(b.start || "")));
+      const separate = group.every(p => p.end) && byStart.every((p, i) => i === 0 || (p.start && byStart[i - 1].end < p.start));
+      if (!separate) {
+        group.forEach(p => { p.status = { ...p.status, key: "unknown", label: "商品資料待確認" }; });
+        continue;
+      }
+      const rank = p => (p.status.key === "open" ? 0 : p.status.key === "upcoming" ? 1 : 2);
+      const keep = [...group].sort((a, b) => rank(a) - rank(b) ||
+        (rank(a) === 2 ? b.end.localeCompare(a.end) : a.start.localeCompare(b.start)))[0];
+      group.forEach(p => { if (p !== keep) dropped.add(p); });
+    }
+    products = products.filter(p => !dropped.has(p));
     products = root.PermanentOffers.mergeProducts(products, permanentRegistry);
     applyLeofooCampaignStatus(products, leofooCampaign);
     return products;

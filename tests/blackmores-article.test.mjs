@@ -12,7 +12,8 @@ test('Blackmores verified prose, comparison tables and FAQ match the reviewed ba
  // 2026-10-19 baseline (e00da92): de5d2a91…a8e. 2026-10-22 PR #62 (a1a5984) revised exactly five blocks for the
  // campaign's under-four method: opening answer, overview row, kids fish-oil paragraph, fish-oil table row, first FAQ.
  // 2026-11-20 GB-061: campaign closed; dropped the 「以當期賣場為準」 line and 「本檔」 wording (opening, kids fish-oil paragraph, first FAQ, offer paragraph).
- const html=read('blog/blackmores/index.html').toString();
+ // 2026-12-11 CTA-EVERYWHERE: the generated link-block (<!-- link-block:start/end -->) is not reviewed prose; it is stripped before hashing.
+ const html=read('blog/blackmores/index.html').toString().replace(/<!-- link-block:start -->[\s\S]*?<!-- link-block:end -->/g,'');
  const body=html.split('<div class="article-body">')[1]?.split('<footer class="sources">')[0]||'';
  const parts=[...body.matchAll(/<(?:p|table|details)\b[^>]*>[\s\S]*?<\/(?:p|table|details)>/g)]
   .map(m=>m[0]).filter(v=>!/^<p\b[^>]*(?:section-label|data-editorial-exclude)/.test(v))

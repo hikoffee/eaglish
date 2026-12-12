@@ -25,3 +25,29 @@
 .trip-plan-entry[hidden], body:has(.reading-nav.is-open) .trip-plan-entry { display: none; }
 #plan { scroll-margin-top: 24px; }
 #plan > h2:focus { outline: 2px solid var(--tc-bb7658); outline-offset: 6px; }
+/* LINKMAP 第 4 支：景點面板。沒有 JS：#trip-places 是 #plan 前面的一段清單；有 JS：收進 <dialog>，手機是底部面板，寬螢幕置中。 */
+.trip-places{margin:40px 0 8px;padding-top:4px;border-top:1px solid var(--tc-49413920)}
+.trip-places-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.trip-places-head h2{margin:12px 0 4px}
+.trip-places-close{min-width:44px;min-height:44px;padding:0 6px;border:0;background:none;color:var(--tc-784b39);font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.trip-places-close[hidden]{display:none}
+.trip-places-sub{margin:0 0 6px;color:#6b625a;font-size:15px;line-height:1.7}
+.trip-places-list{margin:0;padding:0;list-style:none}
+.trip-places-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:14px;padding:6px 0;border-bottom:1px solid var(--tc-49413920)}
+.trip-places-name{display:inline-flex;align-items:center;min-height:44px;color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.trip-places-go{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--tc-784b39);font-size:15px;font-weight:700;text-decoration:none}
+.trip-places-go:hover{text-decoration:underline;text-underline-offset:4px}
+.trip-places-plan{display:inline-flex;align-items:center;min-height:48px;margin-top:14px;padding:10px 20px;border-radius:999px;background:var(--tc-784b39);color:#fff;font-weight:700;text-decoration:none}
+.trip-places-plan:hover{background:#5f3a2c;color:#fff}
+.trip-places-disclosure{margin:12px 0 0;color:#6b625a;font-size:14px;line-height:1.7}
+.trip-places a:focus-visible,.trip-places-close:focus-visible{outline:3px solid var(--tc-bb7658);outline-offset:3px}
+.trip-places-dialog{box-sizing:border-box;width:100%;max-width:100%;max-height:min(82vh,680px);margin:auto 0 0;padding:0;border:0;border-radius:18px 18px 0 0;background:var(--tc-faf7f0);color:inherit;box-shadow:0 -12px 40px rgba(40,30,24,.2);overflow:auto;overscroll-behavior:contain}
+.trip-places-dialog::backdrop{background:rgba(40,30,24,.45)}
+.trip-places-dialog .trip-places{margin:0;border-top:0;padding:8px 20px calc(20px + env(safe-area-inset-bottom,0px))}
+.trip-places-dialog .trip-places-head{position:relative;padding-top:10px}
+.trip-places-dialog .trip-places-head::before{content:"";position:absolute;top:2px;left:50%;width:40px;height:4px;margin-left:-20px;border-radius:2px;background:var(--tc-49413920)}
+.trip-places-dialog[open]{animation:trip-sheet-in .22s cubic-bezier(.2,.8,.2,1)}
+@keyframes trip-sheet-in{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.trip-places-dialog[open]{animation:none}}
+@media (min-width:760px){.trip-places-dialog{width:min(560px,calc(100% - 48px));margin:auto;border-radius:18px}}
+html.trip-places-open{overflow:hidden}

@@ -1752,6 +1752,63 @@
       "dateModified": "2026-12-04",
       "datePrepared": "2026-12-04"
     },
+    "guishan-island": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 龜山島, 龜山島賞鯨, 龜山島登島",
+      "title": "宜蘭龜山島親子攻略：帶 1 歲寶寶繞島、看牛奶海、賞海豚和登島",
+      "description": "帶 7 歲、5 歲和 1 歲的孩子參加龜山島半日遊：繞島看牛奶海、出海遇到上百隻海豚、登島走下層，寫這趟怎麼走和帶小小孩要注意的事。",
+      "image": "/assets/guides/guishan-island/cover.webp",
+      "alt": "龜山島出海看海豚：帶三個孩子的半日船程",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n",
+        "bambiland"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "datePrepared": "2026-12-10"
+    },
+    "yilan-silks-place-2d1n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 宜蘭親子兩天一夜, 蘭城晶英, 蘭城晶英親子",
+      "title": "宜蘭親子兩天一夜：住蘭城晶英考兒童駕照、太平山搭蹦蹦車、清溝夜市",
+      "description": "帶三個孩子的宜蘭兩天一夜：斑比山丘餵動物、住蘭城晶英讓孩子考兒童駕照、吃要預約的烤鴨，隔天搭太平山蹦蹦車，晚上逛只在星期三開的清溝夜市。",
+      "image": "/assets/guides/yilan-silks-place-2d1n/cover.webp",
+      "alt": "蘭城晶英太平山：帶三個孩子的兩天一夜",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "bambiland",
+        "yilan-kids-2d1n",
+        "yilan-kids-3d2n"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "datePrepared": "2026-12-10"
+    },
+    "matsu-kids-3d2n": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 馬祖親子, 馬祖三天兩夜, 大坵梅花鹿",
+      "title": "馬祖親子三天兩夜：帶半歲寶寶第一次搭飛機，北竿大坵看梅花鹿",
+      "description": "淡季帶三個孩子和阿婆去馬祖：舟夏第一次搭飛機，南竿吃老酒麵線和繼光餅，打了三家船家才湊到船去大坵看野生梅花鹿。",
+      "image": "/assets/guides/matsu-kids-3d2n/cover.webp",
+      "alt": "淡季的馬祖：寶寶第一次搭飛機，去大坵看梅花鹿",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "guishan-island",
+        "flying-with-baby",
+        "kids-travel-packing-list"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
+    },
     "kids-trip-charging": {
       "mode": "explainer",
       "intent": "Migrated guide (選購指南): 帶小孩出遊 行動電源, 親子出遊充電, 萬國轉接頭 怎麼選",

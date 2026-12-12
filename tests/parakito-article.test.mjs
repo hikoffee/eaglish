@@ -10,7 +10,8 @@ const row={'品牌':'法國帕洛防蚊液','連結':'https://gbf.tw/qdfm4','類
 test('Para’Kito article body is the accepted #44 delivery',()=>{
  // Codex accepted this <article> in 057e6e9; GB-061 (2026-11-20) removed closed-campaign terms; Hiram 2026-12-02 16:43 dropped 實拍 from the photo alt. Only the body is pinned: builders legitimately
  // rewrite the shared head, navigation and related-reading blocks around it.
- const body=read('blog/parakito/index.html').toString().match(/<article>[\s\S]*?<\/article>/)?.[0];
+ // 2026-12-11 CTA-EVERYWHERE: the generated link-block (<!-- link-block:start/end -->) is stripped too; it is rebuilt by build:link-buttons.
+ const body=read('blog/parakito/index.html').toString().replace(/<!-- link-block:start -->[\s\S]*?<!-- link-block:end -->/g,'').match(/<article>[\s\S]*?<\/article>/)?.[0];
  assert.equal(createHash('sha256').update(body||'').digest('hex'),'c6168aed1cfcb78e682342deec80511858a6c8b4452eb1531189e2cebca612e1');
 });
 
