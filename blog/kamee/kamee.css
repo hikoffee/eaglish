@@ -14,3 +14,5 @@ body[data-article-key="kamee"] .offer-link{display:block;min-height:54px;padding
 .table-scroll[data-table-kind=spec] table{min-width:0}.table-scroll[data-table-kind=spec] th,.table-scroll[data-table-kind=spec] td{overflow-wrap:anywhere}
 .table-scroll[data-table-kind=spec] th{white-space:nowrap;overflow-wrap:normal}
 .video-times{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}.video-times li{display:grid;grid-template-columns:4.5em 1fr;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}.video-times .itinerary-time a{font-variant-numeric:tabular-nums;font-weight:600;display:inline-block;min-height:44px;line-height:44px;margin:-12px 0}
+.guide-figure{margin:24px 0}.guide-figure img{display:block;width:100%;height:auto;border-radius:12px}.guide-figure figcaption{margin-top:8px;color:#6b6b60;font-size:15px;line-height:1.6}
+.video-figures{display:grid;gap:4px}@media (min-width:760px){.video-figures{grid-template-columns:1fr 1fr;gap:16px}.video-figures .guide-figure{margin:16px 0}}
