@@ -1,0 +1,10 @@
+{
+  "schema": "eaglish.link-button-pages/v1",
+  "note": "哪些文章放相關按鈕（LINKMAP 第 3 支，英文第一批；Hiram 2026-12-11 10:51／10:56）。值是文章分類，用來決定沒有開團時的按鈕字（config/link-button-labels.json 的 categories）。主題標籤在 config/article-topics.json。之後的批次直接加在這裡，重跑 npm run verify。",
+  "articles": {
+    "teach-english-baby-bottle": "journal",
+    "6-kids-ytchannel": "journal",
+    "kids-books": "journal",
+    "kids-english-apps": "journal"
+  }
+}

@@ -32,7 +32,7 @@
     };
   }
   function articleHref(p) {
-    return p.article?.article || p.blogUrl || "";
+    return p.article?.article || p.article?.contentUrl || p.blogUrl || "";
   }
   function datesLine(p, group) {
     if (group === "upcoming") return p.start ? `<strong>${short(p.start)}</strong> 開團${p.end ? `・${short(p.end)} 截止` : ""}` : "開團日期確認中";
