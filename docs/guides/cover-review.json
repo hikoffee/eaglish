@@ -1139,6 +1139,51 @@
       1440
     ]
   },
+  "guishan-island": {
+    "identityVisible": true,
+    "imageSha256": "1785b37fffb7e6966a9f8c21ee6fadcf3d44d2aae5aa436b284348d4b56527ed",
+    "mobileCardLegible": true,
+    "note": "影片畫格（YouTube 公開中段畫格，媽媽抱著老三在船上、背景是海）裁掉燒入字幕後完整放在左側，右側卡片「龜山島 出海看海豚」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-10",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "yilan-silks-place-2d1n": {
+    "identityVisible": true,
+    "imageSha256": "e1a9456d255ab13d6d26427858cad42d858a0b7b405854a3adbcf0ae81631865",
+    "mobileCardLegible": true,
+    "note": "Hiram 12/11 10:24 選的封面 3：影片 31:02 太平山檜木林裡兩台黃色蹦蹦車（裁掉頂部相機浮水印和底部字幕，車子完整），照片完整放在左側；右側卡片「蘭城晶英 太平山」與副標可讀；480/960 縮圖不斷行。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-11",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "matsu-kids-3d2n": {
+    "identityVisible": true,
+    "imageSha256": "798c1a89d78fa685419956c8ed9d1f87db86ecd02e1ab24335a20e490c3b36cd",
+    "mobileCardLegible": true,
+    "note": "影片畫格（YouTube 公開成片 26:01 附近（1561 秒），金沙聚落海邊木棧道，媽媽和孩子背影、後方沙灣與山）裁掉底部燒入字幕後完整放在左側，右側卡片「淡季的馬祖」與副標可讀、不和照片重複；480/960 縮圖看過標題不斷行。",
+    "realPhotoPreserved": true,
+    "reviewedBy": "Grace",
+    "reviewedOn": "2026-12-12",
+    "viewportWidths": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
   "taiwan-kids-hotels": {
     "identityVisible": true,
     "imageSha256": "c4a08bc7d3138a53d6800ee0240969e47c7d094fcca0d75f2592211e236d4906",

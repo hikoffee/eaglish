@@ -11,25 +11,53 @@ require('../everyday/characters.js');
 const P = globalThis.PlayCharacters;
 const snapshotBrands = new Set(JSON.parse(read('config/catalog-snapshot.json')).items.map((i) => i.brand));
 
-test('every product a character or the card builder mentions is a brand in the catalogue snapshot', () => {
+const allScenes = () => [...P.characters.flatMap((c) => c.day.map((s) => [c.id + ' ' + s.title, s])), ...Object.entries(P.sceneLibrary)];
+
+test('every long-term product in a story is a brand in the catalogue snapshot', () => {
   const used = new Set();
-  for (const c of P.characters) for (const s of c.day) for (const b of s.options) used.add(b);
-  for (const s of Object.values(P.sceneLibrary)) for (const b of [...s.options, ...s.alts]) used.add(b);
-  for (const c of P.characters) for (const s of c.day) for (const b of s.alts) used.add(b);
-  const missing = [...used].filter((b) => !snapshotBrands.has(b));
-  assert.deepEqual(missing, []);
+  for (const [, s] of allScenes()) for (const b of [...s.options, ...(s.alts || [])]) used.add(b);
+  const known = new Set([...P.permanentBrands, ...P.timedBrands]);
+  assert.deepEqual([...used].filter((b) => !known.has(b)), [], 'every product is declared as long-term or timed');
+  // 長期團一定在快照裡（離線時也看得到）；限時團只在團購表上，結團後頁面自動換成長期團。
+  for (const b of P.permanentBrands) assert.ok(snapshotBrands.has(b), `${b} is not in the catalogue snapshot`);
   assert.ok(used.size >= 20);
 });
 
-test('stories only use permanent group buys, so the always-on page never points at an expired campaign', () => {
-  // Hiram 11/08：「都用常駐團購來寫。因為這是要常駐放的嘛，用限時團購可能就會失效」
-  const permanent = new Set(P.permanentBrands);
-  assert.deepEqual(Object.values(P.brands).filter((b) => !permanent.has(b)), []);
-  const used = new Set();
-  for (const c of P.characters) for (const s of c.day) for (const b of [...s.options, ...s.alts]) used.add(b);
-  for (const s of Object.values(P.sceneLibrary)) for (const b of [...s.options, ...s.alts]) used.add(b);
-  assert.deepEqual([...used].filter((b) => !permanent.has(b)), []);
-  for (const b of permanent) assert.ok(snapshotBrands.has(b), `${b} is not in the catalogue snapshot`);
+test('every moment keeps a long-term product, so an ended campaign is replaced automatically (Hiram 12/12 A)', () => {
+  // Hiram 11/08 只用長期團；12/12 選 A 放寬：開團中的短期團也能進故事，結團後自動換成備選。
+  assert.ok(!P.permanentBrands.includes('斜面式氣動升降伴讀桌'), 'the closed desk campaign is gone');
+  for (const [where, s] of allScenes()) {
+    assert.ok(s.options.length >= 1 && s.options.length <= 3, where);
+    const pool = [...s.options, ...(s.alts || [])];
+    if (s.seasonal) {
+      // Elio 12/12：找不到對得上的長期團，就讓那一刻結團後不顯示，不要硬換。
+      assert.deepEqual(pool.filter((x) => !P.timedBrands.includes(x)), [], `${where}: a seasonal moment only holds timed campaigns`);
+    } else {
+      assert.ok(pool.some((x) => P.permanentBrands.includes(x)), `${where} has no long-term fallback`);
+    }
+  }
+  assert.ok(allScenes().some(([, s]) => s.seasonal));
+  assert.ok(P.timedBrands.length >= 1);
+  const js = read('everyday/play.js');
+  assert.match(js, /function available\(b\)[\s\S]*?\["open", "upcoming"\]\.includes\(info\(b\)\.status\.key\)/, 'live data hides ended campaigns');
+  assert.match(js, /const ok = all\.filter\(available\);\s*return ok\.length \? ok : all;/, 'falls back to the remaining products');
+  assert.match(js, /const hiddenScene = \(s\) => !!s\.seasonal && !\[\.\.\.s\.options, \.\.\.\(s\.alts \|\| \[\]\)\]\.some\(\(b\) => available\(b\)\)/, 'a seasonal moment disappears once all its campaigns end');
+  assert.match(js, /d\.picks\[i\] !== undefined \|\| hiddenScene\(s\)/, 'a hidden moment still counts as walked through');
+});
+
+test('travel moments link to 遠行所 articles that exist (Hiram 12/12 B)', () => {
+  const links = allScenes().flatMap(([where, s]) => (s.read || []).map((r) => [where, r]));
+  assert.ok(links.length >= 6);
+  for (const [where, r] of links) {
+    assert.match(r.href, /^\/(blog|trip)\/[a-z0-9-]+\/$/, where);
+    assert.ok(existsSync(new URL('.' + r.href + 'index.html', root)), `${where}: ${r.href}`);
+    assert.ok(r.label, where);
+  }
+  for (const id of ['yating', 'chenghan']) assert.ok(P.characters.find((c) => c.id === id).day.some((s) => s.read), id);
+  // Elio 12/12：國內行程不接出國行李清單；出國清單只給雅婷的春節出國。
+  const abroad = allScenes().filter(([, s]) => (s.read || []).some((r) => r.href === '/blog/kids-travel-packing-list/')).map(([w]) => w);
+  assert.deepEqual(abroad.filter((w) => !/開始排春節出國|冬天的行李箱/.test(w) && w !== 'packing'), []);
+  assert.match(read('everyday/play.js'), /class="scene-read"/);
 });
 
 test('characters are complete, unique and mostly women as Hiram described the audience', () => {
@@ -42,7 +70,6 @@ test('characters are complete, unique and mostly women as Hiram described the au
     assert.ok(c.day.length >= 4, `${c.id} needs a day`);
     for (const s of c.day) {
       for (const k of ['time', 'title', 'text', 'need', 'reaction']) assert.ok(s[k], `${c.id} ${s.title} ${k}`);
-      assert.ok(s.options.length >= 1 && s.options.length <= 3);
     }
     for (const g of c.groups) assert.ok(P.groups.some((x) => x.id === g), `${c.id} group ${g}`);
   }

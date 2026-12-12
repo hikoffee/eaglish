@@ -29,7 +29,7 @@ export function generateSitemap(siteRoot=root){
   const url=origin+page.path;
   const html=readFileSync(resolve(siteRoot,page.file),'utf8');
   const dirty=Boolean(execFileSync('git',['status','--porcelain','--',page.file],{cwd:siteRoot,encoding:'utf8'}).trim());
-  const committed=dirty?'':execFileSync('git',['log','-1','--format=%cs','--',page.file],{cwd:siteRoot,encoding:'utf8'}).trim();
+  const committed=dirty?'':execFileSync('git',['log','-1','--full-history','--format=%cs','--',page.file],{cwd:siteRoot,encoding:'utf8'}).trim();
   const date=supportedLastmod({file:page.file,html,dirty,committed});
   return '  <url>\n    <loc>'+url+'</loc>\n'+(date?'    <lastmod>'+date+'</lastmod>\n':'')+'  </url>';
  });
