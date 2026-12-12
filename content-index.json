@@ -55,7 +55,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-12-02",
-      "sourceHash": "ade53c9bf381f6ee0d305a7595999dcab8c084110f9b2b3acc253830ddbf3e6f"
+      "sourceHash": "d0ba6740a3705cc633187d755792fff4f3956674e8d9c816a02cd72ba840b358"
     },
     {
       "slug": "aisenuo-scissors",
@@ -419,7 +419,7 @@
       "cluster": null,
       "published": "2026-09-24",
       "modified": "2026-12-02",
-      "sourceHash": "0a20a8edd4346f3ba85857ea9190642a8d89c94b9b99665c88762f0dec1eb79b"
+      "sourceHash": "c0bd23b5d72e8edbc47802d04697e15a471c012225154984d1d679b8567d7c6f"
     },
     {
       "slug": "breast-pump",
@@ -597,7 +597,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "cdb2f82b737ff96ba784c1be8ef7d8ce70143e1de3d50a38f76edeaabda4ec88"
+      "sourceHash": "c59f2fcd2879139936904465909b0a02b8838ae81f405363d1fa91c9d51927de"
     },
     {
       "slug": "chiang-mai-chiang-rai-6-days",
@@ -1472,7 +1472,7 @@
       "cluster": null,
       "published": "2026-11-30",
       "modified": "2026-11-30",
-      "sourceHash": "62df8af0d9342e84cd98c948b0272ebfd3300feab3e9e2b7e040e0bd69500ba1"
+      "sourceHash": "fb34ffecd4f83dccf730420ae706a43cc09c338bc33612558c7b5ddf1904b63d"
     },
     {
       "slug": "happymoon",
@@ -1582,7 +1582,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "113df785a9314416040d8e3411cf390485895936980967ad0800f98c6f64fd56"
+      "sourceHash": "69687e51b05ecc63a97d10ae5e36192f72090d6e810590d8ee8c67676ce58d99"
     },
     {
       "slug": "hummus-breakfast",
@@ -1722,7 +1722,7 @@
       "cluster": null,
       "published": "2026-11-22",
       "modified": "2026-11-22",
-      "sourceHash": "5f482c49712027900e17958d4bc7c207aaa5b28b9cfffdf534605f81e2d96e24"
+      "sourceHash": "f925208cfe4c0e9ae407a1ba077bae6671119e7ab17cd1dda24c738608b44e59"
     },
     {
       "slug": "janod-magnetibook",
@@ -1808,7 +1808,7 @@
       "cluster": null,
       "published": "2026-11-16",
       "modified": "2026-12-02",
-      "sourceHash": "ca250f78b400b705b2907b4f6df4edfcf2962debfbb2809504901161256be004"
+      "sourceHash": "6eeac46f9cf8e0808ee2555b3877e93804e351d77ba5e156f8f17fc05528fb80"
     },
     {
       "slug": "kamee",
@@ -2185,7 +2185,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "dcdd164cca501e42e3b46d940addb56d4a1d298e8ceeee8fe6883ae964dc5c67"
+      "sourceHash": "6a7837821edc7b3b00705bfe5d22d8421ee84871708f7445b46c06cfd2c4c916"
     },
     {
       "slug": "kids-typing",
@@ -2471,7 +2471,7 @@
       "cluster": null,
       "published": "2026-12-01",
       "modified": "2026-12-02",
-      "sourceHash": "5b02c8b56f82926e6df135dfdd55c3b43bb4c71d99b12c8655e1d68f651ea23d"
+      "sourceHash": "c283b5468954b2e06fa2167309ac99ae409697f6633ef3b86e590faf1dcae7bb"
     },
     {
       "slug": "kinyo-adapter",
@@ -2494,7 +2494,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "8be172c546d92b07a6946289c6e00f94069b68ef0701db1ead600ccee09a53bd"
+      "sourceHash": "7e9a42aeb2c528b084f32a39c3ff42b4b5cd733e0e22a8c47abdc103d8edd5e6"
     },
     {
       "slug": "kinyo-travel-pot",
@@ -2517,7 +2517,7 @@
       "cluster": null,
       "published": "2026-12-02",
       "modified": "2026-12-02",
-      "sourceHash": "5fee2f8404317f9b82373da1209aa45f86a0420728758d3486850063d9be09ec"
+      "sourceHash": "2e6c3a6e1bb086107651705a2d44bd029c13b0579cd1548c51b09f4ba9273a5e"
     },
     {
       "slug": "knsh",
@@ -2626,7 +2626,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-12-09",
-      "sourceHash": "7ee441c4efd829ed5d39750d2a4fd1d071c31e1137f2c699c4baacacd9d391ef"
+      "sourceHash": "a24860d13be9d9557b84e8171442a839a8894848b744385962c02c4e5aa1c832"
     },
     {
       "slug": "leofoo",
@@ -2703,7 +2703,7 @@
       "cluster": null,
       "published": "2026-10-08",
       "modified": "2026-12-02",
-      "sourceHash": "e6eb8ce36e82b4573e7a99d7818abc2d2fc398a31c7239af72cff2ff2b3435be"
+      "sourceHash": "4e4adbda2c0a90bba8b8066325f4bf370397b4a1743c2c5ac728522521c0d96b"
     },
     {
       "slug": "luk",
@@ -3023,7 +3023,7 @@
       "cluster": null,
       "published": "2026-11-10",
       "modified": "2026-11-20",
-      "sourceHash": "e789be383ddf7338c1abcf9adb4e7d9188b78274bbe90eac22f0ba77e7f4faeb"
+      "sourceHash": "06cee2123ac5cb7710b2a24fbbf6ada445cac7554cbc238742440f95c9b2fc9b"
     },
     {
       "slug": "mr-living",
@@ -3148,7 +3148,7 @@
       "cluster": null,
       "published": "2026-10-15",
       "modified": "2026-10-15",
-      "sourceHash": "f02b859656aaf9c551232e53d6906c93fc198c9c0739e5876e7fb7b3e09a6b98"
+      "sourceHash": "dd7468f4fc3f734093bd9cf5b5dccfa871dfcfb56b7a337fbda12572c6b026e3"
     },
     {
       "slug": "play-mat-guide",
@@ -3557,7 +3557,7 @@
       "prepared": "2026-12-03",
       "published": "2026-12-03",
       "modified": "2026-12-03",
-      "sourceHash": "4a8d476e7a65dc217ef7f3cc60dbd8f95061646d547941f859f4b2fa5ba01bd6"
+      "sourceHash": "cb4bcce7059b3c5d46bfad6674e4205254bd131604c8dcc0a2749033fd837888"
     },
     {
       "slug": "storytime-toys",
@@ -3592,6 +3592,38 @@
       "published": "2026-11-29",
       "modified": "2026-11-29",
       "sourceHash": "4d29ef677018b5b9f9a004b41c77acff1327ee34ec8649b97bcb1fa7354aced1"
+    },
+    {
+      "slug": "taiwan-kids-hotels",
+      "url": "https://www.eaglish.store/blog/taiwan-kids-hotels/",
+      "title": "台灣親子飯店怎麼選？依年齡挑動物、樂園、溫泉和海邊",
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 親子飯店推薦, 親子飯店 怎麼選, 台灣 親子飯店",
+      "productNames": [],
+      "productId": null,
+      "description": "帶孩子住台灣，先依年齡和度假類型挑：動物飯店、樂園旁、溫泉、海邊和露營車。整理六福莊、墾丁凱撒、宜蘭悅川、花蓮黑屋 camp、大板根與三富，細節連回各篇攻略。",
+      "image": "/assets/guides/taiwan-kids-hotels/cover.webp",
+      "alt": "親子飯店怎麼選：動物、樂園、溫泉、海邊",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "caesar-kenting"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "親子飯店推薦",
+        "親子飯店 怎麼選",
+        "台灣 親子飯店",
+        "親子飯店 北部",
+        "親子飯店 宜蘭"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "eccf64e5c9fc459e406511057662d67b4f4cd93511b368e8bc25fbe681af9e46"
     },
     {
       "slug": "teach-english-baby-bottle",
