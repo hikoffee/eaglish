@@ -1826,6 +1826,26 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "kkday-discount-code": {
+      "mode": "explainer",
+      "intent": "Migrated guide (折扣碼): kkday 折扣碼, KKday 折扣碼, kkday 折扣碼 2026",
+      "title": "KKday 折扣碼怎麼用？KKDAYZZ 使用方式與常見問題",
+      "description": "說明 KKday 折扣碼 KKDAYZZ 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。",
+      "image": "/assets/guides/kkday-discount-code/cover.webp",
+      "alt": "KKday折扣碼：KKDAYZZ 在結帳頁輸入",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "e-long-farm",
+        "caesar-kenting",
+        "yilan-kids-2d1n"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "datePrepared": "2026-12-03"
     }
   }
 }

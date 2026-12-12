@@ -611,6 +611,14 @@
     "source": "b5ca2b9627a8b97dc9f7a7debc400cc349123bcbeb1c05c4e79398ab4bd4620f",
     "variant": "0028b314b8f9918f56e7ebb57c9645e34fa2ebd1e7ed8b9ed04a4b07e5c0cb91"
   },
+  "/assets/guides/kkday-discount-code/cover-480.webp": {
+    "source": "e37d5d0e5cccc081852a55984a16465222a65bf9dce58091ff75d3077caf545c",
+    "variant": "6e93428038610ff547963cb979f352e4dc1c11a15622e313afc1770d6a1a2b06"
+  },
+  "/assets/guides/kkday-discount-code/cover-960.webp": {
+    "source": "e37d5d0e5cccc081852a55984a16465222a65bf9dce58091ff75d3077caf545c",
+    "variant": "c441c8bc5096753eb5cd9db6aa84e28124d1c3207892e5319e4c4bd168991bc2"
+  },
   "/assets/guides/laomei/cover-480.webp": {
     "source": "2c2320b1b3a5437d9d4ffac71342d2d400a58f94508ffa3811c351d2f93d8073",
     "variant": "169f91cf5751a12e827dc309a23fc97f05ff6f85c617117048db1bccd09fea4f"

@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "9892548b44033b38f21a6ca13b897feb7aa502ebd5135aff4945b9da4b51264d"
+      "sourceHash": "911dfd52b15563d247817cb684fdffe7d3a6f4b2bd1e567f692114e2b1ab4bd1"
     },
     {
       "slug": "fushan-gifts",
@@ -1699,7 +1699,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "ed37ce614af91921959f381926f21830200924b6c9dd28307f6c0f2b38fe93cd"
+      "sourceHash": "f04b2430ca741fef7bc084938616c8c1c3f6e72eb78f898662dffb1ac2c46a10"
     },
     {
       "slug": "jan-jul-winter",
@@ -2518,6 +2518,40 @@
       "published": "2026-12-02",
       "modified": "2026-12-02",
       "sourceHash": "5fee2f8404317f9b82373da1209aa45f86a0420728758d3486850063d9be09ec"
+    },
+    {
+      "slug": "kkday-discount-code",
+      "url": "https://www.eaglish.store/blog/kkday-discount-code/",
+      "title": "KKday 折扣碼怎麼用？KKDAYZZ 使用方式與常見問題",
+      "mode": "explainer",
+      "intent": "Migrated guide (折扣碼): kkday 折扣碼, KKday 折扣碼, kkday 折扣碼 2026",
+      "productNames": [],
+      "productId": null,
+      "description": "說明 KKday 折扣碼 KKDAYZZ 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。",
+      "image": "/assets/guides/kkday-discount-code/cover.webp",
+      "alt": "KKday折扣碼：KKDAYZZ 在結帳頁輸入",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "e-long-farm",
+        "caesar-kenting",
+        "yilan-kids-2d1n"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "kkday 折扣碼",
+        "KKday 折扣碼",
+        "kkday 折扣碼 2026",
+        "kkday 優惠碼 怎麼用",
+        "KKDAYZZ"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "e6dbd53ba6216d9b1e7a40e2f086a098721ead4b0b9c911ffcdf6ad02de03d58"
     },
     {
       "slug": "knsh",
