@@ -9,7 +9,7 @@
     "refresh:catalog": "node scripts/catalog-snapshot.mjs --refresh",
     "build:content": "node scripts/build-content-hubs.mjs",
     "integrate": "node scripts/integrate-article.mjs",
-    "build:trip": "node scripts/optimize-trip-images.mjs && node scripts/build-trip-globe.mjs && node scripts/build-trip.mjs && node scripts/build-trip-taiwan.mjs && node scripts/check-trip-images.mjs",
+    "build:trip": "node scripts/optimize-trip-images.mjs && node scripts/build-trip-globe.mjs && node scripts/build-trip.mjs && node scripts/build-trip-taiwan.mjs && node scripts/render-trip-places.mjs && node scripts/check-trip-images.mjs",
     "build:sitemap": "node scripts/generate-sitemap.mjs",
     "build:go": "node scripts/build-go-links.mjs",
     "build:brand": "node scripts/build-brand-pages.mjs",
