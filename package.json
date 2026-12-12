@@ -9,7 +9,7 @@
     "refresh:catalog": "node scripts/catalog-snapshot.mjs --refresh",
     "build:content": "node scripts/build-content-hubs.mjs",
     "integrate": "node scripts/integrate-article.mjs",
-    "build:trip": "node scripts/optimize-trip-images.mjs && node scripts/build-trip-globe.mjs && node scripts/build-trip.mjs && node scripts/build-trip-taiwan.mjs && node scripts/check-trip-images.mjs",
+    "build:trip": "node scripts/optimize-trip-images.mjs && node scripts/build-trip-globe.mjs && node scripts/build-trip.mjs && node scripts/build-trip-taiwan.mjs && node scripts/render-trip-places.mjs && node scripts/check-trip-images.mjs",
     "build:sitemap": "node scripts/generate-sitemap.mjs",
     "build:go": "node scripts/build-go-links.mjs",
     "build:brand": "node scripts/build-brand-pages.mjs",
@@ -28,10 +28,11 @@
     "plan:seo": "node scripts/seo-performance-plan.mjs",
     "verify:live": "node scripts/verify-live.mjs",
     "build:play": "node scripts/build-play-media.mjs",
-    "verify": "npm run build:play && npm run normalize:fonts && npm run build:content && npm run build:homepage && npm run build:brand && npm run build:trip && npm run normalize:fonts && npm run build:css && npm run normalize:site-seo && npm run build:go && npm run build:sitemap && npm run check:blog-seo && npm run check:site-seo && npm run audit:site && npm run audit:blog && npm run audit:seo && npm test",
+    "verify": "npm run build:play && npm run normalize:fonts && npm run build:content && npm run build:link-buttons && npm run build:homepage && npm run build:brand && npm run build:trip && npm run normalize:fonts && npm run build:css && npm run normalize:site-seo && npm run build:go && npm run build:sitemap && npm run check:blog-seo && npm run check:site-seo && npm run audit:site && npm run audit:blog && npm run audit:seo && npm test",
     "watch:css": "tailwindcss -i src/tailwind-input.css -o tailwind.css --watch",
     "normalize:site-seo": "node scripts/normalize-site-seo.mjs --write",
-    "check:site-seo": "node scripts/normalize-site-seo.mjs"
+    "check:site-seo": "node scripts/normalize-site-seo.mjs",
+    "build:link-buttons": "node scripts/render-link-buttons.mjs"
   },
   "devDependencies": {
     "d3-geo": "3.1.1",

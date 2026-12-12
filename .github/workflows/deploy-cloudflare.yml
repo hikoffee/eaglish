@@ -27,6 +27,8 @@ jobs:
           node-version: 20
       - name: calendar 開團清單先輸出成 HTML（抓不到 Sheet 就跳過，不擋部署）
         run: node scripts/render-calendar-ssr.mjs /tmp/dist/calendar/index.html
+      - name: 相關按鈕依台北今天＋Sheet 重算（正在開團／在哪裡買；抓不到 Sheet 就不顯示正在開團，不擋部署）
+        run: node scripts/render-link-buttons.mjs --dist /tmp/dist --sheet
       - name: deploy
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
