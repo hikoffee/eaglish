@@ -1826,6 +1826,24 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "weekday-breakfast-prep": {
+      "mode": "explainer",
+      "intent": "Migrated guide (選購指南): 早餐怎麼準備, 快速早餐, 工作日早餐",
+      "title": "工作日早餐怎麼準備？10 分鐘內能上桌的三種組合",
+      "description": "工作日早餐怎麼準備：前一晚備好、早上組合，不用每天新做一道菜。用一個主食、一個蛋白質、一個蔬果的原則，整理鷹嘴豆泥吐司、優格碗、酪梨油煎蛋三種 10 分鐘組合，加上要帶出門時怎麼保冷、分裝。",
+      "image": "/assets/guides/weekday-breakfast-prep/cover.webp",
+      "alt": "工作日早餐怎麼準備：前一晚備好，早上組合",
+      "productNames": [],
+      "cluster": "family",
+      "relatedArticles": [
+        "wave-hummus",
+        "hummus-guide"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-02",
+      "dateModified": "2026-12-02",
+      "datePrepared": "2026-12-02"
     }
   }
 }
