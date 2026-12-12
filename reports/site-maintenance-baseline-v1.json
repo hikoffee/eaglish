@@ -165,7 +165,7 @@
       "id": "sitemap-https",
       "passed": true,
       "severity": "blocking",
-      "detail": "191 sitemap URL(s) use the canonical HTTPS origin."
+      "detail": "194 sitemap URL(s) use the canonical HTTPS origin."
     },
     {
       "id": "sitemap-unique",

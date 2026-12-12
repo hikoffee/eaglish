@@ -43,7 +43,7 @@ test('GB-079: no photo-source lines (Hiram 2026-12-02 16:43)', () => {
 });
 
 test('GB-079 review (Elio 2026-12-02): title has no size claim, names spelled right, payment limits stated', () => {
-  const y = read('blog/yookidoo-trixie/index.html');
+  const y = read('blog/yookidoo-trixie/index.html').replace(/<span class="ph">([\s\S]*?)<\/span>/g, '$1');
   assert.doesNotMatch(y.match(/<title>[^<]*<\/title>/)[0] + y.match(/<h1>[^<]*<\/h1>/)[0], /尺寸/);
   assert.equal(content.entry('Yookido 水玩具＋trixie 背包').displayName, 'Yookidoo 戲水玩具＋trixie 背包');
   for (const f of ['guides/index.html', 'blog/yookidoo-trixie/index.html', 'blog/maylily-copper-pearl/index.html']) assert.doesNotMatch(read(f), /Yookido 水玩具/, f);
@@ -56,7 +56,7 @@ test('GB-079 review (Elio 2026-12-02): title has no size claim, names spelled ri
   }
   const m = read('blog/maylily-copper-pearl/index.html');
   assert.match(m, /不收大來（Diners）、美國運通（AmEx）和銀聯/);
-  assert.match(read('blog/janod-magnetibook/index.html'), /<h1>[^<]*<span class="nowrap">Magnéti’book<\/span>/);
+  assert.match(read('blog/janod-magnetibook/index.html').replace(/<span class="ph">([^<]*)<\/span>/g, '$1'), /<h1>[^<]*<span class="nowrap">Magnéti’book<\/span>/);
   // 結束日不寫死在靜態稿（Elio 12/1 brief：團購可能延長或提早結束）；日期由 sheet-offer.js 從 Sheet 即時帶出。
   for (const [html, end] of [[y, /12\/15/], [m, /12\/31/]]) {
     assert.match(html, /結束日依團購頁為準/);

@@ -63,13 +63,25 @@ test('Bangkok, Chiang Mai and Dubai end with one affiliate disclosure line; plac
 
 // 全站審查 2026-12-02 B-12：舊旅遊網址在 Cloudflare Pages 走 301，目標和原本的 meta refresh 一致。
 test('_redirects sends each legacy travel URL to the page its meta refresh already points to', () => {
-  const rules = read('_redirects').split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.trim().split(/\s+/));
+  const rules = read('_redirects').split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.trim().split(/\s+/)).filter(([, , code]) => code !== '302');
   assert.ok(rules.length >= 5);
   for (const [from, to, code] of rules) {
     assert.equal(code, '301', from);
     const page = read(from.replace(/^\//, '').replace(/\/?$/, '/') + 'index.html');
     assert.match(page, new RegExp(`http-equiv="refresh" content="0;url=${to.replace(/[/]/g, '\\/')}"`), from);
     assert.match(read(to.replace(/^\//, '') + 'index.html'), /<meta name="robots" content="index/, to);
+  }
+});
+
+// 2026-12-11 #131 撤下：Cloudflare Pages 會用舊部署繼續回刪掉的網址，撤下的頁面用 302 轉走。
+// 302 只能用在 repo 裡已經沒有的頁面（頁面重新上線時要記得刪規則），目標必須存在。
+test('_redirects 302 takedowns only cover pages that are no longer in the repo', () => {
+  const rules = read('_redirects').split('\n').filter(l => l.trim() && !l.startsWith('#')).map(l => l.trim().split(/\s+/));
+  for (const [from, to, code] of rules) {
+    assert.ok(code === '301' || code === '302', from);
+    if (code !== '302') continue;
+    assert.throws(() => read(from.replace(/^\//, '').replace(/\/?$/, '/') + 'index.html'), from + ' is back in the repo; remove its takedown rule');
+    assert.ok(read(to.replace(/^\//, '') + 'index.html').length > 0, to);
   }
 });
 

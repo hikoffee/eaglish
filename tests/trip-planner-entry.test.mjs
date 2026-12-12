@@ -12,7 +12,8 @@ for (const [city,end] of [['chiang-mai','videos'],['chiang-rai','videos']]) {
     assert.ok(html.indexOf('id="faq"')<html.indexOf('id="plan"'));
     assert.ok(html.indexOf('id="plan"')<html.indexOf(`id="${end}"`));
     assert.ok(html.indexOf(`id="${end}"`)<html.indexOf('<footer'));
-    assert.match(html,/aria-label="行程規劃" data-plan-entry><span>行程<\/span><span>規劃<\/span>/);
+    // LINKMAP 第 4 支：試做頁（config/trip-place-panel.json）的按鈕改成打開景點面板，看得到的字仍是「行程規劃」。
+    assert.match(html,/aria-label="行程規劃[^"]*" data-plan-entry(?: data-places-open)?><span>行程<\/span><span>規劃<\/span>/);
     assert.match(html,/planner-entry\.js/);
     assert.doesNotMatch(read(`trip/thailand/${city}/index.html`),/data-plan-entry|planner-entry\.js/);
   });

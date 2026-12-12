@@ -7,7 +7,8 @@ const require = createRequire(import.meta.url);
 const pc = require('../product-content.js');
 const PermanentOffers = require('../design/permanent-offers.js');
 const registry = JSON.parse(readFileSync(new URL('../config/permanent-offers.json', import.meta.url), 'utf8'));
-const html = readFileSync(new URL('../blog/jowua/index.html', import.meta.url), 'utf8');
+// H1 的 <span class="ph"> 只是手機換行用的詞組包裹（H1-EM-MOBILE-AUDIT），比對文字前先拿掉。
+const html = readFileSync(new URL('../blog/jowua/index.html', import.meta.url), 'utf8').replace(/<span class="ph">([\s\S]*?)<\/span>/g, '$1');
 
 test('jowua: the coupon card shows code eagle, 95 折 and the affiliate link, next to the existing offer', () => {
   const merged = PermanentOffers.mergeProducts([], registry);

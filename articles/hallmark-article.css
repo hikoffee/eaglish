@@ -40,3 +40,6 @@ html,body{overflow-x:clip}
   [data-hallmark-article] .related-reading>h2,[data-hallmark-article] .related-reading>.rr-sub,[data-hallmark-article] .related-reading>.rr-foot{grid-column:1/-1}
   [data-hallmark-article] .related-reading>.rr-shelf{margin-top:0}
 }
+
+/* H1 詞組：手機只在詞組之間換行（Hiram 2026-12-12 選 A，H1-EM-MOBILE-AUDIT）。max-width 讓過長的詞組仍可在內部換行，不會溢出。 */
+h1 .ph{display:inline-block;max-width:100%}
