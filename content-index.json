@@ -1274,7 +1274,7 @@
       "prepared": "2026-11-29",
       "published": "2026-11-29",
       "modified": "2026-11-29",
-      "sourceHash": "540024da28b35b72a2a8295f8a53c446f9a98cb3387e67b37431ca1dca7fa4e5"
+      "sourceHash": "4ecb357cf4813c052e947af43bd836ddd2cfc7c19c748a66d93c2a218251df21"
     },
     {
       "slug": "fushan-gifts",
@@ -1699,7 +1699,7 @@
       "prepared": "2026-11-17",
       "published": "2026-11-17",
       "modified": "2026-12-02",
-      "sourceHash": "527b5c3285b35402a1803507d8bfc2169b727e05215d923b71545b9049e88603"
+      "sourceHash": "a522437a36043663a4c8f4a50ff5641c00ec2f6452ac8a64444a6513aa27b96a"
     },
     {
       "slug": "jan-jul-winter",
@@ -2485,6 +2485,40 @@
       "published": "2026-12-02",
       "modified": "2026-12-02",
       "sourceHash": "0cfbd0006b40c5231a28b846dfd7b49260d7679349ab432d7e34575d5422741d"
+    },
+    {
+      "slug": "kkday-discount-code",
+      "url": "https://www.eaglish.store/blog/kkday-discount-code/",
+      "title": "KKday 折扣碼怎麼用？KKDAYZZ 使用方式與常見問題",
+      "mode": "explainer",
+      "intent": "Migrated guide (折扣碼): kkday 折扣碼, KKday 折扣碼, kkday 折扣碼 2026",
+      "productNames": [],
+      "productId": null,
+      "description": "說明 KKday 折扣碼 KKDAYZZ 怎麼輸入、哪些商品可能適用、結帳時折不到的常見原因。部分商品結帳可用折扣碼 KKDAYZZ，以結帳頁為準。",
+      "image": "/assets/guides/kkday-discount-code/cover.webp",
+      "alt": "KKday折扣碼：KKDAYZZ 在結帳頁輸入",
+      "cluster": "family",
+      "relatedArticles": [
+        "leofoo",
+        "e-long-farm",
+        "caesar-kenting",
+        "yilan-kids-2d1n"
+      ],
+      "publicationState": "published",
+      "datePrepared": "2026-12-03",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "topics": [
+        "kkday 折扣碼",
+        "KKday 折扣碼",
+        "kkday 折扣碼 2026",
+        "kkday 優惠碼 怎麼用",
+        "KKDAYZZ"
+      ],
+      "prepared": "2026-12-03",
+      "published": "2026-12-03",
+      "modified": "2026-12-03",
+      "sourceHash": "f8d7dfb8c7ebcc92b1114d7ff5374049ed32d2307247f499583ca075f94a3709"
     },
     {
       "slug": "knsh",
