@@ -11,7 +11,9 @@ const panelOf = html => html.slice(html.indexOf(START), html.indexOf(END) + END.
 
 test('試做頁都有景點面板，提交的 HTML 跟重算結果一致', () => {
   const config = loadConfig();
-  assert.deepEqual(config.pages, ['/trip/guides/bangkok-with-kids/', '/trip/guides/chiang-mai-with-kids/']);
+  // Hiram 12/12：每一篇都要有 CTA → 所有有景點段落和 #plan 的 /trip/ 頁面都要在清單裡。
+  assert.ok(config.pages.length >= 33, `只有 ${config.pages.length} 頁`);
+  for (const path of ['/trip/guides/bangkok-with-kids/', '/trip/guides/chiang-mai-with-kids/', '/trip/guides/dubai-with-kids/', '/trip/new-zealand/otago/', '/trip/singapore/']) assert.ok(config.pages.includes(path), path);
   for (const r of renderTripPlaces({write: false})) assert.equal(r.changed, false, `${r.path} 跟重算的不一樣：請跑 node scripts/render-trip-places.mjs`);
 });
 
@@ -24,7 +26,7 @@ test('面板在伺服器輸出的 HTML 裡、放在 #plan 前面，按鈕沒有 
     assert.equal((html.match(/id="trip-places"/g) || []).length, 1);
     assert.match(html, /<a class="trip-plan-entry" href="#trip-places" aria-label="行程規劃：我們去過的景點" data-plan-entry data-places-open><span>行程<\/span><span>規劃<\/span><\/a>/);
     // 每個景點都在面板裡，連到本頁存在的段落。
-    for (const [, id] of panel.matchAll(/class="trip-places-name" href="#([^"]+)"/g)) assert.match(html, new RegExp(`<section id="${id}" data-place-id=`), id);
+    for (const [, id] of panel.matchAll(/class="trip-places-name" href="#([^"]+)"/g)) assert.match(html, new RegExp(`<section id="${id}"[^>]*data-place-id=`), id);
     assert.equal((panel.match(/class="trip-places-name"/g) || []).length, placesOf(html).length);
     assert.match(panel, /<a class="trip-places-plan" href="#plan">/);
     // 聯盟連結：sponsored nofollow、開新分頁、一行揭露；不用「實測／實拍／實訪」，不放價格。
@@ -33,13 +35,15 @@ test('面板在伺服器輸出的 HTML 裡、放在 #plan 前面，按鈕沒有 
       assert.match(a, /target="_blank"/);
       assert.match(a, /href="https:\/\/(www\.)?(klook|kkday|agoda)\.com\//);
     }
-    assert.match(panel, /<p class="trip-places-disclosure">含 [^<]*聯盟連結/);
+    // 有聯盟連結才放揭露和「訂票入口」那句；沒有就不放。
+    if (/trip-places-go/.test(panel)) assert.match(panel, /<p class="trip-places-disclosure">含 [^<]*聯盟連結/);
+    else assert.doesNotMatch(panel, /trip-places-disclosure|訂票入口/);
     assert.doesNotMatch(panel, /實測|實拍|實訪|NT\$|TWD|THB|元起/);
   }
 });
 
-test('其他 /trip/ 頁面照舊：按鈕捲到 #plan，沒有面板', () => {
-  const html = read('trip/guides/chiang-rai-with-kids/index.html');
+test('沒有景點段落的總覽頁照舊：按鈕捲到 #plan，沒有面板', () => {
+  const html = read('trip/japan/index.html');
   assert.doesNotMatch(html, /id="trip-places"|data-places-open/);
   assert.match(html, /<a class="trip-plan-entry" href="#plan" aria-label="行程規劃" data-plan-entry>/);
 });

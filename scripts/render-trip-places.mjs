@@ -21,7 +21,8 @@ export const loadConfig = (dir = root) => JSON.parse(readFileSync(join(dir, 'con
 // 頁面裡的景點：[{id, name, link?: {href, label, platform}}]
 export function placesOf(html) {
   const out = [];
-  for (const m of html.matchAll(/<section id="([^"]+)" data-place-id="[^"]+"><h2>([\s\S]*?)<\/h2>/g)) {
+  // 兩種版型：<section id data-place-id><h2>（approved city guide）和 <section id class="city-editorial-place" data-place-id><h3>（編輯版）。
+  for (const m of html.matchAll(/<section id="([^"]+)"[^>]*\bdata-place-id="[^"]+"[^>]*><h([23])>([\s\S]*?)<\/h\2>/g)) {
     const end = html.indexOf('</section>', m.index);
     const body = html.slice(m.index, end === -1 ? undefined : end);
     // 段落裡的訂票按鈕（文字帶 ↗）優先；「Klook 商品頁：…」這類資料來源連結只在沒有按鈕時才用。
@@ -36,7 +37,7 @@ export function placesOf(html) {
     }
     const pick = candidates.find(c => c.cta) || candidates[0];
     const link = pick ? {href: pick.href, label: pick.label, platform: pick.platform} : null;
-    out.push({id: m[1], name: plain(m[2]), link});
+    out.push({id: m[1], name: plain(m[3]).split('：')[0], link});
   }
   return out;
 }
@@ -48,7 +49,7 @@ export function renderPanel(places, {title}) {
     ? `<a class="trip-places-go" href="${esc(p.link.href)}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-link-kind="trip-place">${esc(p.link.label)} <span aria-hidden="true">↗</span></a>`
     : '<span class="trip-places-own">看本頁的整理</span>'}</li>`).join('');
   const disclosure = platforms.length ? `<p class="trip-places-disclosure">含 ${platforms.join('、')} 聯盟連結，透過連結購買我們可能獲得分潤。</p>` : '';
-  return `${START}<section class="trip-places" id="trip-places" aria-labelledby="trip-places-title" data-trip-places><div class="trip-places-head"><h2 id="trip-places-title">${esc(title)}</h2><button type="button" class="trip-places-close" data-trip-places-close hidden>關閉</button></div><p class="trip-places-sub">點景點名稱，看本頁的整理；有訂票入口的，直接連到票券頁。</p><ul class="trip-places-list">${items}</ul><a class="trip-places-plan" href="#plan">選天數和步調，試排行程</a>${disclosure}</section>${END}`;
+  return `${START}<section class="trip-places" id="trip-places" aria-labelledby="trip-places-title" data-trip-places><div class="trip-places-head"><h2 id="trip-places-title">${esc(title)}</h2><button type="button" class="trip-places-close" data-trip-places-close hidden>關閉</button></div><p class="trip-places-sub">${platforms.length ? '點景點名稱，看本頁的整理；有訂票入口的，直接連到票券頁。' : '點景點名稱，看本頁的整理。'}</p><ul class="trip-places-list">${items}</ul><a class="trip-places-plan" href="#plan">選天數和步調，試排行程</a>${disclosure}</section>${END}`;
 }
 
 // 放進頁面：拿掉舊面板，放在 #plan 前面；浮動按鈕改成打開面板（沒有 JS 時是到 #trip-places 的錨點）。
