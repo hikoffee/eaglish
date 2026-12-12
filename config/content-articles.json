@@ -1808,6 +1808,25 @@
       "datePublished": "2026-12-12",
       "dateModified": "2026-12-12",
       "datePrepared": "2026-12-12"
+    },
+    "gangshan-aviation-museum": {
+      "mode": "explainer",
+      "intent": "Migrated guide (親子旅行): 岡山航空教育展示館, 總統專機, 高雄親子景點",
+      "title": "岡山航空教育展示館親子行：機師爸爸帶孩子看總統專機機艙",
+      "description": "帶兩個孩子去高雄岡山的航空教育展示館，爸爸邊走邊講：以前跳傘坐哪種飛機、機尾的射手、空巴和波音的手冊差多少，再脫鞋走進總統專機，最後回答常有人問的：戴眼鏡可以開飛機嗎？",
+      "image": "/assets/guides/gangshan-aviation-museum/cover.webp",
+      "alt": "走進總統專機：跟著開民航機的爸爸，看飛機看到機艙裡",
+      "productNames": [],
+      "cluster": "travel",
+      "relatedArticles": [
+        "kaohsiung-jingyuan",
+        "kaohsiung-sailing",
+        "flying-with-baby"
+      ],
+      "publicationState": "published",
+      "datePublished": "2026-12-12",
+      "dateModified": "2026-12-12",
+      "datePrepared": "2026-12-12"
     }
   }
 }
